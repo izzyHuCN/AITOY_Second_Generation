@@ -1,0 +1,331 @@
+[
+ {
+  "input": "hello",
+  "decision": "identity.hello",
+  "answer_id": null,
+  "text": "Hello! It is nice to talk with you.",
+  "action": "speak"
+ },
+ {
+  "input": "hi",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hi! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "hey",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hey! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "helo",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hello! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "hallo",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hello! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "hulo",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hello! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "kalo",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hello! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "hello buddy",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Hello! I am happy to talk with you. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "hello tell me a story",
+  "decision": null,
+  "answer_id": null,
+  "text": "Aladdin and the Wonderful Lamp",
+  "action": "story"
+ },
+ {
+  "input": "what can you do",
+  "decision": "social.capabilities",
+  "answer_id": null,
+  "text": "You can ask for a story, a song, or a holiday question. Press the talk button and say what you want.",
+  "action": "speak"
+ },
+ {
+  "input": "thank you",
+  "decision": "identity.thanks",
+  "answer_id": null,
+  "text": "You are welcome. I am glad to help.",
+  "action": "speak"
+ },
+ {
+  "input": "thank you buddy",
+  "decision": "identity.thanks",
+  "answer_id": null,
+  "text": "You are welcome. I am glad to help.",
+  "action": "speak"
+ },
+ {
+  "input": "good by",
+  "decision": "control.sleep",
+  "answer_id": null,
+  "text": "",
+  "action": "goodbye"
+ },
+ {
+  "input": "good night",
+  "decision": "control.sleep",
+  "answer_id": null,
+  "text": "",
+  "action": "goodbye"
+ },
+ {
+  "input": "see you",
+  "decision": "control.sleep",
+  "answer_id": null,
+  "text": "",
+  "action": "goodbye"
+ },
+ {
+  "input": "bye bye",
+  "decision": "control.sleep",
+  "answer_id": null,
+  "text": "",
+  "action": "goodbye"
+ },
+ {
+  "input": "play christmas music",
+  "decision": "music.holiday_request",
+  "answer_id": null,
+  "text": "",
+  "action": "music"
+ },
+ {
+  "input": "what is christmas",
+  "decision": "christmas.meaning.1",
+  "answer_id": null,
+  "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+  "action": "speak"
+ },
+ {
+  "input": "w christmas",
+  "decision": "christmas.meaning.1",
+  "answer_id": null,
+  "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+  "action": "speak"
+ },
+ {
+  "input": "halloween meaning",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "what is halloween",
+  "decision": "halloween.meaning.1",
+  "answer_id": null,
+  "text": "Halloween is on October 31. People mark the day in different ways.",
+  "action": "speak"
+ },
+ {
+  "input": "stary w",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "story two",
+  "decision": "media.catalog_number",
+  "answer_id": null,
+  "text": "The Little Match Girl",
+  "action": "story"
+ },
+ {
+  "input": "track one",
+  "decision": "media.catalog_number",
+  "answer_id": null,
+  "text": "",
+  "action": "music"
+ },
+ {
+  "input": "track eighty one",
+  "decision": "media.catalog_number",
+  "answer_id": null,
+  "text": "",
+  "action": "music"
+ },
+ {
+  "input": "track aeion",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "track a tin",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "play hotel california",
+  "decision": "media.exact",
+  "answer_id": null,
+  "text": "",
+  "action": "music"
+ },
+ {
+  "input": "play honta canifuia",
+  "decision": "media.name_confirmation",
+  "answer_id": null,
+  "text": "Did you mean this song? Hotel California. Please say yes or no.",
+  "action": "speak"
+ },
+ {
+  "input": "play the fir tree",
+  "decision": "media.exact",
+  "answer_id": null,
+  "text": "The Fir Tree",
+  "action": "story"
+ },
+ {
+  "input": "play fair tree",
+  "decision": "media.name_confirmation",
+  "answer_id": null,
+  "text": "Did you mean this story? The Fir Tree. Please say yes or no.",
+  "action": "speak"
+ },
+ {
+  "input": "play nightingale",
+  "decision": "media.exact",
+  "answer_id": null,
+  "text": "The Nightingale",
+  "action": "story"
+ },
+ {
+  "input": "play the little match girl",
+  "decision": "media.exact",
+  "answer_id": null,
+  "text": "The Little Match Girl",
+  "action": "story"
+ },
+ {
+  "input": "i am sad",
+  "decision": "feelings.sad",
+  "answer_id": null,
+  "text": "I am sorry you feel sad. You can tell a trusted grown up how you feel.",
+  "action": "speak"
+ },
+ {
+  "input": "i am happy",
+  "decision": "feelings.happy",
+  "answer_id": null,
+  "text": "That sounds lovely. What made you smile?",
+  "action": "speak"
+ },
+ {
+  "input": "one is eight",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "what is a spider",
+  "decision": "fallback.knowledge",
+  "answer_id": null,
+  "text": "That is outside my small library. You can choose a story instead.",
+  "action": "speak"
+ },
+ {
+  "input": "how many legs does a spider have",
+  "decision": "animals.spider",
+  "answer_id": null,
+  "text": "A spider has eight legs. Spiders are not insects.",
+  "action": "speak"
+ },
+ {
+  "input": "2 plus 2",
+  "decision": "math.calculated",
+  "answer_id": null,
+  "text": "2 plus 2 equals 4.",
+  "action": "speak"
+ },
+ {
+  "input": "stop",
+  "decision": "control.stop",
+  "answer_id": null,
+  "text": "",
+  "action": "stop"
+ },
+ {
+  "input": "goodbye",
+  "decision": "control.sleep",
+  "answer_id": null,
+  "text": "",
+  "action": "goodbye"
+ },
+ {
+  "input": "silence",
+  "decision": "fallback.unclear",
+  "answer_id": null,
+  "text": "Please say that another way. One short question can help.",
+  "action": "speak"
+ },
+ {
+  "input": "i love you",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "I like being your toy friend. What would you like to do?",
+  "action": "speak"
+ },
+ {
+  "input": "tell me a joke",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "I do not know a joke yet. I can tell you a story instead.",
+  "action": "speak"
+ },
+ {
+  "input": "are you a robot",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "I am a toy friend. I like to talk, read stories, and play songs.",
+  "action": "speak"
+ },
+ {
+  "input": "i am tired",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "Maybe it is time to rest. You can ask for a quiet story.",
+  "action": "speak"
+ },
+ {
+  "input": "can you sing",
+  "decision": "social.greeting",
+  "answer_id": null,
+  "text": "I cannot sing, but I can play a song. You can ask for a song.",
+  "action": "speak"
+ }
+]

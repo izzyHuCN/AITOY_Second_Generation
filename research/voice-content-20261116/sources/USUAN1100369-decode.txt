@@ -1,0 +1,48 @@
+Input #0, mp3, from 'research\voice-content-20261116\intake\We Wish You.mp3':
+  Metadata:
+    title           : We Wish You
+    artist          : Kevin MacLeod
+    TCM             : Traditional
+    TBP             : 160
+    genre           : Holiday
+    comment-iTunPGAP-eng: 0
+    encoded_by      : iTunes v7.5
+    comment-iTunNORM-eng:  00000326 000002C4 0000259A 00001549 00019A9C 0001F06D 000081EB 000079A4 0001D7F0 00019187
+    comment-iTunSMPB-eng:  00000000 00000210 0000093A 00000000005CD6B6 00000000 00541EB2 00000000 00000000 00000000 00000000 00000000 00000000
+    album           : Christmas
+    date            : 2007
+  Duration: 00:02:17.97, start: 0.011973, bitrate: 327 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 320 kb/s, start 0.011973
+  Stream #0:1: Video: mjpeg (Baseline), yuvj444p(pc, bt470bg/unknown/unknown), 400x400 [SAR 72:72 DAR 1:1], 90k tbr, 90k tbn, start 0.011978 (attached pic)
+    Metadata:
+      comment         : Other
+[out#0/null @ 000001bb5b0f1480] Discarding format metadata 'comment-iTunPGAP-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunPGAP-eng' to keep it.
+[out#0/null @ 000001bb5b0f1480] Discarding format metadata 'comment-iTunSMPB-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunSMPB-eng' to keep it.
+[out#0/null @ 000001bb5b0f1480] Discarding format metadata 'comment-iTunNORM-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunNORM-eng' to keep it.
+[out#0/null @ 000001bb5b0f1480] Discarding format metadata 'encoded_by' because a stream is being re-encoded. Use '-keep_metadata encoded_by' to keep it.
+Stream mapping:
+  Stream #0:1 -> #0:0 (mjpeg (native) -> wrapped_avframe (native))
+  Stream #0:0 -> #0:1 (mp3 (mp3float) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    title           : We Wish You
+    artist          : Kevin MacLeod
+    TCM             : Traditional
+    TBP             : 160
+    genre           : Holiday
+    date            : 2007
+    album           : Christmas
+    encoder         : Lavf63.7.100
+  Stream #0:0: Video: wrapped_avframe, yuvj444p(pc, bt470bg/unknown/unknown, progressive), 400x400 [SAR 72:72 DAR 1:1], q=2-31, 200 kb/s, 90k fps, 90k tbn (attached pic)
+    Metadata:
+      encoder         : Lavc63.13.100 wrapped_avframe
+      comment         : Other
+    Side data:
+      ICC Profile: (3144 bytes)
+      EXIF metadata: (288 bytes)
+  Stream #0:1: Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s
+    Metadata:
+      encoder         : Lavc63.13.100 pcm_s16le
+[out#0/null @ 000001bb5b0f1480] video:0KiB audio:23767KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:02:17.96 bitrate=N/A speed= 317x elapsed=0:00:00.43    

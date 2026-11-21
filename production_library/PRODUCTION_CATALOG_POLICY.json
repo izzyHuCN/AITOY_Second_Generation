@@ -1,0 +1,84 @@
+{
+  "updated_at": "2026-11-16T15:24:52.205218+08:00",
+  "status": "new_classics_library_intake_in_progress_not_shipping_ready",
+  "target_card_bytes": 4000000000,
+  "ratio": {
+    "basis": "finaloverallworkcount;also report story/music andduration",
+    "holiday_target_approx": 0.1,
+    "hard_per_batch_quota": false,
+    "do_not_add_filler": true
+  },
+  "original_content_policy": "No Codex-original story/proceduralBGM in future production catalog",
+  "excluded_original_story_ids": [
+    "lantern_path",
+    "blue_scarf",
+    "kind_pumpkin",
+    "owl_bridge"
+  ],
+  "excluded_original_music_ids": [
+    "snowlight_parade",
+    "pumpkin_garden"
+  ],
+  "accepted_classic_stories": [],
+  "accepted_classic_BGM": [],
+  "current_004_demo": "frozen engineering baseline only;not new approved content package;no premature file deletion or broken runtime switch",
+  "intake_candidates": {
+    "baseline": "../transition-20261116/en-library-001",
+    "new_stories": "../transition-20261116/en-library-002/STORIES_ADD_031.csv",
+    "new_BGM": "../transition-20261116/en-library-002/BGM_ADD_044.csv",
+    "combined_stories": "../transition-20261116/en-library-002/STORIES_ALL_061.csv",
+    "combined_BGM": "../transition-20261116/en-library-002/BGM_ALL_074.csv",
+    "merged_reviewed_candidate_music": "review-20261116-002/BGM_CANDIDATES_081.csv",
+    "merged_reviewed_candidate_stories": "review-20261116-002/STORY_CANDIDATES_061.csv"
+  },
+  "copyrighted_master_policy": "Metadata/official links pending exact-version and distribution rights;no unauthorized recording extraction",
+  "author_or_artist_fame_is_not_child_approval": true,
+  "user_adopted_firstbatch_candidate_ids": {
+    "stories": "S001-S030",
+    "BGM": "M001-M030",
+    "scope": "curationadoption_notrights_orchildapproval"
+  },
+  "latest_CuiJian_requested_title": "快让我在雪地上撒点野",
+  "commercial_audio_downloaded_in_expansion": false,
+  "candidate_counts": {
+    "stories": 61,
+    "music": 81,
+    "includes_new_jay": 4,
+    "includes_new_fang": 3
+  },
+  "music_all_rights_still_pending": true,
+  "runtime_card_content_replacement_performed": "separate_opt_in_classic_prototype_card;default_fixture_not_overwritten",
+  "prototype_policy": {
+    "task": "EN-PROTOTYPE-001",
+    "created_at": "2026-11-16T15:09:10.812559+08:00",
+    "mode": "private_engineering_sample_not_commercial_release",
+    "commercial_licence_signoff_is_global_RnD_prerequisite": false,
+    "continue_independent_story_audio_pipeline_and_voice_work": true,
+    "commercial_rights_ledger": "retainpendingseparately;notchangedtopassedbyprototypeapproval",
+    "normal_acquisition_bases": [
+      "userprovidedfiles",
+      "normalpurchaseddownloads",
+      "artistoffereddownload",
+      "explicitpublicreuse licence"
+    ],
+    "no_payment_DRM_access_bypass_or_pirate_source": true,
+    "selected_artist_tracks_already_acquired": [
+      "M055",
+      "M056"
+    ],
+    "all81originalrecordings_downloaded": false,
+    "automatic_GUI_audio_or_flash": false,
+    "scope": "Realclassictextpreflight;full-fileimportandtechnicalqueue;normalacquisitionhandoffforothers"
+  },
+  "sample_readiness_separate_from_commercial_distribution": true,
+  "private_prototype_card": {
+    "root": "prototype-card-002",
+    "stories_classic_abridgements": 4,
+    "real_full_music_files": 2,
+    "original_content_in_this_card": false,
+    "native_and_silent_file_checks": "passed",
+    "M055_child_review": "hold_known_explicit_lyrics_adult_engineering_only",
+    "human_listening": "pending",
+    "commercial_release": "not_accepted"
+  }
+}

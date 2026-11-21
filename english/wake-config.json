@@ -1,0 +1,18 @@
+{
+  "phrase": "hello buddy",
+  "spellings": [
+    "hello buddy"
+  ],
+  "engine": "pinned_BabyTalk_kws.c_CTC_phrase_score",
+  "threshold": -13.25,
+  "quality_status": "HOLD_score_overlap_no_real_user_positive_calibration",
+  "calibration_scope": "nano_synthetic_calibration_set_plus_noise_and_one_human_negative; not held-out or human-positive performance",
+  "calibration_report": "reports/kws-calibration-v2.json",
+  "selection_rule": "max(observed negative score)+1.0; calibration data reused for selection; no held-out or human-positive claim",
+  "synthetic_positives_passing": 3,
+  "synthetic_positive_count": 21,
+  "negative_passing": 0,
+  "negative_count": 59,
+  "default_retry_mode": "Enter manual_diagnostic_active to isolate microphone ASR/routing/nano; never count manual activation as voice wake",
+  "real_user_acceptance": "pending"
+}

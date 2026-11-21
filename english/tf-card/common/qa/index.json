@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "topics": 24,
+  "questions": 72,
+  "storage": "PC logical TF directory; physical TF untested",
+  "entries": [
+    {
+      "answer_id": "identity.name",
+      "domain": "identity",
+      "questions": [
+        "What is your name?",
+        "Who are you?",
+        "What should I call you?"
+      ],
+      "path": "answers/identity/name.txt",
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    {
+      "answer_id": "identity.human",
+      "domain": "identity",
+      "questions": [
+        "Are you a real person?",
+        "Are you human?",
+        "Are you a person?"
+      ],
+      "path": "answers/identity/human.txt",
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    {
+      "answer_id": "identity.thanks",
+      "domain": "identity",
+      "questions": [
+        "Thank you.",
+        "Thanks Buddy.",
+        "Thanks for your help."
+      ],
+      "path": "answers/identity/thanks.txt",
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    {
+      "answer_id": "identity.hello",
+      "domain": "identity",
+      "questions": [
+        "Hello.",
+        "Hi Buddy.",
+        "Good morning."
+      ],
+      "path": "answers/identity/hello.txt",
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    {
+      "answer_id": "everyday.help",
+      "domain": "everyday",
+      "questions": [
+        "What can you do?",
+        "How can you help me?",
+        "What can we talk about?"
+      ],
+      "path": "answers/everyday/help.txt",
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    {
+      "answer_id": "everyday.day",
+      "domain": "everyday",
+      "questions": [
+        "How are you?",
+        "How are you doing?",
+        "Are you doing well?"
+      ],
+      "path": "answers/everyday/day.txt",
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    {
+      "answer_id": "everyday.food",
+      "domain": "everyday",
+      "questions": [
+        "What did I eat today?",
+        "What was my dinner?",
+        "What did I have for lunch?"
+      ],
+      "path": "answers/everyday/food.txt",
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    {
+      "answer_id": "everyday.weather",
+      "domain": "everyday",
+      "questions": [
+        "What is the weather today?",
+        "Is it raining outside?",
+        "Is it sunny outside?"
+      ],
+      "path": "answers/everyday/weather.txt",
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    {
+      "answer_id": "feelings.sad",
+      "domain": "feelings",
+      "questions": [
+        "I feel sad.",
+        "I am feeling sad.",
+        "I am unhappy."
+      ],
+      "path": "answers/feelings/sad.txt",
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    {
+      "answer_id": "feelings.angry",
+      "domain": "feelings",
+      "questions": [
+        "I feel angry.",
+        "I am mad.",
+        "I am feeling angry."
+      ],
+      "path": "answers/feelings/angry.txt",
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    {
+      "answer_id": "feelings.scared",
+      "domain": "feelings",
+      "questions": [
+        "I feel scared.",
+        "I am afraid.",
+        "I feel frightened."
+      ],
+      "path": "answers/feelings/scared.txt",
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    {
+      "answer_id": "feelings.happy",
+      "domain": "feelings",
+      "questions": [
+        "I feel happy.",
+        "I am excited.",
+        "I am feeling happy."
+      ],
+      "path": "answers/feelings/happy.txt",
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    {
+      "answer_id": "space.sun",
+      "domain": "space",
+      "questions": [
+        "What is the Sun?",
+        "Tell me about the Sun.",
+        "Is the Sun a star?"
+      ],
+      "path": "answers/space/sun.txt",
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    {
+      "answer_id": "space.moon",
+      "domain": "space",
+      "questions": [
+        "What is the Moon?",
+        "Tell me about the Moon.",
+        "What does the Moon go around?"
+      ],
+      "path": "answers/space/moon.txt",
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    {
+      "answer_id": "space.mars",
+      "domain": "space",
+      "questions": [
+        "Why is Mars red?",
+        "What makes Mars look red?",
+        "Why does Mars look red?"
+      ],
+      "path": "answers/space/mars.txt",
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    {
+      "answer_id": "space.earth",
+      "domain": "space",
+      "questions": [
+        "What planet do we live on?",
+        "Where do humans live?",
+        "What is our home planet?"
+      ],
+      "path": "answers/space/earth.txt",
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    {
+      "answer_id": "animals.penguin",
+      "domain": "animals",
+      "questions": [
+        "Can penguins fly?",
+        "Do penguins fly?",
+        "Are penguins able to fly?"
+      ],
+      "path": "answers/animals/penguin.txt",
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    {
+      "answer_id": "animals.whale",
+      "domain": "animals",
+      "questions": [
+        "Are whales fish?",
+        "Is a whale a fish?",
+        "What kind of animal is a whale?"
+      ],
+      "path": "answers/animals/whale.txt",
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    {
+      "answer_id": "animals.spider",
+      "domain": "animals",
+      "questions": [
+        "How many legs does a spider have?",
+        "How many legs do spiders have?",
+        "Tell me the number of spider legs."
+      ],
+      "path": "answers/animals/spider.txt",
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    {
+      "answer_id": "animals.bee",
+      "domain": "animals",
+      "questions": [
+        "Why do bees visit flowers?",
+        "What do bees collect from flowers?",
+        "Why do bees go to flowers?"
+      ],
+      "path": "answers/animals/bee.txt",
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    {
+      "answer_id": "math.zero",
+      "domain": "math",
+      "questions": [
+        "What is zero?",
+        "What does zero mean?",
+        "Tell me about the number zero."
+      ],
+      "path": "answers/math/zero.txt",
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    {
+      "answer_id": "math.even",
+      "domain": "math",
+      "questions": [
+        "What is an even number?",
+        "What does even number mean?",
+        "Explain even numbers."
+      ],
+      "path": "answers/math/even.txt",
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    {
+      "answer_id": "math.add",
+      "domain": "math",
+      "questions": [
+        "What does addition mean?",
+        "What is addition?",
+        "Explain addition."
+      ],
+      "path": "answers/math/add.txt",
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    {
+      "answer_id": "math.multiply",
+      "domain": "math",
+      "questions": [
+        "What is multiplication?",
+        "What does multiplication mean?",
+        "Explain multiplication."
+      ],
+      "path": "answers/math/multiply.txt",
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    }
+  ]
+}

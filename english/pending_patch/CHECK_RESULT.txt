@@ -1,0 +1,12 @@
+test_all_events_append_and_never_overwrite_existing_records (__main__.PendingChecks.test_all_events_append_and_never_overwrite_existing_records) ... ok
+test_capture_progress_without_opening_any_real_device (__main__.PendingChecks.test_capture_progress_without_opening_any_real_device) ... ok
+test_current_feeling_modifiers_and_polite_vocatives (__main__.PendingChecks.test_current_feeling_modifiers_and_polite_vocatives) ... ok
+test_early_cli_failure_logged_before_any_device_or_engine (__main__.PendingChecks.test_early_cli_failure_logged_before_any_device_or_engine) ... ok
+test_live_sources_unchanged (__main__.PendingChecks.test_live_sources_unchanged) ... ok
+test_preserve_all_72_existing_questions (__main__.PendingChecks.test_preserve_all_72_existing_questions) ... ok
+test_preserve_scope_actor_negation_and_quotation (__main__.PendingChecks.test_preserve_scope_actor_negation_and_quotation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.952s
+
+OK

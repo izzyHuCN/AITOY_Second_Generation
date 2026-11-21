@@ -1,0 +1,334 @@
+{
+  "created_at": "2026-11-15T10:30:16.477868+08:00",
+  "scope": "Frozen implementation and current evidence; output/live-user-turns.jsonl intentionally not included",
+  "files": {
+    "acquire.py": {
+      "bytes": 2074,
+      "sha256": "25629d06d13252a720140569f599d38e013862b9fa13c5d8bbf83f0feda62920"
+    },
+    "audio_loop.py": {
+      "bytes": 3966,
+      "sha256": "43bc79b1954d95c8483fc43e3f4a54abdc38c03fad88540704cbe5509290ca1b"
+    },
+    "build.py": {
+      "bytes": 2747,
+      "sha256": "33d32730985439b750ec90413696bb218711f8e105a93fecd42e276c927ad069"
+    },
+    "checks.py": {
+      "bytes": 9785,
+      "sha256": "868d41e1db7f99a28ef27d516d80a234bc955479caf217843cc01630ffe18656"
+    },
+    "demo.py": {
+      "bytes": 4868,
+      "sha256": "4bbf168f649618a3e51ba8c5ea6dd488799528fb145c874f916d68323794cf13"
+    },
+    "engines.py": {
+      "bytes": 3829,
+      "sha256": "bda6a266a579b598b5916ebe77364ebf6704f5f360c69b042eb65262289f12d5"
+    },
+    "HARDWARE_LINKS.md": {
+      "bytes": 11061,
+      "sha256": "cc63bb1b51d5a4cd8e6f836ae322f1ebee4c5fee51eb5c6c12a7c70e14800a16"
+    },
+    "IMPLEMENTATION_STATUS.json": {
+      "bytes": 5153,
+      "sha256": "27a30bb044461553d8e6d84b4414a92ff59c771806978c93a391b5a69e2738b6"
+    },
+    "make_library.py": {
+      "bytes": 4788,
+      "sha256": "dd699e002e27d6b61fd69f06850b3b6697c9778b151271c00bbe50fb0dcd42dd"
+    },
+    "probe_audio.py": {
+      "bytes": 2254,
+      "sha256": "0161aa7ae6c5bfcfcfce53895b0f7c57eb4c4668186c7e80bf288ba428eafbf4"
+    },
+    "README.md": {
+      "bytes": 7786,
+      "sha256": "93d335a92c24f984ac36e260c73f148f582bd44a2d2b0f63758e879f975b9986"
+    },
+    "READY_FOR_USER.json": {
+      "bytes": 1326,
+      "sha256": "532c48874ccc5a29696bf14bf9f056ac0221ba71c206a58936d50bc221fb5d54"
+    },
+    "requirements-lock.txt": {
+      "bytes": 60,
+      "sha256": "c770f9b7cbfdb7277a60ece6b096dc016ee9f1ee1f2986395449a35380df32ea"
+    },
+    "router.py": {
+      "bytes": 8784,
+      "sha256": "af47abbec9f0f1390f4b6a513d03b8641edd080ff168e8a5f10bfa32204d9e3f"
+    },
+    "run.ps1": {
+      "bytes": 843,
+      "sha256": "35ac6f106b160fc6528405b73fdbf967e98f62e768f3eaa8a9274cb8601c2393"
+    },
+    "runtime_lock.py": {
+      "bytes": 841,
+      "sha256": "8b30c5fb7b9e0822cef05087b2fd655c981e9b79bed3ea6e5d31c504cdaf6f5d"
+    },
+    "session.py": {
+      "bytes": 591,
+      "sha256": "52cda5ff71461011e6cf3b9a12be2a3e8edf0e3a728112aa74a064544495bee2"
+    },
+    "setup.ps1": {
+      "bytes": 1179,
+      "sha256": "67db69c908db791ce8abdb04ed940ede7f7806c719bddbebcd1c2b1ba18acbb3"
+    },
+    "SOURCE_HASHES.json": {
+      "bytes": 560023,
+      "sha256": "a401413df18daaa2ed5e3bed1af817b78d2d7f175dfc0aef19b48219588cdb00"
+    },
+    "verify_independence.py": {
+      "bytes": 1841,
+      "sha256": "2a6b5487e53c5b1f85d27bdac5b3f6bc8a0120dd86f7b2e516d8c93b0b8c1310"
+    },
+    "tf-card/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "tf-card/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "tf-card/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "tf-card/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "tf-card/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "tf-card/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "tf-card/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "tf-card/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "tf-card/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "tf-card/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "tf-card/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "tf-card/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "tf-card/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "tf-card/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "tf-card/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "tf-card/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "tf-card/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "tf-card/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "tf-card/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "tf-card/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "tf-card/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "tf-card/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "tf-card/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "tf-card/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "tf-card/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "tf-card/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    "models/citrinet256_int4.mmrt": {
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47"
+    },
+    "build/babytalk_host.dll": {
+      "bytes": 2036736,
+      "sha256": "40b7fdd87e9c83ee49b511f5572f52448d72dc8d5b79ee59ec482c7480a6a57f"
+    },
+    "build/compile.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build/compile_command.json": {
+      "bytes": 2339,
+      "sha256": "134f79e98da5d2ac920c8e2530cc0c9b7c5303463367142b64d07003dd5bdf11"
+    },
+    "native/host_engine.c": {
+      "bytes": 2699,
+      "sha256": "ebc44f4c7bd6a088fbc609924faec5fbdae10057117abeb39dbc2989b2b77f19"
+    },
+    "native/sanotts-src/nano_lex_g2p.c": {
+      "bytes": 136113,
+      "sha256": "de65f16d1b0163baf89615401758353f75554a9ecc6d93e7778327a47310a0e4"
+    },
+    "native/sanotts-src/nano_lex_g2p.h": {
+      "bytes": 5841,
+      "sha256": "f5128459269078ad1436e9a6ea2996c5669316566091b0e22915fc70dabdfe9d"
+    },
+    "native/sanotts-src/nano_lex_tables.c": {
+      "bytes": 3499013,
+      "sha256": "333d1ddc97b7b75fdf1666af5c6d7e887b62cd81b67dba99eafb849f1d967b12"
+    },
+    "native/sanotts-src/nano_lex_tables.h": {
+      "bytes": 8668,
+      "sha256": "695c35ce15c58efeda699cb6a87ec09cf5e59c243ed547d4bde99da3f9a9c3e6"
+    },
+    "native/sanotts-src/nano_q8_meta.h": {
+      "bytes": 6317,
+      "sha256": "bcfd0a68ccdd6cb97d268d4a79efed4eb72ed0d669ae5f656872fe0c621b1fa6"
+    },
+    "native/sanotts-src/sanotts.cpp": {
+      "bytes": 31855,
+      "sha256": "3db1fcd20d956312e74de447ae556bd3abc418644015ee6632f3ca285550590d"
+    },
+    "native/sanotts-src/sanotts.h": {
+      "bytes": 8274,
+      "sha256": "7a6fe9c5a543530b0f1e61983fda5f36c50c10f3a38f10160f3c269f022ad757"
+    },
+    "native/sanotts-src/sanotts_golden.c": {
+      "bytes": 2420746,
+      "sha256": "af7904fc5be578c5351a1e089d4100f88d90f8714853dae1d62449231a3bf552"
+    },
+    "native/sanotts-src/sanotts_golden.h": {
+      "bytes": 2813,
+      "sha256": "3e8c5b9b1057651185c3c5a65d187ec2e60b853523ca1c43a0dba05f1b666998"
+    },
+    "native/sanotts-src/sanotts_model_data.c": {
+      "bytes": 1741454,
+      "sha256": "8fa8aacbc591d22c389ee0349937311afc41500724ec3a97cec8ce34bd3829b8"
+    },
+    "native/sanotts-src/sanotts_model_data.h": {
+      "bytes": 841,
+      "sha256": "5d5ad78a97e87472d9f938f995a3145985ba405eff502a9228aab9995a05c76a"
+    },
+    "native/sanotts-src/snt_arch.h": {
+      "bytes": 839,
+      "sha256": "cab84f0fc32070b6d556222be23b7b4f91dc7e2c43f399cdec1627d4ed00693a"
+    },
+    "native/sanotts-src/snt_kernels_esp32s3.c": {
+      "bytes": 5102,
+      "sha256": "bbe3d93cc202da1ba9941970f76eab6b6c173b37323c3c6ff5ff468fcc332fb1"
+    },
+    "native/sanotts-src/snt_kernels_ref.c": {
+      "bytes": 1491,
+      "sha256": "b318fcdb80c3057913eef427de7110ec49ac97d7330421dfeb4376ad5a3ef603"
+    },
+    "native/sanotts-src/snt_matvec_esp32s3_asm.c": {
+      "bytes": 6951,
+      "sha256": "fee80b46c660f56cbc6e4e26ada6d6ef27e083bbcdf87796a72b0df28f576701"
+    },
+    "native/sanotts-src/snt_nano.c": {
+      "bytes": 102177,
+      "sha256": "d3c3f2068a8e0311d57b658b7fc6db505573e7b8f048df442949f8ac16980a42"
+    },
+    "native/sanotts-src/snt_nano.h": {
+      "bytes": 2652,
+      "sha256": "59749fba949e52e9e6d6b66bbac818ea43813e367edbc04990d04481ae192ea6"
+    },
+    "native/sanotts-src/snt_port.h": {
+      "bytes": 2607,
+      "sha256": "ea50294bb811b0cbef74796300ae419e3ccbf713ec0a94a393cdec3f25ad796d"
+    },
+    "native/sanotts-src/snt_port_esphome.c": {
+      "bytes": 1808,
+      "sha256": "54d6bacf3cac5d17e7e6630337a2ff7eb0e0a2a3b1af104ad5086bd5cbafb7da"
+    },
+    "native/sanotts-src/__init__.py": {
+      "bytes": 7537,
+      "sha256": "28c14ca7e307f326a4d1aa477091f5150b5ceba86ccec0cb8cbefa9807d14a31"
+    },
+    "native/shims/esp_heap_caps.h": {
+      "bytes": 484,
+      "sha256": "8ede443e24bc7038e42ffd8ea5b7e0be9eac08c3d9f9131120217b015fae4e13"
+    },
+    "native/shims/esp_timer.h": {
+      "bytes": 232,
+      "sha256": "f892200d3d8389c3bf51ebbe873a7e19e8d41745dd263ed5072cd39f151c2270"
+    },
+    "native/shims/sdkconfig.h": {
+      "bytes": 82,
+      "sha256": "1375c4cc8ea0dec9e2c564a485117237c2039bcf7d55c878d8e1c53fb8acc869"
+    },
+    "samples/goforward.wav": {
+      "bytes": 89204,
+      "sha256": "97ec638609b9c7eeb616764b4e5713d7ed2d0a8e1a2f8246631d9074d47aaf11"
+    },
+    "samples/SOURCE.json": {
+      "bytes": 495,
+      "sha256": "bd14bfcec20ef8b4cb72a9af353f52ebac76627371042ea0f7f1398b3b0f69a9"
+    },
+    "reports/audio-device-probe.json": {
+      "bytes": 899,
+      "sha256": "53fef959180e7f05c658dec723e2fac4f73a7f462935dfde92df4f11dd9d1f36"
+    },
+    "reports/check-evidence.json": {
+      "bytes": 8864,
+      "sha256": "6c7eabba051db67b34fa6c8f011fa26ffcdaae206941a41e91e200dd52545aee"
+    },
+    "reports/installed-packages.txt": {
+      "bytes": 64,
+      "sha256": "7678a449e7405444d08306aee6a4587f21c637f5558fe5cd2d84307ddae80c59"
+    },
+    "reports/model-verification.json": {
+      "bytes": 387,
+      "sha256": "bf6ae00e5a5f79c0c36ef33daf91f1a73a74aba1f595dfcfc24e9e01b371c2a3"
+    },
+    "reports/native-smoke.json": {
+      "bytes": 910,
+      "sha256": "ae35cd949240547fc3c3892a42fa2dea70410fae75e3e6cad348c3d7055ae729"
+    },
+    "reports/runtime-independence.json": {
+      "bytes": 4939,
+      "sha256": "a2d126dca2c601bcfc841da653ccb406bfbe0a25fec1c6e69fd93e8fa17992f0"
+    }
+  }
+}

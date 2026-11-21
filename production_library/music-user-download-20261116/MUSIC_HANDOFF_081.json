@@ -1,0 +1,845 @@
+{
+  "date": "2026-11-16",
+  "total": 81,
+  "existing_files": 3,
+  "remaining": 78,
+  "music_acquisition_owner": "user;stop duplicate Harness music discovery loops unless user requests",
+  "records": [
+    {
+      "id": "M001",
+      "artist": "Bing Crosby",
+      "requested_title": "White Christmas",
+      "album_hint": "White Christmas (1942 Decca recording)",
+      "holiday_related": true,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/white-christmas-1942-holiday-inn-version/1452817174?i=1452817821",
+      "version_notes": []
+    },
+    {
+      "id": "M002",
+      "artist": "Nat King Cole",
+      "requested_title": "The Christmas Song",
+      "album_hint": "The Christmas Song",
+      "holiday_related": true,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+      "version_notes": [
+        "1946原录、1961重录／1962专辑须区分；不预先认作同一录音。"
+      ]
+    },
+    {
+      "id": "M003",
+      "artist": "Judy Garland",
+      "requested_title": "Have Yourself a Merry Little Christmas",
+      "album_hint": "Meet Me in St. Louis (1944 film)",
+      "holiday_related": true,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/have-yourself-a-merry-little-christmas/1434926110?i=1434927132",
+      "version_notes": []
+    },
+    {
+      "id": "M004",
+      "artist": "Stevie Wonder",
+      "requested_title": "Someday at Christmas",
+      "album_hint": "Someday at Christmas",
+      "holiday_related": true,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/someday-at-christmas/1749926249?i=1749926250",
+      "version_notes": []
+    },
+    {
+      "id": "M005",
+      "artist": "Bobby Boris Pickett",
+      "requested_title": "Monster Mash",
+      "album_hint": "The Original Monster Mash",
+      "holiday_related": true,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/monster-mash/82125264?i=82125202",
+      "version_notes": []
+    },
+    {
+      "id": "M006",
+      "artist": "圣桑 / Camille Saint-Saëns",
+      "requested_title": "Danse macabre, Op. 40",
+      "album_hint": "Danse macabre, Op. 40",
+      "holiday_related": true,
+      "file_available": true,
+      "reference_url": "https://archive.org/details/PhiladelphiaSymphonyOrchestra-DanseMacabre",
+      "version_notes": [
+        "现有为费城交响乐团1925历史录音试听候选；可不重复下载。最初只确定作品，未定最终演奏版本。"
+      ]
+    },
+    {
+      "id": "M007",
+      "artist": "The Beatles",
+      "requested_title": "Here Comes the Sun",
+      "album_hint": "Abbey Road",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/here-comes-the-sun/1441164426?i=1441164589",
+      "version_notes": []
+    },
+    {
+      "id": "M008",
+      "artist": "The Beatles",
+      "requested_title": "Let It Be",
+      "album_hint": "Let It Be",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/let-it-be/1441164495?i=1441164738",
+      "version_notes": []
+    },
+    {
+      "id": "M009",
+      "artist": "Queen",
+      "requested_title": "You’re My Best Friend",
+      "album_hint": "A Night at the Opera",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/youre-my-best-friend/6781024026?i=6781024428",
+      "version_notes": []
+    },
+    {
+      "id": "M010",
+      "artist": "Queen",
+      "requested_title": "Somebody to Love",
+      "album_hint": "A Day at the Races",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/somebody-to-love/6781024048?i=6781024333",
+      "version_notes": []
+    },
+    {
+      "id": "M011",
+      "artist": "The Police",
+      "requested_title": "Every Little Thing She Does Is Magic",
+      "album_hint": "Ghost In The Machine",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/every-little-thing-she-does-is-magic/1440882817?i=1440883284",
+      "version_notes": []
+    },
+    {
+      "id": "M012",
+      "artist": "The Police",
+      "requested_title": "Message in a Bottle",
+      "album_hint": "Regatta de Blanc",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/message-in-a-bottle-remastered-2003/1440744161?i=1440744163",
+      "version_notes": []
+    },
+    {
+      "id": "M013",
+      "artist": "Eagles",
+      "requested_title": "Take It Easy",
+      "album_hint": "Eagles",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/take-it-easy/635791801?i=635791802",
+      "version_notes": []
+    },
+    {
+      "id": "M014",
+      "artist": "Eagles",
+      "requested_title": "Desperado",
+      "album_hint": "Desperado",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/desperado/635829435?i=635829530",
+      "version_notes": []
+    },
+    {
+      "id": "M015",
+      "artist": "Michael Jackson",
+      "requested_title": "Heal the World",
+      "album_hint": "Dangerous",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/heal-the-world/322847038?i=322847189",
+      "version_notes": []
+    },
+    {
+      "id": "M016",
+      "artist": "Michael Jackson",
+      "requested_title": "Man in the Mirror",
+      "album_hint": "Bad",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/man-in-the-mirror-2012-remaster/551515699?i=551515758",
+      "version_notes": []
+    },
+    {
+      "id": "M017",
+      "artist": "Stevie Wonder",
+      "requested_title": "Sir Duke",
+      "album_hint": "Songs in the Key of Life",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/sir-duke/1440788438?i=1440788542",
+      "version_notes": []
+    },
+    {
+      "id": "M018",
+      "artist": "Stevie Wonder",
+      "requested_title": "Isn’t She Lovely",
+      "album_hint": "Songs in the Key of Life",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/isnt-she-lovely/1440788438?i=1440788554",
+      "version_notes": []
+    },
+    {
+      "id": "M019",
+      "artist": "Prince",
+      "requested_title": "Starfish and Coffee",
+      "album_hint": "Sign o' the Times",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/starfish-and-coffee-2020-remaster/1544303593?i=1544303601",
+      "version_notes": []
+    },
+    {
+      "id": "M020",
+      "artist": "Prince",
+      "requested_title": "Purple Rain",
+      "album_hint": "Purple Rain",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/purple-rain/1229320468?i=1229320478",
+      "version_notes": []
+    },
+    {
+      "id": "M021",
+      "artist": "John Mayer",
+      "requested_title": "Gravity",
+      "album_hint": "Continuum",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/gravity/184335550?i=184335660",
+      "version_notes": []
+    },
+    {
+      "id": "M022",
+      "artist": "John Mayer",
+      "requested_title": "Waiting on the World to Change",
+      "album_hint": "Continuum",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/waiting-on-the-world-to-change/184335550?i=184335560",
+      "version_notes": []
+    },
+    {
+      "id": "M023",
+      "artist": "D’Angelo",
+      "requested_title": "Lady",
+      "album_hint": "Brown Sugar",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/lady/1440842296?i=1440842313",
+      "version_notes": []
+    },
+    {
+      "id": "M024",
+      "artist": "D’Angelo",
+      "requested_title": "Brown Sugar",
+      "album_hint": "Brown Sugar",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/brown-sugar/1444063061?i=1444063071",
+      "version_notes": []
+    },
+    {
+      "id": "M025",
+      "artist": "藤井风 / Fujii Kaze",
+      "requested_title": "Kirari",
+      "album_hint": "LOVE ALL SERVE ALL",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%89%E3%82%8A/1564752132?i=1564752145",
+      "version_notes": []
+    },
+    {
+      "id": "M026",
+      "artist": "藤井风 / Fujii Kaze",
+      "requested_title": "Garden",
+      "album_hint": "LOVE ALL SERVE ALL",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3/1611482396?i=1611482698",
+      "version_notes": []
+    },
+    {
+      "id": "M027",
+      "artist": "椎名林檎 / Sheena Ringo",
+      "requested_title": "Marunouchi Sadistic",
+      "album_hint": "無罪モラトリアム",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/%E4%B8%B8%E3%83%8E%E5%86%85%E3%82%B5%E3%83%87%E3%82%A3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF/1384341676?i=1384341683",
+      "version_notes": []
+    },
+    {
+      "id": "M028",
+      "artist": "椎名林檎 / Sheena Ringo",
+      "requested_title": "Gips",
+      "album_hint": "勝訴ストリップ",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/%E3%82%AE%E3%83%96%E3%82%B9/1385305936?i=1385305944",
+      "version_notes": []
+    },
+    {
+      "id": "M029",
+      "artist": "西原健一郎 / Kenichiro Nishihara",
+      "requested_title": "Beautiful Things",
+      "album_hint": "LIFE",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://kenichironishihara.bandcamp.com/album/life",
+      "version_notes": []
+    },
+    {
+      "id": "M030",
+      "artist": "西原健一郎 / Kenichiro Nishihara",
+      "requested_title": "Heart",
+      "album_hint": "Humming Jazz",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://kenichironishihara.bandcamp.com/album/humming-jazz",
+      "version_notes": []
+    },
+    {
+      "id": "M031",
+      "artist": "中森明菜 / Akina Nakamori",
+      "requested_title": "OH NO, OH YES!",
+      "album_hint": "CRIMSON",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/oh-no-oh-yes-2012-remaster/1389137716?i=1389137722",
+      "version_notes": [
+        "指定中森明菜版本，不是竹内まりや同名演唱。"
+      ]
+    },
+    {
+      "id": "M032",
+      "artist": "竹内まりや / Mariya Takeuchi",
+      "requested_title": "プラスティック・ラヴ",
+      "album_hint": "VARIETY",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF-%E3%83%A9%E3%83%96/1591437245?i=1591437487",
+      "version_notes": [
+        "原专辑曲目与12英寸延长混音分开，不混用。"
+      ]
+    },
+    {
+      "id": "M033",
+      "artist": "西原健一郎 / Kenichiro Nishihara",
+      "requested_title": "Say You Love Me feat. Tamala",
+      "album_hint": "Natural Relax presented by Folklove",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://kenichironishihara.bandcamp.com/album/natural-relax-presented-by-folklove",
+      "version_notes": [
+        "feat. Tamala原版，Natural Relax presented by Folklove；Rework／Remix不是同版本。"
+      ]
+    },
+    {
+      "id": "M034",
+      "artist": "Michael Jackson",
+      "requested_title": "Human Nature",
+      "album_hint": "Thriller",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/human-nature/273048762?i=273048790",
+      "version_notes": []
+    },
+    {
+      "id": "M035",
+      "artist": "Michael Jackson",
+      "requested_title": "Rock with You",
+      "album_hint": "Off the Wall",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/rock-with-you-single-version/186166282?i=186166358",
+      "version_notes": [
+        "旧汇总所报网页序号不作实体专辑轨号依据。"
+      ]
+    },
+    {
+      "id": "M036",
+      "artist": "Michael Jackson",
+      "requested_title": "Black or White",
+      "album_hint": "Dangerous",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/black-or-white/322847038?i=322847191",
+      "version_notes": []
+    },
+    {
+      "id": "M037",
+      "artist": "Prince",
+      "requested_title": "Kiss",
+      "album_hint": "Parade",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/kiss/260336005?i=260336471",
+      "version_notes": []
+    },
+    {
+      "id": "M038",
+      "artist": "Prince",
+      "requested_title": "1999",
+      "album_hint": "1999",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/1999/1544173941?i=1544173942",
+      "version_notes": []
+    },
+    {
+      "id": "M039",
+      "artist": "Prince",
+      "requested_title": "The Most Beautiful Girl in the World",
+      "album_hint": "The Gold Experience",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/the-most-beautiful-girl-in-the-world/1421416467?i=1421417206",
+      "version_notes": []
+    },
+    {
+      "id": "M040",
+      "artist": "The Police",
+      "requested_title": "Every Breath You Take",
+      "album_hint": "Synchronicity",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/every-breath-you-take-remastered-2003/1440673959?i=1440674160",
+      "version_notes": []
+    },
+    {
+      "id": "M041",
+      "artist": "The Police",
+      "requested_title": "Walking on the Moon",
+      "album_hint": "Reggatta de Blanc",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/walking-on-the-moon-remastered-2003/1440744161?i=1440744171&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M042",
+      "artist": "The Police",
+      "requested_title": "Roxanne",
+      "album_hint": "Outlandos d'Amour",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/roxanne-remastered-2003/1440797181?i=1440797616&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M043",
+      "artist": "Eagles",
+      "requested_title": "Hotel California",
+      "album_hint": "Hotel California",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/hotel-california/635770200?i=635770202&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M044",
+      "artist": "Eagles",
+      "requested_title": "Peaceful Easy Feeling",
+      "album_hint": "Eagles",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/peaceful-easy-feeling/635791801?i=635791911&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M045",
+      "artist": "Eagles",
+      "requested_title": "One of These Nights",
+      "album_hint": "One of These Nights",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/one-of-these-nights/635829971?i=635830022&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M046",
+      "artist": "John Mayer",
+      "requested_title": "Slow Dancing in a Burning Room",
+      "album_hint": "Continuum",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/slow-dancing-in-a-burning-room/184335550?i=184335793&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M047",
+      "artist": "John Mayer",
+      "requested_title": "Stop This Train",
+      "album_hint": "Continuum",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/stop-this-train/184335550?i=184335777&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M048",
+      "artist": "John Mayer",
+      "requested_title": "New Light",
+      "album_hint": "Sob Rock",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/new-light/1568819304?i=1568819309&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M049",
+      "artist": "The Beatles",
+      "requested_title": "In My Life",
+      "album_hint": "Rubber Soul",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/in-my-life/1441164359?i=1441164829&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M050",
+      "artist": "The Beatles",
+      "requested_title": "Blackbird",
+      "album_hint": "The Beatles (White Album)",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/blackbird/1441133180?i=1441133834&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M051",
+      "artist": "The Beatles",
+      "requested_title": "Hey Jude",
+      "album_hint": "Hey Jude (single)",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/hey-jude/1441133181?i=1441134371&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M052",
+      "artist": "Stevie Wonder",
+      "requested_title": "Overjoyed",
+      "album_hint": "In Square Circle",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/overjoyed/1443168466?i=1443168934&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M053",
+      "artist": "Stevie Wonder",
+      "requested_title": "You Are the Sunshine of My Life",
+      "album_hint": "Talking Book",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/you-are-the-sunshine-of-my-life/1440808973?i=1440808975&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M054",
+      "artist": "Stevie Wonder",
+      "requested_title": "I Just Called to Say I Love You",
+      "album_hint": "The Woman in Red (soundtrack)",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/i-just-called-to-say-i-love-you/1443899836?i=1443900460&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M055",
+      "artist": "aesthetics across the color line",
+      "requested_title": "1",
+      "album_hint": "ep",
+      "holiday_related": false,
+      "file_available": true,
+      "reference_url": "https://aatcl.bandcamp.com/album/ep",
+      "version_notes": [
+        "本机已有；官方歌词含粗口，仅作成人工程输入，未放入当前试用卡。"
+      ]
+    },
+    {
+      "id": "M056",
+      "artist": "aesthetics across the color line",
+      "requested_title": "4",
+      "album_hint": "ep",
+      "holiday_related": false,
+      "file_available": true,
+      "reference_url": "https://aatcl.bandcamp.com/album/ep",
+      "version_notes": [
+        "本机已有完整147.718秒文件，已在当前试用卡。"
+      ]
+    },
+    {
+      "id": "M057",
+      "artist": "Zero 7",
+      "requested_title": "Destiny",
+      "album_hint": "Simple Things",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/destiny/2582275?i=2582157&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M058",
+      "artist": "Zero 7",
+      "requested_title": "In the Waiting Line",
+      "album_hint": "Simple Things",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/in-the-waiting-line/2582275?i=2582215&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M059",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "requested_title": "Salsa No. V",
+      "album_hint": "",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/salsa-no-v/209474323?i=209474913&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M060",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "requested_title": "Cuban Dance",
+      "album_hint": "",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/kubanischer-tanz/209474323?i=209474407&uo=4",
+      "version_notes": [
+        "平台正式题名可为Kubanischer Tanz，对应Cuban Dance；艺人为Klazz Brothers & Cuba Percussion。"
+      ]
+    },
+    {
+      "id": "M061",
+      "artist": "方大同",
+      "requested_title": "Love Song",
+      "album_hint": "未來",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/love-song/272875165?i=272875200&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M062",
+      "artist": "方大同",
+      "requested_title": "三人游",
+      "album_hint": "橙月",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E4%B8%89%E4%BA%BA%E9%81%8A/313404785?i=313404860&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M063",
+      "artist": "万能青年旅店",
+      "requested_title": "杀死那个石家庄人",
+      "album_hint": "万能青年旅店",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/%E6%9D%80%E6%AD%BB%E9%82%A3%E4%B8%AA%E7%9F%B3%E5%AE%B6%E5%BA%84%E4%BA%BA/1538548871?i=1538548895&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M064",
+      "artist": "万能青年旅店",
+      "requested_title": "秦皇岛",
+      "album_hint": "万能青年旅店",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/%E7%A7%A6%E7%9A%87%E5%B2%9B/1538548871?i=1538548884&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M065",
+      "artist": "Polyphia",
+      "requested_title": "G.O.A.T.",
+      "album_hint": "New Levels New Devils",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/g-o-a-t/1416234351?i=1416241641&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M066",
+      "artist": "Polyphia",
+      "requested_title": "Playing God",
+      "album_hint": "Remember That You Will Die",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/playing-god/1651577210?i=1651577212&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M067",
+      "artist": "Green Day",
+      "requested_title": "Good Riddance (Time of Your Life)",
+      "album_hint": "Nimrod",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/good-riddance-time-of-your-life/1649630743?i=1649631210&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M068",
+      "artist": "Green Day",
+      "requested_title": "Wake Me Up When September Ends",
+      "album_hint": "American Idiot",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/wake-me-up-when-september-ends/346245355?i=346255097&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M069",
+      "artist": "陶喆",
+      "requested_title": "普通朋友",
+      "album_hint": "I'm OK",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E6%99%AE%E9%80%9A%E6%9C%8B%E5%8F%8B/905206471?i=905206479&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M070",
+      "artist": "陶喆",
+      "requested_title": "天天",
+      "album_hint": "I'm OK",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E5%A4%A9%E5%A4%A9/905206471?i=905206485&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M071",
+      "artist": "唐朝乐队",
+      "requested_title": "梦回唐朝",
+      "album_hint": "梦回唐朝",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E5%A4%A2%E5%9B%9E%E5%94%90%E6%9C%9D/1622563433?i=1622563434&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M072",
+      "artist": "崔健",
+      "requested_title": "快让我在雪地上撒点野",
+      "album_hint": "解决",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.163.com/#/song?id=63664",
+      "version_notes": [
+        "保留用户请求题名；平台常用题名《快让我在这雪地上撒点儿野》，专辑《解决》。"
+      ]
+    },
+    {
+      "id": "M073",
+      "artist": "Hannes Wader",
+      "requested_title": "Die Internationale",
+      "album_hint": "Hannes Wader singt Arbeiterlieder",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/de/album/die-internationale/1442892830?i=1442893674&uo=4",
+      "version_notes": [
+        "指定Hannes Wader本人；Hannes Wader singt Arbeiterlieder版本线索。"
+      ]
+    },
+    {
+      "id": "M074",
+      "artist": "Les Misérables（演唱阵容待选）",
+      "requested_title": "Do You Hear the People Sing?",
+      "album_hint": "Les Misérables (musical)",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/us/album/do-you-hear-the-people-sing/286655561?i=286655581&uo=4",
+      "version_notes": [
+        "尚未指定阵容；当前保留1985伦敦原卡司／百老汇原卡司两个舞台录音备选，不默认电影版。"
+      ]
+    },
+    {
+      "id": "M075",
+      "artist": "周杰伦",
+      "requested_title": "青花瓷",
+      "album_hint": "我很忙",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E9%9D%92%E8%8A%B1%E7%93%B7/536030690?i=536030695&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M076",
+      "artist": "周杰伦",
+      "requested_title": "夜曲",
+      "album_hint": "11月的蕭邦",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E5%A4%9C%E6%9B%B2/536009641?i=536009642&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M077",
+      "artist": "周杰伦",
+      "requested_title": "枫",
+      "album_hint": "11月的蕭邦",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E6%A5%93/536009641?i=536009647&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M078",
+      "artist": "周杰伦",
+      "requested_title": "发如雪",
+      "album_hint": "11月的蕭邦",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E9%AB%AE%E5%A6%82%E9%9B%AA/536009641?i=536009644&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M079",
+      "artist": "方大同",
+      "requested_title": "1234567",
+      "album_hint": "橙月",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/1234567/313404785?i=313404806&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M080",
+      "artist": "方大同",
+      "requested_title": "小小虫",
+      "album_hint": "橙月",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E5%B0%8F%E5%B0%8F%E8%9F%B2/313404785?i=313404804&uo=4",
+      "version_notes": []
+    },
+    {
+      "id": "M081",
+      "artist": "方大同",
+      "requested_title": "玩乐",
+      "album_hint": "The SOULBOY Collection",
+      "holiday_related": false,
+      "file_available": false,
+      "reference_url": "https://music.apple.com/tw/album/%E7%8E%A9%E6%A8%82/747590627?i=747591916&uo=4",
+      "version_notes": [
+        "当前确认The Soulboy Collection合辑收录，不冒称已确定最初录音母带。"
+      ]
+    }
+  ]
+}

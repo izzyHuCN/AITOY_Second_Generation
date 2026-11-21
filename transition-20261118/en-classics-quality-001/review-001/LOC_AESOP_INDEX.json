@@ -1,0 +1,582 @@
+{
+  "url": "https://read.gov/aesop/001.html",
+  "response_sha256": "c0d12f976eb17743ac1a967e2a1e52574e67f6ab71ea7359823d4632c0176a5f",
+  "title_links": [
+    {
+      "title": "The Frogs & the Ox",
+      "url": "https://read.gov/aesop/002.html"
+    },
+    {
+      "title": "Belling the Cat",
+      "url": "https://read.gov/aesop/003.html"
+    },
+    {
+      "title": "The Town Mouse & the Country Mouse",
+      "url": "https://read.gov/aesop/004.html"
+    },
+    {
+      "title": "The Fox & the Grapes",
+      "url": "https://read.gov/aesop/005.html"
+    },
+    {
+      "title": "The Wolf & the Crane",
+      "url": "https://read.gov/aesop/006.html"
+    },
+    {
+      "title": "The Lion & the Mouse",
+      "url": "https://read.gov/aesop/007.html"
+    },
+    {
+      "title": "The Gnat & the Bull",
+      "url": "https://read.gov/aesop/008.html"
+    },
+    {
+      "title": "The Plane Tree",
+      "url": "https://read.gov/aesop/009.html"
+    },
+    {
+      "title": "The Owl & the Grasshopper",
+      "url": "https://read.gov/aesop/010.html"
+    },
+    {
+      "title": "The Oak & the Reeds",
+      "url": "https://read.gov/aesop/011.html"
+    },
+    {
+      "title": "The Crow & the Pitcher",
+      "url": "https://read.gov/aesop/012.html"
+    },
+    {
+      "title": "The Two Goats",
+      "url": "https://read.gov/aesop/013.html"
+    },
+    {
+      "title": "The Wild Boar & the Fox",
+      "url": "https://read.gov/aesop/014.html"
+    },
+    {
+      "title": "The Heron",
+      "url": "https://read.gov/aesop/015.html"
+    },
+    {
+      "title": "The Fox & the Stork",
+      "url": "https://read.gov/aesop/016.html"
+    },
+    {
+      "title": "The Stag & His Reflection",
+      "url": "https://read.gov/aesop/017.html"
+    },
+    {
+      "title": "The Cock & the Fox",
+      "url": "https://read.gov/aesop/145.html"
+    },
+    {
+      "title": "The Fox & the Goat",
+      "url": "https://read.gov/aesop/019.html"
+    },
+    {
+      "title": "The Fox & the Leopard",
+      "url": "https://read.gov/aesop/020.html"
+    },
+    {
+      "title": "The Frog & the Mouse",
+      "url": "https://read.gov/aesop/021.html"
+    },
+    {
+      "title": "The Wolf in Sheep's Clothing",
+      "url": "https://read.gov/aesop/022.html"
+    },
+    {
+      "title": "The Eagle & the Beetle",
+      "url": "https://read.gov/aesop/023.html"
+    },
+    {
+      "title": "The Mother & the Wolf",
+      "url": "https://read.gov/aesop/024.html"
+    },
+    {
+      "title": "The Hare & the Tortoise",
+      "url": "https://read.gov/aesop/025.html"
+    },
+    {
+      "title": "The Dog & His Reflection",
+      "url": "https://read.gov/aesop/026.html"
+    },
+    {
+      "title": "The Fox & the Crow",
+      "url": "https://read.gov/aesop/027.html"
+    },
+    {
+      "title": "The Ant & the Dove",
+      "url": "https://read.gov/aesop/028.html"
+    },
+    {
+      "title": "The Man & the Satyr",
+      "url": "https://read.gov/aesop/029.html"
+    },
+    {
+      "title": "The Hare & His Ears",
+      "url": "https://read.gov/aesop/030.html"
+    },
+    {
+      "title": "The Fisherman & the Little Fish",
+      "url": "https://read.gov/aesop/031.html"
+    },
+    {
+      "title": "The Wolf & the Kid",
+      "url": "https://read.gov/aesop/032.html"
+    },
+    {
+      "title": "The Tortoise & the Ducks",
+      "url": "https://read.gov/aesop/033.html"
+    },
+    {
+      "title": "The Young Crab & His Mother",
+      "url": "https://read.gov/aesop/034.html"
+    },
+    {
+      "title": "The Dog, the Cock, & the Fox",
+      "url": "https://read.gov/aesop/035.html"
+    },
+    {
+      "title": "The Eagle & the Jackdaw",
+      "url": "https://read.gov/aesop/036.html"
+    },
+    {
+      "title": "The Boy & the Filberts",
+      "url": "https://read.gov/aesop/037.html"
+    },
+    {
+      "title": "Hercules & the Wagoner",
+      "url": "https://read.gov/aesop/038.html"
+    },
+    {
+      "title": "The Kid & the Wolf",
+      "url": "https://read.gov/aesop/039.html"
+    },
+    {
+      "title": "The Bundle of Sticks",
+      "url": "https://read.gov/aesop/040.html"
+    },
+    {
+      "title": "The Ass & His Driver",
+      "url": "https://read.gov/aesop/041.html"
+    },
+    {
+      "title": "The Oxen & the Wheels",
+      "url": "https://read.gov/aesop/042.html"
+    },
+    {
+      "title": "The Shepherd Boy & the Wolf",
+      "url": "https://read.gov/aesop/043.html"
+    },
+    {
+      "title": "The Farmer & the Stork",
+      "url": "https://read.gov/aesop/044.html"
+    },
+    {
+      "title": "The Sheep & the Pig",
+      "url": "https://read.gov/aesop/045.html"
+    },
+    {
+      "title": "The Travelers & the Purse",
+      "url": "https://read.gov/aesop/046.html"
+    },
+    {
+      "title": "The Lion & the Ass",
+      "url": "https://read.gov/aesop/047.html"
+    },
+    {
+      "title": "The Frogs Who Wished for a King",
+      "url": "https://read.gov/aesop/048.html"
+    },
+    {
+      "title": "The Wolf & His Shadow",
+      "url": "https://read.gov/aesop/049.html"
+    },
+    {
+      "title": "The Rat & the Elephant",
+      "url": "https://read.gov/aesop/050.html"
+    },
+    {
+      "title": "The Boys & the Frogs",
+      "url": "https://read.gov/aesop/051.html"
+    },
+    {
+      "title": "The Ants & the Grasshopper",
+      "url": "https://read.gov/aesop/052.html"
+    },
+    {
+      "title": "The Ass Carrying the Image",
+      "url": "https://read.gov/aesop/053.html"
+    },
+    {
+      "title": "A Raven & a Swan",
+      "url": "https://read.gov/aesop/054.html"
+    },
+    {
+      "title": "The Ass & the Load of Salt",
+      "url": "https://read.gov/aesop/055.html"
+    },
+    {
+      "title": "The Lion & the Gnat",
+      "url": "https://read.gov/aesop/056.html"
+    },
+    {
+      "title": "The Leap at Rhodes",
+      "url": "https://read.gov/aesop/057.html"
+    },
+    {
+      "title": "The Cock & the Jewel",
+      "url": "https://read.gov/aesop/058.html"
+    },
+    {
+      "title": "The Monkey & the Camel",
+      "url": "https://read.gov/aesop/059.html"
+    },
+    {
+      "title": "The Ass, the Fox, & the Lion",
+      "url": "https://read.gov/aesop/060.html"
+    },
+    {
+      "title": "The Birds, the Beasts, & the Bat",
+      "url": "https://read.gov/aesop/061.html"
+    },
+    {
+      "title": "The Lion, the Bear, & the Fox",
+      "url": "https://read.gov/aesop/062.html"
+    },
+    {
+      "title": "The Wolf & the Lamb",
+      "url": "https://read.gov/aesop/063.html"
+    },
+    {
+      "title": "The Wolf & the Sheep",
+      "url": "https://read.gov/aesop/064.html"
+    },
+    {
+      "title": "The Hares & the Frogs",
+      "url": "https://read.gov/aesop/065.html"
+    },
+    {
+      "title": "The Travelers & the Sea",
+      "url": "https://read.gov/aesop/066.html"
+    },
+    {
+      "title": "The Wolf & the Lion",
+      "url": "https://read.gov/aesop/067.html"
+    },
+    {
+      "title": "The Peacock",
+      "url": "https://read.gov/aesop/068.html"
+    },
+    {
+      "title": "The Mice & the Weasels",
+      "url": "https://read.gov/aesop/069.html"
+    },
+    {
+      "title": "The Wolf & the Lean Dog",
+      "url": "https://read.gov/aesop/070.html"
+    },
+    {
+      "title": "The Fox & the Lion",
+      "url": "https://read.gov/aesop/071.html"
+    },
+    {
+      "title": "The Dog & his Master's Dinner",
+      "url": "https://read.gov/aesop/072.html"
+    },
+    {
+      "title": "The Vain JackDaw & his Borrowed Feathers",
+      "url": "https://read.gov/aesop/073.html"
+    },
+    {
+      "title": "The Monkey & the Dolphin",
+      "url": "https://read.gov/aesop/074.html"
+    },
+    {
+      "title": "The Wolf & the Ass",
+      "url": "https://read.gov/aesop/075.html"
+    },
+    {
+      "title": "The Monkey & the Cat",
+      "url": "https://read.gov/aesop/076.html"
+    },
+    {
+      "title": "The Dogs & the Fox",
+      "url": "https://read.gov/aesop/077.html"
+    },
+    {
+      "title": "The Dogs & the Hides",
+      "url": "https://read.gov/aesop/078.html"
+    },
+    {
+      "title": "The Rabbit, the Weasel, & the Cat",
+      "url": "https://read.gov/aesop/079.html"
+    },
+    {
+      "title": "The Bear & the Bees",
+      "url": "https://read.gov/aesop/080.html"
+    },
+    {
+      "title": "The Dog in the Manger",
+      "url": "https://read.gov/aesop/081.html"
+    },
+    {
+      "title": "The Wolf & the Goat",
+      "url": "https://read.gov/aesop/082.html"
+    },
+    {
+      "title": "The Ass & the Grasshoppers",
+      "url": "https://read.gov/aesop/083.html"
+    },
+    {
+      "title": "The Mule",
+      "url": "https://read.gov/aesop/084.html"
+    },
+    {
+      "title": "The Cat, the Cock, & the Young Mouse",
+      "url": "https://read.gov/aesop/085.html"
+    },
+    {
+      "title": "The Wolf & the Shepherd",
+      "url": "https://read.gov/aesop/110.html"
+    },
+    {
+      "title": "The Peacock & the Crane",
+      "url": "https://read.gov/aesop/087.html"
+    },
+    {
+      "title": "The Farmer & the Cranes",
+      "url": "https://read.gov/aesop/088.html"
+    },
+    {
+      "title": "The Farmer & His Sons",
+      "url": "https://read.gov/aesop/089.html"
+    },
+    {
+      "title": "The Two Pots",
+      "url": "https://read.gov/aesop/090.html"
+    },
+    {
+      "title": "The Goose & the Golden Egg",
+      "url": "https://read.gov/aesop/091.html"
+    },
+    {
+      "title": "The Fighting Bulls & the Frog",
+      "url": "https://read.gov/aesop/092.html"
+    },
+    {
+      "title": "The Mouse & the Weasel",
+      "url": "https://read.gov/aesop/093.html"
+    },
+    {
+      "title": "The Farmer & the Snake",
+      "url": "https://read.gov/aesop/094.html"
+    },
+    {
+      "title": "The Sick Stag",
+      "url": "https://read.gov/aesop/095.html"
+    },
+    {
+      "title": "The Goatherd & the Wild Goats",
+      "url": "https://read.gov/aesop/096.html"
+    },
+    {
+      "title": "The Spendthrift & the Swallow",
+      "url": "https://read.gov/aesop/097.html"
+    },
+    {
+      "title": "The Cat & the Birds",
+      "url": "https://read.gov/aesop/098.html"
+    },
+    {
+      "title": "The Dog & the Oyster",
+      "url": "https://read.gov/aesop/099.html"
+    },
+    {
+      "title": "The Astrologer",
+      "url": "https://read.gov/aesop/100.html"
+    },
+    {
+      "title": "Three Bullocks & a Lion",
+      "url": "https://read.gov/aesop/101.html"
+    },
+    {
+      "title": "Mercury & the Woodman",
+      "url": "https://read.gov/aesop/102.html"
+    },
+    {
+      "title": "The Fox & the Crab",
+      "url": "https://read.gov/aesop/103.html"
+    },
+    {
+      "title": "The Serpent & the Eagle",
+      "url": "https://read.gov/aesop/104.html"
+    },
+    {
+      "title": "The Bull & the Goat",
+      "url": "https://read.gov/aesop/105.html"
+    },
+    {
+      "title": "The Old Lion & the Fox",
+      "url": "https://read.gov/aesop/106.html"
+    },
+    {
+      "title": "The Man & the Lion",
+      "url": "https://read.gov/aesop/107.html"
+    },
+    {
+      "title": "The Ass & the Lap Dog",
+      "url": "https://read.gov/aesop/108.html"
+    },
+    {
+      "title": "The Milkmaid & Her Pail",
+      "url": "https://read.gov/aesop/109.html"
+    },
+    {
+      "title": "The Goatherd & the Goat",
+      "url": "https://read.gov/aesop/111.html"
+    },
+    {
+      "title": "The Miser",
+      "url": "https://read.gov/aesop/112.html"
+    },
+    {
+      "title": "The Wolf & the House Dog",
+      "url": "https://read.gov/aesop/113.html"
+    },
+    {
+      "title": "The Fox & the Hedgehog",
+      "url": "https://read.gov/aesop/114.html"
+    },
+    {
+      "title": "The Bat & the Weasels",
+      "url": "https://read.gov/aesop/115.html"
+    },
+    {
+      "title": "The Quack Toad",
+      "url": "https://read.gov/aesop/116.html"
+    },
+    {
+      "title": "The Fox Without a Tail",
+      "url": "https://read.gov/aesop/117.html"
+    },
+    {
+      "title": "The Mischievous Dog",
+      "url": "https://read.gov/aesop/118.html"
+    },
+    {
+      "title": "The Rose & the Butterfly",
+      "url": "https://read.gov/aesop/119.html"
+    },
+    {
+      "title": "The Cat & the Fox",
+      "url": "https://read.gov/aesop/120.html"
+    },
+    {
+      "title": "The Boy and the Nettles",
+      "url": "https://read.gov/aesop/121.html"
+    },
+    {
+      "title": "The Old Lion",
+      "url": "https://read.gov/aesop/122.html"
+    },
+    {
+      "title": "The Fox & the Pheasants",
+      "url": "https://read.gov/aesop/123.html"
+    },
+    {
+      "title": "Two Travelers & a Bear",
+      "url": "https://read.gov/aesop/124.html"
+    },
+    {
+      "title": "The Porcupine & the Snakes",
+      "url": "https://read.gov/aesop/125.html"
+    },
+    {
+      "title": "The Fox & the Monkey",
+      "url": "https://read.gov/aesop/126.html"
+    },
+    {
+      "title": "The Flies & the Honey",
+      "url": "https://read.gov/aesop/127.html"
+    },
+    {
+      "title": "The Eagle & the Kite",
+      "url": "https://read.gov/aesop/128.html"
+    },
+    {
+      "title": "The Stag, the Sheep, & the Wolf",
+      "url": "https://read.gov/aesop/129.html"
+    },
+    {
+      "title": "The Animals & the Plague",
+      "url": "https://read.gov/aesop/130.html"
+    },
+    {
+      "title": "The Shepherd & the Lion",
+      "url": "https://read.gov/aesop/131.html"
+    },
+    {
+      "title": "The Bees & Wasps, & the Hornet",
+      "url": "https://read.gov/aesop/132.html"
+    },
+    {
+      "title": "The Lark & Her Young Ones",
+      "url": "https://read.gov/aesop/133.html"
+    },
+    {
+      "title": "The Cat & the Old Rat",
+      "url": "https://read.gov/aesop/134.html"
+    },
+    {
+      "title": "The Ass & His Shadow",
+      "url": "https://read.gov/aesop/135.html"
+    },
+    {
+      "title": "The Miller, His Son, & the Ass",
+      "url": "https://read.gov/aesop/136.html"
+    },
+    {
+      "title": "The Wolf, the Kid, and the Goat",
+      "url": "https://read.gov/aesop/137.html"
+    },
+    {
+      "title": "The Swallow & the Crow",
+      "url": "https://read.gov/aesop/138.html"
+    },
+    {
+      "title": "Jupiter & the Monkey",
+      "url": "https://read.gov/aesop/139.html"
+    },
+    {
+      "title": "The Lion, the Ass, & the Fox",
+      "url": "https://read.gov/aesop/140.html"
+    },
+    {
+      "title": "The Lion's Share",
+      "url": "https://read.gov/aesop/141.html"
+    },
+    {
+      "title": "The Mole & His Mother",
+      "url": "https://read.gov/aesop/142.html"
+    },
+    {
+      "title": "The North Wind & the Sun",
+      "url": "https://read.gov/aesop/143.html"
+    },
+    {
+      "title": "The Wolves & the Sheep",
+      "url": "https://read.gov/aesop/144.html"
+    },
+    {
+      "title": "The Ass in the Lion's Skin",
+      "url": "https://read.gov/aesop/146.html"
+    },
+    {
+      "title": "The Fighting Cocks & the Eagle",
+      "url": "https://read.gov/aesop/147.html"
+    }
+  ]
+}

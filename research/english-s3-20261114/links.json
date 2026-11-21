@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-14",
+  "links": [
+    {
+      "title": "项目",
+      "url": "https://github.com/tlack/babytalk",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "原生C接口",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/README.md",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "基座模型",
+      "url": "https://huggingface.co/nvidia/stt_en_citrinet_256_ls",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "源码/版本区别/限制",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/README.md",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "v2数据",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/results/v2/numbers.json",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "HF作者模型页",
+      "url": "https://huggingface.co/lokutor-ai",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "项目",
+      "url": "https://github.com/lokutor-ai/ito",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "片上文本前端",
+      "url": "https://github.com/lokutor-ai/ito/blob/d7c27659dbc5ace2f338b18e0db5fb88fd8ba838/esp32/FRONTEND.md",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "HF模型卡",
+      "url": "https://huggingface.co/lokutor-ai/ito",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "原始实现与实板表",
+      "url": "https://github.com/lspr98/conformer-stt-s3",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "基座",
+      "url": "https://huggingface.co/nvidia/stt_en_conformer_ctc_small",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "完整项目",
+      "url": "https://github.com/iamankushpandit/esp_ai",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "阶段内存预算",
+      "url": "https://github.com/iamankushpandit/esp_ai/blob/35b2b77088a511a9fdaf3ee5f06ac7ed7bd069cc/docs/MEMORY_BUDGET.md",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "来源表",
+      "url": "https://github.com/iamankushpandit/esp_ai/blob/35b2b77088a511a9fdaf3ee5f06ac7ed7bd069cc/THIRD_PARTY.md",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "S3独立C实现",
+      "url": "https://github.com/andrisgauracs/whistle-esp32",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "原模型",
+      "url": "https://huggingface.co/Cactus-Compute/whistle",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "ESP-IDF组件",
+      "url": "https://github.com/DiUS/esp-picotts",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "原Pico代码",
+      "url": "https://github.com/DiUS/esp-picotts/tree/main/pico",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "主项目",
+      "url": "https://github.com/Ampixa/sanoTTS",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "S3端侧应用",
+      "url": "https://github.com/Ampixa/sanoTTS/tree/master/mcu/ports/esp32s3",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "HF权重",
+      "url": "https://huggingface.co/ampixa/sanoTTS",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "Arduino库",
+      "url": "https://github.com/Milliwatt-Labs/leokani-arduino",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "IDF版",
+      "url": "https://github.com/Milliwatt-Labs/leokani-esp-idf",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "模型",
+      "url": "https://huggingface.co/milliwattlabs/leokani-tts-7M",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "小智服务器示例",
+      "url": "https://gitee.com/zouchuan/xiaozhi-esp32-server/blob/develop/README.md?skip_mobile=true",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "另一个镜像",
+      "url": "https://gitee.com/wenj91/xiaozhi-esp32-server/blob/main/README_en.md?skip_mobile=true",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "乐鑫介绍",
+      "url": "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/solution-introduction/ai/llm-solution.html#esp-spot",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "开源硬件",
+      "url": "https://oshwhub.com/esp-college/esp-spot",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    },
+    {
+      "title": "ESP-IDF I2S",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/peripherals/i2s.html",
+      "scope": "primary project/model/vendor documentation or identified Gitee source mirror"
+    }
+  ],
+  "count": 29,
+  "not_every_link_is_an_end_to_end_compatible_product": true
+}

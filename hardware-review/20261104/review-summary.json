@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-04",
+  "source_unchanged": true,
+  "source_sha256": "770a5edde91b87c16bb93b1b2b79f5e65dae3ec31037913563deb8eaf80dd44a",
+  "sheets": [
+    "Sheet1"
+  ],
+  "critical_cells": {
+    "mcu": "A2",
+    "codec": "A6",
+    "microphone": "A7",
+    "amplifier": "A8",
+    "card_socket": "A18",
+    "display": "A19"
+  },
+  "conclusion": "Audio and peripheral direction reusable; full second-generation compatibility of S3-only BOM requires a complete device-side speech recognition and semantic retrieval implementation, resource budget and measurements.",
+  "recommendation_is_prototype_budget_not_final_hardware": "For the second-generation retrieval chain only, start validation with 2GB RAM; use 16GB total storage for smaller content packs or plan 32GB total storage when targeting a 16GB content pack; final requirements depend on measurements.",
+  "hardware_tested": false,
+  "harness_task_touched": false,
+  "workbook_edited": false,
+  "scope": "Second generation: fully offline speech recognition, semantic retrieval, pre-authored answers and local audio playback",
+  "generative_language_model_budget_included": false,
+  "target_languages": [
+    "zh",
+    "en"
+  ],
+  "current_phase": "Chinese first, English after the Chinese chain is complete",
+  "primary_customer_market": "overseas",
+  "bilingual_sdk_and_resource_expansion_required": true,
+  "automatic_language_detection_or_mixed_speech_frozen": false
+}

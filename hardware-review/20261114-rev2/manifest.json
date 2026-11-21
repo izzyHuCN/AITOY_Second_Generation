@@ -1,0 +1,25 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "comparison.json",
+      "bytes": 1717,
+      "sha256": "896928332c1459ab4b56bb4fe79b4276268b9e812e2d88e81cc9d41892575fed"
+    },
+    {
+      "path": "新版与碱性电池核查.md",
+      "bytes": 2171,
+      "sha256": "9ff722541bbbfb3dce55eaa164cb9285b79106a9fcec6c630ab251d4e8c95711"
+    },
+    {
+      "path": "最新二代_AI机芯_2026-11-14.epro2",
+      "bytes": 786604,
+      "sha256": "407fd04b231ebc621be06d56abac05af07c97bb5faacd2aecf94be24a8c6c0bc"
+    },
+    {
+      "path": "硬件反馈_ASR入口缺口.md",
+      "bytes": 3304,
+      "sha256": "528bd4cc7cee17f082fb646e65826ef7ba6f04ea40521dfcef610403f98aab28"
+    }
+  ]
+}

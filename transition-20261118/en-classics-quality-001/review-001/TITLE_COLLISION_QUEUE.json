@@ -1,0 +1,47 @@
+{
+  "baseline": 61,
+  "prior_candidates": 939,
+  "near_title_pairs": 4,
+  "pairs": [
+    {
+      "left": "S017",
+      "left_title": "The Frog Prince",
+      "left_source": "active",
+      "right": "S119",
+      "right_title": "THE FROG PRINCESS",
+      "right_source": "PG_29939",
+      "title_similarity": 0.917,
+      "review": "compare narrative before assigning a unique work ID"
+    },
+    {
+      "left": "S129",
+      "left_title": "THE KING OF THE ANTS",
+      "left_source": "PG_29939",
+      "right": "S285",
+      "right_title": "THE KING OF THE CATS",
+      "right_source": "PG_359",
+      "title_similarity": 0.917,
+      "review": "compare narrative before assigning a unique work ID"
+    },
+    {
+      "left": "S360",
+      "left_title": "The Tiger, the Ram, and the Jackal",
+      "left_source": "PG_38339",
+      "right": "S469",
+      "right_title": "The tiger, the Brahman, and the jackal",
+      "right_source": "PG_7128",
+      "title_similarity": 0.909,
+      "review": "compare narrative before assigning a unique work ID"
+    },
+    {
+      "left": "S009",
+      "left_title": "The Princess and the Pea",
+      "left_source": "active",
+      "right": "S165",
+      "right_title": "The Bél-Princess",
+      "right_source": "PG_31209",
+      "title_similarity": 0.88,
+      "review": "compare narrative before assigning a unique work ID"
+    }
+  ]
+}

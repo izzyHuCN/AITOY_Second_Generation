@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ito_readme",
+    "url": "https://raw.githubusercontent.com/lokutor-ai/ito/main/README.md",
+    "file": "ito_readme.txt",
+    "bytes": 58299,
+    "sha256": "91cff67232c068b424ff2ac7bafcd59cff5b635b137e76dc45d8b76406d4d396"
+  },
+  {
+    "id": "steer_readme",
+    "url": "https://raw.githubusercontent.com/WhissleAI/steer-tts/main/README.md",
+    "file": "steer_readme.txt",
+    "bytes": 7814,
+    "sha256": "e4834487e9ee4ee51cc75f9f4a2cce9bcb0231c247eec576d8c4d91de4ae4463"
+  },
+  {
+    "id": "steer_esp32",
+    "url": "https://raw.githubusercontent.com/WhissleAI/steer-tts/main/esp32/README.md",
+    "file": "steer_esp32.txt",
+    "bytes": 14673,
+    "sha256": "edc31aa9171f7bde05b5dfcaab57735510d03b43e08637f812411b7ef0e40b11"
+  },
+  {
+    "id": "incompetech_track",
+    "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369",
+    "file": "incompetech_track.txt",
+    "bytes": 26826,
+    "sha256": "0aaccc3d496fc4ae189e27e3fe2d4f5216266e3bcccf2e0ba77fb1b57a28fa94"
+  },
+  {
+    "id": "incompetech_license",
+    "url": "https://incompetech.com/music/royalty-free/licenses/",
+    "file": "incompetech_license.txt",
+    "bytes": 12146,
+    "sha256": "479019ed42fd8384c63c04bd95dc6d0e0e0da505ddd6f567a13018c724f8416d"
+  }
+]

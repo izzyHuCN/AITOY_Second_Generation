@@ -1,0 +1,1912 @@
+{
+  "sha": "25c9a73b1d54a48b649b781572ac37fdad761d80",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "e518e948622bea9f9caf26fdac4b983433e159c7",
+      "size": 449
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "0292b4da798a9116bdf9bdd151456aa0fd09e51c",
+      "size": 1375
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "a3b05179c41403c9b9c1f3b5d04bca8a032f2ee1",
+      "size": 24861
+    },
+    {
+      "path": "atomvm",
+      "type": "tree",
+      "sha": "878a1743a66e6b65fe0d42a35958da26de240f5a"
+    },
+    {
+      "path": "atomvm/README.md",
+      "type": "blob",
+      "sha": "772bff2a05641af402b090294603a3b9a2be11e2",
+      "size": 45328
+    },
+    {
+      "path": "atomvm/apps",
+      "type": "tree",
+      "sha": "0d480cd06f8e7e57d274467ecef388ec9c1aae77"
+    },
+    {
+      "path": "atomvm/apps/listen_demo",
+      "type": "tree",
+      "sha": "77153d8f8e16180d465dfb660bb579db3d5a03ac"
+    },
+    {
+      "path": "atomvm/apps/listen_demo/mix.exs",
+      "type": "blob",
+      "sha": "11b218fc1a971286294df7c4085a071ba7537f21",
+      "size": 1011
+    },
+    {
+      "path": "atomvm/apps/listen_demo/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/listen_demo/src",
+      "type": "tree",
+      "sha": "ded697a0e5e5476b5d8e0eec4af6822e403ca35a"
+    },
+    {
+      "path": "atomvm/apps/listen_demo/src/listen_demo.erl",
+      "type": "blob",
+      "sha": "a74486c1cfc8eacd047fb4ab3337a87a16031c83",
+      "size": 541
+    },
+    {
+      "path": "atomvm/apps/listen_demo/src/listen_demo_responder.erl",
+      "type": "blob",
+      "sha": "3b1cf2f2b18653ba9afdfbfb7f6be3d86eff74e3",
+      "size": 1411
+    },
+    {
+      "path": "atomvm/apps/listen_demo/src/listen_demo_sup.erl",
+      "type": "blob",
+      "sha": "f9e62f7efe46e076b68215a52a79162045865c1e",
+      "size": 1342
+    },
+    {
+      "path": "atomvm/apps/m0_probe",
+      "type": "tree",
+      "sha": "90282f882e2dd5ed532f961b9873e4390c1ae8d0"
+    },
+    {
+      "path": "atomvm/apps/m0_probe/mix.exs",
+      "type": "blob",
+      "sha": "04ed0d40ff0cdf225f2f0d601bca86805198976d",
+      "size": 673
+    },
+    {
+      "path": "atomvm/apps/m0_probe/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/m0_probe/src",
+      "type": "tree",
+      "sha": "ac952c7e816b33c9618c2c38bb7c9e8480e16aa9"
+    },
+    {
+      "path": "atomvm/apps/m0_probe/src/m0_probe.erl",
+      "type": "blob",
+      "sha": "428d6eef36204ac908b1b91a91eaece93caa847a",
+      "size": 754
+    },
+    {
+      "path": "atomvm/apps/mic_stream",
+      "type": "tree",
+      "sha": "3007e514569a9254b2f927e294863a12c5df9d2f"
+    },
+    {
+      "path": "atomvm/apps/mic_stream/mix.exs",
+      "type": "blob",
+      "sha": "99f69803fcd969f5d6166480de7756c096e88e1d",
+      "size": 1219
+    },
+    {
+      "path": "atomvm/apps/mic_stream/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/mic_stream/src",
+      "type": "tree",
+      "sha": "2501c88f6b0ee35f0a89f0fa6f308b92d2dc6e67"
+    },
+    {
+      "path": "atomvm/apps/mic_stream/src/mic_stream.erl",
+      "type": "blob",
+      "sha": "de889583d51258beb3d5583c7e2309a1ee4dc339",
+      "size": 2948
+    },
+    {
+      "path": "atomvm/apps/mmrt_test",
+      "type": "tree",
+      "sha": "91510d1c9107b78753fab652ff74f11428f7ecca"
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/gen_vectors.py",
+      "type": "blob",
+      "sha": "7b3ac6707e5f083563e2e8bdad722980f0af1c86",
+      "size": 5662
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/mix.exs",
+      "type": "blob",
+      "sha": "1aa2f496f31188ff14bbc1ab9987fbe4dca5c733",
+      "size": 672
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/src",
+      "type": "tree",
+      "sha": "4fa792b59efa6c0ba780e2b558ae896162d3aba0"
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/src/mmrt_test.erl",
+      "type": "blob",
+      "sha": "b920d8adb45e91a0790e7e09c1585671999b5ea1",
+      "size": 3827
+    },
+    {
+      "path": "atomvm/apps/mmrt_test/src/mmrt_vectors.erl",
+      "type": "blob",
+      "sha": "585458d67d0a76e4d71029ace3462b74d4b29721",
+      "size": 124639
+    },
+    {
+      "path": "atomvm/apps/speed_bench",
+      "type": "tree",
+      "sha": "0104618cdd379ce92f69ed98e0452d40a7af7b0d"
+    },
+    {
+      "path": "atomvm/apps/speed_bench/mix.exs",
+      "type": "blob",
+      "sha": "808ad7117d561a694fa835df3984746110d780bb",
+      "size": 682
+    },
+    {
+      "path": "atomvm/apps/speed_bench/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/speed_bench/src",
+      "type": "tree",
+      "sha": "0b917b4598c9c1f0dbe9e1dd93d5618707eb6675"
+    },
+    {
+      "path": "atomvm/apps/speed_bench/src/speed_bench.erl",
+      "type": "blob",
+      "sha": "698ee282ab483be8b51dc19488bb0f8a018a38b3",
+      "size": 1804
+    },
+    {
+      "path": "atomvm/apps/stt_server",
+      "type": "tree",
+      "sha": "cb7366f2dac9921517b7dd8d24dfb989b61fa6e6"
+    },
+    {
+      "path": "atomvm/apps/stt_server/mix.exs",
+      "type": "blob",
+      "sha": "5d12308b0e88f298748c807ff07dabde4887a8cc",
+      "size": 679
+    },
+    {
+      "path": "atomvm/apps/stt_server/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/stt_server/src",
+      "type": "tree",
+      "sha": "6c1d73a9e7da501a9a66bc766cec2be933ef0392"
+    },
+    {
+      "path": "atomvm/apps/stt_server/src/stt_server.erl",
+      "type": "blob",
+      "sha": "0d6f29152411f9246eebd3544db7b477823c0237",
+      "size": 2541
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro",
+      "type": "tree",
+      "sha": "de0fdb078d4a5c37ac7fa836129a78d1fab9486d"
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/README.md",
+      "type": "blob",
+      "sha": "c2241da034ff7facb2f5a70711e524b612870cbb",
+      "size": 2324
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/mix.exs",
+      "type": "blob",
+      "sha": "606194feb943c9fc8e80a37788f8e2208e78a95e",
+      "size": 670
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/send_uploads.py",
+      "type": "blob",
+      "sha": "04643eb905f7c4617fefa70b86fd2d3d7c5b7def",
+      "size": 1777
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/src",
+      "type": "tree",
+      "sha": "6c287958bfcf2bfd9f545937dec12cc6a5c4f392"
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/src/tcp_upload_repro.erl",
+      "type": "blob",
+      "sha": "37b7a69a747d710677fdc8a4464a85e9c654a629",
+      "size": 3190
+    },
+    {
+      "path": "atomvm/apps/tcp_upload_repro/src/wifi_creds.erl.example",
+      "type": "blob",
+      "sha": "b554d038d1dfdc238dc3282a2fc298e960d4e187",
+      "size": 146
+    },
+    {
+      "path": "atomvm/apps/tts_demo",
+      "type": "tree",
+      "sha": "fa84c7b21238c2c157af608818b8bbbff3e94dce"
+    },
+    {
+      "path": "atomvm/apps/tts_demo/mix.exs",
+      "type": "blob",
+      "sha": "24feae200e77c7ed5400760196672153673b715a",
+      "size": 673
+    },
+    {
+      "path": "atomvm/apps/tts_demo/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/tts_demo/src",
+      "type": "tree",
+      "sha": "3b2d35d0bad58b13dc3d6f142839e8b78b4bbd4a"
+    },
+    {
+      "path": "atomvm/apps/tts_demo/src/tts_demo.erl",
+      "type": "blob",
+      "sha": "1d62ffdcbbccce9675692db3c1ed386d30340aa5",
+      "size": 1443
+    },
+    {
+      "path": "atomvm/apps/voice_commands",
+      "type": "tree",
+      "sha": "ef1ee23a4e8dff85334af41d3b9cf738bd813604"
+    },
+    {
+      "path": "atomvm/apps/voice_commands/lib",
+      "type": "tree",
+      "sha": "bbf33b5d651f79332a55ce6de32b75678f42dc8b"
+    },
+    {
+      "path": "atomvm/apps/voice_commands/lib/voice_commands.ex",
+      "type": "blob",
+      "sha": "bf54dea9d40448472e5307d1f2b07e1dad89219f",
+      "size": 1772
+    },
+    {
+      "path": "atomvm/apps/voice_commands/lib/voice_commands",
+      "type": "tree",
+      "sha": "2efd5a639b95addb9f5e4facc5d7ff1d179dda5d"
+    },
+    {
+      "path": "atomvm/apps/voice_commands/lib/voice_commands/responder.ex",
+      "type": "blob",
+      "sha": "9aa4fb05629db2a65556734520e2d9058650ff76",
+      "size": 2001
+    },
+    {
+      "path": "atomvm/apps/voice_commands/mix.exs",
+      "type": "blob",
+      "sha": "631f9595d700ea339ec7f05c18cd076c922ee8ee",
+      "size": 834
+    },
+    {
+      "path": "atomvm/apps/voice_commands/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo",
+      "type": "tree",
+      "sha": "60fb6db9d505f75934c6cac13fca0c230125017d"
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/mix.exs",
+      "type": "blob",
+      "sha": "d3e263d8c18fe42df7cf7a07c2e6d493756ae8c9",
+      "size": 688
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/mix.lock",
+      "type": "blob",
+      "sha": "5f6b708e2e3992c7c4d34c69d7989a8d0698a13a",
+      "size": 1708
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/src",
+      "type": "tree",
+      "sha": "a8efd556297f235de3f2e0243ec3bf54d66a1ca2"
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/src/wakeword_demo.erl",
+      "type": "blob",
+      "sha": "6068c33ea14159f27b713cf0109d207cffac6200",
+      "size": 902
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/src/wakeword_demo_app.erl",
+      "type": "blob",
+      "sha": "c73821c651d3c6d843bdb58469449e0dd539deb4",
+      "size": 3078
+    },
+    {
+      "path": "atomvm/apps/wakeword_demo/src/wakeword_demo_sup.erl",
+      "type": "blob",
+      "sha": "a099de380bc18062f05478c997217ef85f9ed8f3",
+      "size": 696
+    },
+    {
+      "path": "atomvm/build.sh",
+      "type": "blob",
+      "sha": "6b92c81ed0abeda1b260c3fdac5de5ca4d769589",
+      "size": 8903
+    },
+    {
+      "path": "atomvm/components",
+      "type": "tree",
+      "sha": "5a1e9c9ec83de3ffa07d4283da823608aa6beb54"
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk",
+      "type": "tree",
+      "sha": "ac553e50b0240abb29ac8dfda738dc397a52a293"
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/CMakeLists.txt",
+      "type": "blob",
+      "sha": "858b7edd7c031bffb6d0be19ac3ab568091eab4d",
+      "size": 820
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/Kconfig",
+      "type": "blob",
+      "sha": "f781490eb3b292ac32c5f4f118b6bff5bbfb99f6",
+      "size": 3694
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/babytalk_nifs.c",
+      "type": "blob",
+      "sha": "fa4fc059aa97c6de4444a22e358a0d489021c574",
+      "size": 39435
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/board_audio.c",
+      "type": "blob",
+      "sha": "1b9c637eaf388561be765857a940c38050888aeb",
+      "size": 21429
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/board_audio.h",
+      "type": "blob",
+      "sha": "5ba6d811293a2dc72548d87e088f24e0b2793775",
+      "size": 1944
+    },
+    {
+      "path": "atomvm/components/atomvm_babytalk/board_audio_config.h",
+      "type": "blob",
+      "sha": "34652bc12f61be26df1d0e658aa67f1a2120fa59",
+      "size": 2801
+    },
+    {
+      "path": "atomvm/components/atomvm_mmrt",
+      "type": "tree",
+      "sha": "c4e9423e82827fd416ea6daa2f2baef9cac4abc4"
+    },
+    {
+      "path": "atomvm/components/atomvm_mmrt/CMakeLists.txt",
+      "type": "blob",
+      "sha": "8530645805576f59a46b3ee6b6baf8c8189ca71c",
+      "size": 404
+    },
+    {
+      "path": "atomvm/components/atomvm_mmrt/Kconfig",
+      "type": "blob",
+      "sha": "601ad4f866d87aabeea2fdbec3150bb1ec63725f",
+      "size": 327
+    },
+    {
+      "path": "atomvm/components/atomvm_mmrt/mmrt_nifs.c",
+      "type": "blob",
+      "sha": "c4660b42372d471409b1fb7bfaa55e7981862134",
+      "size": 23363
+    },
+    {
+      "path": "atomvm/gen_wifi_creds.sh",
+      "type": "blob",
+      "sha": "769393224eb554285d042f01319847a3bb00b89e",
+      "size": 535
+    },
+    {
+      "path": "atomvm/lib",
+      "type": "tree",
+      "sha": "416b6befa09a56e08e44ed948e8e8c089e9f0cc7"
+    },
+    {
+      "path": "atomvm/lib/babytalk",
+      "type": "tree",
+      "sha": "f5afcde6847b342f133abe5d19a217dcf94397e1"
+    },
+    {
+      "path": "atomvm/lib/babytalk/lib",
+      "type": "tree",
+      "sha": "f6458c78968b420f79d38c154840f66f7eebb589"
+    },
+    {
+      "path": "atomvm/lib/babytalk/lib/babytalk.ex",
+      "type": "blob",
+      "sha": "bb1336980b4f754be7c45489d04a1b21c4f8abe5",
+      "size": 1535
+    },
+    {
+      "path": "atomvm/lib/babytalk/lib/babytalk_listener.ex",
+      "type": "blob",
+      "sha": "913050f8f0db6a40f8cea77c00368329a248bee5",
+      "size": 1504
+    },
+    {
+      "path": "atomvm/lib/babytalk/src",
+      "type": "tree",
+      "sha": "78c1e8a3aa6372dbac6e6666e6c8f1bc3cf49a29"
+    },
+    {
+      "path": "atomvm/lib/babytalk/src/babytalk.erl",
+      "type": "blob",
+      "sha": "4d83eee7958a9327d71330223fc3eafd10c4c213",
+      "size": 18868
+    },
+    {
+      "path": "atomvm/lib/babytalk/src/babytalk_listener.erl",
+      "type": "blob",
+      "sha": "95f714a3ec3b9fe231595906c7f0dd0542651bcb",
+      "size": 18989
+    },
+    {
+      "path": "atomvm/lib/mmrt",
+      "type": "tree",
+      "sha": "91753a6527d4c8d936253c233dbd4c7328456af0"
+    },
+    {
+      "path": "atomvm/lib/mmrt/lib",
+      "type": "tree",
+      "sha": "e910b256f13e7fa7567a1f50d4261d3fd3ecbd64"
+    },
+    {
+      "path": "atomvm/lib/mmrt/lib/mmrt.ex",
+      "type": "blob",
+      "sha": "457105c572a2e92420a5de7e7b8ae1b91106735c",
+      "size": 786
+    },
+    {
+      "path": "atomvm/lib/mmrt/src",
+      "type": "tree",
+      "sha": "faf72ca00c78b4a5629700eb3d0e9246884caf3a"
+    },
+    {
+      "path": "atomvm/lib/mmrt/src/mmrt.erl",
+      "type": "blob",
+      "sha": "278d42ed0b1b6dadebb5d6f73daf0a28b645283a",
+      "size": 3270
+    },
+    {
+      "path": "atomvm/partitions-babytalk-voice.csv",
+      "type": "blob",
+      "sha": "5e1c6d72a98320689530a28ae1e908d23ca08d13",
+      "size": 798
+    },
+    {
+      "path": "atomvm/partitions-babytalk.csv",
+      "type": "blob",
+      "sha": "6a0943c3c94912e2fcddd448ba0fc25b6a052659",
+      "size": 660
+    },
+    {
+      "path": "atomvm/patches",
+      "type": "tree",
+      "sha": "27125cde0f4fc0e5a565280f4cebf0a6ea31d948"
+    },
+    {
+      "path": "atomvm/patches/0001-i2c-resource-guard-whole-file.patch",
+      "type": "blob",
+      "sha": "850a1bd4672b6d0d054baf7ecc44734925161ad2",
+      "size": 909
+    },
+    {
+      "path": "atomvm/patches/0002-send-from-task-dead-pid-lock-leak.patch",
+      "type": "blob",
+      "sha": "830302fbe2b32ce644c639420aed2c522fe3c41d",
+      "size": 805
+    },
+    {
+      "path": "atomvm/patches/0003-gpio-deep-sleep-hold-without-pad-hold.patch",
+      "type": "blob",
+      "sha": "38e419b47758343f878d9456f44a18278423ef19",
+      "size": 1485
+    },
+    {
+      "path": "atomvm/patches/0004-board-partition-table.patch",
+      "type": "blob",
+      "sha": "5f1cf8785a7745815d1ecefe31ba548d21c7dd44",
+      "size": 640
+    },
+    {
+      "path": "atomvm/sdkconfig.babytalk",
+      "type": "blob",
+      "sha": "88183a037c078d8874f0adcdcdf122eeb330e9ba",
+      "size": 1169
+    },
+    {
+      "path": "atomvm/sdkconfig.babytalk-psram-quad",
+      "type": "blob",
+      "sha": "916b2a81baa65ed572b44013ffde1ba534183f3a",
+      "size": 454
+    },
+    {
+      "path": "atomvm/sdkconfig.babytalk.esp32p4",
+      "type": "blob",
+      "sha": "cf72b00dbbfb0140f87c10bd905b5f1f9c755e2e",
+      "size": 931
+    },
+    {
+      "path": "atomvm/sdkconfig.babytalk.esp32s3",
+      "type": "blob",
+      "sha": "d99c5c4c69f04e0b5137c359cb0c9562c359fa3c",
+      "size": 1098
+    },
+    {
+      "path": "atomvm/tools",
+      "type": "tree",
+      "sha": "c6655bbbebaa35e191851a1d85c9f8cc382376a3"
+    },
+    {
+      "path": "atomvm/tools/stt_client.py",
+      "type": "blob",
+      "sha": "62e44468a9b767eea6cd368ca7f2ce12a052017b",
+      "size": 4276
+    },
+    {
+      "path": "bench",
+      "type": "tree",
+      "sha": "01470b273e31ec87218beae4101dffa2cfc51279"
+    },
+    {
+      "path": "bench/CMakeLists.txt",
+      "type": "blob",
+      "sha": "1f76706112c6509a4d806a4ab4fe66863e26a2f6",
+      "size": 114
+    },
+    {
+      "path": "bench/README.md",
+      "type": "blob",
+      "sha": "3706bc693f1cf7347b0c3a1718e0f348c3f16ca6",
+      "size": 3027
+    },
+    {
+      "path": "bench/RESULTS.md",
+      "type": "blob",
+      "sha": "3981a7fc882f1d7647d5d13c20958ab4e245c93a",
+      "size": 5376
+    },
+    {
+      "path": "bench/dependencies.lock",
+      "type": "blob",
+      "sha": "4ddf2a1d289dd257db7f12e75222ce6dfaa77297",
+      "size": 515
+    },
+    {
+      "path": "bench/idf.sh",
+      "type": "blob",
+      "sha": "310fed73f14b640dd148f5a1a84cb9a39998fd3d",
+      "size": 386
+    },
+    {
+      "path": "bench/main",
+      "type": "tree",
+      "sha": "323a3f41c0d811025393a9ad8a1a38377af2c1b1"
+    },
+    {
+      "path": "bench/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "2687544d1977f9d55b53ce014bbd4b58c41f0d02",
+      "size": 327
+    },
+    {
+      "path": "bench/main/bench.h",
+      "type": "blob",
+      "sha": "7e25288e9fc0a737070bc73e28783c5710bfcfec",
+      "size": 1205
+    },
+    {
+      "path": "bench/main/bench_fc.c",
+      "type": "blob",
+      "sha": "f3a55224b479d61529f82582aa3e92a821973dbe",
+      "size": 11380
+    },
+    {
+      "path": "bench/main/bench_flash.c",
+      "type": "blob",
+      "sha": "c5961724947afa9560332c5e63882f27b091983a",
+      "size": 1982
+    },
+    {
+      "path": "bench/main/bench_mem.c",
+      "type": "blob",
+      "sha": "045faec5552bc6313602d43e560d0681dd553a5b",
+      "size": 2647
+    },
+    {
+      "path": "bench/main/bench_membw.c",
+      "type": "blob",
+      "sha": "f199a3a65f8cb3cc2dc3f2ada1e8d68794565ad2",
+      "size": 3514
+    },
+    {
+      "path": "bench/main/bench_rec.c",
+      "type": "blob",
+      "sha": "c1e2247ab1d7a5e7a7ae26b4f3f3d579bf57fc35",
+      "size": 8107
+    },
+    {
+      "path": "bench/main/bench_sd.c",
+      "type": "blob",
+      "sha": "a667fe08ee2ec84b3f4ced62293a1b8c7333ecae",
+      "size": 4941
+    },
+    {
+      "path": "bench/main/idf_component.yml",
+      "type": "blob",
+      "sha": "f9e0f55ef4320a08192ed92af5681d009c954859",
+      "size": 53
+    },
+    {
+      "path": "bench/main/main.c",
+      "type": "blob",
+      "sha": "73f2c467855864b3d377d86bf501c6e6ed6ff54a",
+      "size": 2898
+    },
+    {
+      "path": "bench/partitions.csv",
+      "type": "blob",
+      "sha": "91e00c513b8ed981f7756398035009c439d76677",
+      "size": 271
+    },
+    {
+      "path": "bench/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "8eb81bddf5c0697272eb66300af3ff1c23d29c90",
+      "size": 970
+    },
+    {
+      "path": "board.conf.example",
+      "type": "blob",
+      "sha": "822f34e902239dc11a5634487c6a0053c7ae5e38",
+      "size": 413
+    },
+    {
+      "path": "components",
+      "type": "tree",
+      "sha": "b2aaa91e2e2b6a0aeda83b3a4df06a13487db846"
+    },
+    {
+      "path": "components/README.md",
+      "type": "blob",
+      "sha": "37ba653432aaf5588a169d4b1aa086fce842382e",
+      "size": 8239
+    },
+    {
+      "path": "components/mmrt",
+      "type": "tree",
+      "sha": "72e2a29558592dd87d6ddade9cb333b0ea2f7c0f"
+    },
+    {
+      "path": "components/mmrt/CMakeLists.txt",
+      "type": "blob",
+      "sha": "a7f56e26238e4d1527bf43064cd1cbe0ef262e4b",
+      "size": 1586
+    },
+    {
+      "path": "components/sanotts",
+      "type": "tree",
+      "sha": "24676c1e9db12551e243116c827915dccbfafb09"
+    },
+    {
+      "path": "components/sanotts/CMakeLists.txt",
+      "type": "blob",
+      "sha": "15cfa527ea96ea4e1cc2b933633abff5f2ce7bd6",
+      "size": 3019
+    },
+    {
+      "path": "components/sanotts/LICENSES.md",
+      "type": "blob",
+      "sha": "ecc34117d7ad3edf4774ab467776d032bb950a88",
+      "size": 3962
+    },
+    {
+      "path": "components/sanotts/linker.lf",
+      "type": "blob",
+      "sha": "1336136f60efdb7bf5d994566eac1dd10f461e76",
+      "size": 469
+    },
+    {
+      "path": "components/sanotts/prepare.sh",
+      "type": "blob",
+      "sha": "8091c16a71d73a187aaaaf4acc735efc0ba824e8",
+      "size": 3869
+    },
+    {
+      "path": "components/sanotts/snt_kernels_esp32p4.c",
+      "type": "blob",
+      "sha": "716d0d204fc90cffd3fcb5446362399804b0bd70",
+      "size": 2540
+    },
+    {
+      "path": "components/sanotts/snt_matvec_esp32p4.S",
+      "type": "blob",
+      "sha": "7321927c05b72de4f2904958701df7b54bc9a4b5",
+      "size": 2677
+    },
+    {
+      "path": "components/sanotts/snt_nano.patch",
+      "type": "blob",
+      "sha": "9ad32637edf407979b9310d2932cc67317af1605",
+      "size": 13029
+    },
+    {
+      "path": "components/sanotts/snt_port_p4.c",
+      "type": "blob",
+      "sha": "90e62e3663c9eacb4a190c5ddcdc50083cc25d49",
+      "size": 2266
+    },
+    {
+      "path": "components/sanotts/snt_q4.c",
+      "type": "blob",
+      "sha": "02540e94ff505a28b897700b6441a48dbd35bb5b",
+      "size": 5284
+    },
+    {
+      "path": "components/sanotts/snt_q4.h",
+      "type": "blob",
+      "sha": "d4039fc8ece13cdcd0a18fa6b39e46258820b46b",
+      "size": 1064
+    },
+    {
+      "path": "components/sanotts/snt_q4_esp32p4.S",
+      "type": "blob",
+      "sha": "bace96a9335c2c25fc75db6f947d0747acfac2b9",
+      "size": 1956
+    },
+    {
+      "path": "components/sanotts/tts_engine.c",
+      "type": "blob",
+      "sha": "9b973a2ee70f688223505367f0689139e091e9d8",
+      "size": 6495
+    },
+    {
+      "path": "components/sanotts/tts_engine.h",
+      "type": "blob",
+      "sha": "1feda4f0dff9cbb1d3e1dc0ef3b52c7feaeb559b",
+      "size": 1556
+    },
+    {
+      "path": "components/sanotts/tts_stub.c",
+      "type": "blob",
+      "sha": "b185d4d3844b3a7f6d3a2fd3eb471fbc5942bdab",
+      "size": 542
+    },
+    {
+      "path": "components/sram_pool",
+      "type": "tree",
+      "sha": "d46d956d122bdfbd62a41750a608c2d082230252"
+    },
+    {
+      "path": "components/sram_pool/CMakeLists.txt",
+      "type": "blob",
+      "sha": "91940a7689bc0baf24ac2cbf19908a37e77c7f30",
+      "size": 74
+    },
+    {
+      "path": "components/sram_pool/Kconfig",
+      "type": "blob",
+      "sha": "b5060c234375c1c76390a01edd7a81b02609f88b",
+      "size": 598
+    },
+    {
+      "path": "components/sram_pool/sram_pool.c",
+      "type": "blob",
+      "sha": "40cb0b91d64b5ea293e40e8779217608f685d1e8",
+      "size": 849
+    },
+    {
+      "path": "components/sram_pool/sram_pool.h",
+      "type": "blob",
+      "sha": "e702e927ba32b950e471ef66080b9bfa41697017",
+      "size": 1245
+    },
+    {
+      "path": "components/stt_engine",
+      "type": "tree",
+      "sha": "a20c6c2e72fd083458363bf5bb680d3759f54431"
+    },
+    {
+      "path": "components/stt_engine/CMakeLists.txt",
+      "type": "blob",
+      "sha": "e1b91055d733a46e06fe2f780a16bef77dc339c7",
+      "size": 757
+    },
+    {
+      "path": "components/stt_engine/idf_component.yml",
+      "type": "blob",
+      "sha": "98be264f3d28b49907b40e5585955f9477b36c91",
+      "size": 54
+    },
+    {
+      "path": "components/stt_engine/stt_engine.c",
+      "type": "blob",
+      "sha": "c59dee1bcb06fb29fe2580105ff5d8991585597e",
+      "size": 8803
+    },
+    {
+      "path": "components/stt_engine/stt_engine.h",
+      "type": "blob",
+      "sha": "fab9080cf4b7ef07eb7ae8aa6a9a8d5d3d5b594a",
+      "size": 2831
+    },
+    {
+      "path": "datagen",
+      "type": "tree",
+      "sha": "8a57fc0e5faeac97e9d079a92d17d0f3975bde88"
+    },
+    {
+      "path": "datagen/.gitignore",
+      "type": "blob",
+      "sha": "a230a78aea291ec7c0c35eefbc89b3898612a118",
+      "size": 20
+    },
+    {
+      "path": "datagen/make_kws_set.py",
+      "type": "blob",
+      "sha": "8d3c81e90a41dff8a21b8829f580871c5cde189d",
+      "size": 2760
+    },
+    {
+      "path": "datagen/pyproject.toml",
+      "type": "blob",
+      "sha": "955e757662f23afd6cd2b8c44945c6ac0c6fbb6c",
+      "size": 250
+    },
+    {
+      "path": "datagen/say.py",
+      "type": "blob",
+      "sha": "22e05bc8cb73efc180c0af0154d796145e22957d",
+      "size": 1178
+    },
+    {
+      "path": "datagen/tts.py",
+      "type": "blob",
+      "sha": "d877dec32a68a139796a3ca00c35f70a9d63c316",
+      "size": 1885
+    },
+    {
+      "path": "datagen/uv.lock",
+      "type": "blob",
+      "sha": "6d8fe5884b9f2962f89aa3b264e77e7ac6b7daf1",
+      "size": 56577
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "sha": "c9cc8f118fd659a9972232ca6fe518660a6495a3"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "type": "blob",
+      "sha": "c4aca4415b1b06824acb92d1d654e98b20cca5dc",
+      "size": 3134
+    },
+    {
+      "path": "docs/BOARD_WAVESHARE_P4_WIFI6.md",
+      "type": "blob",
+      "sha": "d3422cdd7c6a8398e41f7f675b1591c208d4a54c",
+      "size": 9389
+    },
+    {
+      "path": "docs/BOARD_WAVESHARE_S3_CAM.md",
+      "type": "blob",
+      "sha": "3fa69bacb7ab469bae7c9d9d7643a05ff6cc88f2",
+      "size": 3735
+    },
+    {
+      "path": "docs/MODELS.md",
+      "type": "blob",
+      "sha": "8ae30230b8f81ce26e0f632c89b4a82188ab15c7",
+      "size": 12619
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "type": "blob",
+      "sha": "33b1de15f518e81e1e94f52a847395f8611d7e76",
+      "size": 11022
+    },
+    {
+      "path": "docs/TTS_VOICES.md",
+      "type": "blob",
+      "sha": "b31937cf1526afa6de89fe4341c84c6a9479cea5",
+      "size": 6903
+    },
+    {
+      "path": "docs/babytalk-splash.png",
+      "type": "blob",
+      "sha": "c203cc5aa8e68058790a46d2ba0a062b5bd3d559",
+      "size": 1620776
+    },
+    {
+      "path": "docs/historical",
+      "type": "tree",
+      "sha": "ee02f651c22f692d963f59d1406a3c1fabd66c52"
+    },
+    {
+      "path": "docs/historical/IDEAS.md",
+      "type": "blob",
+      "sha": "a89b36d09d85443411df46289cb196e5f7e1a876",
+      "size": 3486
+    },
+    {
+      "path": "docs/historical/PLAN.md",
+      "type": "blob",
+      "sha": "f2a1e89c62af417c313a84dc685f8f6a2684ade7",
+      "size": 23295
+    },
+    {
+      "path": "export",
+      "type": "tree",
+      "sha": "408a5455f37c31b0e9b2c2e690dfe461f5ff9249"
+    },
+    {
+      "path": "export/RESULTS.md",
+      "type": "blob",
+      "sha": "89f5f5acd5cdf79c5103eb8d08885ee11abb10ad",
+      "size": 12401
+    },
+    {
+      "path": "export/check_fold.py",
+      "type": "blob",
+      "sha": "47e759c6ac5403a301c75425a5e125547037c6fc",
+      "size": 807
+    },
+    {
+      "path": "export/check_frontend.py",
+      "type": "blob",
+      "sha": "edcf0e4b2308e9a0fd7a6adf089b8e11e2b3f046",
+      "size": 2493
+    },
+    {
+      "path": "export/check_frontend_device.py",
+      "type": "blob",
+      "sha": "5c48c8fcfeec93351da19e517165b8c96cc1e286",
+      "size": 2285
+    },
+    {
+      "path": "export/citrinet.py",
+      "type": "blob",
+      "sha": "dad934ebadcfbea2244f5abb0a1b56440377e938",
+      "size": 13035
+    },
+    {
+      "path": "export/evalwer.py",
+      "type": "blob",
+      "sha": "91a7afa666beb8e0c6cd4ea12e35b39a1d14e6f3",
+      "size": 7628
+    },
+    {
+      "path": "export/export_onnx.py",
+      "type": "blob",
+      "sha": "191143ee7f52b8edfba528334e504d7abd474996",
+      "size": 6371
+    },
+    {
+      "path": "export/field_eval.py",
+      "type": "blob",
+      "sha": "e6e90586b793c698aee8bd459ee0aacb1f1e6af4",
+      "size": 10147
+    },
+    {
+      "path": "export/gen_c_tables.py",
+      "type": "blob",
+      "sha": "fa18be0432c6cc85725596c355317d9850520b7f",
+      "size": 2276
+    },
+    {
+      "path": "export/hard_words.py",
+      "type": "blob",
+      "sha": "dff57baf840a27740f16ef845db951ea55f680e3",
+      "size": 4744
+    },
+    {
+      "path": "export/int4_eval.py",
+      "type": "blob",
+      "sha": "09db07e0a8471f638bf64e070424a5fd16ea1d49",
+      "size": 7405
+    },
+    {
+      "path": "export/int4_gptq.py",
+      "type": "blob",
+      "sha": "13110d0e74121c97201767a00a904211c5183f19",
+      "size": 9298
+    },
+    {
+      "path": "export/kws.py",
+      "type": "blob",
+      "sha": "83987a0f55922f52731a59c17c50ecae17fe49ba",
+      "size": 12440
+    },
+    {
+      "path": "export/kws_check_c.py",
+      "type": "blob",
+      "sha": "a10d5ac8939f947bdca26a06c13e48192cbc1095",
+      "size": 2507
+    },
+    {
+      "path": "export/kws_validate.py",
+      "type": "blob",
+      "sha": "5c1bfdb5c6ace81bc7ae99c46ac9e543670bbd2c",
+      "size": 3308
+    },
+    {
+      "path": "export/mmrt_cb4.py",
+      "type": "blob",
+      "sha": "8b7c61a32414a1a90040f2873d8b9f7d1b464862",
+      "size": 3836
+    },
+    {
+      "path": "export/mmrt_check_device.py",
+      "type": "blob",
+      "sha": "adb990df5bd8f4a9e04a72df07249c3f5fde6e18",
+      "size": 3625
+    },
+    {
+      "path": "export/mmrt_check_f32.py",
+      "type": "blob",
+      "sha": "f06e18024957da2a1f8c5acc6e47a98a493e2dba",
+      "size": 3334
+    },
+    {
+      "path": "export/mmrt_check_model.py",
+      "type": "blob",
+      "sha": "9e8963e09716338cb667a15d6801f89e316a4d26",
+      "size": 4197
+    },
+    {
+      "path": "export/mmrt_check_ops.py",
+      "type": "blob",
+      "sha": "efdca5796df8c4fff4b4e1a51724dcafc8edf80a",
+      "size": 6468
+    },
+    {
+      "path": "export/mmrt_export.py",
+      "type": "blob",
+      "sha": "09d3d58c24da7f0f709026a69acf7ec044188d59",
+      "size": 5840
+    },
+    {
+      "path": "export/mmrt_info.py",
+      "type": "blob",
+      "sha": "9655bc938ab67ec0bf6075249036aedebcc5ca7c",
+      "size": 5999
+    },
+    {
+      "path": "export/mmrt_profile.py",
+      "type": "blob",
+      "sha": "df9689f43ddf3cc904786913cc25db0f2c67eee4",
+      "size": 3874
+    },
+    {
+      "path": "export/mmrt_quant.py",
+      "type": "blob",
+      "sha": "67d10425512dc24883600b62112687925021067b",
+      "size": 4026
+    },
+    {
+      "path": "export/pyproject.toml",
+      "type": "blob",
+      "sha": "5affcb2ce90327a5425e08175163b19e4a3f6be6",
+      "size": 533
+    },
+    {
+      "path": "export/quantize.py",
+      "type": "blob",
+      "sha": "49260505dac0f2745e44ec88cdab14843694dac5",
+      "size": 9345
+    },
+    {
+      "path": "export/recordings.py",
+      "type": "blob",
+      "sha": "7661f28bdca05f3a8fbf54f5df4207d910a1dc7e",
+      "size": 2028
+    },
+    {
+      "path": "export/stats.py",
+      "type": "blob",
+      "sha": "947e9b39aeed74262b8658e7336d8c7abf951529",
+      "size": 2965
+    },
+    {
+      "path": "export/uv.lock",
+      "type": "blob",
+      "sha": "b3dbe60343eaa47bf169865d45da45036e527fcc",
+      "size": 85166
+    },
+    {
+      "path": "field",
+      "type": "tree",
+      "sha": "587c4fe5f8a69c8173f7d2ae0396333ba17960b3"
+    },
+    {
+      "path": "field/capture.py",
+      "type": "blob",
+      "sha": "125d494ce4677a95357c96386acbd568b4f91baa",
+      "size": 24074
+    },
+    {
+      "path": "field/capture_board.py",
+      "type": "blob",
+      "sha": "85d4542eafc551e4faabbf31ce328cee12f08598",
+      "size": 2921
+    },
+    {
+      "path": "field/prompts.py",
+      "type": "blob",
+      "sha": "0c6a3c667e708a34508d7326a79d3ec4269ead52",
+      "size": 16262
+    },
+    {
+      "path": "field/pyproject.toml",
+      "type": "blob",
+      "sha": "2ef955bd9dcc2be19fe0dba1e6e961277cb92bc8",
+      "size": 320
+    },
+    {
+      "path": "field/terms.txt",
+      "type": "blob",
+      "sha": "f58665949a1f2ee7dba7f166cda700967f4e8101",
+      "size": 1556
+    },
+    {
+      "path": "field/truck_session.sh",
+      "type": "blob",
+      "sha": "ee50e466470cc283fb3b6732d0e8f70f3a2f5e89",
+      "size": 1047
+    },
+    {
+      "path": "field/usb_stream.py",
+      "type": "blob",
+      "sha": "b4130061d0e0c010347b5d22226cc2b3ef6ea53d",
+      "size": 9295
+    },
+    {
+      "path": "field/uv.lock",
+      "type": "blob",
+      "sha": "7fc010e80be4da37493d2da070259efc10d1e2e3",
+      "size": 59656
+    },
+    {
+      "path": "licenses",
+      "type": "tree",
+      "sha": "5f029f0c7b37171c445161c0f4e5431ceda83644"
+    },
+    {
+      "path": "licenses/Apache-2.0.txt",
+      "type": "blob",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358
+    },
+    {
+      "path": "mmrt",
+      "type": "tree",
+      "sha": "a69e336e19ef6b501e2a1b1791b5dbcfbdc3a576"
+    },
+    {
+      "path": "mmrt/.gitignore",
+      "type": "blob",
+      "sha": "567609b1234a9b8806c5a05da6c866e480aa148d",
+      "size": 7
+    },
+    {
+      "path": "mmrt/README.md",
+      "type": "blob",
+      "sha": "50b1d635608671624b8ff5a10b0cdf638c5f16ec",
+      "size": 12481
+    },
+    {
+      "path": "mmrt/mmrt.c",
+      "type": "blob",
+      "sha": "f9e83085137f0538abbb2686b5cfa90f2fc8794d",
+      "size": 22287
+    },
+    {
+      "path": "mmrt/mmrt.h",
+      "type": "blob",
+      "sha": "42832ea5bd9374b62cf5b4350c19aeb3cad3fbbb",
+      "size": 6565
+    },
+    {
+      "path": "mmrt/mmrt_f32.c",
+      "type": "blob",
+      "sha": "c348d7292456ab83d80c8f601dfb0025ed62a607",
+      "size": 3062
+    },
+    {
+      "path": "mmrt/mmrt_f32.h",
+      "type": "blob",
+      "sha": "82f8818e140c9c1960208b8ec219fcca6b20a952",
+      "size": 1973
+    },
+    {
+      "path": "mmrt/mmrt_p4.S",
+      "type": "blob",
+      "sha": "6c5594800b2c3034cdb61b5e971f24c0d9df23b1",
+      "size": 20521
+    },
+    {
+      "path": "mmrt/mmrt_port.c",
+      "type": "blob",
+      "sha": "70abe2f461d45079434a5380e38722d76e5e447e",
+      "size": 27627
+    },
+    {
+      "path": "mmrt/mmrt_port.h",
+      "type": "blob",
+      "sha": "9d73c4d40437bd302ef83ee4657be02ea6a3272d",
+      "size": 4626
+    },
+    {
+      "path": "mmrt/mmrt_ref.c",
+      "type": "blob",
+      "sha": "3a07e957b4ae88e7d3135733b2fc7bb1873bd7df",
+      "size": 4862
+    },
+    {
+      "path": "mmrt/mmrt_ref.h",
+      "type": "blob",
+      "sha": "68287e6f6f5e7d116cc1c2e39b8e29f0e462f75b",
+      "size": 2616
+    },
+    {
+      "path": "mmrt/mmrt_s3.S",
+      "type": "blob",
+      "sha": "dad5debb3d66dee096a8252e6a712191d4157d7f",
+      "size": 14390
+    },
+    {
+      "path": "mmrt/mmrt_s3.c",
+      "type": "blob",
+      "sha": "9a7613d1e4845e3ce88cac96cd776ec4554d4791",
+      "size": 24803
+    },
+    {
+      "path": "mmrt/mmrt_s3.h",
+      "type": "blob",
+      "sha": "9ce178e326712488a66e6290ff6b9f6034fbc337",
+      "size": 4560
+    },
+    {
+      "path": "models",
+      "type": "tree",
+      "sha": "d23565d167d337e0a9d561c28cb5150b99657880"
+    },
+    {
+      "path": "models/README.md",
+      "type": "blob",
+      "sha": "a6dccd0707b5cf308df3fb144f051accdff41408",
+      "size": 3482
+    },
+    {
+      "path": "models/citrinet256_int4.mmrt",
+      "type": "blob",
+      "sha": "d35ed6c369a81ac1ccfdcd04ff3e3808f7999767",
+      "size": 5991232
+    },
+    {
+      "path": "models/citrinet256_int8.mmrt",
+      "type": "blob",
+      "sha": "6423c4890f0920f2847675d523df8943cf4f436a",
+      "size": 9776192
+    },
+    {
+      "path": "models/citrinet256_noisy_int4.mmrt",
+      "type": "blob",
+      "sha": "8f95cad1a291ae9d5e1edf3bffee663bfbb186f5",
+      "size": 5991232
+    },
+    {
+      "path": "models/citrinet256_noisy_int8.mmrt",
+      "type": "blob",
+      "sha": "18b626318d67503f3ff8f5d107b9d1944a8fc13e",
+      "size": 9776192
+    },
+    {
+      "path": "mpy",
+      "type": "tree",
+      "sha": "ac61867303ede4ba3682be417fc0ea45628a657f"
+    },
+    {
+      "path": "mpy/README.md",
+      "type": "blob",
+      "sha": "cfa6e2d3480bbc91e085e90e0e9b7b648524d91a",
+      "size": 6724
+    },
+    {
+      "path": "mpy/boards",
+      "type": "tree",
+      "sha": "414df3b7e4136d8a17763c9dfaf561a113156d84"
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT",
+      "type": "tree",
+      "sha": "eaeaf1dfbcdae192cf14b675d25aa1a31bab1deb"
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/board.json",
+      "type": "blob",
+      "sha": "a830fa67ee9ec04e53a212959351ebcbcd12e3ca",
+      "size": 337
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/mpconfigboard.cmake",
+      "type": "blob",
+      "sha": "622054a612fbd0e2ffa4a26d641e275b55661502",
+      "size": 567
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/mpconfigboard.h",
+      "type": "blob",
+      "sha": "5dd90d117c1e9da761e4239f899f495a80a91bdf",
+      "size": 834
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/partitions-stt-int8.csv",
+      "type": "blob",
+      "sha": "ffa64ee288533414430ce60deb5cfcdbeb2265f7",
+      "size": 397
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "type": "blob",
+      "sha": "a27b8d3d0ea7732488f38cf0c4f9f86ef0b697bd",
+      "size": 308
+    },
+    {
+      "path": "mpy/boards/SENTRY_S3_STT/sdkconfig.board",
+      "type": "blob",
+      "sha": "3654f966046bce5b63596c5e699b1d25b517aee8",
+      "size": 547
+    },
+    {
+      "path": "mpy/build.sh",
+      "type": "blob",
+      "sha": "4440414a2ede8fdcd9b90090ccac0b1fe372b384",
+      "size": 2476
+    },
+    {
+      "path": "mpy/drivers",
+      "type": "tree",
+      "sha": "a715af6f57e0856a50e3efc070b7bdaecf72199f"
+    },
+    {
+      "path": "mpy/drivers/es7210.py",
+      "type": "blob",
+      "sha": "50fdbc554f7e5c91ceba4bc11188ed90b9a13016",
+      "size": 4825
+    },
+    {
+      "path": "mpy/drivers/es8311.py",
+      "type": "blob",
+      "sha": "5adb76c21385232f774fde0bd664469e338ea37a",
+      "size": 4664
+    },
+    {
+      "path": "mpy/drivers/io_ext.py",
+      "type": "blob",
+      "sha": "1a731c83b3126d743d694212c5417186aa17f55f",
+      "size": 2213
+    },
+    {
+      "path": "mpy/examples",
+      "type": "tree",
+      "sha": "0f2f0de6707ba22700297f485ff942f4b9016c37"
+    },
+    {
+      "path": "mpy/examples/echo_board.py",
+      "type": "blob",
+      "sha": "a7a40bd2285f0c4449ece565017128de9e44bd89",
+      "size": 3215
+    },
+    {
+      "path": "mpy/examples/model_tools.py",
+      "type": "blob",
+      "sha": "bc9b1c046de90429eea17a99c02a3afcdce7f8b8",
+      "size": 2821
+    },
+    {
+      "path": "mpy/examples/say_demo.py",
+      "type": "blob",
+      "sha": "97a02b9f616b36d544170098aa42a8769988624c",
+      "size": 1741
+    },
+    {
+      "path": "mpy/examples/wake_demo.py",
+      "type": "blob",
+      "sha": "81b6570b1f7b9d0b821672eda59f88467dc159ef",
+      "size": 5143
+    },
+    {
+      "path": "mpy/patches",
+      "type": "tree",
+      "sha": "cec282d9df93d2f42a6b15d4f8f0039c2ed4bc0b"
+    },
+    {
+      "path": "mpy/patches/micropython-i2s-mck.patch",
+      "type": "blob",
+      "sha": "99b2b9455420109fd9643f76405035d6692c715f",
+      "size": 2157
+    },
+    {
+      "path": "mpy/stt",
+      "type": "tree",
+      "sha": "fefb70a9fd843ea30993590942d6c9b6ba1b3f0d"
+    },
+    {
+      "path": "mpy/stt/micropython.cmake",
+      "type": "blob",
+      "sha": "1f7f3cde739bcef44d0079a810722f409b41e52c",
+      "size": 360
+    },
+    {
+      "path": "mpy/stt/modstt.c",
+      "type": "blob",
+      "sha": "029e488981fbabc7284c01a742b26ac9faf718b2",
+      "size": 8592
+    },
+    {
+      "path": "mpy/tts",
+      "type": "tree",
+      "sha": "96b3dce7a9f09307a1e555f4b8b0a57fc623461e"
+    },
+    {
+      "path": "mpy/tts/micropython.cmake",
+      "type": "blob",
+      "sha": "1c3d1f0ea01bb2545bebf70be4b7f9cac954a91f",
+      "size": 349
+    },
+    {
+      "path": "mpy/tts/modtts.c",
+      "type": "blob",
+      "sha": "b0966dec879bd5552a6b330ef0eb7384193342d4",
+      "size": 3988
+    },
+    {
+      "path": "mpy/usermods.cmake",
+      "type": "blob",
+      "sha": "238422d0927eeb8169dedcad2adf9d46c36de0a2",
+      "size": 559
+    },
+    {
+      "path": "results",
+      "type": "tree",
+      "sha": "686ad854413b9df4c0d6e49b561b5675307fe2cb"
+    },
+    {
+      "path": "results/2026-09-23-stt.jsonl",
+      "type": "blob",
+      "sha": "b6dd0b3edc42069d268bba9e9f56d79521f122b5",
+      "size": 23745
+    },
+    {
+      "path": "results/2026-09-23-waveshare-s3cam.jsonl",
+      "type": "blob",
+      "sha": "352d9a7870b29c067e6574d6a941f534bbfc2bd1",
+      "size": 28487
+    },
+    {
+      "path": "results/2026-09-24-stt.jsonl",
+      "type": "blob",
+      "sha": "53b97611e8e983784b855ef8da9acbf441c3bc40",
+      "size": 6779
+    },
+    {
+      "path": "stt",
+      "type": "tree",
+      "sha": "e9543adef957a0b9f590acb592d3f1fe4c589464"
+    },
+    {
+      "path": "stt/.gitignore",
+      "type": "blob",
+      "sha": "f7b648c93115e51b9b082fc88a388bcc9bed2bc0",
+      "size": 20
+    },
+    {
+      "path": "stt/CMakeLists.txt",
+      "type": "blob",
+      "sha": "60eaecd6b7530a993283e125a5b5dbd428fb427f",
+      "size": 112
+    },
+    {
+      "path": "stt/README.md",
+      "type": "blob",
+      "sha": "9ac0e81df995973c7d5d4402aa79cd1cb32c54a1",
+      "size": 1492
+    },
+    {
+      "path": "stt/RESULTS.md",
+      "type": "blob",
+      "sha": "5e759b9e8816c95bb6f84d0abd4a426dfde37dff",
+      "size": 3059
+    },
+    {
+      "path": "stt/dependencies.lock",
+      "type": "blob",
+      "sha": "b933f714aab284c80fc0d91d8c45e35b51c23c6c",
+      "size": 517
+    },
+    {
+      "path": "stt/host_test",
+      "type": "tree",
+      "sha": "7294a87d077f8228984cf29f1f77a20e09790584"
+    },
+    {
+      "path": "stt/host_test/.gitignore",
+      "type": "blob",
+      "sha": "463614a8f8340dbb5c4c6ad31acadc197102e735",
+      "size": 8
+    },
+    {
+      "path": "stt/host_test/fe_test.c",
+      "type": "blob",
+      "sha": "be30fde9c15178feb0c957982d2237dfde40f31a",
+      "size": 1126
+    },
+    {
+      "path": "stt/idf.sh",
+      "type": "blob",
+      "sha": "310fed73f14b640dd148f5a1a84cb9a39998fd3d",
+      "size": 386
+    },
+    {
+      "path": "stt/main",
+      "type": "tree",
+      "sha": "6c4a3354ecbb65a73708cee5794d6cc72624dc01"
+    },
+    {
+      "path": "stt/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f6bb7378bca169d64d50712ae7b1d19ee004b995",
+      "size": 490
+    },
+    {
+      "path": "stt/main/citrinet_tables.h",
+      "type": "blob",
+      "sha": "c8f72f9b1db1351b2099b3600ace49751406085f",
+      "size": 24797
+    },
+    {
+      "path": "stt/main/idf_component.yml",
+      "type": "blob",
+      "sha": "98be264f3d28b49907b40e5585955f9477b36c91",
+      "size": 54
+    },
+    {
+      "path": "stt/main/kws.c",
+      "type": "blob",
+      "sha": "9e0789332655914894095d56fd23ef5fedd52ca4",
+      "size": 5211
+    },
+    {
+      "path": "stt/main/kws.h",
+      "type": "blob",
+      "sha": "403d566a22d72193c25ac7351a9c0fbfaa8425e5",
+      "size": 1664
+    },
+    {
+      "path": "stt/main/main.cpp",
+      "type": "blob",
+      "sha": "734375250920df85417ab5acc553aee66025b4a4",
+      "size": 45941
+    },
+    {
+      "path": "stt/main/mic.c",
+      "type": "blob",
+      "sha": "76ea806049343b34695ea120b35fe4a854553820",
+      "size": 5262
+    },
+    {
+      "path": "stt/main/mic.h",
+      "type": "blob",
+      "sha": "18fbec5c247949a8b9d300616243147096434fa2",
+      "size": 456
+    },
+    {
+      "path": "stt/main/stt_core.c",
+      "type": "blob",
+      "sha": "e1fb7958f465cdc8d93afec6c5afe14b23b6a266",
+      "size": 7047
+    },
+    {
+      "path": "stt/main/stt_core.h",
+      "type": "blob",
+      "sha": "bbb09597e5372160fdf02971e47b883e827eed20",
+      "size": 1891
+    },
+    {
+      "path": "stt/main/wifi_secrets.h.example",
+      "type": "blob",
+      "sha": "01efa15ea8d7e071aeffb6915f8bd42679bcc7a1",
+      "size": 130
+    },
+    {
+      "path": "stt/partitions.csv",
+      "type": "blob",
+      "sha": "91e00c513b8ed981f7756398035009c439d76677",
+      "size": 271
+    },
+    {
+      "path": "stt/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "617b8b9e292792a7d1d209360c734ad7071b4f5e",
+      "size": 1317
+    },
+    {
+      "path": "tools",
+      "type": "tree",
+      "sha": "8f1d1028ac6017f9ac0521ea922879b8f1c67789"
+    },
+    {
+      "path": "tools/bench.py",
+      "type": "blob",
+      "sha": "2accec82c93409c3132bc523eee4fa92f260a155",
+      "size": 3635
+    },
+    {
+      "path": "tools/board_config.py",
+      "type": "blob",
+      "sha": "d3f96873f13365d90dcf492113569350779cd653",
+      "size": 1155
+    },
+    {
+      "path": "tools/compare_rec.py",
+      "type": "blob",
+      "sha": "a46d9d3196c2c07a94eb9b1fd7829713e0036738",
+      "size": 1329
+    },
+    {
+      "path": "tools/echo.py",
+      "type": "blob",
+      "sha": "2176151ba537aab3e599328c5984456415135fae",
+      "size": 4583
+    },
+    {
+      "path": "tools/flash.sh",
+      "type": "blob",
+      "sha": "ed0d0d92bbe187404e16c543349782671a4c951b",
+      "size": 1746
+    },
+    {
+      "path": "tools/flash_backup.sh",
+      "type": "blob",
+      "sha": "b8366b5fedf2735507863be0e59361ffdffb60e6",
+      "size": 2467
+    },
+    {
+      "path": "tools/listen.py",
+      "type": "blob",
+      "sha": "1606378375342fba9414bba607fb2462a0d2ed7c",
+      "size": 5987
+    },
+    {
+      "path": "tools/mmrt_cmd.py",
+      "type": "blob",
+      "sha": "44ce867fd42187ae01ebd63a5515b2180c4c48d3",
+      "size": 777
+    },
+    {
+      "path": "tools/rec.py",
+      "type": "blob",
+      "sha": "f90a31362fbaf3de12bcf58688929d1dbf4d8fa8",
+      "size": 4587
+    },
+    {
+      "path": "tools/sanotts_voice.py",
+      "type": "blob",
+      "sha": "bcee6ed2256edd8e72d9e9801c98e0c7d4784a5d",
+      "size": 5265
+    },
+    {
+      "path": "tools/stt.py",
+      "type": "blob",
+      "sha": "7ca28cda88f2a1f553157a821958dd4ea53bf425",
+      "size": 4544
+    },
+    {
+      "path": "tools/wake.py",
+      "type": "blob",
+      "sha": "a24de749bdd4dd8579e094b82440b33b78ec43d5",
+      "size": 7153
+    },
+    {
+      "path": "tools/wake_phrases",
+      "type": "tree",
+      "sha": "8dd311deb225f82a3918eccb0ca5d435fa61c2a4"
+    },
+    {
+      "path": "tools/wake_phrases/wake_up_tomato_face.json",
+      "type": "blob",
+      "sha": "51eaffc0d19b50f3cbc38b0a8bde93b856a7da31",
+      "size": 721
+    },
+    {
+      "path": "train",
+      "type": "tree",
+      "sha": "8fa1ca606e214cd5300481d1f665cb8f4d92d9c7"
+    },
+    {
+      "path": "train/finetune.py",
+      "type": "blob",
+      "sha": "f461717c09a9a8222ddbe213b251b0e20a250b8c",
+      "size": 14144
+    },
+    {
+      "path": "train/make_tts.py",
+      "type": "blob",
+      "sha": "e7bd2fa9dbdb0213a774bf5854c84b9133e55c55",
+      "size": 2857
+    },
+    {
+      "path": "train/pyproject.toml",
+      "type": "blob",
+      "sha": "bc20701b682422e041b26f9f718da6d2a17a5c2e",
+      "size": 660
+    },
+    {
+      "path": "train/uv.lock",
+      "type": "blob",
+      "sha": "266e302cc5a9bc61b65457e745e77f1dd60cf624",
+      "size": 86993
+    },
+    {
+      "path": "vision",
+      "type": "tree",
+      "sha": "cb2d9aff08b6ec9c9ded2d6a607a315fa0b70478"
+    },
+    {
+      "path": "vision/.gitignore",
+      "type": "blob",
+      "sha": "52fe81cd248b11c99ad98b3fcc9bf08f7bfbd15d",
+      "size": 14
+    },
+    {
+      "path": "vision/synth.py",
+      "type": "blob",
+      "sha": "38883b9801452f53c653b49540f08cc4ac8cc496",
+      "size": 14204
+    },
+    {
+      "path": "vision/vbench",
+      "type": "tree",
+      "sha": "76f7fabdac3ef95c3f68b5c832de892f75fbd1af"
+    },
+    {
+      "path": "vision/vbench/CMakeLists.txt",
+      "type": "blob",
+      "sha": "08773603be54d49c693a9159d57764759c5c688a",
+      "size": 275
+    },
+    {
+      "path": "vision/vbench/README.md",
+      "type": "blob",
+      "sha": "9e25a2a77656cefa83d3ce850c64b72b3b45c045",
+      "size": 2433
+    },
+    {
+      "path": "vision/vbench/idf.sh",
+      "type": "blob",
+      "sha": "aa2232cd57053332d341558dbde02138c02fc4ca",
+      "size": 813
+    },
+    {
+      "path": "vision/vbench/main",
+      "type": "tree",
+      "sha": "2be8c605daae68e2675ccd323a1041b1b75a94f7"
+    },
+    {
+      "path": "vision/vbench/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "78e311c54908a4e9ad222ba695d786d3a222e4a0",
+      "size": 134
+    },
+    {
+      "path": "vision/vbench/main/vbench.c",
+      "type": "blob",
+      "sha": "9bfd8c540eab96979445137bd24c29cebeb8838d",
+      "size": 9189
+    },
+    {
+      "path": "vision/vbench/partitions.csv",
+      "type": "blob",
+      "sha": "e08213dbf05aa0949fecd1a8f9f5c5b765849614",
+      "size": 308
+    },
+    {
+      "path": "vision/vbench/run.py",
+      "type": "blob",
+      "sha": "38a56bf99ce87639e297bddd09ef1287a88ef04f",
+      "size": 5103
+    },
+    {
+      "path": "vision/vbench/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "ee5cca7f2d7d5af0260f5fc8acaeee7e1f3ebd3d",
+      "size": 479
+    },
+    {
+      "path": "vision/vbench/sdkconfig.defaults.esp32p4",
+      "type": "blob",
+      "sha": "0165bb0e42f673b49c60847974658169790d79e8",
+      "size": 294
+    },
+    {
+      "path": "vision/vbench/sdkconfig.defaults.esp32s3",
+      "type": "blob",
+      "sha": "535a1aba73a258bcce6236fc4e31a15c85eb7565",
+      "size": 448
+    },
+    {
+      "path": "vision/vbench/sdkconfig.quad",
+      "type": "blob",
+      "sha": "c7db253f5b5f7ac06fb6acf018fa5c283098aaa4",
+      "size": 131
+    }
+  ]
+}

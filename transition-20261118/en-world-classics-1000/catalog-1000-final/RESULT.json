@@ -1,0 +1,170 @@
+{
+  "new": 939,
+  "existing": 61,
+  "edition_count": 60,
+  "by_region": {
+    "节日与习俗": 78,
+    "西北欧": 90,
+    "跨地区选本": 81,
+    "南欧与地中海": 70,
+    "东亚": 125,
+    "南亚": 76,
+    "北欧": 45,
+    "东南亚": 58,
+    "北美": 65,
+    "东欧与北亚": 40,
+    "西亚与北非": 39,
+    "拉丁美洲": 32,
+    "非洲（撒哈拉以南）": 100,
+    "大洋洲": 40
+  },
+  "by_source": {
+    "PG_5061": 30,
+    "SE_GRIMM_HUNT": 37,
+    "WS_The_Blue_Fairy_Book": 19,
+    "SE_AESOP_JONES": 62,
+    "PG_4018": 3,
+    "PG_62514": 13,
+    "PG_7128": 4,
+    "PG_35853": 2,
+    "PG_ANDERSEN27200": 9,
+    "PG_359": 48,
+    "PG_6145": 32,
+    "PG_11": 1,
+    "PG_500": 1,
+    "WS_English_Fairy_Tales": 17,
+    "PG_289": 1,
+    "WS_More_English_Fairy_Tales": 4,
+    "WS_Popular_Tales_from_the_Norse": 36,
+    "WS_The_Pink_Fairy_Book": 3,
+    "WS_The_Red_Fairy_Book": 4,
+    "PG_12814": 37,
+    "PG_28099": 25,
+    "PG_40359": 1,
+    "PG_11757": 1,
+    "PG_55": 1,
+    "SE_AFANASYEV_MAGNUS": 37,
+    "WS_Celtic_Fairy_Tales": 24,
+    "WS_More_Celtic_Fairy_Tales": 1,
+    "WS_The_Brown_Fairy_Book": 31,
+    "WS_The_Crimson_Fairy_Book": 13,
+    "WS_The_Green_Fairy_Book": 2,
+    "WS_The_Olive_Fairy_Book": 1,
+    "WS_The_Orange_Fairy_Book": 2,
+    "WS_The_Violet_Fairy_Book": 1,
+    "WS_The_Yellow_Fairy_Book": 1,
+    "PG_128": 20,
+    "PG_19461": 3,
+    "PG_21678": 12,
+    "PG_35377": 7,
+    "PG_37472": 10,
+    "PG_38339": 25,
+    "PG_58900": 20,
+    "PG_73293": 31,
+    "PG_74897": 35,
+    "SE_WILDE_CHILDREN": 4,
+    "PG_12851": 3,
+    "PG_18674": 13,
+    "PG_24714": 16,
+    "PG_26070": 11,
+    "PG_29939": 30,
+    "PG_31209": 27,
+    "PG_338": 13,
+    "PG_34655": 25,
+    "PG_3833": 31,
+    "PG_45279": 8,
+    "PG_45852": 4,
+    "PG_48469": 18,
+    "PG_56597": 9,
+    "PG_64807": 19,
+    "PG_66923": 20,
+    "PG_8299": 21
+  },
+  "top_families": [
+    [
+      "Lang fairy books",
+      77
+    ],
+    [
+      "Aesop",
+      62
+    ],
+    [
+      "Philippine oral collections",
+      58
+    ],
+    [
+      "Jacobs fairy tales",
+      50
+    ],
+    [
+      "Olcott",
+      48
+    ],
+    [
+      "Grimm",
+      37
+    ],
+    [
+      "SE_AFANASYEV_MAGNUS",
+      37
+    ],
+    [
+      "Dasent",
+      36
+    ],
+    [
+      "PG_74897",
+      35
+    ],
+    [
+      "Steel Punjab",
+      32
+    ],
+    [
+      "Nixon-Roulet",
+      31
+    ],
+    [
+      "PG_3833",
+      31
+    ]
+  ],
+  "quality_evidence": {
+    "具名选本": 617,
+    "额外单篇或选本依据": 322
+  },
+  "named_evidence_seeds_retained": 84,
+  "holiday_entries": 78,
+  "education_indexes": [
+    {
+      "url": "https://www.gutenberg.org/files/17202/17202-h/17202-h.htm",
+      "name": "克利夫兰公共图书馆儿童故事会清单",
+      "sha256": "9367c012555850cb2dd75688774efbc218b42b047e97074905952a0f82729466"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/25545/25545-h/25545-h.htm",
+      "name": "Curry & Clippinger 教师用儿童文学原典选本",
+      "sha256": "8087e33b68e12cc889b758a13b7ae1d962a1f98d02c66e1b00eb2b5782fae59b"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/5957/5957-h/5957-h.htm",
+      "name": "Shedlock 的讲故事选目",
+      "sha256": "dccdc59f28411c9c3e11d523b29d20dcf45ac7413531d5be31e7a8959ae9fc11"
+    }
+  ],
+  "education_index_failures": [
+    {
+      "id": 13666,
+      "url": "https://www.gutenberg.org/cache/epub/13666/pg13666.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": 58255,
+      "url": "https://www.gutenberg.org/cache/epub/58255/pg58255-images.html",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "near_title_pairs": 10,
+  "texts_downloaded": 0
+}

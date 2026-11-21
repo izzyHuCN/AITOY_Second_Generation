@@ -1,0 +1,38 @@
+{
+  "id": "S197",
+  "title": "The Tree with the Agate Beads",
+  "tradition": "Tinguian, Philippines",
+  "editor": "Mabel Cook Cole",
+  "edition": "Philippine Folk Tales (A.C. McClurg, 1916), Project Gutenberg 12814",
+  "source_url": "https://gutenberg.pglaf.org/cache/epub/12814/pg12814-images.html",
+  "source_sha256": "aad851b2f7ef059ce32d17cbbee3f4ef6ada3ca4ba7a703e35e026a40516271b",
+  "source_path": "harness/en-world-classics-extract-005/group-3/sources/PG_12814.html",
+  "source_locator": "d0e2250",
+  "boundary": {
+    "story_html_id": "d0e2250",
+    "next_story_html_id": "d0e2279",
+    "source_first_line": 2660,
+    "source_next_story_line": 2702,
+    "printed_pages": "71–73",
+    "body_paragraphs": 8,
+    "removed_paratext": [
+      "tradition label (stored in metadata)",
+      "printed page markers",
+      "footnote anchor 81"
+    ]
+  },
+  "status": "extracted_pending_editorial_review",
+  "review_status": "draft",
+  "reviewer": "",
+  "reviewed_at": "",
+  "body_relpath_from_second_generation": "transition-20261118/en-world-classics-review-005/review-001/S197.txt",
+  "body_sha256": "5b6173936ebd069e88319588eed973837a5e873352db92380c980e32fe983da9",
+  "bytes": 2138,
+  "words": 409,
+  "selection_evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "basis": "历史选编本目录具名收录"
+    }
+  ]
+}

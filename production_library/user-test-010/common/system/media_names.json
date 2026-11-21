@@ -1,0 +1,2015 @@
+{
+  "format": "english-media-names-v1",
+  "purpose": "English product call names; original work titles retained separately. Product call names are not claims of official translation.",
+  "entries": [
+    {
+      "kind": "music",
+      "id": "M001",
+      "call_name": "White Christmas",
+      "aliases": [
+        "White Christmas"
+      ],
+      "original_title": "White Christmas",
+      "name_basis": "original_english_title",
+      "artist": "Bing Crosby",
+      "artist_aliases": [
+        "Bing Crosby"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M002",
+      "call_name": "The Christmas Song",
+      "aliases": [
+        "The Christmas Song",
+        "Christmas Song"
+      ],
+      "original_title": "The Christmas Song",
+      "name_basis": "original_english_title",
+      "artist": "Nat King Cole",
+      "artist_aliases": [
+        "Nat King Cole"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M003",
+      "call_name": "Have Yourself a Merry Little Christmas",
+      "aliases": [
+        "Have Yourself a Merry Little Christmas"
+      ],
+      "original_title": "Have Yourself a Merry Little Christmas",
+      "name_basis": "original_english_title",
+      "artist": "Judy Garland",
+      "artist_aliases": [
+        "Judy Garland"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M004",
+      "call_name": "Someday at Christmas",
+      "aliases": [
+        "Someday at Christmas"
+      ],
+      "original_title": "Someday at Christmas",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M005",
+      "call_name": "Monster Mash",
+      "aliases": [
+        "Monster Mash"
+      ],
+      "original_title": "Monster Mash",
+      "name_basis": "original_english_title",
+      "artist": "Bobby Boris Pickett",
+      "artist_aliases": [
+        "Bobby Boris Pickett"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M006",
+      "call_name": "Dance of Death",
+      "aliases": [
+        "Dance of Death",
+        "Danse Macabre",
+        "Danse Macabre Opus Forty",
+        "Danse macabre, Op. 40"
+      ],
+      "original_title": "Danse macabre, Op. 40",
+      "name_basis": "product_call_name",
+      "artist": "Camille Saint-Saëns",
+      "artist_aliases": [
+        "Camille Saint Saens"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M007",
+      "call_name": "Here Comes the Sun",
+      "aliases": [
+        "Here Comes the Sun"
+      ],
+      "original_title": "Here Comes the Sun",
+      "name_basis": "original_english_title",
+      "artist": "The Beatles",
+      "artist_aliases": [
+        "The Beatles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M008",
+      "call_name": "Let It Be",
+      "aliases": [
+        "Let It Be"
+      ],
+      "original_title": "Let It Be",
+      "name_basis": "original_english_title",
+      "artist": "The Beatles",
+      "artist_aliases": [
+        "The Beatles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M009",
+      "call_name": "You're My Best Friend",
+      "aliases": [
+        "You're My Best Friend",
+        "You’re My Best Friend"
+      ],
+      "original_title": "You’re My Best Friend",
+      "name_basis": "original_english_title",
+      "artist": "Queen",
+      "artist_aliases": [
+        "Queen"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M010",
+      "call_name": "Somebody to Love",
+      "aliases": [
+        "Somebody to Love"
+      ],
+      "original_title": "Somebody to Love",
+      "name_basis": "original_english_title",
+      "artist": "Queen",
+      "artist_aliases": [
+        "Queen"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M011",
+      "call_name": "Every Little Thing She Does Is Magic",
+      "aliases": [
+        "Every Little Thing She Does Is Magic"
+      ],
+      "original_title": "Every Little Thing She Does Is Magic",
+      "name_basis": "original_english_title",
+      "artist": "The Police",
+      "artist_aliases": [
+        "The Police"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M012",
+      "call_name": "Message in a Bottle",
+      "aliases": [
+        "Message in a Bottle"
+      ],
+      "original_title": "Message in a Bottle",
+      "name_basis": "original_english_title",
+      "artist": "The Police",
+      "artist_aliases": [
+        "The Police"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M013",
+      "call_name": "Take It Easy",
+      "aliases": [
+        "Take It Easy"
+      ],
+      "original_title": "Take It Easy",
+      "name_basis": "original_english_title",
+      "artist": "Eagles",
+      "artist_aliases": [
+        "Eagles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M014",
+      "call_name": "Desperado",
+      "aliases": [
+        "Desperado"
+      ],
+      "original_title": "Desperado",
+      "name_basis": "original_english_title",
+      "artist": "Eagles",
+      "artist_aliases": [
+        "Eagles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M015",
+      "call_name": "Heal the World",
+      "aliases": [
+        "Heal the World"
+      ],
+      "original_title": "Heal the World",
+      "name_basis": "original_english_title",
+      "artist": "Michael Jackson",
+      "artist_aliases": [
+        "Michael Jackson",
+        "MJ"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M016",
+      "call_name": "Man in the Mirror",
+      "aliases": [
+        "Man in the Mirror"
+      ],
+      "original_title": "Man in the Mirror",
+      "name_basis": "original_english_title",
+      "artist": "Michael Jackson",
+      "artist_aliases": [
+        "Michael Jackson",
+        "MJ"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M017",
+      "call_name": "Sir Duke",
+      "aliases": [
+        "Sir Duke"
+      ],
+      "original_title": "Sir Duke",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M018",
+      "call_name": "Isn't She Lovely",
+      "aliases": [
+        "Isn't She Lovely",
+        "Isn’t She Lovely"
+      ],
+      "original_title": "Isn’t She Lovely",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M019",
+      "call_name": "Starfish and Coffee",
+      "aliases": [
+        "Starfish and Coffee"
+      ],
+      "original_title": "Starfish and Coffee",
+      "name_basis": "original_english_title",
+      "artist": "Prince",
+      "artist_aliases": [
+        "Prince"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M020",
+      "call_name": "Purple Rain",
+      "aliases": [
+        "Purple Rain"
+      ],
+      "original_title": "Purple Rain",
+      "name_basis": "original_english_title",
+      "artist": "Prince",
+      "artist_aliases": [
+        "Prince"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M021",
+      "call_name": "Gravity",
+      "aliases": [
+        "Gravity"
+      ],
+      "original_title": "Gravity",
+      "name_basis": "original_english_title",
+      "artist": "John Mayer",
+      "artist_aliases": [
+        "John Mayer"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M022",
+      "call_name": "Waiting on the World to Change",
+      "aliases": [
+        "Waiting on the World to Change"
+      ],
+      "original_title": "Waiting on the World to Change",
+      "name_basis": "original_english_title",
+      "artist": "John Mayer",
+      "artist_aliases": [
+        "John Mayer"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M023",
+      "call_name": "Lady",
+      "aliases": [
+        "Lady"
+      ],
+      "original_title": "Lady",
+      "name_basis": "original_english_title",
+      "artist": "D’Angelo",
+      "artist_aliases": [
+        "D Angelo",
+        "DAngelo"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M024",
+      "call_name": "Brown Sugar",
+      "aliases": [
+        "Brown Sugar"
+      ],
+      "original_title": "Brown Sugar",
+      "name_basis": "original_english_title",
+      "artist": "D’Angelo",
+      "artist_aliases": [
+        "D Angelo",
+        "DAngelo"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M025",
+      "call_name": "Shining",
+      "aliases": [
+        "Shining",
+        "Kirari"
+      ],
+      "original_title": "Kirari",
+      "name_basis": "product_call_name",
+      "artist": "Fujii Kaze",
+      "artist_aliases": [
+        "Fujii Kaze"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M026",
+      "call_name": "Garden",
+      "aliases": [
+        "Garden"
+      ],
+      "original_title": "Garden",
+      "name_basis": "original_english_title",
+      "artist": "Fujii Kaze",
+      "artist_aliases": [
+        "Fujii Kaze"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M027",
+      "call_name": "City Rhythm",
+      "aliases": [
+        "City Rhythm",
+        "Marunouchi Sadistic"
+      ],
+      "original_title": "Marunouchi Sadistic",
+      "name_basis": "product_call_name",
+      "artist": "Sheena Ringo",
+      "artist_aliases": [
+        "Sheena Ringo"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M028",
+      "call_name": "Bandage",
+      "aliases": [
+        "Bandage",
+        "Gips"
+      ],
+      "original_title": "Gips",
+      "name_basis": "product_call_name",
+      "artist": "Sheena Ringo",
+      "artist_aliases": [
+        "Sheena Ringo"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M029",
+      "call_name": "Beautiful Things",
+      "aliases": [
+        "Beautiful Things"
+      ],
+      "original_title": "Beautiful Things",
+      "name_basis": "original_english_title",
+      "artist": "Kenichiro Nishihara",
+      "artist_aliases": [
+        "Kenichiro Nishihara",
+        "Nishihara"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M030",
+      "call_name": "Heart",
+      "aliases": [
+        "Heart"
+      ],
+      "original_title": "Heart",
+      "name_basis": "original_english_title",
+      "artist": "Kenichiro Nishihara",
+      "artist_aliases": [
+        "Kenichiro Nishihara",
+        "Nishihara"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M031",
+      "call_name": "OH NO, OH YES!",
+      "aliases": [
+        "OH NO, OH YES!"
+      ],
+      "original_title": "OH NO, OH YES!",
+      "name_basis": "original_english_title",
+      "artist": "Akina Nakamori",
+      "artist_aliases": [
+        "Akina Nakamori"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M032",
+      "call_name": "Plastic Love",
+      "aliases": [
+        "Plastic Love"
+      ],
+      "original_title": "プラスティック・ラヴ",
+      "name_basis": "product_call_name",
+      "artist": "Mariya Takeuchi",
+      "artist_aliases": [
+        "Mariya Takeuchi"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M033",
+      "call_name": "Say You Love Me",
+      "aliases": [
+        "Say You Love Me",
+        "Say You Love Me featuring Tamala",
+        "Say You Love Me feat Tamala",
+        "Say You Love Me feat. Tamala"
+      ],
+      "original_title": "Say You Love Me feat. Tamala",
+      "name_basis": "product_call_name",
+      "artist": "Kenichiro Nishihara",
+      "artist_aliases": [
+        "Kenichiro Nishihara",
+        "Nishihara"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M034",
+      "call_name": "Human Nature",
+      "aliases": [
+        "Human Nature"
+      ],
+      "original_title": "Human Nature",
+      "name_basis": "original_english_title",
+      "artist": "Michael Jackson",
+      "artist_aliases": [
+        "Michael Jackson",
+        "MJ"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M035",
+      "call_name": "Rock with You",
+      "aliases": [
+        "Rock with You"
+      ],
+      "original_title": "Rock with You",
+      "name_basis": "original_english_title",
+      "artist": "Michael Jackson",
+      "artist_aliases": [
+        "Michael Jackson",
+        "MJ"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M036",
+      "call_name": "Black or White",
+      "aliases": [
+        "Black or White"
+      ],
+      "original_title": "Black or White",
+      "name_basis": "original_english_title",
+      "artist": "Michael Jackson",
+      "artist_aliases": [
+        "Michael Jackson",
+        "MJ"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M037",
+      "call_name": "Kiss",
+      "aliases": [
+        "Kiss"
+      ],
+      "original_title": "Kiss",
+      "name_basis": "original_english_title",
+      "artist": "Prince",
+      "artist_aliases": [
+        "Prince"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M038",
+      "call_name": "Nineteen Ninety Nine",
+      "aliases": [
+        "Nineteen Ninety Nine",
+        "1999",
+        "Nineteen Ninety-Nine"
+      ],
+      "original_title": "1999",
+      "name_basis": "product_call_name",
+      "artist": "Prince",
+      "artist_aliases": [
+        "Prince"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M039",
+      "call_name": "The Most Beautiful Girl in the World",
+      "aliases": [
+        "The Most Beautiful Girl in the World",
+        "Most Beautiful Girl in the World"
+      ],
+      "original_title": "The Most Beautiful Girl in the World",
+      "name_basis": "original_english_title",
+      "artist": "Prince",
+      "artist_aliases": [
+        "Prince"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M040",
+      "call_name": "Every Breath You Take",
+      "aliases": [
+        "Every Breath You Take"
+      ],
+      "original_title": "Every Breath You Take",
+      "name_basis": "original_english_title",
+      "artist": "The Police",
+      "artist_aliases": [
+        "The Police"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M041",
+      "call_name": "Walking on the Moon",
+      "aliases": [
+        "Walking on the Moon"
+      ],
+      "original_title": "Walking on the Moon",
+      "name_basis": "original_english_title",
+      "artist": "The Police",
+      "artist_aliases": [
+        "The Police"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M042",
+      "call_name": "Roxanne",
+      "aliases": [
+        "Roxanne"
+      ],
+      "original_title": "Roxanne",
+      "name_basis": "original_english_title",
+      "artist": "The Police",
+      "artist_aliases": [
+        "The Police"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M043",
+      "call_name": "Hotel California",
+      "aliases": [
+        "Hotel California"
+      ],
+      "original_title": "Hotel California",
+      "name_basis": "original_english_title",
+      "artist": "Eagles",
+      "artist_aliases": [
+        "Eagles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M044",
+      "call_name": "Peaceful Easy Feeling",
+      "aliases": [
+        "Peaceful Easy Feeling"
+      ],
+      "original_title": "Peaceful Easy Feeling",
+      "name_basis": "original_english_title",
+      "artist": "Eagles",
+      "artist_aliases": [
+        "Eagles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M045",
+      "call_name": "One of These Nights",
+      "aliases": [
+        "One of These Nights"
+      ],
+      "original_title": "One of These Nights",
+      "name_basis": "original_english_title",
+      "artist": "Eagles",
+      "artist_aliases": [
+        "Eagles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M046",
+      "call_name": "Slow Dancing in a Burning Room",
+      "aliases": [
+        "Slow Dancing in a Burning Room"
+      ],
+      "original_title": "Slow Dancing in a Burning Room",
+      "name_basis": "original_english_title",
+      "artist": "John Mayer",
+      "artist_aliases": [
+        "John Mayer"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M047",
+      "call_name": "Stop This Train",
+      "aliases": [
+        "Stop This Train"
+      ],
+      "original_title": "Stop This Train",
+      "name_basis": "original_english_title",
+      "artist": "John Mayer",
+      "artist_aliases": [
+        "John Mayer"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M048",
+      "call_name": "New Light",
+      "aliases": [
+        "New Light"
+      ],
+      "original_title": "New Light",
+      "name_basis": "original_english_title",
+      "artist": "John Mayer",
+      "artist_aliases": [
+        "John Mayer"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M049",
+      "call_name": "In My Life",
+      "aliases": [
+        "In My Life"
+      ],
+      "original_title": "In My Life",
+      "name_basis": "original_english_title",
+      "artist": "The Beatles",
+      "artist_aliases": [
+        "The Beatles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M050",
+      "call_name": "Blackbird",
+      "aliases": [
+        "Blackbird"
+      ],
+      "original_title": "Blackbird",
+      "name_basis": "original_english_title",
+      "artist": "The Beatles",
+      "artist_aliases": [
+        "The Beatles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M051",
+      "call_name": "Hey Jude",
+      "aliases": [
+        "Hey Jude"
+      ],
+      "original_title": "Hey Jude",
+      "name_basis": "original_english_title",
+      "artist": "The Beatles",
+      "artist_aliases": [
+        "The Beatles"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M052",
+      "call_name": "Overjoyed",
+      "aliases": [
+        "Overjoyed"
+      ],
+      "original_title": "Overjoyed",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M053",
+      "call_name": "You Are the Sunshine of My Life",
+      "aliases": [
+        "You Are the Sunshine of My Life"
+      ],
+      "original_title": "You Are the Sunshine of My Life",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M054",
+      "call_name": "I Just Called to Say I Love You",
+      "aliases": [
+        "I Just Called to Say I Love You"
+      ],
+      "original_title": "I Just Called to Say I Love You",
+      "name_basis": "original_english_title",
+      "artist": "Stevie Wonder",
+      "artist_aliases": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M055",
+      "call_name": "Color One",
+      "aliases": [
+        "Color One",
+        "1",
+        "One"
+      ],
+      "original_title": "1",
+      "name_basis": "product_call_name",
+      "artist": "aesthetics across the color line",
+      "artist_aliases": [
+        "aesthetics across the color line"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M056",
+      "call_name": "Color Four",
+      "aliases": [
+        "Color Four",
+        "4",
+        "Four"
+      ],
+      "original_title": "4",
+      "name_basis": "product_call_name",
+      "artist": "aesthetics across the color line",
+      "artist_aliases": [
+        "aesthetics across the color line"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M057",
+      "call_name": "Destiny",
+      "aliases": [
+        "Destiny"
+      ],
+      "original_title": "Destiny",
+      "name_basis": "original_english_title",
+      "artist": "Zero 7",
+      "artist_aliases": [
+        "Zero 7"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M058",
+      "call_name": "In the Waiting Line",
+      "aliases": [
+        "In the Waiting Line"
+      ],
+      "original_title": "In the Waiting Line",
+      "name_basis": "original_english_title",
+      "artist": "Zero 7",
+      "artist_aliases": [
+        "Zero 7"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M059",
+      "call_name": "Salsa Number Five",
+      "aliases": [
+        "Salsa Number Five",
+        "Salsa No V",
+        "Salsa Five",
+        "Salsa No. V"
+      ],
+      "original_title": "Salsa No. V",
+      "name_basis": "product_call_name",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "artist_aliases": [
+        "Klazz Brothers & Cuba Percussion"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M060",
+      "call_name": "Cuban Dance",
+      "aliases": [
+        "Cuban Dance"
+      ],
+      "original_title": "Cuban Dance",
+      "name_basis": "original_english_title",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "artist_aliases": [
+        "Klazz Brothers & Cuba Percussion"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M061",
+      "call_name": "Love Song",
+      "aliases": [
+        "Love Song"
+      ],
+      "original_title": "Love Song",
+      "name_basis": "original_english_title",
+      "artist": "方大同",
+      "artist_aliases": [
+        "Khalil Fong"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M062",
+      "call_name": "Three Travelers",
+      "aliases": [
+        "Three Travelers"
+      ],
+      "original_title": "三人游",
+      "name_basis": "product_call_name",
+      "artist": "方大同",
+      "artist_aliases": [
+        "Khalil Fong"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M063",
+      "call_name": "Hometown",
+      "aliases": [
+        "Hometown"
+      ],
+      "original_title": "杀死那个石家庄人",
+      "name_basis": "product_call_name",
+      "artist": "万能青年旅店",
+      "artist_aliases": [
+        "Omnipotent Youth Society"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M064",
+      "call_name": "Seaside City",
+      "aliases": [
+        "Seaside City"
+      ],
+      "original_title": "秦皇岛",
+      "name_basis": "product_call_name",
+      "artist": "万能青年旅店",
+      "artist_aliases": [
+        "Omnipotent Youth Society"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M065",
+      "call_name": "Goat",
+      "aliases": [
+        "Goat",
+        "G O A T",
+        "G.O.A.T."
+      ],
+      "original_title": "G.O.A.T.",
+      "name_basis": "product_call_name",
+      "artist": "Polyphia",
+      "artist_aliases": [
+        "Polyphia"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M066",
+      "call_name": "Playing God",
+      "aliases": [
+        "Playing God"
+      ],
+      "original_title": "Playing God",
+      "name_basis": "original_english_title",
+      "artist": "Polyphia",
+      "artist_aliases": [
+        "Polyphia"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M067",
+      "call_name": "Good Riddance",
+      "aliases": [
+        "Good Riddance",
+        "Time of Your Life",
+        "Good Riddance Time of Your Life",
+        "Good Riddance (Time of Your Life)"
+      ],
+      "original_title": "Good Riddance (Time of Your Life)",
+      "name_basis": "product_call_name",
+      "artist": "Green Day",
+      "artist_aliases": [
+        "Green Day"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M068",
+      "call_name": "Wake Me Up When September Ends",
+      "aliases": [
+        "Wake Me Up When September Ends"
+      ],
+      "original_title": "Wake Me Up When September Ends",
+      "name_basis": "original_english_title",
+      "artist": "Green Day",
+      "artist_aliases": [
+        "Green Day"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M069",
+      "call_name": "Ordinary Friends",
+      "aliases": [
+        "Ordinary Friends"
+      ],
+      "original_title": "普通朋友",
+      "name_basis": "product_call_name",
+      "artist": "陶喆",
+      "artist_aliases": [
+        "David Tao"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M070",
+      "call_name": "Every Day",
+      "aliases": [
+        "Every Day",
+        "Everyday"
+      ],
+      "original_title": "天天",
+      "name_basis": "product_call_name",
+      "artist": "陶喆",
+      "artist_aliases": [
+        "David Tao"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M071",
+      "call_name": "Dynasty Dream",
+      "aliases": [
+        "Dynasty Dream",
+        "Dream of the Tang Dynasty"
+      ],
+      "original_title": "梦回唐朝",
+      "name_basis": "product_call_name",
+      "artist": "唐朝乐队",
+      "artist_aliases": [
+        "Tang Dynasty"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M072",
+      "call_name": "Wild in the Snow",
+      "aliases": [
+        "Wild in the Snow"
+      ],
+      "original_title": "快让我在雪地上撒点野",
+      "name_basis": "product_call_name",
+      "artist": "崔健",
+      "artist_aliases": [
+        "Cui Jian"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M073",
+      "call_name": "The Internationale",
+      "aliases": [
+        "The Internationale",
+        "Die Internationale",
+        "International Anthem",
+        "Internationale"
+      ],
+      "original_title": "Die Internationale",
+      "name_basis": "product_call_name",
+      "artist": "Hannes Wader",
+      "artist_aliases": [
+        "Hannes Wader"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M074",
+      "call_name": "Do You Hear the People Sing?",
+      "aliases": [
+        "Do You Hear the People Sing?"
+      ],
+      "original_title": "Do You Hear the People Sing?",
+      "name_basis": "original_english_title",
+      "artist": "Les Misérables",
+      "artist_aliases": [
+        "Les Miserables"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M075",
+      "call_name": "Blue and White Porcelain",
+      "aliases": [
+        "Blue and White Porcelain",
+        "Blue Porcelain"
+      ],
+      "original_title": "青花瓷",
+      "name_basis": "product_call_name",
+      "artist": "周杰伦",
+      "artist_aliases": [
+        "Jay Chou"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M076",
+      "call_name": "Night Song",
+      "aliases": [
+        "Night Song",
+        "Nocturne"
+      ],
+      "original_title": "夜曲",
+      "name_basis": "product_call_name",
+      "artist": "周杰伦",
+      "artist_aliases": [
+        "Jay Chou"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M077",
+      "call_name": "Maple Leaf",
+      "aliases": [
+        "Maple Leaf"
+      ],
+      "original_title": "枫",
+      "name_basis": "product_call_name",
+      "artist": "周杰伦",
+      "artist_aliases": [
+        "Jay Chou"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M078",
+      "call_name": "Hair White as Snow",
+      "aliases": [
+        "Hair White as Snow",
+        "Snow White Hair"
+      ],
+      "original_title": "发如雪",
+      "name_basis": "product_call_name",
+      "artist": "周杰伦",
+      "artist_aliases": [
+        "Jay Chou"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M079",
+      "call_name": "Counting to Seven",
+      "aliases": [
+        "Counting to Seven",
+        "1234567",
+        "One Two Three Four Five Six Seven"
+      ],
+      "original_title": "1234567",
+      "name_basis": "product_call_name",
+      "artist": "方大同",
+      "artist_aliases": [
+        "Khalil Fong"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M080",
+      "call_name": "Little Bug",
+      "aliases": [
+        "Little Bug"
+      ],
+      "original_title": "小小虫",
+      "name_basis": "product_call_name",
+      "artist": "方大同",
+      "artist_aliases": [
+        "Khalil Fong"
+      ]
+    },
+    {
+      "kind": "music",
+      "id": "M081",
+      "call_name": "Play Time",
+      "aliases": [
+        "Play Time",
+        "Playtime"
+      ],
+      "original_title": "玩乐",
+      "name_basis": "product_call_name",
+      "artist": "方大同",
+      "artist_aliases": [
+        "Khalil Fong"
+      ]
+    },
+    {
+      "kind": "story",
+      "id": "S001",
+      "call_name": "The Fir Tree",
+      "aliases": [
+        "The Fir Tree",
+        "the fir tree",
+        "Fir Tree",
+        "fir tree"
+      ],
+      "original_title": "The Fir Tree",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S002",
+      "call_name": "The Little Match Girl",
+      "aliases": [
+        "The Little Match Girl",
+        "the little match girl",
+        "Little Match Girl",
+        "little match girl"
+      ],
+      "original_title": "The Little Match Girl",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S003",
+      "call_name": "A Christmas Carol",
+      "aliases": [
+        "A Christmas Carol",
+        "a christmas carol"
+      ],
+      "original_title": "A Christmas Carol",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S004",
+      "call_name": "The Tailor of Gloucester",
+      "aliases": [
+        "The Tailor of Gloucester",
+        "the tailor of gloucester",
+        "Tailor of Gloucester",
+        "tailor of gloucester"
+      ],
+      "original_title": "The Tailor of Gloucester",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S005",
+      "call_name": "The Gift of the Magi",
+      "aliases": [
+        "The Gift of the Magi",
+        "the gift of the magi",
+        "Gift of the Magi",
+        "gift of the magi"
+      ],
+      "original_title": "The Gift of the Magi",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S006",
+      "call_name": "The Canterville Ghost",
+      "aliases": [
+        "The Canterville Ghost",
+        "the canterville ghost",
+        "Canterville Ghost",
+        "canterville ghost"
+      ],
+      "original_title": "The Canterville Ghost",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S007",
+      "call_name": "The Ugly Duckling",
+      "aliases": [
+        "The Ugly Duckling",
+        "the duckling story",
+        "the ugly duckling",
+        "ugly duckling",
+        "Ugly Duckling",
+        "duckling story"
+      ],
+      "original_title": "The Ugly Duckling",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S008",
+      "call_name": "The Emperor's New Clothes",
+      "aliases": [
+        "The Emperor's New Clothes",
+        "the emperor's new clothes",
+        "the emperor’s new clothes",
+        "The Emperor’s New Clothes",
+        "Emperor's New Clothes",
+        "emperor's new clothes",
+        "emperor’s new clothes",
+        "Emperor’s New Clothes"
+      ],
+      "original_title": "The Emperor’s New Clothes",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S009",
+      "call_name": "The Princess and the Pea",
+      "aliases": [
+        "The Princess and the Pea",
+        "the princess and the pea",
+        "the real princess",
+        "Princess and the Pea",
+        "princess and the pea",
+        "real princess"
+      ],
+      "original_title": "The Princess and the Pea",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S010",
+      "call_name": "The Peach Boy",
+      "aliases": [
+        "The Peach Boy",
+        "Momotaro",
+        "momotaro",
+        "momotaro, or the story of the son of a peach",
+        "Peach Boy"
+      ],
+      "original_title": "Momotaro",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S011",
+      "call_name": "The Little Mermaid",
+      "aliases": [
+        "The Little Mermaid",
+        "the little mermaid",
+        "Little Mermaid",
+        "little mermaid"
+      ],
+      "original_title": "The Little Mermaid",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S012",
+      "call_name": "The Snow Queen",
+      "aliases": [
+        "The Snow Queen",
+        "the snow queen",
+        "Snow Queen",
+        "snow queen"
+      ],
+      "original_title": "The Snow Queen",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S013",
+      "call_name": "Cinderella",
+      "aliases": [
+        "Cinderella",
+        "ashputtel",
+        "cinderella"
+      ],
+      "original_title": "Cinderella",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S014",
+      "call_name": "Little Red Riding Hood",
+      "aliases": [
+        "Little Red Riding Hood",
+        "little red riding hood",
+        "little red-cap [little red riding hood]"
+      ],
+      "original_title": "Little Red Riding Hood",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S015",
+      "call_name": "Hansel and Gretel",
+      "aliases": [
+        "Hansel and Gretel",
+        "hansel and gretel"
+      ],
+      "original_title": "Hansel and Gretel",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S016",
+      "call_name": "The Bremen Town Musicians",
+      "aliases": [
+        "The Bremen Town Musicians",
+        "the bremen town musicians",
+        "the travelling musicians",
+        "Bremen Town Musicians",
+        "bremen town musicians",
+        "travelling musicians"
+      ],
+      "original_title": "The Bremen Town Musicians",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S017",
+      "call_name": "The Frog Prince",
+      "aliases": [
+        "The Frog Prince",
+        "the frog prince",
+        "the frog-prince",
+        "Frog Prince",
+        "frog prince",
+        "frog-prince"
+      ],
+      "original_title": "The Frog Prince",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S018",
+      "call_name": "The Little Spinner",
+      "aliases": [
+        "The Little Spinner",
+        "Rumpelstiltskin",
+        "rumpelstiltskin",
+        "Little Spinner"
+      ],
+      "original_title": "Rumpelstiltskin",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S019",
+      "call_name": "The Happy Prince",
+      "aliases": [
+        "The Happy Prince",
+        "the happy prince",
+        "the happy prince.",
+        "Happy Prince",
+        "happy prince",
+        "happy prince."
+      ],
+      "original_title": "The Happy Prince",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S020",
+      "call_name": "The Selfish Giant",
+      "aliases": [
+        "The Selfish Giant",
+        "the selfish giant",
+        "the selfish giant.",
+        "Selfish Giant",
+        "selfish giant",
+        "selfish giant."
+      ],
+      "original_title": "The Selfish Giant",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S021",
+      "call_name": "The Devoted Friend",
+      "aliases": [
+        "The Devoted Friend",
+        "the devoted friend",
+        "the devoted friend.",
+        "Devoted Friend",
+        "devoted friend",
+        "devoted friend."
+      ],
+      "original_title": "The Devoted Friend",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S022",
+      "call_name": "The Tortoise and the Hare",
+      "aliases": [
+        "The Tortoise and the Hare",
+        "the hare and the tortoise",
+        "the tortoise and the hare",
+        "tortoise story",
+        "Tortoise and the Hare",
+        "hare and the tortoise",
+        "tortoise and the hare"
+      ],
+      "original_title": "The Tortoise and the Hare",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S023",
+      "call_name": "The Lion and the Mouse",
+      "aliases": [
+        "The Lion and the Mouse",
+        "lion and mouse",
+        "lion story",
+        "the lion and the mouse",
+        "Lion and the Mouse",
+        "lion and the mouse"
+      ],
+      "original_title": "The Lion and the Mouse",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S024",
+      "call_name": "The Town Mouse and the Country Mouse",
+      "aliases": [
+        "The Town Mouse and the Country Mouse",
+        "the town mouse and the country mouse",
+        "Town Mouse and the Country Mouse",
+        "town mouse and the country mouse"
+      ],
+      "original_title": "The Town Mouse and the Country Mouse",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S025",
+      "call_name": "Aladdin and the Wonderful Lamp",
+      "aliases": [
+        "Aladdin and the Wonderful Lamp",
+        "aladdin and the wonderful lamp"
+      ],
+      "original_title": "Aladdin and the Wonderful Lamp",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S026",
+      "call_name": "Sleeping Beauty",
+      "aliases": [
+        "Sleeping Beauty",
+        "sleeping beauty",
+        "the sleeping beauty in the wood",
+        "sleeping beauty in the wood"
+      ],
+      "original_title": "Sleeping Beauty",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S027",
+      "call_name": "Puss in Boots",
+      "aliases": [
+        "Puss in Boots",
+        "puss in boots",
+        "the master cat or puss in boots",
+        "master cat or puss in boots"
+      ],
+      "original_title": "Puss in Boots",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S028",
+      "call_name": "Jack and the Beanstalk",
+      "aliases": [
+        "Jack and the Beanstalk",
+        "jack and the beanstalk"
+      ],
+      "original_title": "Jack and the Beanstalk",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S029",
+      "call_name": "The Elephant's Child",
+      "aliases": [
+        "The Elephant's Child",
+        "the elephant's child",
+        "the elephant’s child",
+        "The Elephant’s Child",
+        "Elephant's Child",
+        "elephant's child",
+        "elephant’s child",
+        "Elephant’s Child"
+      ],
+      "original_title": "The Elephant’s Child",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S030",
+      "call_name": "The Tale of Peter Rabbit",
+      "aliases": [
+        "The Tale of Peter Rabbit",
+        "the tale of peter rabbit",
+        "Tale of Peter Rabbit",
+        "tale of peter rabbit"
+      ],
+      "original_title": "The Tale of Peter Rabbit",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S031",
+      "call_name": "The Nightingale",
+      "aliases": [
+        "The Nightingale",
+        "the nightingale",
+        "Nightingale",
+        "nightingale"
+      ],
+      "original_title": "The Nightingale",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S032",
+      "call_name": "The Tiny Girl",
+      "aliases": [
+        "The Tiny Girl",
+        "Thumbelina",
+        "little tiny or thumbelina",
+        "thumbelina",
+        "Tiny Girl"
+      ],
+      "original_title": "Thumbelina",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S033",
+      "call_name": "The Steadfast Tin Soldier",
+      "aliases": [
+        "The Steadfast Tin Soldier",
+        "the brave tin soldier",
+        "the steadfast tin soldier",
+        "Steadfast Tin Soldier",
+        "brave tin soldier",
+        "steadfast tin soldier"
+      ],
+      "original_title": "The Steadfast Tin Soldier",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S034",
+      "call_name": "Snow White",
+      "aliases": [
+        "Snow White",
+        "snow white",
+        "snowdrop"
+      ],
+      "original_title": "Snow White",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S035",
+      "call_name": "The Tower Girl",
+      "aliases": [
+        "The Tower Girl",
+        "Rapunzel",
+        "rapunzel",
+        "Tower Girl"
+      ],
+      "original_title": "Rapunzel",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S036",
+      "call_name": "The Golden Goose",
+      "aliases": [
+        "The Golden Goose",
+        "the golden goose",
+        "Golden Goose",
+        "golden goose"
+      ],
+      "original_title": "The Golden Goose",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S037",
+      "call_name": "The Nightingale and the Rose",
+      "aliases": [
+        "The Nightingale and the Rose",
+        "the nightingale and the rose",
+        "Nightingale and the Rose",
+        "nightingale and the rose"
+      ],
+      "original_title": "The Nightingale and the Rose",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S038",
+      "call_name": "The Remarkable Rocket",
+      "aliases": [
+        "The Remarkable Rocket",
+        "the remarkable rocket",
+        "Remarkable Rocket",
+        "remarkable rocket"
+      ],
+      "original_title": "The Remarkable Rocket",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S039",
+      "call_name": "The Fox and the Grapes",
+      "aliases": [
+        "The Fox and the Grapes",
+        "the fox and the grapes",
+        "Fox and the Grapes",
+        "fox and the grapes"
+      ],
+      "original_title": "The Fox and the Grapes",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S040",
+      "call_name": "The Ant and the Grasshopper",
+      "aliases": [
+        "The Ant and the Grasshopper",
+        "the ant and the grasshopper",
+        "the grasshopper and the ants",
+        "Ant and the Grasshopper",
+        "ant and the grasshopper",
+        "grasshopper and the ants"
+      ],
+      "original_title": "The Ant and the Grasshopper",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S041",
+      "call_name": "The North Wind and the Sun",
+      "aliases": [
+        "The North Wind and the Sun",
+        "the north wind and the sun",
+        "North Wind and the Sun",
+        "north wind and the sun"
+      ],
+      "original_title": "The North Wind and the Sun",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S042",
+      "call_name": "Little Thumb",
+      "aliases": [
+        "Little Thumb",
+        "little thumb"
+      ],
+      "original_title": "Little Thumb",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S043",
+      "call_name": "Blue Beard",
+      "aliases": [
+        "Blue Beard",
+        "blue beard"
+      ],
+      "original_title": "Blue Beard",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S044",
+      "call_name": "The Three Little Pigs",
+      "aliases": [
+        "The Three Little Pigs",
+        "the story of the three little pigs",
+        "the three little pigs",
+        "Three Little Pigs",
+        "story of the three little pigs",
+        "three little pigs"
+      ],
+      "original_title": "The Three Little Pigs",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S045",
+      "call_name": "The Story of the Three Bears",
+      "aliases": [
+        "The Story of the Three Bears",
+        "the story of the three bears",
+        "Story of the Three Bears",
+        "story of the three bears"
+      ],
+      "original_title": "The Story of the Three Bears",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S046",
+      "call_name": "How the Camel Got His Hump",
+      "aliases": [
+        "How the Camel Got His Hump",
+        "how the camel got his hump"
+      ],
+      "original_title": "How the Camel Got His Hump",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S047",
+      "call_name": "How the Rhinoceros Got His Skin",
+      "aliases": [
+        "How the Rhinoceros Got His Skin",
+        "how the rhinoceros got his skin"
+      ],
+      "original_title": "How the Rhinoceros Got His Skin",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S048",
+      "call_name": "The Duck and the Fox",
+      "aliases": [
+        "The Duck and the Fox",
+        "The Tale of Jemima Puddle Duck",
+        "Jemima Puddle Duck",
+        "the tale of jemima puddle-duck",
+        "The Tale of Jemima Puddle-Duck",
+        "Duck and the Fox",
+        "Tale of Jemima Puddle Duck",
+        "tale of jemima puddle-duck",
+        "Tale of Jemima Puddle-Duck"
+      ],
+      "original_title": "The Tale of Jemima Puddle-Duck",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S049",
+      "call_name": "The Little Squirrel",
+      "aliases": [
+        "The Little Squirrel",
+        "The Tale of Squirrel Nutkin",
+        "Squirrel Nutkin",
+        "the tale of squirrel nutkin",
+        "Little Squirrel",
+        "Tale of Squirrel Nutkin",
+        "tale of squirrel nutkin"
+      ],
+      "original_title": "The Tale of Squirrel Nutkin",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S050",
+      "call_name": "The Tongue-Cut Sparrow",
+      "aliases": [
+        "The Tongue-Cut Sparrow",
+        "the tongue-cut sparrow",
+        "Tongue-Cut Sparrow",
+        "tongue-cut sparrow"
+      ],
+      "original_title": "The Tongue-Cut Sparrow",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S051",
+      "call_name": "The Accomplished and Lucky Tea-Kettle",
+      "aliases": [
+        "The Accomplished and Lucky Tea-Kettle",
+        "the accomplished and lucky tea-kettle",
+        "Accomplished and Lucky Tea-Kettle",
+        "accomplished and lucky tea-kettle"
+      ],
+      "original_title": "The Accomplished and Lucky Tea-Kettle",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S052",
+      "call_name": "Ali Baba and the Forty Thieves",
+      "aliases": [
+        "Ali Baba and the Forty Thieves",
+        "ali baba and the forty thieves",
+        "ali baba, or the forty thieves"
+      ],
+      "original_title": "Ali Baba and the Forty Thieves",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S053",
+      "call_name": "The Voyages of Sindbad the Sailor",
+      "aliases": [
+        "The Voyages of Sindbad the Sailor",
+        "the seven voyages of sindbad the sailor",
+        "the voyages of sindbad the sailor",
+        "Voyages of Sindbad the Sailor",
+        "seven voyages of sindbad the sailor",
+        "voyages of sindbad the sailor"
+      ],
+      "original_title": "The Voyages of Sindbad the Sailor",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S054",
+      "call_name": "The Fox and the Tiger",
+      "aliases": [
+        "The Fox and the Tiger",
+        "fox and tiger",
+        "the fox and the tiger",
+        "tiger story",
+        "Fox and the Tiger",
+        "fox and the tiger"
+      ],
+      "original_title": "The Fox and the Tiger",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S055",
+      "call_name": "Why Dog and Cat Are Enemies",
+      "aliases": [
+        "Why Dog and Cat Are Enemies",
+        "why dog and cat are enemies"
+      ],
+      "original_title": "Why Dog and Cat Are Enemies",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S056",
+      "call_name": "The Lotus Boy",
+      "aliases": [
+        "The Lotus Boy",
+        "Notscha",
+        "notscha",
+        "Lotus Boy"
+      ],
+      "original_title": "Notscha",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S057",
+      "call_name": "The Monkey King",
+      "aliases": [
+        "The Monkey King",
+        "The Ape Sun Wu Kung",
+        "Sun Wu Kung",
+        "the ape sun wu kung",
+        "Monkey King",
+        "Ape Sun Wu Kung",
+        "ape sun wu kung"
+      ],
+      "original_title": "The Ape Sun Wu Kung",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S058",
+      "call_name": "The Lady of the Moon",
+      "aliases": [
+        "The Lady of the Moon",
+        "the lady of the moon",
+        "Lady of the Moon",
+        "lady of the moon"
+      ],
+      "original_title": "The Lady of the Moon",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S059",
+      "call_name": "The Star Lovers",
+      "aliases": [
+        "The Star Lovers",
+        "The Herd Boy and the Weaving Maiden",
+        "the herd boy and the weaving maiden",
+        "Star Lovers",
+        "Herd Boy and the Weaving Maiden",
+        "herd boy and the weaving maiden"
+      ],
+      "original_title": "The Herd Boy and the Weaving Maiden",
+      "name_basis": "product_call_name"
+    },
+    {
+      "kind": "story",
+      "id": "S060",
+      "call_name": "The Proud Fox and the Crab",
+      "aliases": [
+        "The Proud Fox and the Crab",
+        "crab story",
+        "fox and crab",
+        "the fox and the crab",
+        "the proud fox and the crab",
+        "Proud Fox and the Crab",
+        "fox and the crab",
+        "proud fox and the crab"
+      ],
+      "original_title": "The Proud Fox and the Crab",
+      "name_basis": "original_english_title"
+    },
+    {
+      "kind": "story",
+      "id": "S061",
+      "call_name": "The Two Mountains",
+      "aliases": [
+        "The Two Mountains",
+        "the two mountains",
+        "Two Mountains",
+        "two mountains"
+      ],
+      "original_title": "The Two Mountains",
+      "name_basis": "original_english_title"
+    }
+  ]
+}

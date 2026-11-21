@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-14",
+  "originals_modified": false,
+  "files": [
+    {
+      "original": "C:\\Users\\26922\\Documents\\xwechat_files\\wxid_wjer1f9z7owy22_4184\\msg\\file\\2026-11\\二代_AI机芯_2026-11-14.epro2",
+      "copy": "hardware-review/20261114/inputs/二代_AI机芯_2026-11-14.epro2",
+      "bytes": 784409,
+      "sha256": "a9e3bb8e2c79c00c9edb556863675853d9c9ece7eb082c296ce49fa5b58ce8ed"
+    },
+    {
+      "original": "C:\\Users\\26922\\Desktop\\3D_Board1_PCB1_2026-11-14.step",
+      "copy": "hardware-review/20261114/inputs/3D_Board1_PCB1_2026-11-14.step",
+      "bytes": 33638049,
+      "sha256": "b3961cdf3cfe205e6f7b9111e7020b1c1b80194f6147733bec5462fb85302566"
+    },
+    {
+      "original": "C:\\Users\\26922\\Desktop\\PCB_Board1_PCB1_2026-11-14.png",
+      "copy": "hardware-review/20261114/inputs/PCB_Board1_PCB1_2026-11-14.png",
+      "bytes": 402851,
+      "sha256": "5fe8bb7ca13da12e2f48a0ecb8b58b4199e2e22904ab49facf3d6ef214261331"
+    }
+  ],
+  "not_archived": [
+    {
+      "original": "C:\\Users\\26922\\AppData\\Local\\Temp\\codex-clipboard-6b25483b-85c8-4169-b327-5900721de559.png",
+      "reason": "temporary attachment file existed at initial inventory but was removed before archival; message image was visible; no file hash fabricated"
+    }
+  ]
+}

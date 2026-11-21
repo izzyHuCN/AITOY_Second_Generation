@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://codeload.github.com/tlack/babytalk/zip/25c9a73b1d54a48b649b781572ac37fdad761d80",
+    "file": "downloads/babytalk.zip",
+    "sha256": "bb35bc862d4c8eea0527acaf470234db8ca812a067d9eb6fb82c07db6f9a4430",
+    "bytes": 27176076
+  },
+  {
+    "url": "https://codeload.github.com/Ampixa/sanoTTS/zip/18e26b2b365bff41d211e516b0760021451438f1",
+    "file": "downloads/sanoTTS.zip",
+    "sha256": "166860faffd5f174d450a16943452a9b1088c9354f18a453aa075ec2019f824a",
+    "bytes": 161070116
+  },
+  {
+    "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20261104/llvm-mingw-20261104-ucrt-x86_64.zip",
+    "file": "downloads/llvm-mingw-20261104-ucrt-x86_64.zip",
+    "sha256": "552191b5754c49a5a20723276a6fc56541ea1922c4c50b7b669022333fc1b40f",
+    "bytes": 191037046
+  }
+]

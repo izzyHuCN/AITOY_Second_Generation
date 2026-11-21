@@ -1,0 +1,2086 @@
+{
+  "sha": "d7c27659dbc5ace2f338b18e0db5fb88fd8ba838",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "dab6c450d5b85c16960d402a2ef96127056f49d4",
+      "size": 725
+    },
+    {
+      "path": "COMMERCIAL.md",
+      "type": "blob",
+      "sha": "405508b8a354522ec783da7f0865a925136556e5",
+      "size": 2214
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149
+    },
+    {
+      "path": "NOTICE",
+      "type": "blob",
+      "sha": "f75dc7d070593b196d37a7b9994b778663f38318",
+      "size": 5606
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "bfaf4de9894d6b604c7bf6ae580f23c499271181",
+      "size": 58299
+    },
+    {
+      "path": "bench",
+      "type": "tree",
+      "sha": "c7c9304c88378eaf9d090ac7a079de5b069a5256"
+    },
+    {
+      "path": "bench/README.md",
+      "type": "blob",
+      "sha": "8ea88aedf10e38d07dc49c993c65ba69dbd3fbfe",
+      "size": 3831
+    },
+    {
+      "path": "bench/prompts.json",
+      "type": "blob",
+      "sha": "fa35ea3a91d48cc650dcb3cb910d84a40d874f0c",
+      "size": 10683
+    },
+    {
+      "path": "bench/results.json",
+      "type": "blob",
+      "sha": "53cf0aeb3610677cc9382441efdb3e1d5a8415cc",
+      "size": 75909
+    },
+    {
+      "path": "bench/results.md",
+      "type": "blob",
+      "sha": "04c3b19ba5f8e7ca2f03d14601c65ec2e0422033",
+      "size": 36082
+    },
+    {
+      "path": "bench/results_per_clip.json",
+      "type": "blob",
+      "sha": "78ad29dd0130f6eff744e39f75814b2a8a676ea1",
+      "size": 986606
+    },
+    {
+      "path": "bench/scatter.json",
+      "type": "blob",
+      "sha": "233f41c44108106aa174cc022bddaa396bb12f8b",
+      "size": 11704
+    },
+    {
+      "path": "bench/score.py",
+      "type": "blob",
+      "sha": "d4451ca7728573d19e2d7acaa7909b354ecff3f0",
+      "size": 17964
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "sha": "5447c8c97405a726645bcac47077b4e662ca89ea"
+    },
+    {
+      "path": "docs/demo.gif",
+      "type": "blob",
+      "sha": "01b048be8fa1ae7d1818e4b5c8e75bc5306a04f3",
+      "size": 430080
+    },
+    {
+      "path": "esp32",
+      "type": "tree",
+      "sha": "719de7812ad44aee0102b8ee8c3f8479898b4832"
+    },
+    {
+      "path": "esp32/BENCHMARKING.md",
+      "type": "blob",
+      "sha": "49e31ca0967b4f7b744652083aac16e32d585a0a",
+      "size": 39867
+    },
+    {
+      "path": "esp32/BLOB_FORMAT.md",
+      "type": "blob",
+      "sha": "e6dca36736ba48291fe1e94ba901ccd8b4aabf27",
+      "size": 3336
+    },
+    {
+      "path": "esp32/DUAL_CORE_POWER.md",
+      "type": "blob",
+      "sha": "153201aaece07ec743f4a5eb303be1eb64e45335",
+      "size": 21252
+    },
+    {
+      "path": "esp32/FRONTEND.md",
+      "type": "blob",
+      "sha": "3c7a07de8a56d01c1ccd65b8b2d7aa7f887eb62d",
+      "size": 16396
+    },
+    {
+      "path": "esp32/README.md",
+      "type": "blob",
+      "sha": "3b381efe3c8d38cd894d9bcf84f2fa150313e82c",
+      "size": 79465
+    },
+    {
+      "path": "esp32/engine",
+      "type": "tree",
+      "sha": "16ec2fbd2fe2c21d0c5683c84bd5b5df55df4bd2"
+    },
+    {
+      "path": "esp32/engine/itofs.c",
+      "type": "blob",
+      "sha": "69dced68fdd0237c32846492bb0b4e6b48c4e7d5",
+      "size": 124268
+    },
+    {
+      "path": "esp32/engine/itofs.h",
+      "type": "blob",
+      "sha": "49bd83792e5dcd540ba3a4de2c9ada72d0e2ea06",
+      "size": 20234
+    },
+    {
+      "path": "esp32/engine/itofs_equiv.c",
+      "type": "blob",
+      "sha": "fddb29bc54f73f959e6b9fa84ffc7021777cc4da",
+      "size": 927
+    },
+    {
+      "path": "esp32/engine/itofs_equiv.h",
+      "type": "blob",
+      "sha": "11d1c196b8839b6de2e7aa84ad9c6db134a5e8fe",
+      "size": 1809
+    },
+    {
+      "path": "esp32/engine/itofs_sched.c",
+      "type": "blob",
+      "sha": "4d4cfbe85a313c779d132a7396e3e4d4f0dbc0a5",
+      "size": 6951
+    },
+    {
+      "path": "esp32/engine/itofs_sched.h",
+      "type": "blob",
+      "sha": "f3d32504e4c5b876408e844aca09f3f41f1d9b8b",
+      "size": 6512
+    },
+    {
+      "path": "esp32/engine/itofs_split.c",
+      "type": "blob",
+      "sha": "25e4b47383c2c3d31ea1d45bb8cc42840bebf96c",
+      "size": 4700
+    },
+    {
+      "path": "esp32/engine/itofs_split.h",
+      "type": "blob",
+      "sha": "6810817e82300126fcfcaf913828324e2c369e9b",
+      "size": 4183
+    },
+    {
+      "path": "esp32/firmware",
+      "type": "tree",
+      "sha": "effe847db6080952bb723b3ff51c4415f8585407"
+    },
+    {
+      "path": "esp32/firmware/CMakeLists.txt",
+      "type": "blob",
+      "sha": "64406749435ea51d3e5b9ae0a83071cd79c8ee94",
+      "size": 197
+    },
+    {
+      "path": "esp32/firmware/dependencies.lock",
+      "type": "blob",
+      "sha": "c5e44e655f31c0d23cf34fef77f0a4ea9bc05644",
+      "size": 515
+    },
+    {
+      "path": "esp32/firmware/main",
+      "type": "tree",
+      "sha": "64591486d839e2bab76e7cd675e8a13d60eff45a"
+    },
+    {
+      "path": "esp32/firmware/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "d7564121d5e5d6fbebc3cbc3fca4a37b66caab2b",
+      "size": 1811
+    },
+    {
+      "path": "esp32/firmware/main/Kconfig.projbuild",
+      "type": "blob",
+      "sha": "e0b8b71145a4d2e83652a145d1dd5d856927561d",
+      "size": 9376
+    },
+    {
+      "path": "esp32/firmware/main/demo_sentences.h",
+      "type": "blob",
+      "sha": "3c5e00b7b399d61c8a0ff2b38085113a2ac74e96",
+      "size": 2468
+    },
+    {
+      "path": "esp32/firmware/main/dot_rows_s3.S",
+      "type": "blob",
+      "sha": "8664be32427e6a6420e9fdaa8154383c65306884",
+      "size": 4167
+    },
+    {
+      "path": "esp32/firmware/main/es8388.c",
+      "type": "blob",
+      "sha": "9ecca3287d75a2a0c483bf8bc1baaef1ef984148",
+      "size": 4679
+    },
+    {
+      "path": "esp32/firmware/main/es8388.h",
+      "type": "blob",
+      "sha": "12c6ef5e1198461063264cb61695226e137bfe15",
+      "size": 1375
+    },
+    {
+      "path": "esp32/firmware/main/guard.c",
+      "type": "blob",
+      "sha": "29c78f398edd84ba69a93a75af42a5527a214068",
+      "size": 3774
+    },
+    {
+      "path": "esp32/firmware/main/guard.h",
+      "type": "blob",
+      "sha": "969f07c1878d70ca557ce2101cf1305ab265667c",
+      "size": 1228
+    },
+    {
+      "path": "esp32/firmware/main/idf_component.yml",
+      "type": "blob",
+      "sha": "0d44fcf9bb9c7a4103ba5cddd3e20a1172fb08c8",
+      "size": 58
+    },
+    {
+      "path": "esp32/firmware/main/kernel_check_s3.c",
+      "type": "blob",
+      "sha": "0f0f47bf15f6148f0dd0b1e498d1264e172066ce",
+      "size": 6692
+    },
+    {
+      "path": "esp32/firmware/main/kernels_s3.c",
+      "type": "blob",
+      "sha": "becb98becbe6cc524d8173fa1adb3867db0606f0",
+      "size": 38438
+    },
+    {
+      "path": "esp32/firmware/main/kernels_s3.h",
+      "type": "blob",
+      "sha": "7d1ce8a68c5f96896615bbceaab7d45ce9e4fb37",
+      "size": 4647
+    },
+    {
+      "path": "esp32/firmware/main/main.c",
+      "type": "blob",
+      "sha": "ec39d43b7d64c879aae07ec1b2ec5c1086a0237a",
+      "size": 127529
+    },
+    {
+      "path": "esp32/firmware/main/phrases.txt",
+      "type": "blob",
+      "sha": "53f7c8270f6521ab1d86a6eac6b8b9bd1f41beea",
+      "size": 663
+    },
+    {
+      "path": "esp32/firmware/partitions.csv",
+      "type": "blob",
+      "sha": "c535fe028c52b464c31a922d2cec6f083454a362",
+      "size": 1068
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "6b40cdfaf448b643d4b3841c7b608f01cd089eb2",
+      "size": 2256
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.qemu.defaults",
+      "type": "blob",
+      "sha": "eed22ac60f2633f681b7276efe5a27ed5f62a6ea",
+      "size": 263
+    },
+    {
+      "path": "esp32/frontend",
+      "type": "tree",
+      "sha": "61ce2b50f57f108c669638589dd9c3bc844880ee"
+    },
+    {
+      "path": "esp32/frontend/.gitignore",
+      "type": "blob",
+      "sha": "3d43339293004eaa6de63cf66c6ef986a0922141",
+      "size": 20
+    },
+    {
+      "path": "esp32/frontend/CMakeLists.txt",
+      "type": "blob",
+      "sha": "45022604683b8913a7480c97e33658c9b1bd6fcd",
+      "size": 846
+    },
+    {
+      "path": "esp32/frontend/Makefile",
+      "type": "blob",
+      "sha": "988a6f9c3e260f77fe28336997405cc04a6b5b46",
+      "size": 965
+    },
+    {
+      "path": "esp32/frontend/corpus",
+      "type": "tree",
+      "sha": "accd98070b6831c419419154b8c4101b3e8f1e2e"
+    },
+    {
+      "path": "esp32/frontend/corpus/autotest_paras.tsv",
+      "type": "blob",
+      "sha": "02c81df88393d9eccf3d70347da09dbc7be6849d",
+      "size": 10021
+    },
+    {
+      "path": "esp32/frontend/corpus/autotest_texts.tsv",
+      "type": "blob",
+      "sha": "32cce8a2ac6d93f9adc56bf6fe8da7e3de65df23",
+      "size": 61568
+    },
+    {
+      "path": "esp32/frontend/corpus/e2e.tsv",
+      "type": "blob",
+      "sha": "1532156c7026b2b66f2526e6b45bf40518da3d82",
+      "size": 16525
+    },
+    {
+      "path": "esp32/frontend/corpus/fresh.tsv",
+      "type": "blob",
+      "sha": "51c8f583a03fa4a66e4ac97934e70f93ac5143a2",
+      "size": 54558
+    },
+    {
+      "path": "esp32/frontend/corpus/hand_fresh.tsv",
+      "type": "blob",
+      "sha": "ba3154cc85ef6341f4d3a9adc8fa012a8569e789",
+      "size": 2584
+    },
+    {
+      "path": "esp32/frontend/corpus/leak500.tsv",
+      "type": "blob",
+      "sha": "db2d97b831a9dce44b80cd5b004b50c2cde6b9c0",
+      "size": 17600
+    },
+    {
+      "path": "esp32/frontend/corpus/longfirst.tsv",
+      "type": "blob",
+      "sha": "69ffc6fd682e2a6e7a117c55f0d618d19a295fa6",
+      "size": 4030
+    },
+    {
+      "path": "esp32/frontend/data",
+      "type": "tree",
+      "sha": "9a3556e43a50120c6bc617976fc7ed89523b91f4"
+    },
+    {
+      "path": "esp32/frontend/data/NOTICE",
+      "type": "blob",
+      "sha": "05ab0f89e168cefaec419631a487083d5fa13e8c",
+      "size": 519
+    },
+    {
+      "path": "esp32/frontend/data/espeak_en_us.bin",
+      "type": "blob",
+      "sha": "753bec16243ebc079908daa62b245feea02433e7",
+      "size": 272980
+    },
+    {
+      "path": "esp32/frontend/espeak",
+      "type": "tree",
+      "sha": "6601d4d4775228d08d2716bcd3389c763f69688e"
+    },
+    {
+      "path": "esp32/frontend/espeak/COPYING",
+      "type": "blob",
+      "sha": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "size": 35147
+    },
+    {
+      "path": "esp32/frontend/espeak/PORT.md",
+      "type": "blob",
+      "sha": "8916af404a9e65c0ca175f1bd5919a03ccd47b79",
+      "size": 1104
+    },
+    {
+      "path": "esp32/frontend/espeak/include",
+      "type": "tree",
+      "sha": "1ee62f72ef2b7127fb0823949c3177742624d66e"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat-idf",
+      "type": "tree",
+      "sha": "d6663f34032c43c8c0cb2f01d090da4efc624c71"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat-idf/wctype.h",
+      "type": "blob",
+      "sha": "e0d2c64ee3030ca8a066133a29f1a8179d80bd65",
+      "size": 1516
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat",
+      "type": "tree",
+      "sha": "155458289aaa72cc6d6ff044ed964149f2d8fd45"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/endian.h",
+      "type": "blob",
+      "sha": "c0e988e2f12b5ba3533e457f628fa03d0a6047b7",
+      "size": 3768
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/getopt.h",
+      "type": "blob",
+      "sha": "be34d7abb1ffe76d5ee8d2f9013d4e5949959b18",
+      "size": 1360
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/math.h",
+      "type": "blob",
+      "sha": "6c9eaf2b1a61ebef59eee1762642652ce620eed1",
+      "size": 1108
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/stdint.h",
+      "type": "blob",
+      "sha": "d3a25c6e549cc5c0c2259026a4a10fc22ea38d70",
+      "size": 1526
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/stdio.h",
+      "type": "blob",
+      "sha": "6b55337fbd94289ce47e8a6db848b6016511ec0b",
+      "size": 1147
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/string.h",
+      "type": "blob",
+      "sha": "b6614dc859c1badd554a97f1c2923762b5938f8e",
+      "size": 1195
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/strings.h",
+      "type": "blob",
+      "sha": "e5424ebde25f691145101ee6f28c33c36ea055d8",
+      "size": 986
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/sys",
+      "type": "tree",
+      "sha": "c30627e5cebaa06f5ba5c5c4035e2ebc5f5f12e6"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/sys/stat.h",
+      "type": "blob",
+      "sha": "19d15fa9ee2534440812710a24e89677e6efcda2",
+      "size": 1254
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/unistd.h",
+      "type": "blob",
+      "sha": "bd73997a094fe55cdc9964eb79f9cd6d9638f039",
+      "size": 945
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/wchar.h",
+      "type": "blob",
+      "sha": "a0dc4d1f5519776c22e419db34328bde277d6611",
+      "size": 1092
+    },
+    {
+      "path": "esp32/frontend/espeak/include/compat/wctype.h",
+      "type": "blob",
+      "sha": "e0d2c64ee3030ca8a066133a29f1a8179d80bd65",
+      "size": 1516
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak-ng",
+      "type": "tree",
+      "sha": "fb9e746bc32b8709526fb8848052c55c1d5e53a1"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak-ng/encoding.h",
+      "type": "blob",
+      "sha": "9cc8a5d8d1552c7e7a561bc495ba332d58cae15d",
+      "size": 3117
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak-ng/espeak_ng.h",
+      "type": "blob",
+      "sha": "81988e488ea09edc6a702ce459c2fd59317061df",
+      "size": 6788
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak-ng/speak_lib.h",
+      "type": "blob",
+      "sha": "9c0e2739bdee8cff2fe7e4e422378d01f9624665",
+      "size": 25839
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak",
+      "type": "tree",
+      "sha": "6980cbd71c99205a010e76120d9846d081b1e4e0"
+    },
+    {
+      "path": "esp32/frontend/espeak/include/espeak/speak_lib.h",
+      "type": "blob",
+      "sha": "9c0e2739bdee8cff2fe7e4e422378d01f9624665",
+      "size": 25839
+    },
+    {
+      "path": "esp32/frontend/espeak/src",
+      "type": "tree",
+      "sha": "3de1307b6a9873fc1235dc9c1d690f0210ba9975"
+    },
+    {
+      "path": "esp32/frontend/espeak/src/common.c",
+      "type": "blob",
+      "sha": "803f624270370f808f2ce83bded20d72c71b2d90",
+      "size": 8248
+    },
+    {
+      "path": "esp32/frontend/espeak/src/common.h",
+      "type": "blob",
+      "sha": "ecec0d0eac64c43cf5110de3bdccb98b42912959",
+      "size": 1724
+    },
+    {
+      "path": "esp32/frontend/espeak/src/compiledict.h",
+      "type": "blob",
+      "sha": "f08b40bda21076ae59b8cab27e235367d40245b3",
+      "size": 1155
+    },
+    {
+      "path": "esp32/frontend/espeak/src/config.h",
+      "type": "blob",
+      "sha": "1b6bee6c96ce9b58b171880544c7901805777671",
+      "size": 271
+    },
+    {
+      "path": "esp32/frontend/espeak/src/dictionary.c",
+      "type": "blob",
+      "sha": "601d6c768a46c81a22016ae30cdb518ded0754ba",
+      "size": 88715
+    },
+    {
+      "path": "esp32/frontend/espeak/src/dictionary.h",
+      "type": "blob",
+      "sha": "e5dc4fd0f19189aa3bbf3ed3b6fd33457206714b",
+      "size": 2573
+    },
+    {
+      "path": "esp32/frontend/espeak/src/encoding.c",
+      "type": "blob",
+      "sha": "c3678b8126f9d4469038e91bdf9673759c75aa0d",
+      "size": 37603
+    },
+    {
+      "path": "esp32/frontend/espeak/src/error.c",
+      "type": "blob",
+      "sha": "9e1c2cdca2f25d553ec1323ba5971baf0d85eb76",
+      "size": 5000
+    },
+    {
+      "path": "esp32/frontend/espeak/src/error.h",
+      "type": "blob",
+      "sha": "103ba6191bef8ffb311cb47a3d0928608b651d77",
+      "size": 1557
+    },
+    {
+      "path": "esp32/frontend/espeak/src/espeak_command.h",
+      "type": "blob",
+      "sha": "78204d2aa8bf01264230ad7d1cad34b52e2a1826",
+      "size": 4385
+    },
+    {
+      "path": "esp32/frontend/espeak/src/event.h",
+      "type": "blob",
+      "sha": "240bc075e59890d09c89a6fb0fc2b499d5bbfc56",
+      "size": 2212
+    },
+    {
+      "path": "esp32/frontend/espeak/src/fifo.h",
+      "type": "blob",
+      "sha": "ba5e552687318510657561df590659f0dd4b6c4b",
+      "size": 2315
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ieee80.h",
+      "type": "blob",
+      "sha": "7f922b92dba8dcf67ff8543461ec861ede933171",
+      "size": 55
+    },
+    {
+      "path": "esp32/frontend/espeak/src/intonation.h",
+      "type": "blob",
+      "sha": "98f4bbf7c01f2c110bde916d4a4d4fc9d22186a6",
+      "size": 1041
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ito_espeak.c",
+      "type": "blob",
+      "sha": "174e693b215f56d1d7f6591b37bfdabd0d3d8aa6",
+      "size": 2690
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ito_espeak.h",
+      "type": "blob",
+      "sha": "68e89927f82eb7acadfd1afb8d8b83ce2953b6a6",
+      "size": 727
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ito_stubs.c",
+      "type": "blob",
+      "sha": "5d94a95796bca9293c4a943e3ca094a3e09730fb",
+      "size": 3568
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ito_vfs.c",
+      "type": "blob",
+      "sha": "57d3817c73b9746f27b81c87777dd0c05cd87d77",
+      "size": 1124
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ito_vfs.h",
+      "type": "blob",
+      "sha": "6c8fd08ce9b7e490445b9250d4ac9314c9df0da0",
+      "size": 665
+    },
+    {
+      "path": "esp32/frontend/espeak/src/klatt.h",
+      "type": "blob",
+      "sha": "25d1e7d45216f2bc96bd6054aca526b45607d7f4",
+      "size": 6075
+    },
+    {
+      "path": "esp32/frontend/espeak/src/langopts.c",
+      "type": "blob",
+      "sha": "84e8936ca81d32abbf679a92391a9a45e9595d61",
+      "size": 6817
+    },
+    {
+      "path": "esp32/frontend/espeak/src/langopts.h",
+      "type": "blob",
+      "sha": "569f971c9fae7b05f80acdcbcacafc084898a4a2",
+      "size": 1075
+    },
+    {
+      "path": "esp32/frontend/espeak/src/mbrola.h",
+      "type": "blob",
+      "sha": "ce898d9efdc5220ed5ab97c6402194577f91ced7",
+      "size": 1674
+    },
+    {
+      "path": "esp32/frontend/espeak/src/mbrowrap.h",
+      "type": "blob",
+      "sha": "ff7cd37660a0686401b7fc5f3cc5bad6b4cf0abc",
+      "size": 3272
+    },
+    {
+      "path": "esp32/frontend/espeak/src/mnemonics.c",
+      "type": "blob",
+      "sha": "dafa50c1132726c3925b2f1cb000f16b409bb8c5",
+      "size": 1331
+    },
+    {
+      "path": "esp32/frontend/espeak/src/mnemonics.h",
+      "type": "blob",
+      "sha": "abfe5d1af6944787ef2871916f6ffe8c3d9d6d92",
+      "size": 1150
+    },
+    {
+      "path": "esp32/frontend/espeak/src/numbers.c",
+      "type": "blob",
+      "sha": "d78db19c5a514e6dcee085968ef25bfd94b0f842",
+      "size": 50509
+    },
+    {
+      "path": "esp32/frontend/espeak/src/numbers.h",
+      "type": "blob",
+      "sha": "2c5818d6f9b90cd6e0b791c55055320b46835095",
+      "size": 1467
+    },
+    {
+      "path": "esp32/frontend/espeak/src/phoneme.h",
+      "type": "blob",
+      "sha": "470d31ddd919410a053203f0dc6f0ca586fb12ee",
+      "size": 9161
+    },
+    {
+      "path": "esp32/frontend/espeak/src/phonemelist.c",
+      "type": "blob",
+      "sha": "77361227d7f3661c50e109b5a9a9750b758988f0",
+      "size": 18653
+    },
+    {
+      "path": "esp32/frontend/espeak/src/phonemelist.h",
+      "type": "blob",
+      "sha": "049b05684c09363f8829d4a9c279572c313f9e6f",
+      "size": 1067
+    },
+    {
+      "path": "esp32/frontend/espeak/src/readclause.c",
+      "type": "blob",
+      "sha": "ea0afb06528e42fc578f6aa3322416c645f4031b",
+      "size": 30108
+    },
+    {
+      "path": "esp32/frontend/espeak/src/readclause.h",
+      "type": "blob",
+      "sha": "cd5cd4b019daa3c8f55b555558d150edc81c7f9a",
+      "size": 1416
+    },
+    {
+      "path": "esp32/frontend/espeak/src/sPlayer.h",
+      "type": "blob",
+      "sha": "04bcfc7291d7f2576d0fdaf26be438e582a36fec",
+      "size": 389
+    },
+    {
+      "path": "esp32/frontend/espeak/src/setlengths.c",
+      "type": "blob",
+      "sha": "fb4eed8920376ffa8d4f9ee9aceb60c3f6e08a5b",
+      "size": 22585
+    },
+    {
+      "path": "esp32/frontend/espeak/src/setlengths.h",
+      "type": "blob",
+      "sha": "24f738b7dcf6d727dfab4fe7ec67b17b063e41f6",
+      "size": 1148
+    },
+    {
+      "path": "esp32/frontend/espeak/src/sintab.h",
+      "type": "blob",
+      "sha": "2f04fb143bbacef78fba9099a5178dbc113e54b3",
+      "size": 14345
+    },
+    {
+      "path": "esp32/frontend/espeak/src/soundicon.h",
+      "type": "blob",
+      "sha": "c31a468277220a897eef4844d383a7db7bba2e58",
+      "size": 1341
+    },
+    {
+      "path": "esp32/frontend/espeak/src/spect.h",
+      "type": "blob",
+      "sha": "1d8e89043700cae94614d39f68731aa589c04b12",
+      "size": 2666
+    },
+    {
+      "path": "esp32/frontend/espeak/src/speech.h",
+      "type": "blob",
+      "sha": "69aacae298302abc9d553242fb3648e8eff62200",
+      "size": 2256
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ssml.c",
+      "type": "blob",
+      "sha": "05688b6dc841dc0b1d1ee1ddf25c76a13d42d0d0",
+      "size": 30337
+    },
+    {
+      "path": "esp32/frontend/espeak/src/ssml.h",
+      "type": "blob",
+      "sha": "bcc8a8aa1b04ebf316f689bf7c34b8507e719705",
+      "size": 2776
+    },
+    {
+      "path": "esp32/frontend/espeak/src/synthdata.c",
+      "type": "blob",
+      "sha": "1b09f1e8e9e44a409adb4c98211a7b471df38852",
+      "size": 24301
+    },
+    {
+      "path": "esp32/frontend/espeak/src/synthdata.h",
+      "type": "blob",
+      "sha": "311bc5e06477e207c3295f11b144695acc3dcd34",
+      "size": 1940
+    },
+    {
+      "path": "esp32/frontend/espeak/src/synthesize.h",
+      "type": "blob",
+      "sha": "ea50fbd4da11f58396504f8af0508c4eb9d813b9",
+      "size": 15058
+    },
+    {
+      "path": "esp32/frontend/espeak/src/tr_languages.c",
+      "type": "blob",
+      "sha": "333f1a79523879538f10457b8d9079aee38b0452",
+      "size": 72870
+    },
+    {
+      "path": "esp32/frontend/espeak/src/translate.c",
+      "type": "blob",
+      "sha": "8547ad96043db1bcb43108ca4dcf36d392d0496f",
+      "size": 53331
+    },
+    {
+      "path": "esp32/frontend/espeak/src/translate.h",
+      "type": "blob",
+      "sha": "28e19b3f4f599cd9876ba2fd79f18cbf281088f4",
+      "size": 31149
+    },
+    {
+      "path": "esp32/frontend/espeak/src/translateword.c",
+      "type": "blob",
+      "sha": "9382bca43e615536857e2b418b1c3593bfb44dde",
+      "size": 36954
+    },
+    {
+      "path": "esp32/frontend/espeak/src/translateword.h",
+      "type": "blob",
+      "sha": "f15ed65403dbad1ce13d8a463ed87afc1492709a",
+      "size": 1218
+    },
+    {
+      "path": "esp32/frontend/espeak/src/voice.h",
+      "type": "blob",
+      "sha": "ab079cd536a3e70ef353d60742fe6e8b1dbf504c",
+      "size": 5728
+    },
+    {
+      "path": "esp32/frontend/espeak/src/voices.c",
+      "type": "blob",
+      "sha": "a2f3e9a3db46edde7c55e9d37b50e4d5ba820580",
+      "size": 40993
+    },
+    {
+      "path": "esp32/frontend/espeak/src/wavegen.h",
+      "type": "blob",
+      "sha": "d4196d27a415a050191eff1c233334da08206324",
+      "size": 1791
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd",
+      "type": "tree",
+      "sha": "f3a397ecdc8985378164737c442ecaa1b62d4e50"
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/case.c",
+      "type": "blob",
+      "sha": "dd17dc4ffec9078d950aafc22abcb79332575c50",
+      "size": 127584
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/categories.c",
+      "type": "blob",
+      "sha": "f9b335589b14d8bba299f8711598d17eb03e06b8",
+      "size": 197003
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/ctype.c",
+      "type": "blob",
+      "sha": "ac6a37ea966d8789d1b6ba55f7c45d28bdbc07fc",
+      "size": 4692
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/include",
+      "type": "tree",
+      "sha": "adb0a30b4b5661caaa1798986d96d0f830734fc3"
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/include/ucd",
+      "type": "tree",
+      "sha": "73307a0a130eaa2dd4b01ca0d22a125a2d4a60dd"
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/include/ucd/ucd.h",
+      "type": "blob",
+      "sha": "b277d4c0ccbbc744d1b641bebe241a8cd569572b",
+      "size": 48525
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/proplist.c",
+      "type": "blob",
+      "sha": "9554b2036e3a1128dc3a1cc2ab7c647d98f6ac72",
+      "size": 128122
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/scripts.c",
+      "type": "blob",
+      "sha": "552be478c2125902a2cbea2fc7f2e474f9421ae6",
+      "size": 277601
+    },
+    {
+      "path": "esp32/frontend/espeak/ucd/tostring.c",
+      "type": "blob",
+      "sha": "b7a02dfd1924644a4cd0edb87360de84072d2fe5",
+      "size": 4459
+    },
+    {
+      "path": "esp32/frontend/ito_fe_idf.c",
+      "type": "blob",
+      "sha": "d568b9a0b3bc84d41f729e23480268711fb7d04a",
+      "size": 1113
+    },
+    {
+      "path": "esp32/frontend/ito_fe_idf.h",
+      "type": "blob",
+      "sha": "159e658540cde546590b09664f5a7cfe641dcd47",
+      "size": 161
+    },
+    {
+      "path": "esp32/frontend/ito_frontend.c",
+      "type": "blob",
+      "sha": "216bebd145052ac40b6482f79d04171bc62453ae",
+      "size": 37480
+    },
+    {
+      "path": "esp32/frontend/ito_frontend.h",
+      "type": "blob",
+      "sha": "9f80bca36359086a979f7b80a032caeeb88ac4bd",
+      "size": 4015
+    },
+    {
+      "path": "esp32/frontend/ito_mem.h",
+      "type": "blob",
+      "sha": "61844ee9305fa416a43073893f0e863790bb9db3",
+      "size": 627
+    },
+    {
+      "path": "esp32/frontend/ito_symbols.inc",
+      "type": "blob",
+      "sha": "094ee6f14901940d4182c7cbcb0a25b789a0ead5",
+      "size": 2716
+    },
+    {
+      "path": "esp32/frontend/linker.lf",
+      "type": "blob",
+      "sha": "8345133eeeb6d580d21750c787b93be3db0c792f",
+      "size": 272
+    },
+    {
+      "path": "esp32/frontend/test",
+      "type": "tree",
+      "sha": "ffa3f98dca503827ec494c251320f55c28d9d6cb"
+    },
+    {
+      "path": "esp32/frontend/test/es_cli.c",
+      "type": "blob",
+      "sha": "454b04e18c88d163681d37a0314e1a06328fd8d3",
+      "size": 443
+    },
+    {
+      "path": "esp32/frontend/test/fe_cli.c",
+      "type": "blob",
+      "sha": "4ac48201d799221c84908d5fd0beea496584ddfa",
+      "size": 2633
+    },
+    {
+      "path": "esp32/frontend/test/golden_single.tsv",
+      "type": "blob",
+      "sha": "d42856657b65ca42a6201069800a7e4cd739b491",
+      "size": 173449
+    },
+    {
+      "path": "esp32/frontend/test/golden_stream.tsv",
+      "type": "blob",
+      "sha": "0df1b7c835d49824004601c6a31a8aa10a168e3e",
+      "size": 48113
+    },
+    {
+      "path": "esp32/frontend/test/host_test_frontend.c",
+      "type": "blob",
+      "sha": "b01193598e2ecdc3768ada65cda5242df6faf23f",
+      "size": 6302
+    },
+    {
+      "path": "esp32/frontend/tools",
+      "type": "tree",
+      "sha": "2ca36ed8c93d187713b3791d873af10712c2fc48"
+    },
+    {
+      "path": "esp32/frontend/tools/diff_corpus.py",
+      "type": "blob",
+      "sha": "f3db183a5340367b524280f6a449e00d2970fa6c",
+      "size": 1472
+    },
+    {
+      "path": "esp32/frontend/tools/gen_fresh.py",
+      "type": "blob",
+      "sha": "601212d6fb8b1a2bf2a41f84e667cdb8c55f1fa6",
+      "size": 11120
+    },
+    {
+      "path": "esp32/frontend/tools/gen_fuzz.py",
+      "type": "blob",
+      "sha": "063b2549968c3329698a68f34de94ba12a607363",
+      "size": 1758
+    },
+    {
+      "path": "esp32/frontend/tools/gen_multi.py",
+      "type": "blob",
+      "sha": "ac299d6f080b11db1d5cebc5fba34c4e884f2673",
+      "size": 640
+    },
+    {
+      "path": "esp32/frontend/tools/gen_symbols.py",
+      "type": "blob",
+      "sha": "411e7977ee529ebc8497553168545a6c488b98df",
+      "size": 1000
+    },
+    {
+      "path": "esp32/frontend/tools/gen_unicode_fuzz.py",
+      "type": "blob",
+      "sha": "4a1bb835711ab6e43ed85c9ae44ba6ea6d7df5f2",
+      "size": 1460
+    },
+    {
+      "path": "esp32/frontend/tools/host_compare.py",
+      "type": "blob",
+      "sha": "6dba3b7b76c3bd665952a902633fc4fd3560ba66",
+      "size": 2910
+    },
+    {
+      "path": "esp32/frontend/tools/make_golden.py",
+      "type": "blob",
+      "sha": "9b255a6eb16252ccefe182c76e312ed64cff79e7",
+      "size": 1118
+    },
+    {
+      "path": "esp32/frontend/tools/make_reference.py",
+      "type": "blob",
+      "sha": "e49ab17887c17a15c1b90c645ede10944c8a1bc1",
+      "size": 2714
+    },
+    {
+      "path": "esp32/frontend/tools/make_stream_reference.py",
+      "type": "blob",
+      "sha": "ff79d90a47c522f62edc237ba68e1df9170afc34",
+      "size": 1776
+    },
+    {
+      "path": "esp32/frontend/tools/make_texts_bin.py",
+      "type": "blob",
+      "sha": "96e61c7d5758a894585f521fdc72172da284cba3",
+      "size": 812
+    },
+    {
+      "path": "esp32/frontend/tools/pack_data.py",
+      "type": "blob",
+      "sha": "8843bc051751677112a83edb96b9440e68db34e2",
+      "size": 1275
+    },
+    {
+      "path": "esp32/frontend/tools/qemu_run.sh",
+      "type": "blob",
+      "sha": "99d1ab89997e61fce7067fc431759920533cf9f9",
+      "size": 1507
+    },
+    {
+      "path": "esp32/frontend/tools/read_results.py",
+      "type": "blob",
+      "sha": "ab8d4df732b2617b59ebe6e33509b7c300dde85a",
+      "size": 1942
+    },
+    {
+      "path": "esp32/frontend/tools/serial_e2e.py",
+      "type": "blob",
+      "sha": "2f594998c9bf4083fe774ff52e65849d7cae67d3",
+      "size": 4792
+    },
+    {
+      "path": "esp32/frontend/tools/serial_fuzz.py",
+      "type": "blob",
+      "sha": "a4bfe8e3dc094ebe3efdb1d8bad36650be9113cd",
+      "size": 8115
+    },
+    {
+      "path": "esp32/frontend/tools/serial_ids.py",
+      "type": "blob",
+      "sha": "1146aa3c82d277d4005c97d0cc1dca13246d30c2",
+      "size": 3951
+    },
+    {
+      "path": "esp32/host",
+      "type": "tree",
+      "sha": "c8fb656352a4bfa0bb19eb8304a0691cab8b54cd"
+    },
+    {
+      "path": "esp32/host/Makefile",
+      "type": "blob",
+      "sha": "0d83926e80a64a2832feccb9f7d7299efd5388fa",
+      "size": 4067
+    },
+    {
+      "path": "esp32/host/gen_selftest.c",
+      "type": "blob",
+      "sha": "0f0b9e9f2e886552f1d507c1aad42401fb9900d8",
+      "size": 3642
+    },
+    {
+      "path": "esp32/host/golden",
+      "type": "tree",
+      "sha": "834278f5c80be9247cf558e5c4edf89a6fc6d5ec"
+    },
+    {
+      "path": "esp32/host/golden/g",
+      "type": "tree",
+      "sha": "2e13aeeafcb40f35c22b08157265382cd2915f60"
+    },
+    {
+      "path": "esp32/host/golden/g/ref0_w8a16.bin",
+      "type": "blob",
+      "sha": "d1249ee44d45ba120fdead4a6ec6aacd65918713",
+      "size": 6915055
+    },
+    {
+      "path": "esp32/host/golden/g/ref0_w8a8.bin",
+      "type": "blob",
+      "sha": "45720be366c16f84efcabbf431cc231482de6a32",
+      "size": 6915055
+    },
+    {
+      "path": "esp32/host/golden/ref0_w8a16.bin",
+      "type": "blob",
+      "sha": "d288f38ea134110133996f2e9f49e4a77815d7b9",
+      "size": 6751903
+    },
+    {
+      "path": "esp32/host/golden/ref0_w8a8.bin",
+      "type": "blob",
+      "sha": "53b56b38931bd566b364ab221142d96acd4fbeeb",
+      "size": 6751903
+    },
+    {
+      "path": "esp32/host/host_test_sched.c",
+      "type": "blob",
+      "sha": "6ca7e1d20425f55f36d422d951cc91c155e3e0ac",
+      "size": 15769
+    },
+    {
+      "path": "esp32/host/host_test_split",
+      "type": "blob",
+      "sha": "d65cec2b329bac462ae979e1dd1c336a3b47cead",
+      "size": 34144
+    },
+    {
+      "path": "esp32/host/host_test_split.c",
+      "type": "blob",
+      "sha": "ea3c4050d210226dc1b43523cb718c71243e6f03",
+      "size": 7884
+    },
+    {
+      "path": "esp32/host/host_test_v3.c",
+      "type": "blob",
+      "sha": "7d9797ee530e291b86662572ca9791bac12e6482",
+      "size": 25597
+    },
+    {
+      "path": "esp32/host/ito_batch.c",
+      "type": "blob",
+      "sha": "3aeab3db40cffa859cbbf61493d76ffc2ffbb73a",
+      "size": 2576
+    },
+    {
+      "path": "esp32/host/ito_cli.c",
+      "type": "blob",
+      "sha": "b34a12c5ee33ee16cd5017aab9021808b612fe39",
+      "size": 4886
+    },
+    {
+      "path": "esp32/host/opcount_v3.c",
+      "type": "blob",
+      "sha": "51df2400e00cab206d48278491cb360d1df1d1a4",
+      "size": 6110
+    },
+    {
+      "path": "esp32/host/w4_dump.c",
+      "type": "blob",
+      "sha": "544feb73c052019e152a35bd835b588ed55b731b",
+      "size": 2377
+    },
+    {
+      "path": "esp32/logs",
+      "type": "tree",
+      "sha": "df1f39ed12165439fbd91e5b7cf88fcf1e8fe8cd"
+    },
+    {
+      "path": "esp32/logs/README.md",
+      "type": "blob",
+      "sha": "6c160b4515f01a8a51e01c78bce1c94295774c3b",
+      "size": 5483
+    },
+    {
+      "path": "esp32/logs/board_crash_gdma_selftest_2026-10-08.log",
+      "type": "blob",
+      "sha": "acbab78bc08a876c4ba29c3ddc35173f1e1149f7",
+      "size": 102532
+    },
+    {
+      "path": "esp32/logs/board_crash_prebuilt_original_2026-10-08.log",
+      "type": "blob",
+      "sha": "bedd9aa25c7e048444985b72825fddf8cb28582e",
+      "size": 10931
+    },
+    {
+      "path": "esp32/logs/board_fixed_boot_2026-10-08.log",
+      "type": "blob",
+      "sha": "15a5e5c59a9d11e893cf7845e1e983886e3a1b02",
+      "size": 11871
+    },
+    {
+      "path": "esp32/logs/board_fixed_boot_and_tiers_2026-10-08.log",
+      "type": "blob",
+      "sha": "df15e08993fba180455442ea04d3d8f9bb2cac74",
+      "size": 18623
+    },
+    {
+      "path": "esp32/logs/board_run1_bench_nomem_2026-10-08.log",
+      "type": "blob",
+      "sha": "0b1cc25f1e0744fc24460be888a75462867e0ed3",
+      "size": 9948
+    },
+    {
+      "path": "esp32/logs/female_boot_wdt1_2026-10-09.log",
+      "type": "blob",
+      "sha": "85ce69132de38ca10739d7cfe87132457cd3ea55",
+      "size": 11885
+    },
+    {
+      "path": "esp32/logs/female_boot_wdt2_2026-10-09.log",
+      "type": "blob",
+      "sha": "09cfd398551fc92489765f5a19e7d17e9626d423",
+      "size": 11886
+    },
+    {
+      "path": "esp32/logs/female_stats_2026-10-09.log",
+      "type": "blob",
+      "sha": "0da05077a9861733cc43e5ad7a882a290e2ff16f",
+      "size": 13257
+    },
+    {
+      "path": "esp32/logs/male_boot_2026-10-09.log",
+      "type": "blob",
+      "sha": "d167a4c79dbb751ec4d47e38bcf080e959892b3d",
+      "size": 11885
+    },
+    {
+      "path": "esp32/logs/male_tiers_2026-10-09.log",
+      "type": "blob",
+      "sha": "26cc37e27f9a29f36b568d98d2f5704620a56582",
+      "size": 22341
+    },
+    {
+      "path": "esp32/logs/male_tiers_ABORTED_cmds_sent_during_reboot_2026-10-09.log",
+      "type": "blob",
+      "sha": "df2393d634e50d78fa39dad3c2770df09e3dee03",
+      "size": 11468
+    },
+    {
+      "path": "esp32/logs/male_tiers_ABORTED_overlapping_cmds_2026-10-09.log",
+      "type": "blob",
+      "sha": "4adfc3e51865a78a0726df41a8c3e9458fc45836",
+      "size": 15835
+    },
+    {
+      "path": "esp32/prebuilt",
+      "type": "tree",
+      "sha": "5d3cd34fc22d076bc760a68777d3b7ecf82365b5"
+    },
+    {
+      "path": "esp32/prebuilt/ito_app_frontend_merged.bin",
+      "type": "blob",
+      "sha": "848932a3aad37ac966af60820004ae4004643432",
+      "size": 1013744
+    },
+    {
+      "path": "esp32/prebuilt/ito_app_merged.bin",
+      "type": "blob",
+      "sha": "38c87485aee4bbd135c8e75a8833be1867f958db",
+      "size": 476928
+    },
+    {
+      "path": "esp32/tools",
+      "type": "tree",
+      "sha": "948db4cf1e55e2fdbf1c13cd08a6bbaad33b1f81"
+    },
+    {
+      "path": "esp32/tools/build_fw.sh",
+      "type": "blob",
+      "sha": "1bf9048dd9edebb3ab38a56a195e82a5b8874875",
+      "size": 1632
+    },
+    {
+      "path": "esp32/tools/chip_wav.py",
+      "type": "blob",
+      "sha": "5601b42d693a82a9a8b0468f8bf0fa2042ea6653",
+      "size": 2976
+    },
+    {
+      "path": "esp32/tools/estimate_v3.py",
+      "type": "blob",
+      "sha": "d05d148a582d57b50386e3e0b2c6420afa7477ee",
+      "size": 5278
+    },
+    {
+      "path": "esp32/tools/fetch_weights.sh",
+      "type": "blob",
+      "sha": "2ed64a9e230b1c74953b016f118ae438b1235003",
+      "size": 1818
+    },
+    {
+      "path": "esp32/tools/flash.sh",
+      "type": "blob",
+      "sha": "6e8e093fecda9ed3319b49c1b269a9522c345518",
+      "size": 2903
+    },
+    {
+      "path": "esp32/tools/i4_to_i8.py",
+      "type": "blob",
+      "sha": "b0eb186d8a3e8fa19fb78748b2855ff22f4b2ce2",
+      "size": 2682
+    },
+    {
+      "path": "esp32/tools/icount_estimate.py",
+      "type": "blob",
+      "sha": "1cd468eb3a82131dd89e04299e9871aa20614e98",
+      "size": 9258
+    },
+    {
+      "path": "esp32/tools/int4_check.py",
+      "type": "blob",
+      "sha": "e3568ee558e56409be55cb9d32cd35ba4b41f63f",
+      "size": 4647
+    },
+    {
+      "path": "esp32/tools/qemu",
+      "type": "tree",
+      "sha": "5f71375ff6189f44d9a5f8c492a4553cf002b00f"
+    },
+    {
+      "path": "esp32/tools/qemu/icount_profile.sh",
+      "type": "blob",
+      "sha": "e27a67d597bcabf7539ccdf3d2a97313ed9d8882",
+      "size": 2833
+    },
+    {
+      "path": "esp32/tools/qemu/qemu_client.py",
+      "type": "blob",
+      "sha": "44481522382659b838da6386a39a22b7ec03c866",
+      "size": 3272
+    },
+    {
+      "path": "esp32/tools/qemu/run_qemu.sh",
+      "type": "blob",
+      "sha": "068d558ceaf494125c6919030f48b13c9b858467",
+      "size": 4118
+    },
+    {
+      "path": "esp32/tools/say.py",
+      "type": "blob",
+      "sha": "3a1917398649a44509e6b2d741e6468e1ab510ab",
+      "size": 3225
+    },
+    {
+      "path": "esp32/tools/sched_eval.py",
+      "type": "blob",
+      "sha": "94f0e4131b7428544be079bf20eb70ba89f40ec9",
+      "size": 4744
+    },
+    {
+      "path": "esp32/tools/stress",
+      "type": "tree",
+      "sha": "4947238692841dcdd84b0e4a91309be30568fa3d"
+    },
+    {
+      "path": "esp32/tools/stress/CMakeLists.txt",
+      "type": "blob",
+      "sha": "5516181ab41c0a25141fa583080d05d3111fb374",
+      "size": 103
+    },
+    {
+      "path": "esp32/tools/stress/README.md",
+      "type": "blob",
+      "sha": "d5ce50e855158231d51b79c90c649c1f0920b1ac",
+      "size": 2752
+    },
+    {
+      "path": "esp32/tools/stress/main",
+      "type": "tree",
+      "sha": "4e933cedac6ca697b4d76eef3f2d260864cf999b"
+    },
+    {
+      "path": "esp32/tools/stress/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "34ce9809ae9e7ae4b37f1d723c624b505146b392",
+      "size": 212
+    },
+    {
+      "path": "esp32/tools/stress/main/dot_rows_s3.S",
+      "type": "blob",
+      "sha": "8664be32427e6a6420e9fdaa8154383c65306884",
+      "size": 4167
+    },
+    {
+      "path": "esp32/tools/stress/main/stress.c",
+      "type": "blob",
+      "sha": "a5a6306dc794a2913d0d1619fb78ced681daba62",
+      "size": 7814
+    },
+    {
+      "path": "esp32/tools/stress/partitions.csv",
+      "type": "blob",
+      "sha": "42681ec8c106da94c3c6c1de3ee86ba2450c96a6",
+      "size": 814
+    },
+    {
+      "path": "esp32/tools/stress/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "40129cd1664ae391f06f7c7c5ba98309078dba65",
+      "size": 1674
+    },
+    {
+      "path": "esp32/tools/trace_sim.py",
+      "type": "blob",
+      "sha": "623e6784c25e5bc5fe176deebc4ed353fe78dd9c",
+      "size": 8432
+    },
+    {
+      "path": "esp32/tools/trace_table.py",
+      "type": "blob",
+      "sha": "4d06c69fd3813b747ae876a48bab48736577e257",
+      "size": 1756
+    },
+    {
+      "path": "eval",
+      "type": "tree",
+      "sha": "c7f76a56aef3f0922afa3c810fad48c6b5f1b968"
+    },
+    {
+      "path": "eval/stream_check.py",
+      "type": "blob",
+      "sha": "4ea31c7895eae0cd7785346576502c5191bd8a64",
+      "size": 2226
+    },
+    {
+      "path": "ito",
+      "type": "tree",
+      "sha": "9c89a981f044966b1c51a286644e4cd35c8966c1"
+    },
+    {
+      "path": "ito/__init__.py",
+      "type": "blob",
+      "sha": "ca76f8ff42e8be0966dae5c7c42dd37e1d0ca3bb",
+      "size": 669
+    },
+    {
+      "path": "ito/__main__.py",
+      "type": "blob",
+      "sha": "4e28416e104515e90fca4b69cc60d0c61fd15d61",
+      "size": 30
+    },
+    {
+      "path": "ito/cli.py",
+      "type": "blob",
+      "sha": "daeb613ceb94d55445bbda980ef5586a43da6c33",
+      "size": 3161
+    },
+    {
+      "path": "ito/front.py",
+      "type": "blob",
+      "sha": "b956330521a41546b9f95e9309687997ea4602dd",
+      "size": 6544
+    },
+    {
+      "path": "ito/layers.py",
+      "type": "blob",
+      "sha": "27c3d50851e1e063c1aa33a31baf37f2ca57b3a6",
+      "size": 5393
+    },
+    {
+      "path": "ito/stylepred.py",
+      "type": "blob",
+      "sha": "482a0b95a3cde3e2f26453265d1c6cc2a8defb70",
+      "size": 1451
+    },
+    {
+      "path": "ito/synth.py",
+      "type": "blob",
+      "sha": "52cb5f5ad7280e89278ab5b7022b864fbfca6cbe",
+      "size": 11309
+    },
+    {
+      "path": "ito/text.py",
+      "type": "blob",
+      "sha": "6a2a7c462e3ade3cab82ac089f7af5598f0149b6",
+      "size": 3566
+    },
+    {
+      "path": "ito/vocoder.py",
+      "type": "blob",
+      "sha": "176b25ff43938ed4be3eccf6fb2e8238c15e1750",
+      "size": 4013
+    },
+    {
+      "path": "ito/weights.py",
+      "type": "blob",
+      "sha": "b5880e88a80aba7f4ab735484807232650443add",
+      "size": 5063
+    },
+    {
+      "path": "models",
+      "type": "tree",
+      "sha": "6245cbbea890d415b026cdd04fa53a3512cc53b6"
+    },
+    {
+      "path": "models/LICENSE-WEIGHTS",
+      "type": "blob",
+      "sha": "90337c4d361bf0148a29a94f1d5664a0bae3f9c2",
+      "size": 1674
+    },
+    {
+      "path": "models/README.md",
+      "type": "blob",
+      "sha": "48251aa186a061628f502d26cf05c66370102661",
+      "size": 2511
+    },
+    {
+      "path": "models/TERMS.md",
+      "type": "blob",
+      "sha": "aa874401550c884745519598fe5e28212219f108",
+      "size": 1991
+    },
+    {
+      "path": "pyproject.toml",
+      "type": "blob",
+      "sha": "55bf585264479a60f81215b2de0804780783c8d0",
+      "size": 761
+    },
+    {
+      "path": "results",
+      "type": "tree",
+      "sha": "a1ce6d4e78dc8d9c5fdc5807bec88fccfe2e1a27"
+    },
+    {
+      "path": "results/README.md",
+      "type": "blob",
+      "sha": "261dba10e5e70596c9ac99aee95c01cfe3ee56c7",
+      "size": 4871
+    },
+    {
+      "path": "results/blind10",
+      "type": "tree",
+      "sha": "4523289207846e058161d107692220ddaa008440"
+    },
+    {
+      "path": "results/blind10/ratings.json",
+      "type": "blob",
+      "sha": "038d046c45463291a2a2a4c952b2aec7a57aeaf4",
+      "size": 1048
+    },
+    {
+      "path": "results/blind8",
+      "type": "tree",
+      "sha": "6e3c0d986b31ed544423528ee255bd7334dca88f"
+    },
+    {
+      "path": "results/blind8/ratings.json",
+      "type": "blob",
+      "sha": "f39be86a92c947d5a6580390ebba3c2617a69e81",
+      "size": 1304
+    },
+    {
+      "path": "results/blind9",
+      "type": "tree",
+      "sha": "12e5ec52f9c86f7fd5c0669e69a62c6891ee1b28"
+    },
+    {
+      "path": "results/blind9/audio",
+      "type": "tree",
+      "sha": "1fd2b8d513d9c70561fb8c0271cbdacf3e9238df"
+    },
+    {
+      "path": "results/blind9/audio/ito",
+      "type": "tree",
+      "sha": "2fb813b4bff67e0376c7cef6d2d5b125c6ccd276"
+    },
+    {
+      "path": "results/blind9/audio/ito/01.wav",
+      "type": "blob",
+      "sha": "6e87a135c7917976cba0b07da70dd48b83e557b1",
+      "size": 238844
+    },
+    {
+      "path": "results/blind9/audio/ito/02.wav",
+      "type": "blob",
+      "sha": "5b69dd95e25bc74f9cd6e5e8a2685be1a928ba22",
+      "size": 247484
+    },
+    {
+      "path": "results/blind9/audio/ito/03.wav",
+      "type": "blob",
+      "sha": "593df884c7f73d05aa3d94702b680c65f479da86",
+      "size": 497444
+    },
+    {
+      "path": "results/blind9/audio/ito/04.wav",
+      "type": "blob",
+      "sha": "dec881aba800e3c1cb93a93bae159a0aabd5d88a",
+      "size": 333404
+    },
+    {
+      "path": "results/blind9/audio/ito/05.wav",
+      "type": "blob",
+      "sha": "a44066e2ab0fad2db73ab0d3d5cf8f6dc46e2ac8",
+      "size": 286844
+    },
+    {
+      "path": "results/blind9/audio/ito/06.wav",
+      "type": "blob",
+      "sha": "910c0530583aed520bb1d21bbea1a4a053505b02",
+      "size": 202844
+    },
+    {
+      "path": "results/blind9/audio/ito/07.wav",
+      "type": "blob",
+      "sha": "c90dfbc9c4f1b62b018d22b69335593e30c0753a",
+      "size": 259964
+    },
+    {
+      "path": "results/blind9/audio/ito/08.wav",
+      "type": "blob",
+      "sha": "e3c88ca50ff7570600488c4a08dcb15b8a6e298d",
+      "size": 301964
+    },
+    {
+      "path": "results/blind9/audio/teacher",
+      "type": "tree",
+      "sha": "6909329d28db85490b0f0e6a07b57783f0852d17"
+    },
+    {
+      "path": "results/blind9/audio/teacher/01.wav",
+      "type": "blob",
+      "sha": "62da3d15fcedd6ec9ffdc7cac2e17388cfe9ab65",
+      "size": 239564
+    },
+    {
+      "path": "results/blind9/audio/teacher/02.wav",
+      "type": "blob",
+      "sha": "76475105711b506a152dae08df93b21542664eb0",
+      "size": 256604
+    },
+    {
+      "path": "results/blind9/audio/teacher/03.wav",
+      "type": "blob",
+      "sha": "e70a52d2179c7b651d01c82e0ed780c21cfac128",
+      "size": 439144
+    },
+    {
+      "path": "results/blind9/audio/teacher/04.wav",
+      "type": "blob",
+      "sha": "b8af5cc88c51dd94dcd18563bab5b2d4c8dedf53",
+      "size": 352844
+    },
+    {
+      "path": "results/blind9/audio/teacher/05.wav",
+      "type": "blob",
+      "sha": "e1ff76fae54147143afe7e90667903f9f793f010",
+      "size": 297884
+    },
+    {
+      "path": "results/blind9/audio/teacher/06.wav",
+      "type": "blob",
+      "sha": "beb1c5a16acf3c0beffcfba474534cc2e7cab3d2",
+      "size": 188444
+    },
+    {
+      "path": "results/blind9/audio/teacher/07.wav",
+      "type": "blob",
+      "sha": "bebb657d66f2ea3b765d25f581b815598527eee6",
+      "size": 254444
+    },
+    {
+      "path": "results/blind9/audio/teacher/08.wav",
+      "type": "blob",
+      "sha": "82ffc5a7166903ae9199098f28efc0540c18c088",
+      "size": 299564
+    },
+    {
+      "path": "results/blind9/metrics.json",
+      "type": "blob",
+      "sha": "933d209dac08e56d78334e09e8a05a4eea3f4ec0",
+      "size": 25475
+    },
+    {
+      "path": "results/blind9/ratings.json",
+      "type": "blob",
+      "sha": "ad1d3b78c2a2bce7e98121d56d971967947db54b",
+      "size": 4084
+    },
+    {
+      "path": "results/blind9/sentences.json",
+      "type": "blob",
+      "sha": "6a4454cea3a8af08a04c455613c1397c494dd1bc",
+      "size": 1317
+    },
+    {
+      "path": "results/chip",
+      "type": "tree",
+      "sha": "9aba475e63ba8bc641640367499a796147432138"
+    },
+    {
+      "path": "results/chip/estimates.md",
+      "type": "blob",
+      "sha": "17ae896a89760e16f356e6d4c4b8de99f0b5b21d",
+      "size": 1805
+    },
+    {
+      "path": "results/chip/estimates_3oct.txt",
+      "type": "blob",
+      "sha": "5db0a7dae43736986c12ad413215b966e467507e",
+      "size": 6351
+    },
+    {
+      "path": "results/chip/estimates_5oct.txt",
+      "type": "blob",
+      "sha": "7dce7390a94d790e0f8d33363193c6f7cb835c2d",
+      "size": 60195
+    },
+    {
+      "path": "results/chip/host_test_a16.log",
+      "type": "blob",
+      "sha": "aa59cc1474cb8ebac550a981498930f554129c16",
+      "size": 7780
+    },
+    {
+      "path": "results/chip/host_test_a16_male.log",
+      "type": "blob",
+      "sha": "3c3a80033a61af0f53dc61796bea6f24ced4bef6",
+      "size": 7779
+    },
+    {
+      "path": "results/chip/host_test_a8.log",
+      "type": "blob",
+      "sha": "89edc5557671d00f33a8a0ffe42a8403878723df",
+      "size": 7776
+    },
+    {
+      "path": "results/chip/host_test_a8_male.log",
+      "type": "blob",
+      "sha": "085542b441ce572aa5c234320026e2d45693479c",
+      "size": 7775
+    },
+    {
+      "path": "results/chip/host_test_sched.log",
+      "type": "blob",
+      "sha": "f1b926f51f26c77cecf86445af628df5742b667e",
+      "size": 1379
+    },
+    {
+      "path": "results/chip/int4",
+      "type": "tree",
+      "sha": "e43edcc758f5568ccc3241701323183186a2e446"
+    },
+    {
+      "path": "results/chip/int4/host_test_a16_female_int4.log",
+      "type": "blob",
+      "sha": "2b4537d41e04394c839f82cc0c154b62f68b5abb",
+      "size": 7797
+    },
+    {
+      "path": "results/chip/int4/host_test_a16_female_light.log",
+      "type": "blob",
+      "sha": "c5302426e4abf30e530fc4e8e85d9ffc76e048c6",
+      "size": 7793
+    },
+    {
+      "path": "results/chip/int4/host_test_a16_male_int4.log",
+      "type": "blob",
+      "sha": "c100d3472176a959a1666666a99af220dc3a037a",
+      "size": 7796
+    },
+    {
+      "path": "results/chip/int4/host_test_a16_male_light.log",
+      "type": "blob",
+      "sha": "7c2996fcf8f1bbb1fbae053f698d4bfa9dea046f",
+      "size": 7792
+    },
+    {
+      "path": "results/chip/int4/host_test_a8_female_int4.log",
+      "type": "blob",
+      "sha": "ecbad3fa09c4dc4aa47b774ff8f63b8f796142f4",
+      "size": 7792
+    },
+    {
+      "path": "results/chip/int4/host_test_a8_female_light.log",
+      "type": "blob",
+      "sha": "434b792a357d9a7d19ebb36895d70114178f40f1",
+      "size": 7792
+    },
+    {
+      "path": "results/chip/int4/host_test_a8_male_int4.log",
+      "type": "blob",
+      "sha": "399575ceb8be9e7fc773d6b863da7e446f4c8575",
+      "size": 7791
+    },
+    {
+      "path": "results/chip/int4/host_test_a8_male_light.log",
+      "type": "blob",
+      "sha": "58504bbbddf54e5b5a1b3024e20f3362ba2c3da0",
+      "size": 7791
+    },
+    {
+      "path": "results/chip/int4/int4_check_female_int4.log",
+      "type": "blob",
+      "sha": "d0c9287c14c4e2885d2d2457cce97b5e0e4e5e86",
+      "size": 1241
+    },
+    {
+      "path": "results/chip/int4/int4_check_female_light.log",
+      "type": "blob",
+      "sha": "2d79310fc521668452a9d9ea553b5da1e32ed2ae",
+      "size": 1071
+    },
+    {
+      "path": "results/chip/int4/int4_check_male_int4.log",
+      "type": "blob",
+      "sha": "71dde1271323dfeb808f27bbc7e923845dd99102",
+      "size": 1241
+    },
+    {
+      "path": "results/chip/int4/int4_check_male_light.log",
+      "type": "blob",
+      "sha": "0cbe937406d25a7d88b94985c64ac990d74ecf9d",
+      "size": 1071
+    },
+    {
+      "path": "results/chip/int4/pesq_vs_int8.txt",
+      "type": "blob",
+      "sha": "df22b27759c963e662016171acb5bbe22ecd763e",
+      "size": 1547
+    },
+    {
+      "path": "results/chip/int4/qemu_int4_female.log",
+      "type": "blob",
+      "sha": "f7abb1c3d3332519233bcea36e06fd5c9e366170",
+      "size": 10249
+    },
+    {
+      "path": "results/chip/int4/qemu_int4_male.log",
+      "type": "blob",
+      "sha": "562776439e9434815a0ea42ceb3b5e1dad482b62",
+      "size": 10266
+    },
+    {
+      "path": "results/chip/int4/quality_c_female_int4.log",
+      "type": "blob",
+      "sha": "3ca117a2892faa4073bce694ddd1adca1449e011",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/int4/quality_c_female_light.log",
+      "type": "blob",
+      "sha": "c1bbf0d1747940024a549ee1e84e3ee6bd014afa",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/int4/quality_c_male_int4.log",
+      "type": "blob",
+      "sha": "17cdc5323a257433c991be0d78cb07998f8b0fad",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/int4/quality_c_male_light.log",
+      "type": "blob",
+      "sha": "54d2e95a0ad0806a3fe305eef93fa2a590349fba",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/int4/quality_female_int4.json",
+      "type": "blob",
+      "sha": "cd9105c077c5adade6b470117d62d2dcb33e7719",
+      "size": 4205
+    },
+    {
+      "path": "results/chip/int4/quality_female_light.json",
+      "type": "blob",
+      "sha": "e8080d6a80b1c4cacf649ef55cc9c1aa10d0ea63",
+      "size": 4202
+    },
+    {
+      "path": "results/chip/int4/quality_male_int4.json",
+      "type": "blob",
+      "sha": "1f8602dc372140ce9602561424155b699d211706",
+      "size": 4213
+    },
+    {
+      "path": "results/chip/int4/quality_male_light.json",
+      "type": "blob",
+      "sha": "fdee2fa45387791a32fba8471ba17bac2d90db5f",
+      "size": 4208
+    },
+    {
+      "path": "results/chip/opcount.log",
+      "type": "blob",
+      "sha": "2dcd665218d0c6ae64f8f053efe5f946d5c6f689",
+      "size": 1825
+    },
+    {
+      "path": "results/chip/opcount_male.log",
+      "type": "blob",
+      "sha": "58d30367e7eef4f96bce4970a483b8ee14593972",
+      "size": 1825
+    },
+    {
+      "path": "results/chip/qemu_icprof_female.log.xz",
+      "type": "blob",
+      "sha": "0354a4838a8f6b35ade3b32f40c5b06ca6b0fbb2",
+      "size": 329424
+    },
+    {
+      "path": "results/chip/qemu_icprof_female_int4.log.xz",
+      "type": "blob",
+      "sha": "6d451b0286af5821adab8519c9c01bb922f0d366",
+      "size": 327808
+    },
+    {
+      "path": "results/chip/qemu_icprof_female_light.log.xz",
+      "type": "blob",
+      "sha": "ace0628b6173aba43dfff4b87ad7ef95628f1dbc",
+      "size": 314948
+    },
+    {
+      "path": "results/chip/qemu_icprof_male.log.xz",
+      "type": "blob",
+      "sha": "a87654df5768cb2820b2c40de4a8847e59da57df",
+      "size": 330712
+    },
+    {
+      "path": "results/chip/qemu_icprof_male_int4.log.xz",
+      "type": "blob",
+      "sha": "b797776c7118ae8be117fe8c0b49458288f44715",
+      "size": 328208
+    },
+    {
+      "path": "results/chip/qemu_icprof_male_light.log.xz",
+      "type": "blob",
+      "sha": "e3403e2489489304634f03047f8bc47f7329afdf",
+      "size": 315368
+    },
+    {
+      "path": "results/chip/qemu_modes_female.log",
+      "type": "blob",
+      "sha": "bf4921f7b2a3e3a829748d2988aa995d975d550a",
+      "size": 18657
+    },
+    {
+      "path": "results/chip/qemu_modes_male.log",
+      "type": "blob",
+      "sha": "58034f6f1f2c98d0fe06a8d7ad41a956da2af066",
+      "size": 18660
+    },
+    {
+      "path": "results/chip/qemu_rtf_female.log",
+      "type": "blob",
+      "sha": "f4e229217189a729e18bbff1d923d51891ba3d2b",
+      "size": 9314
+    },
+    {
+      "path": "results/chip/qemu_rtf_male.log",
+      "type": "blob",
+      "sha": "b47953ff5d7c18fbd26ab274923a6d64e25a716d",
+      "size": 9317
+    },
+    {
+      "path": "results/chip/qemu_sets_female.log",
+      "type": "blob",
+      "sha": "e93b231fe9d149af4c3a24ec79865cbf2eae5d4b",
+      "size": 22778
+    },
+    {
+      "path": "results/chip/qemu_sets_male.log",
+      "type": "blob",
+      "sha": "0d27b32634a633c570d79033b949f59f661717a1",
+      "size": 22776
+    },
+    {
+      "path": "results/chip/qemu_v3.log",
+      "type": "blob",
+      "sha": "69da5987ff3d891f8d79a712a05e061f821dafb1",
+      "size": 8742
+    },
+    {
+      "path": "results/chip/quality.json",
+      "type": "blob",
+      "sha": "62ff40a15ca2348f0fc43c90b3189252af106e7a",
+      "size": 4189
+    },
+    {
+      "path": "results/chip/quality_c.log",
+      "type": "blob",
+      "sha": "85f4a2c49d6e98789490d3ac44d8030d84e963ad",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/quality_c_male.log",
+      "type": "blob",
+      "sha": "f382314100abf1766ed033db92e94f5fd6335056",
+      "size": 1552
+    },
+    {
+      "path": "results/chip/quality_male.json",
+      "type": "blob",
+      "sha": "e902b8a0cf70c8955c9e193c364f382fce7b537d",
+      "size": 4194
+    },
+    {
+      "path": "samples",
+      "type": "tree",
+      "sha": "2a162eaa28e2e489947db8ce92e306e94308ae1f"
+    },
+    {
+      "path": "samples/01.wav",
+      "type": "blob",
+      "sha": "91216265953a865ffdd5d30ebc580607f418c8ba",
+      "size": 261044
+    },
+    {
+      "path": "samples/02.wav",
+      "type": "blob",
+      "sha": "36d1f6edf95b427e1c82ed9ea9916a4af15891d7",
+      "size": 271244
+    },
+    {
+      "path": "samples/03.wav",
+      "type": "blob",
+      "sha": "0c0438645660ac5a538580f4316581bc14aaabf0",
+      "size": 487244
+    },
+    {
+      "path": "samples/04.wav",
+      "type": "blob",
+      "sha": "9128abbfe712080f0423287a4fe1d35c041bcb14",
+      "size": 355844
+    },
+    {
+      "path": "samples/05.wav",
+      "type": "blob",
+      "sha": "0869e29504c21435de13cc1b49bfd00ace697397",
+      "size": 349844
+    },
+    {
+      "path": "samples/06.wav",
+      "type": "blob",
+      "sha": "6ddd2c992a6fc0016bda0a159b0bbb899b63140e",
+      "size": 232244
+    },
+    {
+      "path": "samples/07.wav",
+      "type": "blob",
+      "sha": "fcde21b6377e11a98fce10e2f427c5fcdf9dc397",
+      "size": 278444
+    },
+    {
+      "path": "samples/08.wav",
+      "type": "blob",
+      "sha": "ac502cb88e8e94d23b12ecfbd62f2e84b68df2f7",
+      "size": 318644
+    }
+  ]
+}

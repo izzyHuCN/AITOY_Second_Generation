@@ -1,0 +1,257 @@
+{
+  "self_excluded": true,
+  "count": 50,
+  "files": [
+    {
+      "path": "audit_sources.py",
+      "bytes": 6174,
+      "sha256": "3ef737b02214e4d6f781223b4d46a0e1de2088cf5de309c0bc1732b21b2a3a83"
+    },
+    {
+      "path": "EXECUTION_STATE.json",
+      "bytes": 2484,
+      "sha256": "3eff1bb54337312f4d2a7349cb04622558a4fcf07badd15e2f12d732b9c23d67"
+    },
+    {
+      "path": "first-audit-failure.json",
+      "bytes": 905,
+      "sha256": "e0df78d22d917a73bbc42cb418d21a6b8808ed500d0fbf47b80743b732c773db"
+    },
+    {
+      "path": "links.json",
+      "bytes": 6598,
+      "sha256": "63adf2b903d49a4da86e128bf6b19bbb6ad399ffd5909c2a0d2607702b8d0680"
+    },
+    {
+      "path": "metadata/babytalk-tree.json",
+      "bytes": 49207,
+      "sha256": "01dcdc488d85efb27a68361b6a0a327962300c327ec6088ea9357a1011e6be96"
+    },
+    {
+      "path": "metadata/conformer-tree.json",
+      "bytes": 31336,
+      "sha256": "13cf3157d3d98f5d7131502ce37f8b37986ab2bc7f947c2a57f681d660114f01"
+    },
+    {
+      "path": "metadata/ito-tree.json",
+      "bytes": 55750,
+      "sha256": "6bf6ef0cc488e6ad6f56f075b8e9786ddd502a06f5e5d699a2f6f4eab3eacdc5"
+    },
+    {
+      "path": "metadata/ivy-tree.json",
+      "bytes": 71592,
+      "sha256": "b2b4c58448b198a69b28dc499eb3e79951750f3fdf9dd79e1bdf30b7a8ff286d"
+    },
+    {
+      "path": "metadata/oido-tree.json",
+      "bytes": 41867,
+      "sha256": "f77edaa650217aefd0c48cf7b3f0f4e37bce65555645f325508be36a84e849d4"
+    },
+    {
+      "path": "metadata/pico-tree.json",
+      "bytes": 15583,
+      "sha256": "72ecdaee973edbcebfadd59c39e066bec0f87759cd004f0ed95632dd01b28023"
+    },
+    {
+      "path": "metadata/sanotts-tree.json",
+      "bytes": 519123,
+      "sha256": "c460fa0520d83dde85b5adae4584b58bd1d781058d50148a17da276af86db381"
+    },
+    {
+      "path": "metadata/whistle-tree.json",
+      "bytes": 12889,
+      "sha256": "52534d5a52747eef18ebe41fabf54dad413c8c2ebfe308cc196e365334de22a7"
+    },
+    {
+      "path": "old-spot-hardware-evidence.json",
+      "bytes": 933,
+      "sha256": "c68b0bada91312356b04b9bfc1098e83b11ca0cfe603991f1ceeec0fa4b99185"
+    },
+    {
+      "path": "source-and-budget-audit.json",
+      "bytes": 13648,
+      "sha256": "e37f0f8cc1f4273f24a76f6f98ec5f26fb56e94c39f270beb8ef90708b2ae9c9"
+    },
+    {
+      "path": "source-index.json",
+      "bytes": 13080,
+      "sha256": "2288998ece8891c28994dbb9fc593e024cfa0330377e1a1970685496c43bd1fb"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/LICENSE.MIT",
+      "bytes": 4113,
+      "sha256": "2f544ceb6a679cf706652c9df3bf8a6753197ee36456ba61665d97fbed43210e"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/firmware/main/CMakeLists.txt",
+      "bytes": 532,
+      "sha256": "0939bfa43b1c8916ea1d628026def4a3864c3e6f51238e38988cf03d8ce16469"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/measurements/README.md",
+      "bytes": 1958,
+      "sha256": "d4b0d18a9afcf4be95da332508cf345d4f41ce4185c75d88767871cd43f3ccf7"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/README.md",
+      "bytes": 4196,
+      "sha256": "879d22c9c395d6226f6ed7e3502d025f6e92f8363277a2e98c7220683d99d3b2"
+    },
+    {
+      "path": "sources/andrisgauracs/whistle-esp32/README.md",
+      "bytes": 13579,
+      "sha256": "a94b7171aa61e5e16e2d766bf1afa978c246a6d0f998348646de3ce423f147d7"
+    },
+    {
+      "path": "sources/DiUS/esp-picotts/README.md",
+      "bytes": 4733,
+      "sha256": "2511feea024a21e8ab178367619149b756b6304b4af227b80e0805e2e83e2fea"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/docs/MEMORY_BUDGET.md",
+      "bytes": 6326,
+      "sha256": "4af2a2b94da190231e681214756c2c142792fedfc85c5dcdca109af91704600a"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/README.md",
+      "bytes": 8525,
+      "sha256": "21192884ae39c75333b03e0807bd521474cabdcda712104446c0c6ee3d9b50fb"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/THIRD_PARTY.md",
+      "bytes": 9361,
+      "sha256": "16dd4994e385174a5412699b3e626e98e7c96e110e5d4a6f4821e51c30ebe7e9"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/esp32/firmware/partitions.csv",
+      "bytes": 1068,
+      "sha256": "95417bba987a7e7597ba0732eb29bf9db86298434c4e4cd52347bde2469af7ea"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/esp32/FRONTEND.md",
+      "bytes": 16396,
+      "sha256": "52a03d2907033a6b923adb6e34c1e5d8a3ae467e33bd27bde3736d41cbc00632"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/README.md",
+      "bytes": 58299,
+      "sha256": "91cff67232c068b424ff2ac7bafcd59cff5b635b137e76dc45d8b76406d4d396"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/esp32/firmware/partitions.csv",
+      "bytes": 300,
+      "sha256": "40df41d9d0748de7e5721ad8413b26d327f475c7931a90e54b3d1efe03e05b56"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/models/LICENSE-WEIGHTS",
+      "bytes": 3503,
+      "sha256": "d740e1f8efbc5dd6700017733336cd025fe04e19403e306b0bc002721d3c3233"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/models/TERMS.md",
+      "bytes": 2003,
+      "sha256": "1a873472687617cdf65f6bd6a2094d80898d53b06c616f2fab2203771bfa484e"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/README.md",
+      "bytes": 36214,
+      "sha256": "5c7c83b379da4707081717795beffd8ce174ed06690c96ed84bb30c83a9bbf86"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/results/v2/numbers.json",
+      "bytes": 2104,
+      "sha256": "3af4e951014389ff7e7e0fe7e387c2c96b7659f7be369572734c1822b140d57f"
+    },
+    {
+      "path": "sources/lspr98/conformer-stt-s3/checkpoints/README.md",
+      "bytes": 2984,
+      "sha256": "3cd91666745cda4441f29e932cecc60b301b2f7be99820bd4373d17c5cd9c01c"
+    },
+    {
+      "path": "sources/lspr98/conformer-stt-s3/README.md",
+      "bytes": 23635,
+      "sha256": "cbecd9f574567874a84f2f27274d1a8cc9c8ef8673bba7b40e1c0d113f042050"
+    },
+    {
+      "path": "sources/Milliwatt-Labs/leokani-arduino/NOTICE.md",
+      "bytes": 3453,
+      "sha256": "b1fa5771b27221cb2b8c2e0d3224037ca8b3879f74cea14c70995ef11a1cc928"
+    },
+    {
+      "path": "sources/Milliwatt-Labs/leokani-arduino/README.md",
+      "bytes": 4724,
+      "sha256": "8a3f0da98145cece06a20c02d8c7589a08fc0ef1d4e6989326b76ca786e2d0f7"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/README.md",
+      "bytes": 8239,
+      "sha256": "b7112fad676384326afa20b12086e466be86af91e42d93e7aff814a8fc04966a"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/CMakeLists.txt",
+      "bytes": 3019,
+      "sha256": "8726313133f9d55b73bdf6ae1adc93ecaf16f8c288d0c6ab9c7deb4cab0686fd"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/LICENSES.md",
+      "bytes": 3962,
+      "sha256": "a859b4ece8a91a62b739e4cf26b4f2613b1fbb2c114ba9a501e4bafd9707c44a"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.c",
+      "bytes": 6495,
+      "sha256": "52c0ff776e44ab3394d19fa379865022c79d2bf382c6da78144892a5904a539b"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.h",
+      "bytes": 1556,
+      "sha256": "5b172bd6ad5fbabc85628b58600cfca59ebca6bfcf2af17481f19a2a9ff2d423"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.c",
+      "bytes": 8803,
+      "sha256": "3ad0a3c08cf21b140ef92ecd166c9fe3f96f158710c20136a3f79c2351e5299b"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.h",
+      "bytes": 2831,
+      "sha256": "1eac59e289ffa7fc280efc802b1ef00e4c0c1ec59abfda09f58aa0b4e345b3f0"
+    },
+    {
+      "path": "sources/tlack/babytalk/docs/BENCHMARKS.md",
+      "bytes": 3134,
+      "sha256": "bedf334c1e276dc2cbe80c69ed8a86bf7d0fc33943579ede8ddba6de8e4e0863"
+    },
+    {
+      "path": "sources/tlack/babytalk/docs/TTS_VOICES.md",
+      "bytes": 6903,
+      "sha256": "65f25c74654f592d34cb584fed34a9f9a9118208e61b991e487e29e5fae6b1db"
+    },
+    {
+      "path": "sources/tlack/babytalk/models/README.md",
+      "bytes": 3482,
+      "sha256": "45765eb16ca81dc4e7e05742eac3163f5a3ba41d43dc1f76ac5e9e2e0a52dd87"
+    },
+    {
+      "path": "sources/tlack/babytalk/mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "bytes": 308,
+      "sha256": "7dd121d3e6a5fe86f2f23ac809e55e0da61b042c056ce3a39a22cf90f33e568c"
+    },
+    {
+      "path": "sources/tlack/babytalk/README.md",
+      "bytes": 24861,
+      "sha256": "4dadeb8bd6d31abfd3ae5c789ec81e77d2a434666397be753e7e2b3731d6c7c3"
+    },
+    {
+      "path": "给硬件部门_英文S3方案与链接.md",
+      "bytes": 10555,
+      "sha256": "2aa217b2a374a471b90a2c92fbf3f45b2e1c47a77d5ab74164c309cdbdba5491"
+    },
+    {
+      "path": "首台样品验证路线.md",
+      "bytes": 7954,
+      "sha256": "976ad18e11f4eaf924bc6dcb060c1b395a641fa8950f6eb87b95334336ad5d76"
+    }
+  ],
+  "no_board_tests": true
+}

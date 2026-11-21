@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-11-16T09:36:19.970457+08:00",
+  "task": "EN-HOLIDAY-004",
+  "status": "600ms_implementation_and_Harnessmechanical_verified_actualUIpending",
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/AITOY_NEW/Second_Generation/english/run.ps1\" -Holiday christmas -Log",
+  "window_title": "AIToy Holiday — EN-HOLIDAY-004",
+  "long_press_ms": 600,
+  "debounce_ms": 30,
+  "frozen_manifest_sha256": "bcfe11051435fcbdb6dd281830989a4807d223785c2fb5a246a61bed94e5ab70",
+  "frozen_files": 156,
+  "current_mismatches": [],
+  "Harness_review": "../transition-20261115/en-holiday-004/HARNESS_004_REVIEW.json",
+  "UI_audio_opened_by_patch": false,
+  "existing_user_window": "unchanged;closeoldwindowbeforelaunch",
+  "actual_UI_handfeel": "pending",
+  "voice": "unchanged en_us_e12nano",
+  "daily_chat_scope": "limited;see current capability guide;not general chat"
+}

@@ -1,0 +1,11 @@
+{
+  "tests": 7,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "live_sources_unchanged": true,
+  "real_audio_devices_opened": false,
+  "native_engines_invoked": false,
+  "real_user_turns": 0,
+  "applied_to_live": false
+}

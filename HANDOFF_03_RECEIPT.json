@@ -1,0 +1,200 @@
+{
+  "received_at": "2026-11-15T17:15:31.181150+08:00",
+  "status": "handoff_received_and_ownership_accepted",
+  "owner_thread_id": "01a1d833-6f33-7592-ab73-df8f8240a2f5",
+  "scope": [
+    "Second_Generation direction",
+    "english engineering",
+    "root state and docs",
+    "transition evidence",
+    "content and acceptance organization",
+    "Harness task and receipt review",
+    "archive follow-up",
+    "hardware coordination"
+  ],
+  "excluded_write_scope": [
+    "First_Generation",
+    "shared coordination",
+    "Next-Lab",
+    "application raw chat stores"
+  ],
+  "read_documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "34b750e87d97f388ecb5e4379184eb7e096aa839e57e89ab00328a37f10cfe84"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d1144a80f0c2d1223e5225aa1b573059898c21edf435a8ff0bc4c8a3dc9801e0"
+    },
+    {
+      "path": "HANDOVER.md",
+      "sha256": "be9b0833bfaf9fca7eb6b950d72c7433bb3886dfd7e4ae9540845639ca98a9bb"
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "7a4ac00bb3f6530e662a8d9fa95e8cecf933a8d4f1f79f0a02b26b45a76363b9"
+    },
+    {
+      "path": "CONTINUE_EN_HOLIDAY.md",
+      "sha256": "4eed4c487fc8755d14e9ecea41a352743722ac6447bfcad22c5af1569cfe0ef9"
+    },
+    {
+      "path": "HANDOFF_TO_03_20261115.md",
+      "sha256": "839705aa5b5ba140026a0162729a1a869f5b7c77244300cd6d21d1c7decb633c"
+    },
+    {
+      "path": "HARNESS_TASK_EN_HOLIDAY_VERIFY_001.md",
+      "sha256": "7e6efe4a4911661da3e543a8c510d09fbad41d2cad8c08854244336c3823e652"
+    },
+    {
+      "path": "english/README.md",
+      "sha256": "bd1a8f9d16d62cb07b3ff30d178a4b8b2c6b63035ccda812595d4e089ba32867"
+    },
+    {
+      "path": "english/ENGINEERING_REPORT.md",
+      "sha256": "59b846f1b140ad751b30b37d1fb061512fa9a2a486f03d43d93e3cce8779bdbb"
+    },
+    {
+      "path": "english/IMPLEMENTATION_STATUS.json",
+      "sha256": "f543d4749f0fbcba477a04bcf58a54891cd12f43c7274b26fc12e67130f991d4"
+    },
+    {
+      "path": "english/READY_FOR_USER.json",
+      "sha256": "99718af1f4af097d95d587d9df8321be31ffdfc73ff41eeb0e34a8ee15bb0bb3"
+    },
+    {
+      "path": "transition-20261115/IMPLEMENTATION_ORDER.md",
+      "sha256": "dadb2494fdfa1d707b63fa19982456763ae497ad5c7c3928f5e85d061041cc59"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/REVIEW_RESULT.json",
+      "sha256": "71c510475abe73933683a38c91cd29181854ac12e127173b3ca1a1be38de98ed"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/DELIVERY_FREEZE.json",
+      "sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/final-integrity.json",
+      "sha256": "ea2872acb6245edee1494131d833db7c587d244b21dfcbc168472e1af18348f9"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/mechanical-rehearsal/final-001/DONE.json",
+      "sha256": "65a661700d6e11baf17ea8c934913a6096f439991c598e2ac842efb0e9173883"
+    },
+    {
+      "path": "transition-20261115/MIGRATION_RECORD.json",
+      "sha256": "050d23308abb93128c7d56b3f8cd509e9295cfcc156a8d21b05ef9c833e6ed82"
+    },
+    {
+      "path": "transition-20261115/archive-work/remote-verification.json",
+      "sha256": "717ce774e1bbe92b64133e1fad967f6193302db7355e5659345c13e994a0df44"
+    },
+    {
+      "path": "transition-20261115/ARCHIVE_LOCATION_AND_RESTORE.md",
+      "sha256": "e423c136d97bb3096951950b68348d34e2e9249e5fecfd450412835de0b315d0"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/legacy-cleanup-receipt.json",
+      "sha256": "d717ae7b83c9a1ff97e48cc2f3e6e8c3db7d26b9b9310242a76341ff445944ed"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/archive-temp-cleanup-receipt.json",
+      "sha256": "2d93d1f3d5a1c94b5d053fc4ede55cbe9a86c2e78e56ae8f7b7afc20dd342635"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/runtime-independent-review.json",
+      "sha256": "a93d218372969dfe828b0269df7257a1b0bca9148712c1b68fbf289be9c8e701"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/runtime-independent-result.json",
+      "sha256": "e43add444b074e5d3ad1d89198c40c84a62c309e26d8af340580d8c8e97b303a"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/HARDWARE_REQUIREMENTS.md",
+      "sha256": "67c44dc4f4e212d61bada69299695c9d15abe1fd92f3bc33e3a96544a43a4e52"
+    },
+    {
+      "path": "transition-20261115/LESSONS_REUSED.md",
+      "sha256": "01d9ad53b5b8088187360a4a8bb83381a2f569fea4e1d44bb3e02b4e3f486144"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/REUSE_AND_CONTENT_REVIEW.md",
+      "sha256": "b4a137a20b5b6ed6388a37923c22bb5e18c91867d42cef635197554574c9c06f"
+    },
+    {
+      "path": "harness/en-holiday-verify-001/DONE.json",
+      "sha256": "1f927795a92c9279b29abff0576802cd51216ce2bdd6e5fab5b512d4c6a9ba59"
+    }
+  ],
+  "frozen_verification": {
+    "manifest": "transition-20261115/holiday-v1/DELIVERY_FREEZE.json",
+    "sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e",
+    "expected_sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e",
+    "checked": 143,
+    "mismatches": [],
+    "tests_rerun": false,
+    "frozen_input_modified": false
+  },
+  "prior_independent_review": {
+    "passed": 139,
+    "total": 139,
+    "status": "pc_engineering_review_passed_with_holds",
+    "reexecuted_this_handoff": false
+  },
+  "archive": {
+    "remote_full_verification_record_read": true,
+    "verified_files": 5341,
+    "verified_bytes": 4656545507,
+    "old_local_cleanup_already_complete": true,
+    "legacy_targets_still_present": [],
+    "temporary_targets_still_present": [],
+    "cleanup_rerun": false,
+    "restore_instruction": "transition-20261115/ARCHIVE_LOCATION_AND_RESTORE.md"
+  },
+  "harness": {
+    "actual_DONE_exists": true,
+    "DONE_sha256": "1f927795a92c9279b29abff0576802cd51216ce2bdd6e5fab5b512d4c6a9ba59",
+    "reported_status": "mechanical_complete_pending_review",
+    "reported_frozen_files": 143,
+    "reported_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reported_before_mismatches": [],
+    "reported_after_mismatches": [],
+    "output_manifest_exists": true,
+    "independent_output_manifest_and_log_review": "pending_next_work_not_yet_accepted",
+    "redispatched": false,
+    "rerun": false
+  },
+  "pending_acceptance": [
+    "real_15minute_audible_playback",
+    "one_hour_stress",
+    "UI_actual_mouse_press_and_release",
+    "human_listening_at_segment_boundaries",
+    "human_20_turns_at_least18_success_control_zero_errors",
+    "child_parent_teacher_review",
+    "ASR_child_accent_noise_quality",
+    "S3_actual_RTF_memory_PCM_TF",
+    "battery_power_and_charging"
+  ],
+  "content_status": "draft_suitable_for_engineering_fixture_not_final_child_product_acceptance",
+  "actions_this_handoff": [
+    "Read handoff and key evidence",
+    "Read actual newly arrived Harness DONE",
+    "Recompute143frozen file hashes",
+    "Correct root ownership and stale Harness no-receipt wording",
+    "Write administrative handoff receipt"
+  ],
+  "no_GUI_opened": true,
+  "no_microphone_or_soundcard_opened": true,
+  "no_serial_or_flash": true,
+  "no_new_tests_or_RnD": true,
+  "no_historical_failure_overwritten": true,
+  "next": "Await user continuation in03; first independently inspect existing Harness output manifest/logs without redispatch/rerun; preserve baseline and create EN-* batch before any later fix. Audible UI/hardware only when authorized."
+}

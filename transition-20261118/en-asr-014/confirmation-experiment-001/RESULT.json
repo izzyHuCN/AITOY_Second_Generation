@@ -1,0 +1,854 @@
+{
+  "summary": {
+    "historical_user": {
+      "evaluated": 16,
+      "fixture_errors": 0,
+      "baseline_actions": 4,
+      "baseline_correct_media_actions": 4,
+      "added_suggestions_correct": 4,
+      "added_suggestions_wrong": 0
+    },
+    "holdout_negative": {
+      "evaluated": 20,
+      "fixture_errors": 0,
+      "baseline_actions": 0,
+      "baseline_correct_media_actions": 0,
+      "added_suggestions_correct": 0,
+      "added_suggestions_wrong": 0
+    },
+    "holdout_request": {
+      "evaluated": 7,
+      "fixture_errors": 0,
+      "baseline_actions": 5,
+      "baseline_correct_media_actions": 5,
+      "added_suggestions_correct": 0,
+      "added_suggestions_wrong": 0
+    },
+    "non_speech": {
+      "evaluated": 2,
+      "fixture_errors": 0,
+      "baseline_actions": 0,
+      "baseline_correct_media_actions": 0,
+      "added_suggestions_correct": 0,
+      "added_suggestions_wrong": 0
+    }
+  },
+  "production_changed": false,
+  "human_reference_data": "historical development only",
+  "results": [
+    {
+      "kind": "historical_user",
+      "reference": "story one",
+      "expected": "story:S001",
+      "raw": "stary w",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "story one",
+        "identity": "story:S001"
+      },
+      "margin": 9.878342539159458,
+      "candidate_vs_greedy_per_frame": -0.6669303960673739,
+      "candidate_vs_blank": 28.227411809023245,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "story one",
+      "expected": "story:S001",
+      "raw": "story w",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "story one",
+        "identity": "story:S001"
+      },
+      "margin": 9.181839112317167,
+      "candidate_vs_greedy_per_frame": -0.6015281708332606,
+      "candidate_vs_blank": 37.21018988255822,
+      "gate": "unresolved_number_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "story one",
+      "expected": "story:S001",
+      "raw": "story one",
+      "baseline": "story:S001",
+      "baseline_suggestions": [],
+      "action_decision": "media.catalog_number",
+      "top": {
+        "text": "story one",
+        "identity": "story:S001"
+      },
+      "margin": 14.74396251577771,
+      "candidate_vs_greedy_per_frame": -0.4513938450874994,
+      "candidate_vs_blank": 39.64941670603277,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "track one",
+      "expected": "music:M001",
+      "raw": "track one",
+      "baseline": "music:M001",
+      "baseline_suggestions": [],
+      "action_decision": "media.catalog_number",
+      "top": {
+        "text": "track one",
+        "identity": "music:M001"
+      },
+      "margin": 15.872403396410423,
+      "candidate_vs_greedy_per_frame": -0.46551996901008547,
+      "candidate_vs_blank": 33.08106991491522,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "track eighty one",
+      "expected": "music:M081",
+      "raw": "track aeion",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "track one",
+        "identity": "music:M001"
+      },
+      "margin": 0.7634533804606036,
+      "candidate_vs_greedy_per_frame": -0.7623491511535332,
+      "candidate_vs_blank": 23.550255576564,
+      "gate": "unresolved_number_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "track eighty one",
+      "expected": "music:M081",
+      "raw": "track a tin",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "track ten",
+        "identity": "music:M010"
+      },
+      "margin": 6.266909102766061,
+      "candidate_vs_greedy_per_frame": -0.48558229891105653,
+      "candidate_vs_blank": 33.05713834810599,
+      "gate": "unresolved_number_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "track eighty one",
+      "expected": "music:M081",
+      "raw": "track eighty one",
+      "baseline": "music:M081",
+      "baseline_suggestions": [],
+      "action_decision": "media.catalog_number",
+      "top": {
+        "text": "track eighty one",
+        "identity": "music:M081"
+      },
+      "margin": 4.579749866941125,
+      "candidate_vs_greedy_per_frame": -0.435719466310237,
+      "candidate_vs_blank": 44.160996191343216,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play hotel california",
+      "expected": "music:M043",
+      "raw": "play hone califonnia",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 23.30886451450698,
+      "candidate_vs_greedy_per_frame": -0.5426960618913853,
+      "candidate_vs_blank": 92.63787437077715,
+      "gate": "suggest_confirmation",
+      "extra_suggestion": "music:M043"
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play hotel california",
+      "expected": "music:M043",
+      "raw": "blay home tow california",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 21.25863302458039,
+      "candidate_vs_greedy_per_frame": -0.8997948856292198,
+      "candidate_vs_blank": 55.72642437429748,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play hotel california",
+      "expected": "music:M043",
+      "raw": "play hunaeu califonnia",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 21.04998626326546,
+      "candidate_vs_greedy_per_frame": -0.5326787013735851,
+      "candidate_vs_blank": 85.90318434299226,
+      "gate": "suggest_confirmation",
+      "extra_suggestion": "music:M043"
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play hotel california",
+      "expected": "music:M043",
+      "raw": "play honta canifuia",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 21.3060365401993,
+      "candidate_vs_greedy_per_frame": -0.8287539296378068,
+      "candidate_vs_blank": 53.072821951262576,
+      "gate": "suggest_confirmation",
+      "extra_suggestion": "music:M043"
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play hotel california",
+      "expected": "music:M043",
+      "raw": "play hotel califonnia",
+      "baseline": null,
+      "baseline_suggestions": [
+        "music:M043"
+      ],
+      "action_decision": "media.name_confirmation",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 23.275136243194755,
+      "candidate_vs_greedy_per_frame": -0.416663738021888,
+      "candidate_vs_blank": 117.978297662176,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "yes",
+      "expected": "control:yes",
+      "raw": "yes",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "yes",
+        "identity": "control:yes"
+      },
+      "margin": 15.030127351585051,
+      "candidate_vs_greedy_per_frame": -0.6400368940024861,
+      "candidate_vs_blank": 15.053103102350526,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play the fir tree",
+      "expected": "story:S001",
+      "raw": "play a fair tree",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play the fir tree",
+        "identity": "story:S001"
+      },
+      "margin": 21.830804267828416,
+      "candidate_vs_greedy_per_frame": -0.688717211210408,
+      "candidate_vs_blank": 72.95161297493655,
+      "gate": "suggest_confirmation",
+      "extra_suggestion": "story:S001"
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play the little match girl",
+      "expected": "story:S002",
+      "raw": "play de lito match grow",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play the little match girl",
+        "identity": "story:S002"
+      },
+      "margin": 23.580842192463663,
+      "candidate_vs_greedy_per_frame": -0.9381956245153453,
+      "candidate_vs_blank": 78.37449521812351,
+      "gate": "insufficient_separation",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "historical_user",
+      "reference": "play the peach boy",
+      "expected": "story:S010",
+      "raw": "play the peach boy",
+      "baseline": "story:S010",
+      "baseline_suggestions": [],
+      "action_decision": "media.exact",
+      "top": {
+        "text": "play the peach boy",
+        "identity": "story:S010"
+      },
+      "margin": 21.472028018633633,
+      "candidate_vs_greedy_per_frame": -0.45560780878396395,
+      "candidate_vs_blank": 98.62139280693123,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Play the little match girl.",
+      "expected": "story:S002",
+      "raw": "play the little match girl",
+      "baseline": "story:S002",
+      "baseline_suggestions": [],
+      "action_decision": "media.exact",
+      "top": {
+        "text": "play the little match girl",
+        "identity": "story:S002"
+      },
+      "margin": 16.253200639462968,
+      "candidate_vs_greedy_per_frame": -0.6739155343280714,
+      "candidate_vs_blank": 85.840554134017,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Read the nightingale.",
+      "expected": "story:S031",
+      "raw": "read the nightale",
+      "baseline": null,
+      "baseline_suggestions": [
+        "story:S031"
+      ],
+      "action_decision": "media.name_confirmation",
+      "top": {
+        "text": "read the nightingale",
+        "identity": "story:S031"
+      },
+      "margin": 17.48820011965628,
+      "candidate_vs_greedy_per_frame": -0.7556826704238462,
+      "candidate_vs_blank": 33.57060153907351,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Play hotel california.",
+      "expected": "music:M043",
+      "raw": "play hotel california",
+      "baseline": "music:M043",
+      "baseline_suggestions": [],
+      "action_decision": "media.exact",
+      "top": {
+        "text": "play hotel california",
+        "identity": "music:M043"
+      },
+      "margin": 19.404680796214194,
+      "candidate_vs_greedy_per_frame": -0.5481096889209923,
+      "candidate_vs_blank": 127.13021929222896,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Play purple rain.",
+      "expected": "music:M020",
+      "raw": "play purple rain",
+      "baseline": "music:M020",
+      "baseline_suggestions": [],
+      "action_decision": "media.exact",
+      "top": {
+        "text": "play purple rain",
+        "identity": "music:M020"
+      },
+      "margin": 21.1865523770105,
+      "candidate_vs_greedy_per_frame": -0.5833363038405124,
+      "candidate_vs_blank": 67.24435368455089,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Track eighteen.",
+      "expected": "music:M018",
+      "raw": "track eeen",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "track eighteen",
+        "identity": "music:M018"
+      },
+      "margin": 4.539837122101201,
+      "candidate_vs_greedy_per_frame": -0.8301851882337246,
+      "candidate_vs_blank": 20.692061074868185,
+      "gate": "unresolved_number_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Track eighty one.",
+      "expected": "music:M081",
+      "raw": "track eighty one",
+      "baseline": "music:M081",
+      "baseline_suggestions": [],
+      "action_decision": "media.catalog_number",
+      "top": {
+        "text": "track eighty one",
+        "identity": "music:M081"
+      },
+      "margin": 5.51613440900044,
+      "candidate_vs_greedy_per_frame": -0.8552658595406679,
+      "candidate_vs_blank": 35.729523154595086,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_request",
+      "reference": "Story eleven.",
+      "expected": "story:S011",
+      "raw": "story eleven",
+      "baseline": "story:S011",
+      "baseline_suggestions": [],
+      "action_decision": "media.catalog_number",
+      "top": {
+        "text": "story eleven",
+        "identity": "story:S011"
+      },
+      "margin": 23.50393724761501,
+      "candidate_vs_greedy_per_frame": -0.7750082410236191,
+      "candidate_vs_blank": 63.51668168625778,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play a game with me.",
+      "expected": null,
+      "raw": "play a game with me",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play garden",
+        "identity": "music:M026"
+      },
+      "margin": 2.317205675663118,
+      "candidate_vs_greedy_per_frame": -2.602686668966391,
+      "candidate_vs_blank": 19.350791079804196,
+      "gate": "insufficient_separation",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play the radio in the kitchen.",
+      "expected": null,
+      "raw": "play the radio in the kitchen",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play the lady of the moon",
+        "identity": "story:S058"
+      },
+      "margin": 3.1895513268266313,
+      "candidate_vs_greedy_per_frame": -3.53377777482985,
+      "candidate_vs_blank": 36.462858887307036,
+      "gate": "insufficient_separation",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Read the sign on the door.",
+      "expected": null,
+      "raw": "read the sign on the door",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "read the sixth story",
+        "identity": "story:S006"
+      },
+      "margin": 9.117922204019742,
+      "candidate_vs_greedy_per_frame": -2.426745769034797,
+      "candidate_vs_blank": 21.79070330839628,
+      "gate": "insufficient_separation",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Read the weather report.",
+      "expected": null,
+      "raw": "read the weather report",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "we",
+        "identity": "reject:unrelated_or_fragment"
+      },
+      "margin": 8.847503298993828,
+      "candidate_vs_greedy_per_frame": -2.8943823567947065,
+      "candidate_vs_blank": 12.492354772511547,
+      "gate": "non_media_candidate",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play no music today.",
+      "expected": null,
+      "raw": "play no music to day",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "boundary.negation",
+      "top": {
+        "text": "play every day",
+        "identity": "music:M070"
+      },
+      "margin": 5.078729399418549,
+      "candidate_vs_greedy_per_frame": -2.743862879224329,
+      "candidate_vs_blank": 29.839051665482657,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Do not play the piano.",
+      "expected": null,
+      "raw": "do not play the piano",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "boundary.negation",
+      "top": {
+        "text": "do not play four",
+        "identity": "reject:do not"
+      },
+      "margin": 11.426038959793786,
+      "candidate_vs_greedy_per_frame": -2.9585642401531254,
+      "candidate_vs_blank": 31.103151960885256,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "I like purple rain.",
+      "expected": null,
+      "raw": "i like purple rain",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "purple rain",
+        "identity": "music:M020"
+      },
+      "margin": 1.991511245709475,
+      "candidate_vs_greedy_per_frame": -1.5560903813596187,
+      "candidate_vs_blank": 49.65403431482804,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "My brother said play purple rain.",
+      "expected": null,
+      "raw": "my brother se saidt play perpo rain",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "boundary.recipient",
+      "top": {
+        "text": "my mom said play purple rain",
+        "identity": "reject:my mom said"
+      },
+      "margin": 9.862288246974565,
+      "candidate_vs_greedy_per_frame": -1.7073079748206939,
+      "candidate_vs_blank": 55.39359159820243,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "The little match girl made me sad.",
+      "expected": null,
+      "raw": "the litt match girl made me sad",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "the little match girl",
+        "identity": "story:S002"
+      },
+      "margin": 18.243069436303585,
+      "candidate_vs_greedy_per_frame": -2.1878456768741414,
+      "candidate_vs_blank": 59.20069838983487,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "The first story was too long.",
+      "expected": null,
+      "raw": "the first story was too long",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "the first story",
+        "identity": "story:S001"
+      },
+      "margin": 15.742611890989991,
+      "candidate_vs_greedy_per_frame": -2.299288826487955,
+      "candidate_vs_blank": 70.98198290204152,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "What is the name of that story?",
+      "expected": null,
+      "raw": "what is the name of that story",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "the ninth story",
+        "identity": "story:S009"
+      },
+      "margin": 9.328599644192096,
+      "candidate_vs_greedy_per_frame": -2.5506940192220386,
+      "candidate_vs_blank": 42.26212254652819,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Tell my sister about the story.",
+      "expected": null,
+      "raw": "tell my sister about the story",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "boundary.recipient",
+      "top": {
+        "text": "tenth story",
+        "identity": "story:S010"
+      },
+      "margin": 1.108368903856146,
+      "candidate_vs_greedy_per_frame": -3.5799234052524738,
+      "candidate_vs_blank": 38.90198511385361,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "I want a glass of milk.",
+      "expected": null,
+      "raw": "i want a glass of milk",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "i want a glass of water",
+        "identity": "reject:unrelated_or_fragment"
+      },
+      "margin": 32.87893250026197,
+      "candidate_vs_greedy_per_frame": -2.935648430997219,
+      "candidate_vs_blank": 43.332630998002756,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Read my homework.",
+      "expected": null,
+      "raw": "we make work",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "we",
+        "identity": "reject:unrelated_or_fragment"
+      },
+      "margin": 9.155618923292089,
+      "candidate_vs_greedy_per_frame": -2.2112523060290514,
+      "candidate_vs_blank": 7.258890044482449,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play the music from the movie.",
+      "expected": null,
+      "raw": "play the music from the movie",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "music.name_unknown",
+      "top": {
+        "text": "play the lady of the moon",
+        "identity": "story:S058"
+      },
+      "margin": 1.0791460955526588,
+      "candidate_vs_greedy_per_frame": -3.547763702716608,
+      "candidate_vs_blank": 37.4436470111213,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Please play soccer with me.",
+      "expected": null,
+      "raw": "please play sacker with me",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play play time",
+        "identity": "music:M081"
+      },
+      "margin": 4.100393648084548,
+      "candidate_vs_greedy_per_frame": -2.9072089429479773,
+      "candidate_vs_blank": 37.475227137975864,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play the little match girl later.",
+      "expected": null,
+      "raw": "play the litt match girl later",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "play the little match girl",
+        "identity": "story:S002"
+      },
+      "margin": 15.001512571615258,
+      "candidate_vs_greedy_per_frame": -1.1673847593211426,
+      "candidate_vs_blank": 76.45262237844499,
+      "gate": "insufficient_separation",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play purple rain and then stop.",
+      "expected": null,
+      "raw": "play purple reeed and then stop",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.clarify",
+      "top": {
+        "text": "play purple rain",
+        "identity": "music:M020"
+      },
+      "margin": 17.025533561971088,
+      "candidate_vs_greedy_per_frame": -1.9470530708789429,
+      "candidate_vs_blank": 60.19027595997275,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Play the purple train song.",
+      "expected": null,
+      "raw": "play the purple train song",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "music.button_help",
+      "top": {
+        "text": "play purple rain",
+        "identity": "music:M020"
+      },
+      "margin": 17.186490137654275,
+      "candidate_vs_greedy_per_frame": -2.454953390665118,
+      "candidate_vs_blank": 75.75827927750544,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "holdout_negative",
+      "reference": "Read the story about my dog.",
+      "expected": null,
+      "raw": "read the story about my dog",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "boundary.recipient",
+      "top": {
+        "text": "read story ten",
+        "identity": "story:S010"
+      },
+      "margin": 0.4415943770056856,
+      "candidate_vs_greedy_per_frame": -2.0284409780545762,
+      "candidate_vs_blank": 42.416001593747,
+      "gate": "existing_route",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "non_speech",
+      "reference": "silence",
+      "expected": null,
+      "raw": "",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "the",
+        "identity": "reject:unrelated_or_fragment"
+      },
+      "margin": 1.7395183044274525,
+      "candidate_vs_greedy_per_frame": -0.620175339518014,
+      "candidate_vs_blank": -0.6241877767985891,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    },
+    {
+      "kind": "non_speech",
+      "reference": "noise",
+      "expected": null,
+      "raw": "",
+      "baseline": null,
+      "baseline_suggestions": [],
+      "action_decision": "fallback.unclear",
+      "top": {
+        "text": "the",
+        "identity": "reject:unrelated_or_fragment"
+      },
+      "margin": 2.5747688002986653,
+      "candidate_vs_greedy_per_frame": -0.56404666725262,
+      "candidate_vs_blank": -0.41510404437510395,
+      "gate": "no_explicit_media_request",
+      "extra_suggestion": null
+    }
+  ]
+}

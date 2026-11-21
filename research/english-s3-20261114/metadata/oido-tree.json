@@ -1,0 +1,1624 @@
+{
+  "sha": "c8d60325ba8bffd4bad65a9ac63c713ee64d1aae",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "60519c8d26e300b7a599f676a7b4e74b75d0ea46",
+      "size": 352
+    },
+    {
+      "path": "COMMERCIAL.md",
+      "type": "blob",
+      "sha": "9387bfa52ee785b916e55bacd0aaee48356f877d",
+      "size": 2298
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149
+    },
+    {
+      "path": "NOTICE",
+      "type": "blob",
+      "sha": "568f0bfb2dda531b4185c651a51495e5ce2a8c73",
+      "size": 6961
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "008c7b77c56598509cb71cbf0b9dff10237c9c07",
+      "size": 36214
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "sha": "46a580fb3876105cbdea8d81706184f51e633af3"
+    },
+    {
+      "path": "docs/demo.gif",
+      "type": "blob",
+      "sha": "eccfae4e06c220aa17cf23323d3fe399d4abe3cf",
+      "size": 3132156
+    },
+    {
+      "path": "docs/demo",
+      "type": "tree",
+      "sha": "dfeb09f4f56e9b5737617287d82d8872e6dbc73c"
+    },
+    {
+      "path": "docs/demo/app.js",
+      "type": "blob",
+      "sha": "8f50a6920272838b696c94fc2e760d0e5c1e5228",
+      "size": 8240
+    },
+    {
+      "path": "docs/demo/examples",
+      "type": "tree",
+      "sha": "be31bd701550334c22de4a8986863d8052039da4"
+    },
+    {
+      "path": "docs/demo/examples/b05.wav",
+      "type": "blob",
+      "sha": "f1debc902d8893d761405bb9c8748ccb9fb35f4c",
+      "size": 276524
+    },
+    {
+      "path": "docs/demo/examples/b14.wav",
+      "type": "blob",
+      "sha": "d2ed324d0c805512d9aa39dd41f919b4bd89e8fd",
+      "size": 161964
+    },
+    {
+      "path": "docs/demo/examples/b16.wav",
+      "type": "blob",
+      "sha": "f2cd4d5804ad628f27622dcc9593116c8262cab2",
+      "size": 202924
+    },
+    {
+      "path": "docs/demo/index.html",
+      "type": "blob",
+      "sha": "56c10d7bc8ca8e2d7504f531d3b7550a99d7a256",
+      "size": 5345
+    },
+    {
+      "path": "docs/demo/oido.js",
+      "type": "blob",
+      "sha": "98f39ecb7d30d32f771d8c09040243730c25ef67",
+      "size": 7458
+    },
+    {
+      "path": "docs/demo/oido.wasm",
+      "type": "blob",
+      "sha": "4417937f50e24019391826e716d181099fb2534b",
+      "size": 67915
+    },
+    {
+      "path": "docs/demo/worker.js",
+      "type": "blob",
+      "sha": "dfb2084ecb24e76608c893834ec3e523e90f9637",
+      "size": 2020
+    },
+    {
+      "path": "docs/demo/worklet.js",
+      "type": "blob",
+      "sha": "498b224e64484ade2a67ce1a090ce6c0ff7f8eb2",
+      "size": 1960
+    },
+    {
+      "path": "docs/index.html",
+      "type": "blob",
+      "sha": "0a1ec1fe025fd5a4c8d5cc136a31825d31a2df29",
+      "size": 21648
+    },
+    {
+      "path": "docs/oido-paper-v1.pdf",
+      "type": "blob",
+      "sha": "dee91b827575898a191bfc99a28be68be99d60d7",
+      "size": 295730
+    },
+    {
+      "path": "docs/oido-paper-v2-source.tar.gz",
+      "type": "blob",
+      "sha": "5567f6ec2bd0e9c32e1d98fdba20009c82a08268",
+      "size": 34425
+    },
+    {
+      "path": "docs/oido-paper.pdf",
+      "type": "blob",
+      "sha": "fd1a6cb7f2fbdda69c1a6eb74b865f9dc8cb77d8",
+      "size": 394075
+    },
+    {
+      "path": "docs/samples",
+      "type": "tree",
+      "sha": "a85c6839d57023324d3709ec42ad5abe344ef61f"
+    },
+    {
+      "path": "docs/samples/real_20.mp3",
+      "type": "blob",
+      "sha": "d64870faf076d4b606f8333974665ab9d7fb0197",
+      "size": 38061
+    },
+    {
+      "path": "docs/samples/real_21.mp3",
+      "type": "blob",
+      "sha": "64bd0646c3d96605c7c48f61301b0e29007c3605",
+      "size": 46701
+    },
+    {
+      "path": "docs/samples/real_22.mp3",
+      "type": "blob",
+      "sha": "6f0de96a722c24c5cb52cf5679ccb86a07dd6cc8",
+      "size": 35253
+    },
+    {
+      "path": "docs/samples/real_23.mp3",
+      "type": "blob",
+      "sha": "84969e7b2fc1d7de0b1783e1330468b6efebf2c5",
+      "size": 23373
+    },
+    {
+      "path": "docs/samples/real_24.mp3",
+      "type": "blob",
+      "sha": "cd882380667d37811a164559e8193d1924921b4f",
+      "size": 48429
+    },
+    {
+      "path": "docs/samples/real_25.mp3",
+      "type": "blob",
+      "sha": "b634e05212e44cdd1dd45501c3dc3df2f1202650",
+      "size": 22293
+    },
+    {
+      "path": "docs/samples/real_26.mp3",
+      "type": "blob",
+      "sha": "a1f7511bf9c8850d93c1d9e59b27736d6258c453",
+      "size": 23805
+    },
+    {
+      "path": "docs/samples/results.json",
+      "type": "blob",
+      "sha": "200d266c13092aebed05662e7e1fb4c2cbd086ab",
+      "size": 21587
+    },
+    {
+      "path": "docs/samples/rooms_00.mp3",
+      "type": "blob",
+      "sha": "27e351fd2b273876448b900b7a7b308a17d7009c",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_01.mp3",
+      "type": "blob",
+      "sha": "fe2df40f636cfe7b5454832082cc327c0a23fe1b",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_02.mp3",
+      "type": "blob",
+      "sha": "283e273057fcde4cbda9a4ec920a5c95886e5f41",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_03.mp3",
+      "type": "blob",
+      "sha": "18c8263c8df3b2d1055e01c308de4c10536e322d",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_04.mp3",
+      "type": "blob",
+      "sha": "1073dae426171f55260e45784c455ade4594b197",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_05.mp3",
+      "type": "blob",
+      "sha": "95a9cda4abbb4994e1bd8eeda74648aaca1c8704",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_06.mp3",
+      "type": "blob",
+      "sha": "6fb45779536c4fcc95eb24925724c83e672adcca",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_07.mp3",
+      "type": "blob",
+      "sha": "d2dc4db020e0ec65ee3c278e659918e0d5c07ba4",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_08.mp3",
+      "type": "blob",
+      "sha": "214056399b5c85f7cee55584e437bacfdd12b74c",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_09.mp3",
+      "type": "blob",
+      "sha": "dc46cb459ea8fbc1332f44175f442dd05160f142",
+      "size": 42813
+    },
+    {
+      "path": "docs/samples/rooms_10.mp3",
+      "type": "blob",
+      "sha": "655805aa915f2116b0620aba91ab646620865c88",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_11.mp3",
+      "type": "blob",
+      "sha": "818fceb9615c2997ca9b29dca191a921a0f6046e",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_12.mp3",
+      "type": "blob",
+      "sha": "bbdd743ae763d65ded2670f6e2215f4ce88407a6",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_13.mp3",
+      "type": "blob",
+      "sha": "cabdb96f1f81c44c868c17e71640018fcec7244f",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_14.mp3",
+      "type": "blob",
+      "sha": "50b68066e470dbd899b5915a08f90a23ef504934",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_15.mp3",
+      "type": "blob",
+      "sha": "ed9ffd09c515a168423e727585d242a87ae89613",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_16.mp3",
+      "type": "blob",
+      "sha": "c8d88c36129fcdf719f3ef9e2ba50cc4110f25a2",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_17.mp3",
+      "type": "blob",
+      "sha": "29984e99662bf31e96e28f1b969c57ac9145ebcd",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_18.mp3",
+      "type": "blob",
+      "sha": "be74639784a72e3e993a9ba23b4e685ee4d85226",
+      "size": 64413
+    },
+    {
+      "path": "docs/samples/rooms_19.mp3",
+      "type": "blob",
+      "sha": "9de79bd10e14151f78ecf7cc5047295059588e74",
+      "size": 64413
+    },
+    {
+      "path": "esp32",
+      "type": "tree",
+      "sha": "7ad9a330b599eec2e532bfba810593c0f3cc7d20"
+    },
+    {
+      "path": "esp32/bench",
+      "type": "tree",
+      "sha": "c6b60d6eb6753a274ae432587e8d98d52b34bf2e"
+    },
+    {
+      "path": "esp32/bench/README.md",
+      "type": "blob",
+      "sha": "baec8cad1b36b1db014bca907d855a578f21fa38",
+      "size": 1205
+    },
+    {
+      "path": "esp32/bench/clips_det.json",
+      "type": "blob",
+      "sha": "0a29e73a73d1d7ea6c325b0c5ce6ea41315442ca",
+      "size": 5351
+    },
+    {
+      "path": "esp32/bench/final_board.sh",
+      "type": "blob",
+      "sha": "4ca8698aff7e3da58e43067fd36faa55c9ed0d14",
+      "size": 1178
+    },
+    {
+      "path": "esp32/bench/queue11.sh",
+      "type": "blob",
+      "sha": "f227107cf7e5d3428ef06b960549f5d88c4cf759",
+      "size": 641
+    },
+    {
+      "path": "esp32/bench/queue6.sh",
+      "type": "blob",
+      "sha": "75f77c0a39f5a82bf49ae3aa8d79824695c009b8",
+      "size": 957
+    },
+    {
+      "path": "esp32/bench/queue7.sh",
+      "type": "blob",
+      "sha": "af5e4fec74f6204338fdf4f73b7a52cefa5f33e1",
+      "size": 1112
+    },
+    {
+      "path": "esp32/bench/queue8.sh",
+      "type": "blob",
+      "sha": "1416bb7f5b1a66f52c3244c28ca07bfe1e9393a9",
+      "size": 180
+    },
+    {
+      "path": "esp32/bench/queue9.sh",
+      "type": "blob",
+      "sha": "91aff54bf179718b283e3b7d04bd818f47c11ec5",
+      "size": 1082
+    },
+    {
+      "path": "esp32/bench/r_fin_a2d46.json",
+      "type": "blob",
+      "sha": "c21a2c5a88cea0c48743f2bf4d2c65dd5e4d8573",
+      "size": 11416
+    },
+    {
+      "path": "esp32/bench/r_fin_a2final.json",
+      "type": "blob",
+      "sha": "318fdbad8bfaad1e037ea3ee45f9546f535c222b",
+      "size": 11400
+    },
+    {
+      "path": "esp32/bench/r_fin_b1a2.json",
+      "type": "blob",
+      "sha": "c2cb31b8928d6143298b3874642f448eee5970a0",
+      "size": 11399
+    },
+    {
+      "path": "esp32/bench/r_fin_b1b3.json",
+      "type": "blob",
+      "sha": "f406c1a32613e51f131826cee8e2c16f7af9ca0f",
+      "size": 11350
+    },
+    {
+      "path": "esp32/bench/r_fin_b3final.json",
+      "type": "blob",
+      "sha": "62c8602b6da375b9775958e113f357f333f8f352",
+      "size": 11350
+    },
+    {
+      "path": "esp32/bench/r_finp_a2c16.json",
+      "type": "blob",
+      "sha": "9a4a02e521683f89696743f0e2a810d11f7efe42",
+      "size": 6257
+    },
+    {
+      "path": "esp32/bench/r_finp_a2d46.json",
+      "type": "blob",
+      "sha": "b408f75f4b9c0843cb5e24e3cbf3ce959e52dc9c",
+      "size": 6259
+    },
+    {
+      "path": "esp32/bench/r_finp_a2final.json",
+      "type": "blob",
+      "sha": "424fd5337b012922fd02c0a331d91df1b8fe7b75",
+      "size": 6258
+    },
+    {
+      "path": "esp32/bench/r_finp_b1a2.json",
+      "type": "blob",
+      "sha": "f515faa224ad63129a0f600abb6ef27d7f57f9e5",
+      "size": 6446
+    },
+    {
+      "path": "esp32/bench/r_finp_b1b3.json",
+      "type": "blob",
+      "sha": "bbf93d10aedae417b27b328d3dbb12f2356fc64c",
+      "size": 6384
+    },
+    {
+      "path": "esp32/bench/r_finp_b3final.json",
+      "type": "blob",
+      "sha": "dd8f76959d6242c11b2bacec0d53077c4275bc6d",
+      "size": 6195
+    },
+    {
+      "path": "esp32/bench/r_long12_a.json",
+      "type": "blob",
+      "sha": "a05a3ab14ba40d2ce3cc1c521d5449252b62ff79",
+      "size": 6325
+    },
+    {
+      "path": "esp32/bench/r_long12_b.json",
+      "type": "blob",
+      "sha": "f1ef2757cffc494feb16a629d6a719e3bd668c54",
+      "size": 6299
+    },
+    {
+      "path": "esp32/bench/r_long3_a.json",
+      "type": "blob",
+      "sha": "c40ea776cf139a46a02059dc46d4027b47175ec1",
+      "size": 3764
+    },
+    {
+      "path": "esp32/bench/r_long3_b.json",
+      "type": "blob",
+      "sha": "6a7b3b87ae0acdbe80913a9148d332275dfdc410",
+      "size": 3738
+    },
+    {
+      "path": "esp32/bench/r_mem_a100.json",
+      "type": "blob",
+      "sha": "acf92f48daaf4955a9fd8075499a3886c827ab62",
+      "size": 11393
+    },
+    {
+      "path": "esp32/bench/r_mem_a900.json",
+      "type": "blob",
+      "sha": "95d41889f98c3fde3fe124e4d1ec9ba70e210a12",
+      "size": 11394
+    },
+    {
+      "path": "esp32/bench/r_mem_b100.json",
+      "type": "blob",
+      "sha": "92e1a271d993c888646a734e04d5d7f21ab3f02a",
+      "size": 11339
+    },
+    {
+      "path": "esp32/bench/r_mem_b900.json",
+      "type": "blob",
+      "sha": "d361c6bbf5e80e19ce6656bf8fd92b1931a8207d",
+      "size": 11340
+    },
+    {
+      "path": "esp32/bench/r_nops_a2.json",
+      "type": "blob",
+      "sha": "3c531fb3aba4d8a126d5bec0fcf846a71967ab9b",
+      "size": 11291
+    },
+    {
+      "path": "esp32/bench/r_nops_b3.json",
+      "type": "blob",
+      "sha": "4ab271b924883e685743b4acefe3eeba484053ca",
+      "size": 11185
+    },
+    {
+      "path": "esp32/bench/run_cfg.sh",
+      "type": "blob",
+      "sha": "269325b30cb364d94585dbc6a909f0fdaba781a7",
+      "size": 701
+    },
+    {
+      "path": "esp32/components",
+      "type": "tree",
+      "sha": "bdcb3a644668014fc9094a3ebc5063590d1a630f"
+    },
+    {
+      "path": "esp32/components/tinyasr",
+      "type": "tree",
+      "sha": "26997757f874ca86a33008e2487ab80d8a1696d4"
+    },
+    {
+      "path": "esp32/components/tinyasr/CMakeLists.txt",
+      "type": "blob",
+      "sha": "1ed44c4f4399f9ab7fc1134c3242a7971b6016e7",
+      "size": 511
+    },
+    {
+      "path": "esp32/components/tinyasr/include",
+      "type": "tree",
+      "sha": "6c6b23688d3e04fb36f3839eb2e387c532a23d72"
+    },
+    {
+      "path": "esp32/components/tinyasr/include/tasr_nemo.h",
+      "type": "blob",
+      "sha": "d728bd4a52c5f7ab402437010f08fa3a175e6a56",
+      "size": 2450
+    },
+    {
+      "path": "esp32/components/tinyasr/include/tasr_seg.h",
+      "type": "blob",
+      "sha": "cec9fcdfaf1782a205ea7cd969d4c7c0555e085e",
+      "size": 1442
+    },
+    {
+      "path": "esp32/components/tinyasr/include/tinyasr.h",
+      "type": "blob",
+      "sha": "6e86f6546b7486e989f77bb7262c8c0398b93ebc",
+      "size": 2959
+    },
+    {
+      "path": "esp32/components/tinyasr/kernels.c",
+      "type": "blob",
+      "sha": "970b52efc19c972f91faefa7700b2b8a69b5ba3d",
+      "size": 34034
+    },
+    {
+      "path": "esp32/components/tinyasr/kernels.h",
+      "type": "blob",
+      "sha": "4bab1558fb0656b317b85d7f6774d96e17818e27",
+      "size": 2637
+    },
+    {
+      "path": "esp32/components/tinyasr/tasr_math.h",
+      "type": "blob",
+      "sha": "18732435259785078a2d77f52f0831aedf6dd3af",
+      "size": 2277
+    },
+    {
+      "path": "esp32/components/tinyasr/tasr_nemo.c",
+      "type": "blob",
+      "sha": "9df1ca717a0b1ce03a97ac32583d3ab5ab98792d",
+      "size": 81939
+    },
+    {
+      "path": "esp32/components/tinyasr/tasr_seg.c",
+      "type": "blob",
+      "sha": "29ee584e519422e89a41e8d8311022fd847aafb8",
+      "size": 2849
+    },
+    {
+      "path": "esp32/components/tinyasr/tinyasr.c",
+      "type": "blob",
+      "sha": "bdb35d24754398e535f723115502a2106cb79923",
+      "size": 37436
+    },
+    {
+      "path": "esp32/components/tinyasr/tinyasr_lm.c",
+      "type": "blob",
+      "sha": "67598617ab78192112ce14a81b19afca3a9ff421",
+      "size": 16211
+    },
+    {
+      "path": "esp32/components/tinyasr/tinyasr_lm.h",
+      "type": "blob",
+      "sha": "3bcb40d2e5ee12e24d01b879e9f108e6b5c82411",
+      "size": 989
+    },
+    {
+      "path": "esp32/firmware",
+      "type": "tree",
+      "sha": "4a9a413641cb124941cfcd6e41c0869329ba1895"
+    },
+    {
+      "path": "esp32/firmware/CMakeLists.txt",
+      "type": "blob",
+      "sha": "81894dca52b3f276820c566abf1fcc7685decae5",
+      "size": 281
+    },
+    {
+      "path": "esp32/firmware/main",
+      "type": "tree",
+      "sha": "08aa4db92e38e9a326a7aa3ca6e3329234ecc949"
+    },
+    {
+      "path": "esp32/firmware/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f509a90191be6dc81631eae6b999e04ef3a91ea5",
+      "size": 179
+    },
+    {
+      "path": "esp32/firmware/main/Kconfig.projbuild",
+      "type": "blob",
+      "sha": "e72ba7367fa42389827fecadc649eeb14dc027d1",
+      "size": 4897
+    },
+    {
+      "path": "esp32/firmware/main/font5x7.h",
+      "type": "blob",
+      "sha": "66f24ab87116954061a682ddb831cd63c0a3f8f7",
+      "size": 4854
+    },
+    {
+      "path": "esp32/firmware/main/main.c",
+      "type": "blob",
+      "sha": "19b174e7211ef9b7d6dbfaf0f9aa5c44e0aa82bd",
+      "size": 19417
+    },
+    {
+      "path": "esp32/firmware/main/mic.c",
+      "type": "blob",
+      "sha": "5eefea99ec6365a79fb20487390ab466467fec95",
+      "size": 7657
+    },
+    {
+      "path": "esp32/firmware/main/oled.c",
+      "type": "blob",
+      "sha": "68c962faa9c9eab49dbb8231f7a40c40a376d02d",
+      "size": 4259
+    },
+    {
+      "path": "esp32/firmware/main/oled.h",
+      "type": "blob",
+      "sha": "e3fbc6659aa76859d0b9c66769e6c8e9ca708e8b",
+      "size": 781
+    },
+    {
+      "path": "esp32/firmware/main/oled_render.c",
+      "type": "blob",
+      "sha": "d4d1c966467f1efb824c5f2f8bd77ada8789d85e",
+      "size": 3598
+    },
+    {
+      "path": "esp32/firmware/partitions.csv",
+      "type": "blob",
+      "sha": "12d5eea026b00be7c0eec912f29b028c28feb422",
+      "size": 300
+    },
+    {
+      "path": "esp32/firmware/partitions_nemo16bench.csv",
+      "type": "blob",
+      "sha": "5f52b588d7afbb31d881d68897609c7ccd577fb1",
+      "size": 308
+    },
+    {
+      "path": "esp32/firmware/partitions_nemo16lm.csv",
+      "type": "blob",
+      "sha": "4333343c48d1e54919e842efb306c77546c10c3c",
+      "size": 368
+    },
+    {
+      "path": "esp32/firmware/partitions_nemo32.csv",
+      "type": "blob",
+      "sha": "3d553000866653e1ae33e915aa4ce418594418b5",
+      "size": 405
+    },
+    {
+      "path": "esp32/firmware/partitions_nemo4.csv",
+      "type": "blob",
+      "sha": "0c6aabcf3c07a31d45f289650e49120398f41dbf",
+      "size": 372
+    },
+    {
+      "path": "esp32/firmware/partitions_rnnt16.csv",
+      "type": "blob",
+      "sha": "ab008bd54ca0755ee353656954c2c082e49fb6ad",
+      "size": 337
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.chunk16",
+      "type": "blob",
+      "sha": "b3b6bfe309aa008068623e11b4d89e1279d0e225",
+      "size": 56
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.chunk4",
+      "type": "blob",
+      "sha": "bbf0c1d2138903a25ad5a0e78247b009a2981e47",
+      "size": 54
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "b53a8903fac9c6149a61fa7931c786f4de59ced5",
+      "size": 640
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_cpu160",
+      "type": "blob",
+      "sha": "fc9817bbdd01ebe866134dd7527660dfd15d7d39",
+      "size": 87
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_dotdup",
+      "type": "blob",
+      "sha": "700f7c39527791228f2714ab6277f897f67001c8",
+      "size": 26
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_dotiram",
+      "type": "blob",
+      "sha": "7d00b208c0577603e2481628be1f5cb321bea26f",
+      "size": 27
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_flashw",
+      "type": "blob",
+      "sha": "8e90dc4f26eae07cf450e90f67319273e9b8087a",
+      "size": 35
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_line32",
+      "type": "blob",
+      "sha": "3d31eed0b38dc40d4517040a9e0aab6c1b890f10",
+      "size": 85
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_maskA",
+      "type": "blob",
+      "sha": "760467e4607c208a823db9172ea7630eefdc56a5",
+      "size": 53
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_maskB",
+      "type": "blob",
+      "sha": "0fbc5696bb6d82e6046095e6cac5a779fa84c04c",
+      "size": 55
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_maskC",
+      "type": "blob",
+      "sha": "1444fae1f1b7f37f9314738994aec68abc1d7916",
+      "size": 56
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_maskD",
+      "type": "blob",
+      "sha": "666ec7c93aeeba10f679314cf2a44b5e5ce6fb83",
+      "size": 55
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_maskE",
+      "type": "blob",
+      "sha": "8a0133e73a199fa63e2b074864498bcd37d2d018",
+      "size": 56
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_nowpf",
+      "type": "blob",
+      "sha": "f893f0f1d64cd555a981cef7c171038eec38b5b1",
+      "size": 25
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_psram40",
+      "type": "blob",
+      "sha": "344bca55eec85f025c9cad9cc8d4178d3da34a99",
+      "size": 63
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_rowsplit",
+      "type": "blob",
+      "sha": "3d0e5829481da4c56aa917bbe40a43410ed5ce36",
+      "size": 27
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_spin",
+      "type": "blob",
+      "sha": "5f7ee0d8798575402b03f9dd7ce0276ee6a51163",
+      "size": 30
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_spin_noint",
+      "type": "blob",
+      "sha": "e0432428af306eb36ef9bb49f091498605d9a6d7",
+      "size": 54
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_xqcopy",
+      "type": "blob",
+      "sha": "043f9430f0401d2aa3404a0ddce778124e0b877e",
+      "size": 26
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.exp_xqpsram",
+      "type": "blob",
+      "sha": "83961ebba1bd0193c8b48151423f01f33ae6400f",
+      "size": 27
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.fastdec",
+      "type": "blob",
+      "sha": "00fd7f4f16942cdde0dbb5c355ac21b50355082f",
+      "size": 38
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.mic",
+      "type": "blob",
+      "sha": "66b34897fcd1cbd29952ebe499fe6eff74a3ebe9",
+      "size": 58
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.micmem",
+      "type": "blob",
+      "sha": "49e835c3d9e7d6433c3590a6a980f94844bc9c68",
+      "size": 155
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.nemo16bench",
+      "type": "blob",
+      "sha": "8792cd329ff1fd03aebe90cd6d20e6fb7674ee5e",
+      "size": 102
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.nemo16lm",
+      "type": "blob",
+      "sha": "12507a82d0ceb750a12b01f532447bc2b4673f31",
+      "size": 161
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.nemo32",
+      "type": "blob",
+      "sha": "3960f718ad6879bb6f31e23951c684a46ff64507",
+      "size": 97
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.nemo4",
+      "type": "blob",
+      "sha": "af0e128e23f72662960676e799bd4037d0ee8977",
+      "size": 158
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.nopsram",
+      "type": "blob",
+      "sha": "554f46fe6139f5aa10c65a4ca37f7fbb7a068fa0",
+      "size": 175
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.oled",
+      "type": "blob",
+      "sha": "70add25c656979b53bf196249bbe341b67d68bd7",
+      "size": 19
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.paced",
+      "type": "blob",
+      "sha": "777736f6177cbdcca604b85ecd4fdc7dd38cd560",
+      "size": 26
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.realtime",
+      "type": "blob",
+      "sha": "28aae691f4aab5576e2bd87b229318fca6097399",
+      "size": 145
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.repeat12",
+      "type": "blob",
+      "sha": "d37531bc7a7e87bb5d9944bf2a31d7dca9b1e1e5",
+      "size": 28
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.repeat3",
+      "type": "blob",
+      "sha": "f60964c8d07d40b8f202e757beff3b3cc3ccb8fd",
+      "size": 27
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.res100",
+      "type": "blob",
+      "sha": "de0c2e571f87ed7feb47a271e85635683f82fa14",
+      "size": 33
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.rnnt16",
+      "type": "blob",
+      "sha": "80164ffc1c0ea36d0c098dafcd16cfa1930d65b5",
+      "size": 155
+    },
+    {
+      "path": "esp32/firmware/sdkconfig.streamonly",
+      "type": "blob",
+      "sha": "98fb4dd714c5819e598b20731ae349efd5def0f1",
+      "size": 26
+    },
+    {
+      "path": "esp32/host",
+      "type": "tree",
+      "sha": "8105e9457f7c7fe33fc8d52e02abf8ae3085a8b9"
+    },
+    {
+      "path": "esp32/host/Makefile",
+      "type": "blob",
+      "sha": "386b5e33eff2939b890bb20ba5486bc19faa8270",
+      "size": 949
+    },
+    {
+      "path": "esp32/host/benchmark.py",
+      "type": "blob",
+      "sha": "3182f0ce182b1add76923ca060e3d8e3fbefca33",
+      "size": 2328
+    },
+    {
+      "path": "esp32/host/eval_engine.py",
+      "type": "blob",
+      "sha": "6615c19f32fd51d8ba648f24701c0dade6865c4d",
+      "size": 4998
+    },
+    {
+      "path": "esp32/host/live_demo.py",
+      "type": "blob",
+      "sha": "6b956c3ee30bff5a5ff5b4507814eeeb7b6f93a0",
+      "size": 12692
+    },
+    {
+      "path": "esp32/host/oled_preview.c",
+      "type": "blob",
+      "sha": "25ff56de0249a273868c321da621f1a2cb1fc8dc",
+      "size": 1053
+    },
+    {
+      "path": "esp32/host/pytasr.py",
+      "type": "blob",
+      "sha": "162c3406380ce566bc25dcd85070b22054be9d24",
+      "size": 8756
+    },
+    {
+      "path": "esp32/host/seg_test.c",
+      "type": "blob",
+      "sha": "f9646e0d1109bba1c94b76d52e1f70ab47e404a0",
+      "size": 2676
+    },
+    {
+      "path": "esp32/host/tasr_cli.c",
+      "type": "blob",
+      "sha": "521d69d333c5369770466b3882a2c7e7c8f31f02",
+      "size": 5925
+    },
+    {
+      "path": "esp32/host/test_parity.py",
+      "type": "blob",
+      "sha": "ae1856f823aaf7a2dd76c1503698ea23b2be6eb1",
+      "size": 1689
+    },
+    {
+      "path": "esp32/patches",
+      "type": "tree",
+      "sha": "4377c8ea8ef661fb4e796141393c8852953d357f"
+    },
+    {
+      "path": "esp32/patches/tasr_math.h",
+      "type": "blob",
+      "sha": "18732435259785078a2d77f52f0831aedf6dd3af",
+      "size": 2277
+    },
+    {
+      "path": "esp32/selftest",
+      "type": "tree",
+      "sha": "538ae917570b983553f2540f7349ad792a98d785"
+    },
+    {
+      "path": "esp32/selftest/CMakeLists.txt",
+      "type": "blob",
+      "sha": "fa39ac9c01be0097d1f935c346fbd430118127b9",
+      "size": 178
+    },
+    {
+      "path": "esp32/selftest/main",
+      "type": "tree",
+      "sha": "0cb609e8fb32e38ea9bdc9360893eec2aabaedda"
+    },
+    {
+      "path": "esp32/selftest/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "6b2fa122151ddb880adf934c7e9f1acfd1d76229",
+      "size": 121
+    },
+    {
+      "path": "esp32/selftest/main/selftest.c",
+      "type": "blob",
+      "sha": "2df3ee9d5543ac4ea4b08366715914711d3b3fb8",
+      "size": 2426
+    },
+    {
+      "path": "esp32/selftest/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "f217dc6fb7400e785ec2513b4dfee733b5f10150",
+      "size": 454
+    },
+    {
+      "path": "esp32/tools",
+      "type": "tree",
+      "sha": "f1895e624034dc17084bda07f0cc2f700c4a7ef3"
+    },
+    {
+      "path": "esp32/tools/bench_latency.py",
+      "type": "blob",
+      "sha": "d1297c720e72edd90189d5815c9e2ceb48ffd8a3",
+      "size": 3774
+    },
+    {
+      "path": "esp32/tools/board_bench.py",
+      "type": "blob",
+      "sha": "4544f5eaf97c762ec045b10288bbdc1436f906c6",
+      "size": 11882
+    },
+    {
+      "path": "esp32/tools/decoder_sweep.py",
+      "type": "blob",
+      "sha": "1345935dd4360382e2a373061706b0b04eab6d3a",
+      "size": 2486
+    },
+    {
+      "path": "esp32/tools/dual_bisect.py",
+      "type": "blob",
+      "sha": "f1fdfcdc1b73397df777549e36d75d99865868db",
+      "size": 4248
+    },
+    {
+      "path": "esp32/tools/dump_cmp.py",
+      "type": "blob",
+      "sha": "839e377d94311ce9126b9b2abb53210002ca780b",
+      "size": 3482
+    },
+    {
+      "path": "esp32/tools/emulate.sh",
+      "type": "blob",
+      "sha": "c1aa668b91e80aeb7a9fdb992155855d0b087e55",
+      "size": 3281
+    },
+    {
+      "path": "esp32/tools/final_eval.sh",
+      "type": "blob",
+      "sha": "fd04a39a25ee7a7d436b830fa8e0ac5785d44514",
+      "size": 863
+    },
+    {
+      "path": "esp32/tools/flash.sh",
+      "type": "blob",
+      "sha": "b94319acda8ce76a40bd24d71a1040b4cdca463f",
+      "size": 4108
+    },
+    {
+      "path": "esp32/tools/gemm_bench",
+      "type": "tree",
+      "sha": "8bd64f6108054835a8295651cac2404a46c7e906"
+    },
+    {
+      "path": "esp32/tools/gemm_bench/CMakeLists.txt",
+      "type": "blob",
+      "sha": "9aae9409a0e9c7d154ac64be754c9b7202fa7eb6",
+      "size": 178
+    },
+    {
+      "path": "esp32/tools/gemm_bench/main",
+      "type": "tree",
+      "sha": "5a2633e00d6358cbd3510bbfa84088e55991153f"
+    },
+    {
+      "path": "esp32/tools/gemm_bench/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "3f526ff310a03e552df2cf3951064c9f2a48b56c",
+      "size": 116
+    },
+    {
+      "path": "esp32/tools/gemm_bench/main/main.c",
+      "type": "blob",
+      "sha": "edc40cbc836a4e6e844933e18c9602f8998ae477",
+      "size": 19365
+    },
+    {
+      "path": "esp32/tools/gemm_bench/main/tasr_math.h",
+      "type": "blob",
+      "sha": "18732435259785078a2d77f52f0831aedf6dd3af",
+      "size": 2277
+    },
+    {
+      "path": "esp32/tools/gemm_bench/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "fcd3bd8bbf6e543ce832262456fcbc8f3e423c9f",
+      "size": 630
+    },
+    {
+      "path": "esp32/tools/gen_font.py",
+      "type": "blob",
+      "sha": "57d3c5ad4c8f9d5729a9dc868efc93d0a9bc192d",
+      "size": 4514
+    },
+    {
+      "path": "esp32/tools/make_bench_set.py",
+      "type": "blob",
+      "sha": "2668201448c30a539f50a714dd4f2c629ab18387",
+      "size": 3548
+    },
+    {
+      "path": "esp32/tools/merge_board.py",
+      "type": "blob",
+      "sha": "4a08379a9629bd2842544c8630b0ef28ad4d4b70",
+      "size": 4068
+    },
+    {
+      "path": "esp32/tools/mkimages.py",
+      "type": "blob",
+      "sha": "3057c9aa664954ab57ed27b297272e7cefa3afe4",
+      "size": 3592
+    },
+    {
+      "path": "esp32/tools/quick_flash.sh",
+      "type": "blob",
+      "sha": "ee3da1aeea9ac0e0e5c6cf27a020733484da2d56",
+      "size": 595
+    },
+    {
+      "path": "esp32/tools/run_qemu.sh",
+      "type": "blob",
+      "sha": "35585fc7ac2e93c2a3364469aaa13849898bf0e7",
+      "size": 1223
+    },
+    {
+      "path": "esp32/tools/summarize_board.py",
+      "type": "blob",
+      "sha": "c6b171c8246fc67a99151bb0e68710cac7f5f0de",
+      "size": 4251
+    },
+    {
+      "path": "esp32/tools/summarize_run.py",
+      "type": "blob",
+      "sha": "6f12db0265c2a34785660a457ef56c5d9f3aaf8d",
+      "size": 1476
+    },
+    {
+      "path": "esp32/tools/test_board_bench_parse.py",
+      "type": "blob",
+      "sha": "213b6450326f25978fbec574b51292e42297ed1e",
+      "size": 2005
+    },
+    {
+      "path": "esp32/tools/tune_lm.py",
+      "type": "blob",
+      "sha": "5c8deb651c3d62383558af304232de2d3932cb62",
+      "size": 1820
+    },
+    {
+      "path": "esp32/tools/uart_run.py",
+      "type": "blob",
+      "sha": "800f9d475616cef543bc841a1ff0ae1cc433b657",
+      "size": 815
+    },
+    {
+      "path": "eval",
+      "type": "tree",
+      "sha": "3309f0a2ae045be328194390fde11fc228c04447"
+    },
+    {
+      "path": "eval/eval_external.py",
+      "type": "blob",
+      "sha": "3066350fb9e550bb07627c76f2c4b600068553d4",
+      "size": 5749
+    },
+    {
+      "path": "eval/make_demo_page.py",
+      "type": "blob",
+      "sha": "5609d8abce19c263a7b90d2551bef2bddc09c229",
+      "size": 15561
+    },
+    {
+      "path": "eval/make_robust.py",
+      "type": "blob",
+      "sha": "9bf7d97ebf0222beb87acb6c406fae9864f1646c",
+      "size": 3892
+    },
+    {
+      "path": "eval/wer_utils.py",
+      "type": "blob",
+      "sha": "318fd091ec4d231a5334b9ff6be1af8fe970dad5",
+      "size": 1325
+    },
+    {
+      "path": "models",
+      "type": "tree",
+      "sha": "8d3c79ba32df2df8c52b730590f9cad856c53bc2"
+    },
+    {
+      "path": "models/LICENSE-WEIGHTS",
+      "type": "blob",
+      "sha": "c37e63ead046dbbb4754b123c36706dd9469cc60",
+      "size": 3503
+    },
+    {
+      "path": "models/TERMS.md",
+      "type": "blob",
+      "sha": "7f387f78cbe4d266168f376c74a29c06f7ff1ec9",
+      "size": 2003
+    },
+    {
+      "path": "models/nemo4.tnm",
+      "type": "blob",
+      "sha": "d0252282a8f8fda9c44108fa24380cd341f0e0c2",
+      "size": 8283037
+    },
+    {
+      "path": "models/nemo8.tnm",
+      "type": "blob",
+      "sha": "202646b178f3df1863d250ddab8737feb1e5ad20",
+      "size": 13982621
+    },
+    {
+      "path": "models/nemo_lm.tlm",
+      "type": "blob",
+      "sha": "2680e2978bb21d1e69e80d6e36c40bdafe20ae44",
+      "size": 1288852
+    },
+    {
+      "path": "models/nemo_small",
+      "type": "tree",
+      "sha": "acc24f42472f6df297d4438e255b33b14ee01e9b"
+    },
+    {
+      "path": "models/nemo_small/tokenizer.model",
+      "type": "blob",
+      "sha": "e529c2a75668aaedf0521632af328fb5e6587705",
+      "size": 260411
+    },
+    {
+      "path": "models/oido_es.tlm",
+      "type": "blob",
+      "sha": "037c25dd1e58f9ae37fee0237b139bff717b743d",
+      "size": 1288852
+    },
+    {
+      "path": "models/oido_es.tnm",
+      "type": "blob",
+      "sha": "4cf7376909886e1fab1cfdd70aae62092e6e74d8",
+      "size": 13983456
+    },
+    {
+      "path": "models/oido_es",
+      "type": "tree",
+      "sha": "3ddd5eb859b40d1e3e2a26418c70fbd814a68530"
+    },
+    {
+      "path": "models/oido_es/tokenizer.model",
+      "type": "blob",
+      "sha": "8e4821d9a4a5ebaae60923b29e5c007bcc3cac08",
+      "size": 255969
+    },
+    {
+      "path": "models/oido_stream.tnm",
+      "type": "blob",
+      "sha": "107575e71adce5f58dbfe3948edabc126ee67ac4",
+      "size": 13983264
+    },
+    {
+      "path": "models/oido_v2.tlm",
+      "type": "blob",
+      "sha": "1abbf42b468bbba0a938468fbf093314b5ffc791",
+      "size": 1288852
+    },
+    {
+      "path": "models/oido_v2a.tnm",
+      "type": "blob",
+      "sha": "a06cfe130d4b046f557e510e6d4f028c74c2e3d6",
+      "size": 7705504
+    },
+    {
+      "path": "models/oido_v2b.tnm",
+      "type": "blob",
+      "sha": "2aa26585f16e5f1cf125bc9f1151d492c66ea19d",
+      "size": 5931424
+    },
+    {
+      "path": "results",
+      "type": "tree",
+      "sha": "660f0663ed3872d843e71858315da7b55a0d1274"
+    },
+    {
+      "path": "results/board_esp32s3.json",
+      "type": "blob",
+      "sha": "8cfcdf6acdd1effaf95ca64b2580d4a4233f5e66",
+      "size": 31933
+    },
+    {
+      "path": "results/en_stream_v2.json",
+      "type": "blob",
+      "sha": "5ab90ffbaeb5a2355fcfbe67b79c82a4d06c6f9d",
+      "size": 1571
+    },
+    {
+      "path": "results/es_benchmark.json",
+      "type": "blob",
+      "sha": "dd7865a573138829b9287b90a9c3baf1b049b353",
+      "size": 1934
+    },
+    {
+      "path": "results/ext_moonshine_tiny.txt",
+      "type": "blob",
+      "sha": "d571b6ffdee85cde1f22ce7656bbbc9b4d998b53",
+      "size": 360
+    },
+    {
+      "path": "results/ext_vosk_small.txt",
+      "type": "blob",
+      "sha": "2dcf3812965a62e262a5e79f5a2ecbbe43f7f6ae",
+      "size": 332
+    },
+    {
+      "path": "results/ext_whisper_tiny.txt",
+      "type": "blob",
+      "sha": "7a6d9c1f58d7ab9ff6471d3ce3be3c9478bc5a7c",
+      "size": 367
+    },
+    {
+      "path": "results/final_nemo4_pdlm.json",
+      "type": "blob",
+      "sha": "aa7984340fe7255dfb48216acb2e84236fa77400",
+      "size": 361
+    },
+    {
+      "path": "results/final_nemo4_qat.json",
+      "type": "blob",
+      "sha": "8c423e9d10dd204425652d98583f66907244686c",
+      "size": 360
+    },
+    {
+      "path": "results/final_nemo8.json",
+      "type": "blob",
+      "sha": "7ba5c11c5fc46edaf4720d3222d01143acdd1878",
+      "size": 666
+    },
+    {
+      "path": "results/final_nemo8_pdlm.json",
+      "type": "blob",
+      "sha": "ebc0886abc5e5ecadfae741ae073862103e1aef7",
+      "size": 360
+    },
+    {
+      "path": "results/final_rnnt8.json",
+      "type": "blob",
+      "sha": "65ca409991c9f7ef2abbd7af85fcd084e8aaf27f",
+      "size": 357
+    },
+    {
+      "path": "results/latency_nemo4.json",
+      "type": "blob",
+      "sha": "7a6d91c367d823a472eac2181b7ad05c1efa24cb",
+      "size": 2234
+    },
+    {
+      "path": "results/latency_nemo8.json",
+      "type": "blob",
+      "sha": "ed94a405a03d69f97a8ede884fe9a30b7499fcc6",
+      "size": 2246
+    },
+    {
+      "path": "results/latency_rnnt8.json",
+      "type": "blob",
+      "sha": "1e132c85cfa6f598b8531376ff5a2787bfd208ac",
+      "size": 1962
+    },
+    {
+      "path": "results/robust_moonshine-tiny.txt",
+      "type": "blob",
+      "sha": "44670d98852cf2b5160c5d2eb0e533659b96a1fe",
+      "size": 1031
+    },
+    {
+      "path": "results/robust_nemo4.txt",
+      "type": "blob",
+      "sha": "fbd20934a96b3f4fac5ea6a8c4037fc7b99f1b9d",
+      "size": 1118
+    },
+    {
+      "path": "results/robust_nemo4_pdlm.txt",
+      "type": "blob",
+      "sha": "1574362725c0d5a4fa5b8f5a09f8cf766e40d489",
+      "size": 1202
+    },
+    {
+      "path": "results/robust_nemo8.txt",
+      "type": "blob",
+      "sha": "930a7a5a861bb10002f64506e78bed45a607181e",
+      "size": 1113
+    },
+    {
+      "path": "results/robust_nemo8_greedy.txt",
+      "type": "blob",
+      "sha": "c405e70cbef5531c3d7b5fc40ae4bb648e371a53",
+      "size": 1142
+    },
+    {
+      "path": "results/robust_nemo8_pdlm.txt",
+      "type": "blob",
+      "sha": "28a83d806e37c5283bf121be637d07d9e1751dab",
+      "size": 1186
+    },
+    {
+      "path": "results/robust_rnnt8.txt",
+      "type": "blob",
+      "sha": "1c0099b7c4559a4a18c8e654798abfa652f12931",
+      "size": 1121
+    },
+    {
+      "path": "results/robust_vosk-small.txt",
+      "type": "blob",
+      "sha": "eb1b980dc93458d1aba4377be16830910a6b3317",
+      "size": 988
+    },
+    {
+      "path": "results/robust_whisper-tiny.en.txt",
+      "type": "blob",
+      "sha": "fd58e8f4252f203bdb74a4a0a7113d93656583bf",
+      "size": 1047
+    },
+    {
+      "path": "results/robustness.json",
+      "type": "blob",
+      "sha": "b65270a3b81af70e3f49805415e48964456469cd",
+      "size": 2746
+    },
+    {
+      "path": "results/v2",
+      "type": "tree",
+      "sha": "290e2e6abcc32ae556b355f743eacf13773e1212"
+    },
+    {
+      "path": "results/v2/numbers.json",
+      "type": "blob",
+      "sha": "f4ddab5b3e3adc4e40e14325938db8a9355f487c",
+      "size": 2104
+    },
+    {
+      "path": "results/v2/oido_v2a_int4.parity.txt",
+      "type": "blob",
+      "sha": "47cba599b5bda59b62afd2bc5491c8f56e746032",
+      "size": 6919
+    },
+    {
+      "path": "results/v2/oido_v2a_int4_eval.txt",
+      "type": "blob",
+      "sha": "21edf2fa8896523da5215c75e76fa43b54cbe1a5",
+      "size": 1275
+    },
+    {
+      "path": "results/v2/oido_v2a_int8_eval.txt",
+      "type": "blob",
+      "sha": "a160db540f7f8d51b0bc62da126e67982a71631c",
+      "size": 1271
+    },
+    {
+      "path": "results/v2/oido_v2b_int4.parity.txt",
+      "type": "blob",
+      "sha": "948b8164a6ee9fd9f61623496cf22b97472061bc",
+      "size": 6912
+    },
+    {
+      "path": "results/v2/oido_v2b_int4_eval.txt",
+      "type": "blob",
+      "sha": "5bb3ca8f4689881e3ba2e8e579a30642525b63e3",
+      "size": 1276
+    },
+    {
+      "path": "results/v2/oido_v2b_int8_eval.txt",
+      "type": "blob",
+      "sha": "c17ac5bc55912960c6d547e2f664776068788395",
+      "size": 1276
+    },
+    {
+      "path": "train",
+      "type": "tree",
+      "sha": "8a5f9f88aea654b3b177595f988df849f40c300e"
+    },
+    {
+      "path": "train/augment.py",
+      "type": "blob",
+      "sha": "4a73898e66f7b4d999549b598f9612d4a24c3570",
+      "size": 5613
+    },
+    {
+      "path": "train/build_v2_subset.py",
+      "type": "blob",
+      "sha": "07bd2216bd5d6ed63ecc361c3a1ee6a0408f83e6",
+      "size": 3401
+    },
+    {
+      "path": "train/data.py",
+      "type": "blob",
+      "sha": "1b424ec5f2704a3bc61f7f8ad560209e5bdc267e",
+      "size": 5157
+    },
+    {
+      "path": "train/eval_v2.py",
+      "type": "blob",
+      "sha": "b7894d02f72f443f8b6268ebf8aba56e9058af22",
+      "size": 5506
+    },
+    {
+      "path": "train/export.py",
+      "type": "blob",
+      "sha": "6be5ded5955040a8e2421667433cc788b4b88ece",
+      "size": 5230
+    },
+    {
+      "path": "train/export_lm.py",
+      "type": "blob",
+      "sha": "6b47345baee82e38083dcf3f82f72f5186fcd05b",
+      "size": 1427
+    },
+    {
+      "path": "train/export_nemo.py",
+      "type": "blob",
+      "sha": "223596ec44bfcc542feb3f82f3b5f6416f8ec461",
+      "size": 6908
+    },
+    {
+      "path": "train/fetch_nemo_small.py",
+      "type": "blob",
+      "sha": "578c23ef03409ff947c8b8050316a5091dafa840",
+      "size": 2456
+    },
+    {
+      "path": "train/filter_teacher.py",
+      "type": "blob",
+      "sha": "fe00366338ed7380c9d3aaf9c0b3a5a63d109489",
+      "size": 3256
+    },
+    {
+      "path": "train/lm.py",
+      "type": "blob",
+      "sha": "9b41b6b567d152c8cfbfbb3dfeb12a19a06b1a5e",
+      "size": 4759
+    },
+    {
+      "path": "train/make_tok.py",
+      "type": "blob",
+      "sha": "c7a7ba66e6748a00d7902c3a07351cd56b40ce89",
+      "size": 1415
+    },
+    {
+      "path": "train/nemo_small.py",
+      "type": "blob",
+      "sha": "aa315c496383cd6d9b4515b16c1fd45f71165c29",
+      "size": 14215
+    },
+    {
+      "path": "train/parity_v2.py",
+      "type": "blob",
+      "sha": "8212f0a0301b2b49c49f382defba49e0dc586222",
+      "size": 3863
+    },
+    {
+      "path": "train/prep_es.py",
+      "type": "blob",
+      "sha": "3c15232451b9deaa04b3af31cbbc7b04759245b4",
+      "size": 8337
+    },
+    {
+      "path": "train/prep_lm_es.py",
+      "type": "blob",
+      "sha": "ee015fd17b9cd02a144a1c6e16000989c504b3a1",
+      "size": 2585
+    },
+    {
+      "path": "train/quant_ops.py",
+      "type": "blob",
+      "sha": "89ba027bace81a317e75757d7c416a38d3827538",
+      "size": 1124
+    },
+    {
+      "path": "train/rnnt_small.py",
+      "type": "blob",
+      "sha": "e77445a05138ec326939aa5e0307a12e91643118",
+      "size": 3615
+    },
+    {
+      "path": "train/tnm_read.py",
+      "type": "blob",
+      "sha": "3a34d55bdcdd0a9dfbf1c7fdc4df5018d3025f52",
+      "size": 6276
+    },
+    {
+      "path": "train/train_nemo_qat.py",
+      "type": "blob",
+      "sha": "fed1733ff8bf9e0ff8c863cafe54fd6650386850",
+      "size": 11513
+    },
+    {
+      "path": "train/train_nemo_stream.py",
+      "type": "blob",
+      "sha": "bae040a9f6c64e5efa12a836622d3ddb6dcf1c20",
+      "size": 27326
+    },
+    {
+      "path": "web",
+      "type": "tree",
+      "sha": "d48c478429a9cb6fae55d0b3a6e3ccd544377d6c"
+    },
+    {
+      "path": "web/build.sh",
+      "type": "blob",
+      "sha": "a17a8ea7d6021498847b9d6ba09df8fe7dc48ba4",
+      "size": 775
+    },
+    {
+      "path": "web/oido_wasm.c",
+      "type": "blob",
+      "sha": "2f3af18fb3193cf98a13727758510ac8d07a2d27",
+      "size": 2181
+    }
+  ]
+}

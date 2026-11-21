@@ -1,0 +1,20 @@
+{
+  "total": 1000,
+  "new": 939,
+  "edition_count": 60,
+  "prior_shortlist_included": 84,
+  "task": "EN-WORLD-CLASSICS-EXTRACT-005",
+  "dispatch_status": "prepared_for_user_forwarding",
+  "supersedes": "EN-CLASSICS-EXTRACT-004",
+  "input_freeze_verified": 75,
+  "texts_downloaded": 0,
+  "editorial_reserve": 45,
+  "groups": [
+    157,
+    157,
+    157,
+    156,
+    156,
+    156
+  ]
+}

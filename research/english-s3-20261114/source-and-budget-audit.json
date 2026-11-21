@@ -1,0 +1,319 @@
+{
+  "date": "2026-11-14",
+  "scope": "source identities, API/loader inspection and static Flash arithmetic only",
+  "source_files": 33,
+  "source_git_blob_mismatches": 0,
+  "files": [
+    {
+      "path": "sources/tlack/babytalk/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "a3b05179c41403c9b9c1f3b5d04bca8a032f2ee1",
+      "actual_git_blob": "a3b05179c41403c9b9c1f3b5d04bca8a032f2ee1",
+      "bytes": 24861,
+      "sha256": "4dadeb8bd6d31abfd3ae5c789ec81e77d2a434666397be753e7e2b3731d6c7c3"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "37ba653432aaf5588a169d4b1aa086fce842382e",
+      "actual_git_blob": "37ba653432aaf5588a169d4b1aa086fce842382e",
+      "bytes": 8239,
+      "sha256": "b7112fad676384326afa20b12086e466be86af91e42d93e7aff814a8fc04966a"
+    },
+    {
+      "path": "sources/tlack/babytalk/models/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "a6dccd0707b5cf308df3fb144f051accdff41408",
+      "actual_git_blob": "a6dccd0707b5cf308df3fb144f051accdff41408",
+      "bytes": 3482,
+      "sha256": "45765eb16ca81dc4e7e05742eac3163f5a3ba41d43dc1f76ac5e9e2e0a52dd87"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/LICENSES.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "ecc34117d7ad3edf4774ab467776d032bb950a88",
+      "actual_git_blob": "ecc34117d7ad3edf4774ab467776d032bb950a88",
+      "bytes": 3962,
+      "sha256": "a859b4ece8a91a62b739e4cf26b4f2613b1fbb2c114ba9a501e4bafd9707c44a"
+    },
+    {
+      "path": "sources/tlack/babytalk/docs/BENCHMARKS.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "c4aca4415b1b06824acb92d1d654e98b20cca5dc",
+      "actual_git_blob": "c4aca4415b1b06824acb92d1d654e98b20cca5dc",
+      "bytes": 3134,
+      "sha256": "bedf334c1e276dc2cbe80c69ed8a86bf7d0fc33943579ede8ddba6de8e4e0863"
+    },
+    {
+      "path": "sources/tlack/babytalk/docs/TTS_VOICES.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "b31937cf1526afa6de89fe4341c84c6a9479cea5",
+      "actual_git_blob": "b31937cf1526afa6de89fe4341c84c6a9479cea5",
+      "bytes": 6903,
+      "sha256": "65f25c74654f592d34cb584fed34a9f9a9118208e61b991e487e29e5fae6b1db"
+    },
+    {
+      "path": "sources/tlack/babytalk/mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "git_blob_matches": true,
+      "expected_git_blob": "a27b8d3d0ea7732488f38cf0c4f9f86ef0b697bd",
+      "actual_git_blob": "a27b8d3d0ea7732488f38cf0c4f9f86ef0b697bd",
+      "bytes": 308,
+      "sha256": "7dd121d3e6a5fe86f2f23ac809e55e0da61b042c056ce3a39a22cf90f33e568c"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.c",
+      "git_blob_matches": true,
+      "expected_git_blob": "c59dee1bcb06fb29fe2580105ff5d8991585597e",
+      "actual_git_blob": "c59dee1bcb06fb29fe2580105ff5d8991585597e",
+      "bytes": 8803,
+      "sha256": "3ad0a3c08cf21b140ef92ecd166c9fe3f96f158710c20136a3f79c2351e5299b"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.h",
+      "git_blob_matches": true,
+      "expected_git_blob": "fab9080cf4b7ef07eb7ae8aa6a9a8d5d3d5b594a",
+      "actual_git_blob": "fab9080cf4b7ef07eb7ae8aa6a9a8d5d3d5b594a",
+      "bytes": 2831,
+      "sha256": "1eac59e289ffa7fc280efc802b1ef00e4c0c1ec59abfda09f58aa0b4e345b3f0"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.c",
+      "git_blob_matches": true,
+      "expected_git_blob": "9b973a2ee70f688223505367f0689139e091e9d8",
+      "actual_git_blob": "9b973a2ee70f688223505367f0689139e091e9d8",
+      "bytes": 6495,
+      "sha256": "52c0ff776e44ab3394d19fa379865022c79d2bf382c6da78144892a5904a539b"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.h",
+      "git_blob_matches": true,
+      "expected_git_blob": "1feda4f0dff9cbb1d3e1dc0ef3b52c7feaeb559b",
+      "actual_git_blob": "1feda4f0dff9cbb1d3e1dc0ef3b52c7feaeb559b",
+      "bytes": 1556,
+      "sha256": "5b172bd6ad5fbabc85628b58600cfca59ebca6bfcf2af17481f19a2a9ff2d423"
+    },
+    {
+      "path": "sources/tlack/babytalk/components/sanotts/CMakeLists.txt",
+      "git_blob_matches": true,
+      "expected_git_blob": "15cfa527ea96ea4e1cc2b933633abff5f2ce7bd6",
+      "actual_git_blob": "15cfa527ea96ea4e1cc2b933633abff5f2ce7bd6",
+      "bytes": 3019,
+      "sha256": "8726313133f9d55b73bdf6ae1adc93ecaf16f8c288d0c6ab9c7deb4cab0686fd"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "008c7b77c56598509cb71cbf0b9dff10237c9c07",
+      "actual_git_blob": "008c7b77c56598509cb71cbf0b9dff10237c9c07",
+      "bytes": 36214,
+      "sha256": "5c7c83b379da4707081717795beffd8ce174ed06690c96ed84bb30c83a9bbf86"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/results/v2/numbers.json",
+      "git_blob_matches": true,
+      "expected_git_blob": "f4ddab5b3e3adc4e40e14325938db8a9355f487c",
+      "actual_git_blob": "f4ddab5b3e3adc4e40e14325938db8a9355f487c",
+      "bytes": 2104,
+      "sha256": "3af4e951014389ff7e7e0fe7e387c2c96b7659f7be369572734c1822b140d57f"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/esp32/firmware/partitions.csv",
+      "git_blob_matches": true,
+      "expected_git_blob": "12d5eea026b00be7c0eec912f29b028c28feb422",
+      "actual_git_blob": "12d5eea026b00be7c0eec912f29b028c28feb422",
+      "bytes": 300,
+      "sha256": "40df41d9d0748de7e5721ad8413b26d327f475c7931a90e54b3d1efe03e05b56"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/models/LICENSE-WEIGHTS",
+      "git_blob_matches": true,
+      "expected_git_blob": "c37e63ead046dbbb4754b123c36706dd9469cc60",
+      "actual_git_blob": "c37e63ead046dbbb4754b123c36706dd9469cc60",
+      "bytes": 3503,
+      "sha256": "d740e1f8efbc5dd6700017733336cd025fe04e19403e306b0bc002721d3c3233"
+    },
+    {
+      "path": "sources/lokutor-ai/oido/models/TERMS.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "7f387f78cbe4d266168f376c74a29c06f7ff1ec9",
+      "actual_git_blob": "7f387f78cbe4d266168f376c74a29c06f7ff1ec9",
+      "bytes": 2003,
+      "sha256": "1a873472687617cdf65f6bd6a2094d80898d53b06c616f2fab2203771bfa484e"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "bfaf4de9894d6b604c7bf6ae580f23c499271181",
+      "actual_git_blob": "bfaf4de9894d6b604c7bf6ae580f23c499271181",
+      "bytes": 58299,
+      "sha256": "91cff67232c068b424ff2ac7bafcd59cff5b635b137e76dc45d8b76406d4d396"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/esp32/FRONTEND.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "3c7a07de8a56d01c1ccd65b8b2d7aa7f887eb62d",
+      "actual_git_blob": "3c7a07de8a56d01c1ccd65b8b2d7aa7f887eb62d",
+      "bytes": 16396,
+      "sha256": "52a03d2907033a6b923adb6e34c1e5d8a3ae467e33bd27bde3736d41cbc00632"
+    },
+    {
+      "path": "sources/lokutor-ai/ito/esp32/firmware/partitions.csv",
+      "git_blob_matches": true,
+      "expected_git_blob": "c535fe028c52b464c31a922d2cec6f083454a362",
+      "actual_git_blob": "c535fe028c52b464c31a922d2cec6f083454a362",
+      "bytes": 1068,
+      "sha256": "95417bba987a7e7597ba0732eb29bf9db86298434c4e4cd52347bde2469af7ea"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "99445339721f4c4362f7a0b99eaef655f36aa6bb",
+      "actual_git_blob": "99445339721f4c4362f7a0b99eaef655f36aa6bb",
+      "bytes": 8525,
+      "sha256": "21192884ae39c75333b03e0807bd521474cabdcda712104446c0c6ee3d9b50fb"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/THIRD_PARTY.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "e67ba39d649568832e3b5b5d08a05403855c50d9",
+      "actual_git_blob": "e67ba39d649568832e3b5b5d08a05403855c50d9",
+      "bytes": 9361,
+      "sha256": "16dd4994e385174a5412699b3e626e98e7c96e110e5d4a6f4821e51c30ebe7e9"
+    },
+    {
+      "path": "sources/iamankushpandit/esp_ai/docs/MEMORY_BUDGET.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "bfff9b4c07d3262197075d11caa956a077def159",
+      "actual_git_blob": "bfff9b4c07d3262197075d11caa956a077def159",
+      "bytes": 6326,
+      "sha256": "4af2a2b94da190231e681214756c2c142792fedfc85c5dcdca109af91704600a"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/LICENSE.MIT",
+      "git_blob_matches": true,
+      "expected_git_blob": "be72b4ff5206d100d503d9d6e5ab51b980650530",
+      "actual_git_blob": "be72b4ff5206d100d503d9d6e5ab51b980650530",
+      "bytes": 4113,
+      "sha256": "2f544ceb6a679cf706652c9df3bf8a6753197ee36456ba61665d97fbed43210e"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "f86fe699fc680f3b9c4d42f705bfb5346ebfc9e1",
+      "actual_git_blob": "f86fe699fc680f3b9c4d42f705bfb5346ebfc9e1",
+      "bytes": 4196,
+      "sha256": "879d22c9c395d6226f6ed7e3502d025f6e92f8363277a2e98c7220683d99d3b2"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/measurements/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "4124ccb32cee3d514627de054b5d58d598d52c1c",
+      "actual_git_blob": "4124ccb32cee3d514627de054b5d58d598d52c1c",
+      "bytes": 1958,
+      "sha256": "d4b0d18a9afcf4be95da332508cf345d4f41ce4185c75d88767871cd43f3ccf7"
+    },
+    {
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/firmware/main/CMakeLists.txt",
+      "git_blob_matches": true,
+      "expected_git_blob": "2151b082b2951ca6a9db1f83f54e611dc630d66b",
+      "actual_git_blob": "2151b082b2951ca6a9db1f83f54e611dc630d66b",
+      "bytes": 532,
+      "sha256": "0939bfa43b1c8916ea1d628026def4a3864c3e6f51238e38988cf03d8ce16469"
+    },
+    {
+      "path": "sources/Milliwatt-Labs/leokani-arduino/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "5dded34daaae3a0e4d4ca7bb52c8ad89a7597072",
+      "actual_git_blob": "5dded34daaae3a0e4d4ca7bb52c8ad89a7597072",
+      "bytes": 4724,
+      "sha256": "8a3f0da98145cece06a20c02d8c7589a08fc0ef1d4e6989326b76ca786e2d0f7"
+    },
+    {
+      "path": "sources/Milliwatt-Labs/leokani-arduino/NOTICE.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "dc8304ae72a6c5082c9a3ef49994d3a1d574c79b",
+      "actual_git_blob": "dc8304ae72a6c5082c9a3ef49994d3a1d574c79b",
+      "bytes": 3453,
+      "sha256": "b1fa5771b27221cb2b8c2e0d3224037ca8b3879f74cea14c70995ef11a1cc928"
+    },
+    {
+      "path": "sources/DiUS/esp-picotts/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "9837b28ca073f2916d096255aeefdfd7d82302fa",
+      "actual_git_blob": "9837b28ca073f2916d096255aeefdfd7d82302fa",
+      "bytes": 4733,
+      "sha256": "2511feea024a21e8ab178367619149b756b6304b4af227b80e0805e2e83e2fea"
+    },
+    {
+      "path": "sources/andrisgauracs/whistle-esp32/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "21fdd6d3d22d0de618055902d0264d1ce04d94fa",
+      "actual_git_blob": "21fdd6d3d22d0de618055902d0264d1ce04d94fa",
+      "bytes": 13579,
+      "sha256": "a94b7171aa61e5e16e2d766bf1afa978c246a6d0f998348646de3ce423f147d7"
+    },
+    {
+      "path": "sources/lspr98/conformer-stt-s3/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "0dd6591a851433b1c24c2edaf7570e6b500b5ca3",
+      "actual_git_blob": "0dd6591a851433b1c24c2edaf7570e6b500b5ca3",
+      "bytes": 23635,
+      "sha256": "cbecd9f574567874a84f2f27274d1a8cc9c8ef8673bba7b40e1c0d113f042050"
+    },
+    {
+      "path": "sources/lspr98/conformer-stt-s3/checkpoints/README.md",
+      "git_blob_matches": true,
+      "expected_git_blob": "e4ac331a9652bd67ebe38a4017a16186037f73f9",
+      "actual_git_blob": "e4ac331a9652bd67ebe38a4017a16186037f73f9",
+      "bytes": 2984,
+      "sha256": "3cd91666745cda4441f29e932cecc60b301b2f7be99820bd4373d17c5cd9c01c"
+    }
+  ],
+  "checks": {
+    "stt_takes_pcm_returns_text": true,
+    "stt_flash_memory_mapped": true,
+    "stt_release_api_present": true,
+    "tts_accepts_text": true,
+    "tts_build_stub_detected": true,
+    "pinned_model_fits_bt_partition": true,
+    "ito_stock_three_sets_take_most_flash": true,
+    "proposed_single_voice_slots_within_16mib": true
+  },
+  "babytalk": {
+    "int4_model_bytes": 5991232,
+    "model_slot_bytes": 6291456,
+    "stock_partition_end_bytes": 10551296,
+    "stock_unused_flash_bytes": 6225920,
+    "tts_voice_and_lexicon_readme_approx_bytes": 1900000,
+    "this_is_not_an_actual_combined_link_map": true
+  },
+  "oido_ito": {
+    "asr_a_bytes": 7705504,
+    "asr_b_bytes": 5931424,
+    "lm_bytes": 1288852,
+    "ito_stock_partition_end_bytes": 16646144,
+    "proposed_slots": {
+      "boot_nvs": 65536,
+      "combined_app": 2097152,
+      "asr_a_slot": 8388608,
+      "lm_slot": 1310720,
+      "one_tts_voice_slot": 4194304
+    },
+    "proposed_end_bytes": 16056320,
+    "proposed_unused_bytes": 720896,
+    "requirements_unproven": [
+      "combined app fits 2MiB",
+      "chosen voice fits 4MiB",
+      "real single-phase internal RAM",
+      "ASR teardown/TTS initialization",
+      "audio DMA and SD coexistence",
+      "OTA/update design"
+    ]
+  },
+  "model_downloaded": false,
+  "asr_executed": false,
+  "tts_executed": false,
+  "firmware_compiled": false,
+  "board_tested": false,
+  "product_feasibility_accepted": false
+}

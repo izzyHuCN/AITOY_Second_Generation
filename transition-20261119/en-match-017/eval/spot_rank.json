@@ -1,0 +1,722 @@
+[
+ {
+  "file": "utterance_0001_generation_1.wav",
+  "reference": "story one",
+  "expected": "story:S001",
+  "raw": "stary w",
+  "rank_by_per_frame": 20,
+  "greedy": [
+   0.0,
+   1,
+   10,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -11.75,
+    "frames": [
+     11,
+     21
+    ],
+    "per_frame": -1.068
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -12.25,
+    "frames": [
+     11,
+     21
+    ],
+    "per_frame": -1.114
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -16.25,
+    "frames": [
+     11,
+     23
+    ],
+    "per_frame": -1.25
+   }
+  ]
+ },
+ {
+  "file": "utterance_0002_generation_1.wav",
+  "reference": "story one",
+  "expected": "story:S001",
+  "raw": "story w",
+  "rank_by_per_frame": 39,
+  "greedy": [
+   0.0,
+   1,
+   14,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -14.0,
+    "frames": [
+     15,
+     25
+    ],
+    "per_frame": -1.273
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -17.5,
+    "frames": [
+     15,
+     27
+    ],
+    "per_frame": -1.346
+   },
+   {
+    "identity": "music:M028",
+    "call": "Bandage",
+    "score": -23.25,
+    "frames": [
+     11,
+     27
+    ],
+    "per_frame": -1.368
+   }
+  ]
+ },
+ {
+  "file": "utterance_0003_generation_1.wav",
+  "reference": "story one",
+  "expected": "story:S001",
+  "raw": "story one",
+  "rank_by_per_frame": 22,
+  "greedy": [
+   0.0,
+   1,
+   18,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -12.5,
+    "frames": [
+     19,
+     29
+    ],
+    "per_frame": -1.136
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -15.75,
+    "frames": [
+     19,
+     30
+    ],
+    "per_frame": -1.312
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -18.75,
+    "frames": [
+     19,
+     31
+    ],
+    "per_frame": -1.442
+   }
+  ]
+ },
+ {
+  "file": "utterance_0004_generation_3.wav",
+  "reference": "track one",
+  "expected": "music:M001",
+  "raw": "track one",
+  "rank_by_per_frame": 75,
+  "greedy": [
+   0.0,
+   1,
+   12,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -13.5,
+    "frames": [
+     13,
+     25
+    ],
+    "per_frame": -1.038
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -13.5,
+    "frames": [
+     13,
+     25
+    ],
+    "per_frame": -1.038
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -13.75,
+    "frames": [
+     13,
+     25
+    ],
+    "per_frame": -1.058
+   }
+  ]
+ },
+ {
+  "file": "utterance_0005_generation_6.wav",
+  "reference": "track eighty one",
+  "expected": "music:M081",
+  "raw": "track aeion",
+  "rank_by_per_frame": 59,
+  "greedy": [
+   0.0,
+   1,
+   21,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M051",
+    "call": "Hey Jude",
+    "score": -18.25,
+    "frames": [
+     15,
+     31
+    ],
+    "per_frame": -1.074
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -14.25,
+    "frames": [
+     22,
+     32
+    ],
+    "per_frame": -1.295
+   },
+   {
+    "identity": "music:M028",
+    "call": "Bandage",
+    "score": -18.5,
+    "frames": [
+     19,
+     32
+    ],
+    "per_frame": -1.321
+   }
+  ]
+ },
+ {
+  "file": "utterance_0006_generation_6.wav",
+  "reference": "track eighty one",
+  "expected": "music:M081",
+  "raw": "track a tin",
+  "rank_by_per_frame": 14,
+  "greedy": [
+   0.0,
+   1,
+   23,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -12.5,
+    "frames": [
+     24,
+     35
+    ],
+    "per_frame": -1.042
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -12.25,
+    "frames": [
+     24,
+     34
+    ],
+    "per_frame": -1.114
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -16.25,
+    "frames": [
+     24,
+     37
+    ],
+    "per_frame": -1.161
+   }
+  ]
+ },
+ {
+  "file": "utterance_0007_generation_6.wav",
+  "reference": "track eighty one",
+  "expected": "music:M081",
+  "raw": "track eighty one",
+  "rank_by_per_frame": 29,
+  "greedy": [
+   0.0,
+   1,
+   17,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -11.0,
+    "frames": [
+     18,
+     28
+    ],
+    "per_frame": -1.0
+   },
+   {
+    "identity": "music:M070",
+    "call": "Every Day",
+    "score": -24.0,
+    "frames": [
+     8,
+     29
+    ],
+    "per_frame": -1.091
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -12.5,
+    "frames": [
+     18,
+     28
+    ],
+    "per_frame": -1.136
+   }
+  ]
+ },
+ {
+  "file": "utterance_0008_generation_8.wav",
+  "reference": "play hotel california",
+  "expected": "music:M043",
+  "raw": "play hone califonnia",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   26,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "score": -8.75,
+    "frames": [
+     7,
+     26
+    ],
+    "per_frame": -0.438
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -10.75,
+    "frames": [
+     27,
+     34
+    ],
+    "per_frame": -1.344
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -13.75,
+    "frames": [
+     27,
+     36
+    ],
+    "per_frame": -1.375
+   }
+  ]
+ },
+ {
+  "file": "utterance_0009_generation_8.wav",
+  "reference": "play hotel california",
+  "expected": "music:M043",
+  "raw": "blay home tow california",
+  "rank_by_per_frame": 2,
+  "greedy": [
+   0.0,
+   1,
+   32,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M063",
+    "call": "Hometown",
+    "score": -1.0,
+    "frames": [
+     8,
+     19
+    ],
+    "per_frame": -0.083
+   },
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "score": -21.0,
+    "frames": [
+     8,
+     32
+    ],
+    "per_frame": -0.84
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -11.75,
+    "frames": [
+     33,
+     44
+    ],
+    "per_frame": -0.979
+   }
+  ]
+ },
+ {
+  "file": "utterance_0010_generation_8.wav",
+  "reference": "play hotel california",
+  "expected": "music:M043",
+  "raw": "play hunaeu califonnia",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   27,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "score": -8.25,
+    "frames": [
+     7,
+     27
+    ],
+    "per_frame": -0.393
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -10.75,
+    "frames": [
+     28,
+     35
+    ],
+    "per_frame": -1.344
+   },
+   {
+    "identity": "music:M037",
+    "call": "Kiss",
+    "score": -17.25,
+    "frames": [
+     28,
+     38
+    ],
+    "per_frame": -1.568
+   }
+  ]
+ },
+ {
+  "file": "utterance_0011_generation_8.wav",
+  "reference": "play hotel california",
+  "expected": "music:M043",
+  "raw": "play honta canifuia",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   25,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "score": -18.5,
+    "frames": [
+     7,
+     25
+    ],
+    "per_frame": -0.974
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -10.75,
+    "frames": [
+     7,
+     16
+    ],
+    "per_frame": -1.075
+   },
+   {
+    "identity": "music:M063",
+    "call": "Hometown",
+    "score": -9.0,
+    "frames": [
+     7,
+     13
+    ],
+    "per_frame": -1.286
+   }
+  ]
+ },
+ {
+  "file": "utterance_0012_generation_8.wav",
+  "reference": "play hotel california",
+  "expected": "music:M043",
+  "raw": "play hotel califonnia",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   25,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "score": -2.0,
+    "frames": [
+     7,
+     25
+    ],
+    "per_frame": -0.105
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -12.25,
+    "frames": [
+     27,
+     35
+    ],
+    "per_frame": -1.361
+   },
+   {
+    "identity": "music:M025",
+    "call": "Shining",
+    "score": -14.75,
+    "frames": [
+     27,
+     35
+    ],
+    "per_frame": -1.639
+   }
+  ]
+ },
+ {
+  "file": "utterance_0013_generation_8.wav",
+  "reference": "yes",
+  "expected": "control:yes",
+  "raw": "yes",
+  "rank_by_per_frame": null,
+  "greedy": [
+   0.0,
+   1,
+   7,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -11.5,
+    "frames": [
+     8,
+     19
+    ],
+    "per_frame": -0.958
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -12.25,
+    "frames": [
+     8,
+     17
+    ],
+    "per_frame": -1.225
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -17.5,
+    "frames": [
+     8,
+     18
+    ],
+    "per_frame": -1.591
+   }
+  ]
+ },
+ {
+  "file": "utterance_0014_generation_10.wav",
+  "reference": "play the fir tree",
+  "expected": "story:S001",
+  "raw": "play a fair tree",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   18,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "story:S001",
+    "call": "The Fir Tree",
+    "score": -8.25,
+    "frames": [
+     7,
+     18
+    ],
+    "per_frame": -0.688
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -10.5,
+    "frames": [
+     19,
+     30
+    ],
+    "per_frame": -0.875
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -9.0,
+    "frames": [
+     19,
+     28
+    ],
+    "per_frame": -0.9
+   }
+  ]
+ },
+ {
+  "file": "utterance_0015_generation_10.wav",
+  "reference": "play the little match girl",
+  "expected": "story:S002",
+  "raw": "play de lito match grow",
+  "rank_by_per_frame": 5,
+  "greedy": [
+   0.0,
+   1,
+   26,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -9.25,
+    "frames": [
+     23,
+     36
+    ],
+    "per_frame": -0.661
+   },
+   {
+    "identity": "music:M030",
+    "call": "Heart",
+    "score": -11.75,
+    "frames": [
+     27,
+     40
+    ],
+    "per_frame": -0.839
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -13.25,
+    "frames": [
+     26,
+     38
+    ],
+    "per_frame": -1.019
+   }
+  ]
+ },
+ {
+  "file": "utterance_0016_generation_10.wav",
+  "reference": "play the peach boy",
+  "expected": "story:S010",
+  "raw": "play the peach boy",
+  "rank_by_per_frame": 1,
+  "greedy": [
+   0.0,
+   1,
+   18,
+   0.0
+  ],
+  "top": [
+   {
+    "identity": "story:S010",
+    "call": "The Peach Boy",
+    "score": 0.0,
+    "frames": [
+     7,
+     18
+    ],
+    "per_frame": 0.0
+   },
+   {
+    "identity": "music:M023",
+    "call": "Lady",
+    "score": -11.5,
+    "frames": [
+     18,
+     29
+    ],
+    "per_frame": -0.958
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "score": -9.0,
+    "frames": [
+     19,
+     27
+    ],
+    "per_frame": -1.0
+   }
+  ]
+ }
+]

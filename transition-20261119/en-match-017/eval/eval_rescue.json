@@ -1,0 +1,265 @@
+{
+ "rows": [
+  {
+   "file": "utterance_0001_generation_1.wav",
+   "transcript": "stary w",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "confirm",
+    "S001"
+   ],
+   "rescued": true,
+   "call_name": "The Fir Tree",
+   "per_frame": -0.295,
+   "margin": 1.114
+  },
+  {
+   "file": "utterance_0002_generation_1.wav",
+   "transcript": "story w",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "confirm",
+    "S001"
+   ],
+   "rescued": true,
+   "call_name": "The Fir Tree",
+   "per_frame": -0.133,
+   "margin": 0.733
+  },
+  {
+   "file": "utterance_0003_generation_1.wav",
+   "transcript": "story one",
+   "before": [
+    "play",
+    "S001"
+   ],
+   "after": [
+    "play",
+    "S001"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0004_generation_3.wav",
+   "transcript": "track one",
+   "before": [
+    "play",
+    "M001"
+   ],
+   "after": [
+    "play",
+    "M001"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0005_generation_6.wav",
+   "transcript": "track aeion",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "reject",
+    null
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0006_generation_6.wav",
+   "transcript": "track a tin",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "reject",
+    null
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0007_generation_6.wav",
+   "transcript": "track eighty one",
+   "before": [
+    "play",
+    "M081"
+   ],
+   "after": [
+    "play",
+    "M081"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0008_generation_8.wav",
+   "transcript": "play hone califonnia",
+   "before": [
+    "confirm",
+    "M043"
+   ],
+   "after": [
+    "confirm",
+    "M043"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0009_generation_8.wav",
+   "transcript": "blay home tow california",
+   "before": [
+    "confirm",
+    "M043"
+   ],
+   "after": [
+    "confirm",
+    "M043"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0010_generation_8.wav",
+   "transcript": "play hunaeu califonnia",
+   "before": [
+    "confirm",
+    "M043"
+   ],
+   "after": [
+    "confirm",
+    "M043"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0011_generation_8.wav",
+   "transcript": "play honta canifuia",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "reject",
+    null
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0012_generation_8.wav",
+   "transcript": "play hotel califonnia",
+   "before": [
+    "confirm",
+    "M043"
+   ],
+   "after": [
+    "confirm",
+    "M043"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0013_generation_8.wav",
+   "transcript": "yes",
+   "before": [
+    "reject",
+    null
+   ],
+   "after": [
+    "reject",
+    null
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0014_generation_10.wav",
+   "transcript": "play a fair tree",
+   "before": [
+    "confirm",
+    "S001"
+   ],
+   "after": [
+    "confirm",
+    "S001"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0015_generation_10.wav",
+   "transcript": "play de lito match grow",
+   "before": [
+    "confirm",
+    "S002"
+   ],
+   "after": [
+    "confirm",
+    "S002"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  },
+  {
+   "file": "utterance_0016_generation_10.wav",
+   "transcript": "play the peach boy",
+   "before": [
+    "play",
+    "S010"
+   ],
+   "after": [
+    "play",
+    "S010"
+   ],
+   "rescued": false,
+   "call_name": null,
+   "per_frame": null,
+   "margin": null
+  }
+ ],
+ "guards": {
+  "refused": 22,
+  "accepted": []
+ },
+ "fails": []
+}

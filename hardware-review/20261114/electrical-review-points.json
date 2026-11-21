@@ -1,0 +1,35 @@
+{
+  "charger_type": "CN3085 NiMH, per manufacturer primary source; actual fitted IC/cells unverified",
+  "iset_resistors": [
+    {
+      "ref": "R46",
+      "value_in_engineering": "8.2Ω",
+      "nets": [
+        "$1N262",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R47",
+      "value_in_engineering": "8.2Ω",
+      "nets": [
+        "GND",
+        "$1N262"
+      ]
+    }
+  ],
+  "iset_parallel_ohm_if_library_values_correct": 4.1,
+  "ideal_formula_setpoint_A_outside_valid_range": 297.07317073170736,
+  "not_a_prediction_of_actual_output_current": true,
+  "fb_top_kohm": 26.1,
+  "fb_bottom_kohm": 10,
+  "max_voltage_from_1_205V_reference": 4.35005,
+  "rc_timer_R35_in_engineering": "4.7MΩ",
+  "rc_timer_vendor_recommended_ohm_range": [
+    20000,
+    1000000
+  ],
+  "ldo_library_output_ma": 250,
+  "esp_vendor_single_supply_recommended_ma_min": 500,
+  "assessment": "confirm battery chemistry/cell count, real BOM values/units, charge-current and timer networks, rail current/thermal budget; no EDA edits or power tests performed"
+}

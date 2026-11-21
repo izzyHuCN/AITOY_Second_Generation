@@ -1,0 +1,76 @@
+{
+  "task": "EN-WORLD-CLASSICS-EXTRACT-005",
+  "original_receipt_status": "partial_pending_codex_review",
+  "receipt_sha256_verified": {
+    "RESULTS.json": "ae07d2f1e0ab63ccac6be5d3b93c297fd569b74c20e5b8853578c41449d2d925",
+    "DONE.json": "68abb769756fae37e3718f4d8814e23caade86cb7f572d8182445e22be08668b",
+    "output-manifest.json": "cf377db0761f478ee72646b1e68d9091314416c6e31959632201bed3e0331c00"
+  },
+  "frozen_inputs_verified": 75,
+  "harness_output_files_verified": 1349,
+  "harness_outputs_and_freeze_not_modified": true,
+  "harness_extracted": 938,
+  "replaced_directory_entry": "S197",
+  "replacement_source_edition_preserves_region_and_collection": true,
+  "draft_new_bodies": 939,
+  "all_catalog_bodies": 1000,
+  "card_database_or_audio_changed": false,
+  "content_accepted": false,
+  "age_accepted": false,
+  "rights_accepted": false,
+  "tts_accepted": false,
+  "independent_review": {
+    "stories_compared_before_replacement": 999,
+    "exact_normalized_whole_files_duplicates": 0,
+    "exact_normalized_title_removed_duplicates": 0,
+    "all_successful_source_hashes_found_in_archive": true,
+    "replacement_title_removed_8gram_matches": [],
+    "max_shared_replacement_8grams": 0,
+    "replacement_distinct_8grams": 396,
+    "batch_paratext_scan_hits": [],
+    "largest_drafts": [
+      {
+        "id": "S732",
+        "title": "The Wind in the Willows",
+        "words": 58785
+      },
+      {
+        "id": "S478",
+        "title": "The Adventures of Pinocchio",
+        "words": 39941
+      },
+      {
+        "id": "S394",
+        "title": "The Wonderful Wizard of Oz",
+        "words": 39513
+      },
+      {
+        "id": "S730",
+        "title": "Alice’s Adventures in Wonderland",
+        "words": 26556
+      },
+      {
+        "id": "S771",
+        "title": "The Fisherman and His Soul",
+        "words": 13984
+      },
+      {
+        "id": "S871",
+        "title": "What the Rose did to the Cypress",
+        "words": 13393
+      },
+      {
+        "id": "S692",
+        "title": "The adventures of Prince Camaralzaman and the Princess Badoura",
+        "words": 13266
+      },
+      {
+        "id": "S474",
+        "title": "The Golden Fleece",
+        "words": 13082
+      }
+    ],
+    "incoming_bytes": 9648327,
+    "incoming_words_from_receipts": 1803211
+  }
+}

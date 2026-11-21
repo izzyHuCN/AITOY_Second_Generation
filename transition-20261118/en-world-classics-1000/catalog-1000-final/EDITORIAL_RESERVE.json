@@ -1,0 +1,906 @@
+{
+  "outside_total": true,
+  "not_in_download_queue": true,
+  "entries": [
+    {
+      "title": "The Poor Fisherman and His Wife",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3931",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "poor fisherman and his wife",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Presidente Who Had Horns",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3966",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "presidente who had horns",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Serpent Eagle",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2959",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "serpent eagle",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Sogsogot",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2390",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "sogsogot",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Bantugan",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3714",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "bantugan",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Benito",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e4103",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "benito",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Dumalawi",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e1662",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "dumalawi",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Gaygayoma Who Lives up Above",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e1539",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "gaygayoma who lives up above",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Kanag",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e1856",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "kanag",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Sayen",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2062",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "sayen",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Story of Tikgi",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e1960",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "tikgi",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Striped Blanket",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2279",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "striped blanket",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Sun and the Moon",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2155",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "sun and the moon",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Tattooed Men",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3021",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "tattooed men",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Tilin, the Rice Bird",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3053",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "tilin the rice bird",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Tree with the Agate Beads",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2250",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "tree with the agate beads",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Turtle and the Lizard",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e2489",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "turtle and the lizard",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Virtue of the Cocoanut",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e4356",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "virtue of the cocoanut",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The White Squash",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e4043",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "white squash",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Why Dogs Wag Their Tails",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e4469",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "why dogs wag their tails",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Widow’s Son",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3507",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "widows son",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Wild Tribes of Mindanao",
+      "source_key": "PG_12814",
+      "source_title": "Philippine Folk Tales",
+      "editor_or_author": "Mabel Cook Cole",
+      "region": "东南亚",
+      "family": "Philippine oral collections",
+      "edition_url": "https://www.gutenberg.org/ebooks/12814",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+      "locator": "d0e3083",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "wild tribes of mindanao",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Philippine-Folk-Tales_12814/master/12814-h/12814-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Golden mountain",
+      "source_key": "PG_12851",
+      "source_title": "Folk Tales from the Russian",
+      "editor_or_author": "Verra de Blumenthal",
+      "region": "东欧与北亚",
+      "family": "Russian fairy tales",
+      "edition_url": "https://www.gutenberg.org/ebooks/12851",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+      "locator": "The Golden mountain",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "golden mountain",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Ivanoushka the Simpleton",
+      "source_key": "PG_12851",
+      "source_title": "Folk Tales from the Russian",
+      "editor_or_author": "Verra de Blumenthal",
+      "region": "东欧与北亚",
+      "family": "Russian fairy tales",
+      "edition_url": "https://www.gutenberg.org/ebooks/12851",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+      "locator": "Ivanoushka the Simpleton",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "ivanoushka the simpleton",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Seven Simeons",
+      "source_key": "PG_12851",
+      "source_title": "Folk Tales from the Russian",
+      "editor_or_author": "Verra de Blumenthal",
+      "region": "东欧与北亚",
+      "family": "Russian fairy tales",
+      "edition_url": "https://www.gutenberg.org/ebooks/12851",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+      "locator": "Seven Simeons",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "seven simeons",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Tsarevna frog",
+      "source_key": "PG_12851",
+      "source_title": "Folk Tales from the Russian",
+      "editor_or_author": "Verra de Blumenthal",
+      "region": "东欧与北亚",
+      "family": "Russian fairy tales",
+      "edition_url": "https://www.gutenberg.org/ebooks/12851",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+      "locator": "The Tsarevna frog",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "frog princess russian",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Woe Bogotir",
+      "source_key": "PG_12851",
+      "source_title": "Folk Tales from the Russian",
+      "editor_or_author": "Verra de Blumenthal",
+      "region": "东欧与北亚",
+      "family": "Russian fairy tales",
+      "edition_url": "https://www.gutenberg.org/ebooks/12851",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+      "locator": "Woe Bogotir",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "woe bogotir",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Folk-Tales-from-the-Russian_12851/master/metadata.yaml",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "THE LIGHT PRINCESS",
+      "source_key": "PG_14916",
+      "source_title": "Fairy Tales Every Child Should Know",
+      "editor_or_author": "Hamilton Wright Mabie",
+      "region": "跨地区选本",
+      "family": "Mabie",
+      "edition_url": "https://www.gutenberg.org/ebooks/14916",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+      "locator": "CHAPTER_XXIII",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "light princess",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "ONE EYE, TWO EYES, THREE EYES",
+      "source_key": "PG_14916",
+      "source_title": "Fairy Tales Every Child Should Know",
+      "editor_or_author": "Hamilton Wright Mabie",
+      "region": "跨地区选本",
+      "family": "Mabie",
+      "edition_url": "https://www.gutenberg.org/ebooks/14916",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+      "locator": "CHAPTER_I",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "little one eye two eyes and three eyes",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "THE STORY OF ALADDIN; OR, THE WONDERFUL LAMP",
+      "source_key": "PG_14916",
+      "source_title": "Fairy Tales Every Child Should Know",
+      "editor_or_author": "Hamilton Wright Mabie",
+      "region": "跨地区选本",
+      "family": "Mabie",
+      "edition_url": "https://www.gutenberg.org/ebooks/14916",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+      "locator": "CHAPTER_V",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "aladdin or the wonderful lamp",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Fairy-Tales-Every-Child-Should-Know_14916/master/14916-h/14916-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Amadan of the Dough",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Amadan_of_the_Dough",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "amadan of the dough",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Arndt's Night Underground",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "Arndts_Night_Underground",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "arndts night underground",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Badger's Money",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Badgers_Money",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "badgers money",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Black Horse",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Black_Horse",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "black horse",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Buried Moon",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Buried_Moon",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "buried moon",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Deserter",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Deserter",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "deserter",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Destiny",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "Destiny",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "destiny",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Emperor's Nightingale",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Emperors_Nightingale",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "emperors nightingale",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Enchanted Waterfall",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Enchanted_Waterfall",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "enchanted waterfall",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Feast of the Lanterns",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Feast_of_the_Lanterns",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "feast of the lanterns",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Five Queer Brothers",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Five_Queer_Brothers",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "five queer brothers",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Grateful Crane",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Grateful_Crane",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "grateful crane",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Grateful Foxes",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Grateful_Foxes",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "grateful foxes",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "The Hermit",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "The_Hermit",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "hermit",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    },
+    {
+      "title": "Hookedy-Crookedy",
+      "source_key": "PG_19461",
+      "source_title": "Tales of Wonder Every Child Should Know",
+      "editor_or_author": "Kate Douglas Wiggin and Nora Archibald Smith",
+      "region": "跨地区选本",
+      "family": "Wiggin and Smith",
+      "edition_url": "https://www.gutenberg.org/ebooks/19461",
+      "text_url": null,
+      "source_evidence_url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+      "locator": "Hookedy-Crookedy",
+      "evidence_basis": "历史选编本目录具名收录",
+      "work_key": "hookedy crookedy",
+      "named_evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/GITenberg/Tales-of-Wonder-Every-Child-Should-Know_19461/master/19461-h/19461-h.htm",
+          "basis": "历史选编本目录具名收录"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "pg_id": 29939,
+    "url": "https://www.gutenberg.org/cache/epub/29939/pg29939.txt",
+    "path": "research/classics-expansion-20261116/pg29939.txt",
+    "sha256": "4a9de7b9026435fff34d48367b909388242f8a3c903efd100df66d270738e1ef",
+    "bytes": 560603,
+    "purpose": "Codex sourceidentity/ToC curation before mechanicalbatch;not productapproval"
+  },
+  {
+    "pg_id": 74897,
+    "url": "https://www.gutenberg.org/cache/epub/74897/pg74897.txt",
+    "path": "research/classics-expansion-20261116/pg74897.txt",
+    "sha256": "3a68b198cd8278b1abeb61c717125f4b1b7a20437021a646c68b48be21dc96cf",
+    "bytes": 235199,
+    "purpose": "Codex sourceidentity/ToC curation before mechanicalbatch;not productapproval"
+  }
+]

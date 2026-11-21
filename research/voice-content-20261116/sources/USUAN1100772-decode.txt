@@ -1,0 +1,54 @@
+Input #0, mp3, from 'research\voice-content-20261116\intake\Sneaky Snitch.mp3':
+  Metadata:
+    comment-iTunPGAP-eng: 0
+    encoded_by      : iTunes 10.0.1
+    comment-iTunNORM-eng:  00000092 0000007B 000016BA 00000B9B 000025C1 00007C2F 00006DBD 00007E86 00007678 0001563E
+    comment-iTunSMPB-eng:  00000000 00000210 000009C5 00000000005BE32B 00000000 00534249 00000000 00000000 00000000 00000000 00000000 00000000
+    artist          : Kevin MacLeod
+    TCM             : Kevin MacLeod
+    album           : Royalty Free
+    title           : Sneaky Snitch
+    date            : 2010
+  Duration: 00:02:16.55, start: 0.011973, bitrate: 320 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 320 kb/s, start 0.011973
+[out#0/null @ 000001f062d8f780] Discarding format metadata 'comment-iTunPGAP-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunPGAP-eng' to keep it.
+[out#0/null @ 000001f062d8f780] Discarding format metadata 'comment-iTunSMPB-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunSMPB-eng' to keep it.
+[out#0/null @ 000001f062d8f780] Discarding format metadata 'comment-iTunNORM-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunNORM-eng' to keep it.
+[out#0/null @ 000001f062d8f780] Discarding format metadata 'encoded_by' because a stream is being re-encoded. Use '-keep_metadata encoded_by' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (mp3 (mp3float) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    date            : 2010
+    TCM             : Kevin MacLeod
+    album           : Royalty Free
+    title           : Sneaky Snitch
+    artist          : Kevin MacLeod
+    encoder         : Lavf63.7.100
+  Stream #0:0: Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s
+    Metadata:
+      encoder         : Lavc63.13.100 pcm_s16le
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -2 -2
+[mp3float @ 000001f062da9740] overread, skip -7 enddists: -6 -6
+[mp3float @ 000001f062da9740] overread, skip -6 enddists: -4 -4
+    Last message repeated 3 times
+[mp3float @ 000001f062da9740] overread, skip -7 enddists: -6 -6
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -3 -3
+[mp3float @ 000001f062da9740] overread, skip -7 enddists: -6 -6
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -2 -2
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -3 -3
+[mp3float @ 000001f062da9740] overread, skip -6 enddists: -4 -4
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -3 -3
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -4 -4
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -2 -2
+    Last message repeated 1 times
+[mp3float @ 000001f062da9740] overread, skip -7 enddists: -6 -6
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -4 -4
+[mp3float @ 000001f062da9740] overread, skip -6 enddists: -4 -4
+[mp3float @ 000001f062da9740] overread, skip -6 enddists: -5 -5
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -3 -3
+[mp3float @ 000001f062da9740] overread, skip -6 enddists: -5 -5
+[mp3float @ 000001f062da9740] overread, skip -5 enddists: -2 -2
+[out#0/null @ 000001f062d8f780] video:0KiB audio:23523KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:02:16.55 bitrate=N/A speed= 572x elapsed=0:00:00.23    

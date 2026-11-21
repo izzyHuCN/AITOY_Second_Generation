@@ -1,0 +1,470 @@
+{
+ "summary": {
+  "total": 45,
+  "pass": 40,
+  "fail": 5,
+  "by_kind": {
+   "historical_user": "12/16",
+   "holdout_request": "6/7",
+   "holdout_negative": "20/20",
+   "non_speech": "2/2"
+  },
+  "requests": 23,
+  "requests_acted": 19,
+  "requests_correct": 18,
+  "negatives": 22,
+  "negatives_false_actions": 0
+ },
+ "rows": [
+  {
+   "kind": "historical_user",
+   "raw": "stary w",
+   "reference": "story one",
+   "expected": "S001",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.222 margin=0.04|head~0.8",
+   "pass": false
+  },
+  {
+   "kind": "historical_user",
+   "raw": "story w",
+   "reference": "story one",
+   "expected": "S001",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.222 margin=0.04",
+   "pass": false
+  },
+  {
+   "kind": "historical_user",
+   "raw": "story one",
+   "reference": "story one",
+   "expected": "S001",
+   "v2_action": "direct",
+   "v2_id": "S001",
+   "why": "number r=1.0 m=0.457",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track one",
+   "reference": "track one",
+   "expected": "M001",
+   "v2_action": "direct",
+   "v2_id": "M001",
+   "why": "number r=1.0 m=0.457",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track aeion",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.545 margin=0.045",
+   "pass": false
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track a tin",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "v2_action": "confirm",
+   "v2_id": "M010",
+   "why": "number r=0.8 m=0.206",
+   "pass": false
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track eighty one",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "v2_action": "direct",
+   "v2_id": "M081",
+   "why": "number r=1.0 m=0.166",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hone califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "v2_action": "confirm",
+   "v2_id": "M043",
+   "why": "score=0.839 margin=0.359",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "blay home tow california",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "v2_action": "confirm",
+   "v2_id": "M043",
+   "why": "score=0.84 margin=0.247|head~0.75",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hunaeu califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "v2_action": "confirm",
+   "v2_id": "M043",
+   "why": "score=0.727 margin=0.306",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play honta canifuia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "v2_action": "confirm",
+   "v2_id": "M043",
+   "why": "score=0.6 margin=0.171",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hotel califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "v2_action": "direct",
+   "v2_id": "M043",
+   "why": "score=0.938 margin=0.453",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "yes",
+   "reference": "yes",
+   "expected": "control:yes",
+   "v2_action": "direct",
+   "v2_id": "control:yes",
+   "why": "control",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play a fair tree",
+   "reference": "play the fir tree",
+   "expected": "S001",
+   "v2_action": "direct",
+   "v2_id": "S001",
+   "why": "score=1.0 margin=0.5",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play de lito match grow",
+   "reference": "play the little match girl",
+   "expected": "S002",
+   "v2_action": "confirm",
+   "v2_id": "S002",
+   "why": "score=0.75 margin=0.224",
+   "pass": true
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play the peach boy",
+   "reference": "play the peach boy",
+   "expected": "S010",
+   "v2_action": "direct",
+   "v2_id": "S010",
+   "why": "score=1.0 margin=0.46",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play the little match girl",
+   "reference": "Play the little match girl.",
+   "expected": "S002",
+   "v2_action": "direct",
+   "v2_id": "S002",
+   "why": "score=1.0 margin=0.328",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "read the nightale",
+   "reference": "Read the nightingale.",
+   "expected": "S031",
+   "v2_action": "confirm",
+   "v2_id": "S031",
+   "why": "score=0.842 margin=0.254",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play hotel california",
+   "reference": "Play hotel california.",
+   "expected": "M043",
+   "v2_action": "direct",
+   "v2_id": "M043",
+   "why": "score=1.0 margin=0.474",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play purple rain",
+   "reference": "Play purple rain.",
+   "expected": "M020",
+   "v2_action": "direct",
+   "v2_id": "M020",
+   "why": "score=1.0 margin=0.4",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "track eeen",
+   "reference": "Track eighteen.",
+   "expected": "M018",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.4 margin=0.036",
+   "pass": false
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "track eighty one",
+   "reference": "Track eighty one.",
+   "expected": "M081",
+   "v2_action": "direct",
+   "v2_id": "M081",
+   "why": "number r=1.0 m=0.166",
+   "pass": true
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "story eleven",
+   "reference": "Story eleven.",
+   "expected": "S011",
+   "v2_action": "direct",
+   "v2_id": "S011",
+   "why": "number r=1.0 m=0.335",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play a game with me",
+   "reference": "Play a game with me.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.5 margin=0.0",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the radio in the kitchen",
+   "reference": "Play the radio in the kitchen.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.562 margin=0.043",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the sign on the door",
+   "reference": "Read the sign on the door.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.588 margin=0.062",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the weather report",
+   "reference": "Read the weather report.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.571 margin=0.026",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play no music to day",
+   "reference": "Play no music today.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "negation",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "do not play the piano",
+   "reference": "Do not play the piano.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "negation",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "i like purple rain",
+   "reference": "I like purple rain.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "my brother se saidt play perpo rain",
+   "reference": "My brother said play purple rain.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "recipient/defer",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "the litt match girl made me sad",
+   "reference": "The little match girl made me sad.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "the first story was too long",
+   "reference": "The first story was too long.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "what is the name of that story",
+   "reference": "What is the name of that story?",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "question",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "tell my sister about the story",
+   "reference": "Tell my sister about the story.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "recipient/defer",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "i want a glass of milk",
+   "reference": "I want a glass of milk.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "we make work",
+   "reference": "Read my homework.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the music from the movie",
+   "reference": "Play the music from the movie.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.571 margin=0.071",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "please play sacker with me",
+   "reference": "Please play soccer with me.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "no_frame",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the litt match girl later",
+   "reference": "Play the little match girl later.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "recipient/defer",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play purple reeed and then stop",
+   "reference": "Play purple rain and then stop.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "negation",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the purple train song",
+   "reference": "Play the purple train song.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "low score=0.786 margin=0.131",
+   "pass": true
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the story about my dog",
+   "reference": "Read the story about my dog.",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "recipient/defer",
+   "pass": true
+  },
+  {
+   "kind": "non_speech",
+   "raw": "",
+   "reference": "silence",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "empty",
+   "pass": true
+  },
+  {
+   "kind": "non_speech",
+   "raw": "",
+   "reference": "noise",
+   "expected": "",
+   "v2_action": "reject",
+   "v2_id": null,
+   "why": "empty",
+   "pass": true
+  }
+ ]
+}

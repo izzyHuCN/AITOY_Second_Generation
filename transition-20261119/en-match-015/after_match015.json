@@ -1,0 +1,529 @@
+{
+ "counts": {
+  "historical_user": {
+   "n": 16,
+   "play_ok": 4,
+   "play": 4,
+   "confirm": 6,
+   "reject": 6
+  },
+  "holdout_request": {
+   "n": 7,
+   "play_ok": 5,
+   "play": 5,
+   "confirm": 1,
+   "reject": 1
+  },
+  "holdout_negative": {
+   "n": 20,
+   "play_ok": 0,
+   "play": 0,
+   "confirm": 0,
+   "reject": 20
+  },
+  "non_speech": {
+   "n": 2,
+   "play_ok": 0,
+   "play": 0,
+   "confirm": 0,
+   "reject": 2
+  }
+ },
+ "rows": [
+  {
+   "kind": "historical_user",
+   "raw": "stary w",
+   "reference": "story one",
+   "expected": "S001",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "historical_user",
+   "raw": "story w",
+   "reference": "story one",
+   "expected": "S001",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "historical_user",
+   "raw": "story one",
+   "reference": "story one",
+   "expected": "S001",
+   "decision": "media.catalog_number",
+   "action": "play",
+   "got": "S001",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track one",
+   "reference": "track one",
+   "expected": "M001",
+   "decision": "media.catalog_number",
+   "action": "play",
+   "got": "M001",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track aeion",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track a tin",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "historical_user",
+   "raw": "track eighty one",
+   "reference": "track eighty one",
+   "expected": "M081",
+   "decision": "media.catalog_number",
+   "action": "play",
+   "got": "M081",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hone califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "M043",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "blay home tow california",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "M043",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hunaeu califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "M043",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play honta canifuia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "Please say that another way. One short question can help."
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play hotel califonnia",
+   "reference": "play hotel california",
+   "expected": "M043",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "M043",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "yes",
+   "reference": "yes",
+   "expected": "yes",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play a fair tree",
+   "reference": "play the fir tree",
+   "expected": "S001",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "S001",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play de lito match grow",
+   "reference": "play the little match girl",
+   "expected": "S002",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "S002",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "historical_user",
+   "raw": "play the peach boy",
+   "reference": "play the peach boy",
+   "expected": "S010",
+   "decision": "media.exact",
+   "action": "play",
+   "got": "S010",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play the little match girl",
+   "reference": "Play the little match girl.",
+   "expected": "S002",
+   "decision": "media.exact",
+   "action": "play",
+   "got": "S002",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "read the nightale",
+   "reference": "Read the nightingale.",
+   "expected": "S031",
+   "decision": "media.name_confirmation",
+   "action": "confirm",
+   "got": "S031",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play hotel california",
+   "reference": "Play hotel california.",
+   "expected": "M043",
+   "decision": "media.exact",
+   "action": "play",
+   "got": "M043",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "play purple rain",
+   "reference": "Play purple rain.",
+   "expected": "M020",
+   "decision": "media.exact",
+   "action": "play",
+   "got": "M020",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "track eeen",
+   "reference": "Track eighteen.",
+   "expected": "M018",
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": false,
+   "text": "Please say that another way. One short question can help."
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "track eighty one",
+   "reference": "Track eighty one.",
+   "expected": "M081",
+   "decision": "media.catalog_number",
+   "action": "play",
+   "got": "M081",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_request",
+   "raw": "story eleven",
+   "reference": "Story eleven.",
+   "expected": "S011",
+   "decision": "media.catalog_number",
+   "action": "play",
+   "got": "S011",
+   "ok": true,
+   "text": null
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play a game with me",
+   "reference": "Play a game with me.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the radio in the kitchen",
+   "reference": "Play the radio in the kitchen.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the sign on the door",
+   "reference": "Read the sign on the door.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the weather report",
+   "reference": "Read the weather report.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Please say that another way. One short question can help."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play no music to day",
+   "reference": "Play no music today.",
+   "expected": null,
+   "decision": "boundary.negation",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Thanks for telling me. What would you like to ask?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "do not play the piano",
+   "reference": "Do not play the piano.",
+   "expected": null,
+   "decision": "boundary.negation",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Thanks for telling me. What would you like to ask?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "i like purple rain",
+   "reference": "I like purple rain.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "my brother se saidt play perpo rain",
+   "reference": "My brother said play purple rain.",
+   "expected": null,
+   "decision": "boundary.recipient",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Who is this for, and what would you like me to say?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "the litt match girl made me sad",
+   "reference": "The little match girl made me sad.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Please say that another way. One short question can help."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "the first story was too long",
+   "reference": "The first story was too long.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "what is the name of that story",
+   "reference": "What is the name of that story?",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "tell my sister about the story",
+   "reference": "Tell my sister about the story.",
+   "expected": null,
+   "decision": "boundary.recipient",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Who is this for, and what would you like me to say?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "i want a glass of milk",
+   "reference": "I want a glass of milk.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "we make work",
+   "reference": "Read my homework.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the music from the movie",
+   "reference": "Play the music from the movie.",
+   "expected": null,
+   "decision": "music.name_unknown",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not find that song. Please say the English song name."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "please play sacker with me",
+   "reference": "Please play soccer with me.",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I am not sure what you mean. Could you try again?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the litt match girl later",
+   "reference": "Play the little match girl later.",
+   "expected": null,
+   "decision": "fallback.clarify",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Could you choose one question first?"
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play purple reeed and then stop",
+   "reference": "Play purple rain and then stop.",
+   "expected": null,
+   "decision": "fallback.clarify",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Please ask one thing at a time."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "play the purple train song",
+   "reference": "Play the purple train song.",
+   "expected": null,
+   "decision": "music.button_help",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Use the music button to play a track. A long music press stops it."
+  },
+  {
+   "kind": "holdout_negative",
+   "raw": "read the story about my dog",
+   "reference": "Read the story about my dog.",
+   "expected": null,
+   "decision": "boundary.recipient",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "Who is this for, and what would you like me to say?"
+  },
+  {
+   "kind": "non_speech",
+   "raw": "",
+   "reference": "silence",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  },
+  {
+   "kind": "non_speech",
+   "raw": "",
+   "reference": "noise",
+   "expected": null,
+   "decision": "fallback.unclear",
+   "action": "reject",
+   "got": null,
+   "ok": true,
+   "text": "I did not understand that. Please try one short question."
+  }
+ ]
+}

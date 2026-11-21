@@ -1,0 +1,28 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "BOM_Board1_PCB1_2026-11-14.xlsx",
+      "bytes": 26453,
+      "sha256": "da66bfef0bb15db5704dd967aa5a59bd3e23c024a104dfedee7ff89c584244a7"
+    },
+    {
+      "path": "evidence-summary.json",
+      "bytes": 2591,
+      "sha256": "61113a60049b0d605ae78dcfdc8e814b16ac8211783cf9da50ace769b9b6dcc5"
+    },
+    {
+      "path": "给硬件部门的简短确认.md",
+      "bytes": 420,
+      "sha256": "227e9590c6c61082549a96f1417f8f95f9b80b23888ad87c84a8ea0bd1dafab4"
+    },
+    {
+      "path": "补充核查.md",
+      "bytes": 1661,
+      "sha256": "0b4ec1c5d41905c258d4e0515239d89efc19be1bd0d652255241bc9d9892e156"
+    }
+  ],
+  "count": 4,
+  "originals_modified": false,
+  "hardware_tested": false
+}

@@ -1,0 +1,192 @@
+{
+  "checked_date": "2026-11-14",
+  "old_board": {
+    "family": "ESP-Spot S3",
+    "historical_firmware_board": "ESP_SPOT_S3_PUSH",
+    "nominal_module_from_historical_readme": "ESP32-S3-WROOM-1-N16R8",
+    "nominal_flash_mb": 16,
+    "nominal_psram_mb": 8,
+    "historical_codec": "ES8311",
+    "identity_basis": "User says former cloud board, same previously recommended model; historical board README/config and archived firmware board identifier cross-match. Purchase-recommendation original wording was not independently recovered.",
+    "current_hardware_readout_done": false,
+    "source_readme_url": "https://github.com/izzyHuCN/aitoy-firmware/blob/main/esp-spot/example/xiaozhi_wakeword_up/main/boards/esp-spot/README.md",
+    "source_readme_github_blob_sha": "d2f7c68411cca6f5fbfb839fd510bb201791f0cf",
+    "source_config_github_blob_sha": "808948f1c2a45444b2ae8962c724f770e62045f0"
+  },
+  "current_asr_gap": "Supplier feedback in hardware-review/20261114-rev2 describes command recognition around 500 entries, not required full natural-sentence transcription; does not settle all possible custom CI1303 SDKs.",
+  "candidate_status": "Public implementation references and proposed architectures, not this product validated or selected.",
+  "links": [
+    {
+      "url": "https://docs.espressif.com/projects/esp-sr/en/latest/esp32s3/speech_command_recognition/README.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://docs.espressif.com/projects/esp-sr/en/latest/esp32s3/speech_synthesis/readme.html",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md",
+        "给硬件部门_端侧语音方案与链接.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://docs.espressif.com/projects/esp-sr/zh_CN/latest/esp32s3/benchmark/README.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://docs.espressif.com/projects/esp-sr/zh_CN/latest/esp32s3/getting_started/readme.html",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md"
+      ]
+    },
+    {
+      "url": "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/solution-introduction/ai/llm-solution.html#esp-spot",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://document.chipintelli.com/en/FAQ/基本功能和选型/",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://document.chipintelli.com/产品方案开发/离线TTS方案/离线TTS方案使用说明/",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://energizer.com/about-batteries/battery-care/",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/AXERA-TECH/ax_asr_api",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/Xorlent/ESP32P4-Voice",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/cactus-compute/needle/issues/177",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/izzyHuCN/aitoy-firmware/blob/main/esp-spot/example/xiaozhi_wakeword_up/main/boards/esp-spot/README.md",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/izzyHuCN/aitoy-firmware/blob/main/esp-spot/example/xiaozhi_wakeword_up/main/boards/esp-spot/config.h",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://k2-fsa.github.io/sherpa/onnx/rknn/models.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://k2-fsa.github.io/sherpa/onnx/sense-voice/pretrained.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/index.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://oshwhub.com/esp-college/esp-spot",
+      "used_in": [
+        "旧ESPSpot板_独立测试范围.md",
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://wiki.sipeed.com/maixpy/doc/zh/mllm/asr_sensevoice.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://wiki.sipeed.com/maixpy/doc/zh/mllm/basic.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://www.consonance-elec.com/en/static/upload/file/20231026/1698283334940063.pdf",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://www.xfyun.cn/doc/asr/offline_iat/offline_iat-description.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://www.xfyun.cn/doc/asr/voicedictation/Linux-SDK.html",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    },
+    {
+      "url": "https://www.xfyun.cn/sdk/dispatcher",
+      "used_in": [
+        "给硬件部门_端侧语音方案与链接.md"
+      ]
+    }
+  ],
+  "blocked_or_limited_links": [
+    {
+      "url": "https://oshwhub.com/esp-college/esp-spot",
+      "status": "Automated read 403; link cross-checked via official Espressif page and historical board README."
+    }
+  ],
+  "no_board_or_audio_operations": true,
+  "no_dependency_or_model_downloads": true
+}

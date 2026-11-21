@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-11-15T10:29:18.797459+08:00",
+  "status": "ready_for_parent_to_launch_one_visible_demo",
+  "launch_owner": "parent_chat_01a1c37d-4c61-71d1-a5ee-73a049e407c9",
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/AITOY_NEW/Second_Generation/english/run.ps1\" -Log20Turns",
+  "working_directory": "C:/AITOY_NEW/Second_Generation/english",
+  "demo_pid": null,
+  "resident_demo_started_by_this_chat": false,
+  "audio_released": true,
+  "audio_release_evidence": "reports/audio-device-probe.json",
+  "input_device": {
+    "current_default_id": 1,
+    "name": "耳机式麦克风 (HECATE GM400)",
+    "sample_rate": 16000,
+    "channels": 1
+  },
+  "output_device": {
+    "current_default_id": 4,
+    "name": "耳机 (HECATE GM400)",
+    "sample_rate": 24000,
+    "channels": 1
+  },
+  "single_instance": "Windows byte-range lock output/demo.lock; second audio demo fails explicitly; verified cross-process",
+  "keys": "Esc/Space cancel to standby; Q exit",
+  "wake": "Hello Buddy",
+  "real_user_20turns": "pending; actual user interaction required; no fixtures counted",
+  "human_listening": "pending; actual playback completed but quality not accepted",
+  "readme": "C:/AITOY_NEW/Second_Generation/english/README.md",
+  "listening_already_active": false
+}

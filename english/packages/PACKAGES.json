@@ -1,0 +1,24 @@
+[
+  {
+    "holiday": "christmas",
+    "content_version": "EN-HOLIDAY-002-v1",
+    "file": "EN-HOLIDAY-002-christmas-v1.zip",
+    "bytes_zip": 5122775,
+    "bytes_expanded": 6196876,
+    "sha256": "9b2b78587643bc1ef2ddc2908b6b02b1f393f5fd069b3f8204b78294809eb51f",
+    "files": 41,
+    "voice": "en_us_e12nano",
+    "physical_TF_test": "pending"
+  },
+  {
+    "holiday": "halloween",
+    "content_version": "EN-HOLIDAY-002-v1",
+    "file": "EN-HOLIDAY-002-halloween-v1.zip",
+    "bytes_zip": 5122684,
+    "bytes_expanded": 6196792,
+    "sha256": "5a9d73015716c087eb03eeb44d6b5849ef02c006b904daca860e566193432b77",
+    "files": 41,
+    "voice": "en_us_e12nano",
+    "physical_TF_test": "pending"
+  }
+]

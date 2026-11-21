@@ -1,0 +1,76 @@
+# Local-only / generated / large assets. Source and documents live in this repo;
+# binary training data, audio, models, toolchains and vendored runtimes stay out.
+
+# Python / agent environments
+english/.venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/node_modules/
+
+# Vendored runtimes and tools (large; pinned revisions are documented in the repo)
+english/vendor/
+english/tools/
+harness/
+tools/
+.dsh-vision-router/
+.tmp/
+
+# Generated audio, captures and build outputs
+english/output/
+english/reports/
+**/build/
+**/dist/
+**/*.wav
+**/*.mp3
+**/*.flac
+**/*.ogg
+**/*.bin
+**/*.elf
+**/*.img
+**/*.uf2
+**/*.zip
+**/*.7z
+**/*.tar
+**/*.tar.gz
+**/*.tgz
+
+# Large ASR/GPU data and model downloads
+transition-20261120/gpu-rental/upload/
+transition-20261120/gpu-rental/download/
+transition-20261120/asr-a-002/data/
+transition-20261120/asr-a-002/train_adapter/field/
+transition-20261120/**/ocsc/
+transition-20261120/**/wav16/
+transition-20261120/**/field.tar.gz
+
+# Historical local baselines and duplicate checkouts
+transition-20261115/en-holiday-*/baseline-*/
+transition-20261115/**/baseline-*/
+transition-20261116/en-library-005/content-tools-venv/
+transition-20261116/**/site-packages/
+transition-20261116/**/baseline-*/
+
+# Local caches / logs / secrets
+*.log
+*.tmp
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*
+secrets*
+**/auth.json
+**/cookies*
+**/sessions/
+
+# Large binary media / CAD / model artifacts (metadata and recipes stay)
+**/*.m4a
+**/*.aac
+**/*.step
+**/*.stp
+**/*.epru
+**/*.epro2
+**/*.mmrt
+**/*.onnx

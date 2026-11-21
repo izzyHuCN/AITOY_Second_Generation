@@ -1,0 +1,176 @@
+{
+  "outside_total": true,
+  "not_in_download_queue": true,
+  "entries": [
+    {
+      "title": "The Ass and the Dog",
+      "original_title": "The Ass and the Dog",
+      "source_key": "SE_AESOP_JONES",
+      "source_title": "Fables",
+      "editor_or_author": "Aesop",
+      "translator": "V. S. Vernon Jones",
+      "region": "南欧与地中海",
+      "tradition_hint": "Ancient Greek / Europe and Mediterranean",
+      "family": "Aesop",
+      "edition_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
+      "text_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text/fables#the-ass-and-the-dog",
+      "locator": {
+        "toc_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+        "toc_sha256": "fce281cca951a1a1abacfd8e640c78b9d230759b209096a4114660d8d8497612",
+        "printed_title": "The Ass and the Dog",
+        "link_or_sequence": "text/fables#the-ass-and-the-dog",
+        "local_evidence": "transition-20261117/en-library-1000/europe/toc-evidence-002/SE_AESOP_JONES.toc.xhtml",
+        "stored_file_sha256": "a36b165c59a0055edce8359bebd083b3e8139f57ec7d1d24e082db1d9affe70f",
+        "toc_sha256_semantics": "UTF8 decoded TOC text, normalized CRLF toLF;stored-file bytes have their own SHA below"
+      },
+      "source_evidence_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+      "evidence_basis": "历史英文选本有独立具名目录条目",
+      "holiday": null,
+      "existing_cached_source_path": null,
+      "old_id": null,
+      "work_key": "ass and the dog",
+      "named_evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/25545/25545-h/25545-h.htm",
+          "basis": "Curry & Clippinger 教师用儿童文学原典选本有具名条目或提及"
+        }
+      ]
+    },
+    {
+      "title": "The Dog and the Shadow",
+      "original_title": "The Dog and the Shadow",
+      "source_key": "SE_AESOP_JONES",
+      "source_title": "Fables",
+      "editor_or_author": "Aesop",
+      "translator": "V. S. Vernon Jones",
+      "region": "南欧与地中海",
+      "tradition_hint": "Ancient Greek / Europe and Mediterranean",
+      "family": "Aesop",
+      "edition_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
+      "text_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text/fables#the-dog-and-the-shadow",
+      "locator": {
+        "toc_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+        "toc_sha256": "fce281cca951a1a1abacfd8e640c78b9d230759b209096a4114660d8d8497612",
+        "printed_title": "The Dog and the Shadow",
+        "link_or_sequence": "text/fables#the-dog-and-the-shadow",
+        "local_evidence": "transition-20261117/en-library-1000/europe/toc-evidence-002/SE_AESOP_JONES.toc.xhtml",
+        "stored_file_sha256": "a36b165c59a0055edce8359bebd083b3e8139f57ec7d1d24e082db1d9affe70f",
+        "toc_sha256_semantics": "UTF8 decoded TOC text, normalized CRLF toLF;stored-file bytes have their own SHA below"
+      },
+      "source_evidence_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+      "evidence_basis": "历史英文选本有独立具名目录条目",
+      "holiday": null,
+      "existing_cached_source_path": null,
+      "old_id": "S749",
+      "work_key": "dog and the shadow",
+      "named_evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/25545/25545-h/25545-h.htm",
+          "basis": "Curry & Clippinger 教师用儿童文学原典选本有具名条目或提及"
+        }
+      ]
+    },
+    {
+      "title": "The Lion and the Hare",
+      "original_title": "The Lion and the Hare",
+      "source_key": "SE_AESOP_JONES",
+      "source_title": "Fables",
+      "editor_or_author": "Aesop",
+      "translator": "V. S. Vernon Jones",
+      "region": "南欧与地中海",
+      "tradition_hint": "Ancient Greek / Europe and Mediterranean",
+      "family": "Aesop",
+      "edition_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
+      "text_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text/fables#the-lion-and-the-hare",
+      "locator": {
+        "toc_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+        "toc_sha256": "fce281cca951a1a1abacfd8e640c78b9d230759b209096a4114660d8d8497612",
+        "printed_title": "The Lion and the Hare",
+        "link_or_sequence": "text/fables#the-lion-and-the-hare",
+        "local_evidence": "transition-20261117/en-library-1000/europe/toc-evidence-002/SE_AESOP_JONES.toc.xhtml",
+        "stored_file_sha256": "a36b165c59a0055edce8359bebd083b3e8139f57ec7d1d24e082db1d9affe70f",
+        "toc_sha256_semantics": "UTF8 decoded TOC text, normalized CRLF toLF;stored-file bytes have their own SHA below"
+      },
+      "source_evidence_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+      "evidence_basis": "历史英文选本有独立具名目录条目",
+      "holiday": null,
+      "existing_cached_source_path": null,
+      "old_id": null,
+      "work_key": "lion and the hare",
+      "named_evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/5957/5957-h/5957-h.htm",
+          "basis": "Shedlock 的讲故事选目有具名条目或提及"
+        }
+      ]
+    },
+    {
+      "title": "The Mice in Council",
+      "original_title": "The Mice in Council",
+      "source_key": "SE_AESOP_JONES",
+      "source_title": "Fables",
+      "editor_or_author": "Aesop",
+      "translator": "V. S. Vernon Jones",
+      "region": "南欧与地中海",
+      "tradition_hint": "Ancient Greek / Europe and Mediterranean",
+      "family": "Aesop",
+      "edition_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
+      "text_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text/fables#the-mice-in-council",
+      "locator": {
+        "toc_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+        "toc_sha256": "fce281cca951a1a1abacfd8e640c78b9d230759b209096a4114660d8d8497612",
+        "printed_title": "The Mice in Council",
+        "link_or_sequence": "text/fables#the-mice-in-council",
+        "local_evidence": "transition-20261117/en-library-1000/europe/toc-evidence-002/SE_AESOP_JONES.toc.xhtml",
+        "stored_file_sha256": "a36b165c59a0055edce8359bebd083b3e8139f57ec7d1d24e082db1d9affe70f",
+        "toc_sha256_semantics": "UTF8 decoded TOC text, normalized CRLF toLF;stored-file bytes have their own SHA below"
+      },
+      "source_evidence_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+      "evidence_basis": "历史英文选本有独立具名目录条目",
+      "holiday": null,
+      "existing_cached_source_path": null,
+      "old_id": "S664",
+      "work_key": "mice in council",
+      "named_evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/25545/25545-h/25545-h.htm",
+          "basis": "Curry & Clippinger 教师用儿童文学原典选本有具名条目或提及"
+        }
+      ]
+    },
+    {
+      "title": "The Miller, His Son, and Their Ass",
+      "original_title": "The Miller, His Son, and Their Ass",
+      "source_key": "SE_AESOP_JONES",
+      "source_title": "Fables",
+      "editor_or_author": "Aesop",
+      "translator": "V. S. Vernon Jones",
+      "region": "南欧与地中海",
+      "tradition_hint": "Ancient Greek / Europe and Mediterranean",
+      "family": "Aesop",
+      "edition_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
+      "text_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text/fables#the-miller-his-son-and-their-ass",
+      "locator": {
+        "toc_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+        "toc_sha256": "fce281cca951a1a1abacfd8e640c78b9d230759b209096a4114660d8d8497612",
+        "printed_title": "The Miller, His Son, and Their Ass",
+        "link_or_sequence": "text/fables#the-miller-his-son-and-their-ass",
+        "local_evidence": "transition-20261117/en-library-1000/europe/toc-evidence-002/SE_AESOP_JONES.toc.xhtml",
+        "stored_file_sha256": "a36b165c59a0055edce8359bebd083b3e8139f57ec7d1d24e082db1d9affe70f",
+        "toc_sha256_semantics": "UTF8 decoded TOC text, normalized CRLF toLF;stored-file bytes have their own SHA below"
+      },
+      "source_evidence_url": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones/text",
+      "evidence_basis": "历史英文选本有独立具名目录条目",
+      "holiday": null,
+      "existing_cached_source_path": null,
+      "old_id": null,
+      "work_key": "miller his son and their ass",
+      "named_evidence": [
+        {
+          "url": "https://www.gutenberg.org/files/25545/25545-h/25545-h.htm",
+          "basis": "Curry & Clippinger 教师用儿童文学原典选本有具名条目或提及"
+        }
+      ]
+    }
+  ]
+}

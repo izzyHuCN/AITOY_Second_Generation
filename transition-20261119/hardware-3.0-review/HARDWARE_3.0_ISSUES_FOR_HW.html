@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>二代 AI 机芯 3.0 — 复查与遗留问题确认单</title>
+<style>
+:root{--ink:#1a1f26;--muted:#5b6673;--line:#d8dee6;--bg:#fff;--accent:#0f5ea8;--red:#b3261e;--amber:#8a5a00;--green:#1e6b34;--soft:#f4f7fa}
+*{box-sizing:border-box}
+body{margin:0;padding:36px 44px;background:var(--bg);color:var(--ink);font:15px/1.7 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:.5px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+h3{font-size:15px;margin:20px 0 8px;color:var(--accent)}
+.meta{color:var(--muted);font-size:13px;line-height:1.8}
+.meta b{color:var(--ink);font-weight:600}
+.verdict{margin:18px 0;padding:14px 18px;border-left:5px solid var(--accent);background:var(--soft);font-size:15px}
+.verdict strong{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13.5px}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+th{background:var(--soft);text-align:left;font-weight:600;white-space:nowrap}
+td.c,th.c{text-align:center;white-space:nowrap}
+tr:nth-child(even) td{background:#fbfcfd}
+.ok{color:var(--green);font-weight:700}
+.no{color:var(--red);font-weight:700}
+.part{color:var(--amber);font-weight:700}
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:12px;font-weight:700;color:#fff}
+.t-p0{background:var(--red)}.t-p1{background:var(--amber)}.t-p2{background:#4a6670}.t-new{background:#5b3fa8}
+code,pre{font-family:Consolas,"Courier New",monospace;font-size:12.5px}
+pre{background:#0f1720;color:#e6edf3;padding:12px 14px;border-radius:6px;overflow-x:auto;line-height:1.6}
+.note{color:var(--muted);font-size:12.5px}
+ul{margin:6px 0 6px 20px;padding:0}li{margin:3px 0}
+.foot{margin-top:28px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+.big td{font-size:14px}
+@media print{body{padding:14mm}h2{page-break-after:avoid}table{page-break-inside:auto}tr{page-break-inside:avoid}}
+</style></head><body>
+<h1>二代 AI 机芯 3.0 — 复查与遗留问题确认单</h1>
+<div class="meta">
+日期：2026-11-19　｜　对象：<b>AI机芯_3.0.epro2</b>（BOM/STEP/iBOM 2026-11-19）　｜　提出方：软件/固件侧<br>
+依据：PCB 网表（76 网络 / 115 器件 / 49 行 BOM）、BOM 全参数、iBOM 坐标、2 层板、40×40 mm<br>
+说明：只读分析，未上电；电流/效率/续航为手册典型值估算，请以实板回测为准。
+</div>
+
+<div class="verdict">
+<strong>结论：3.0 把 2.0 的三个 P0 全部修掉了，方向正确，可以定版做 EVT 上板验证。</strong>
+但"能跑软件"与"能下单量产"之间还有 <b>5 项 P1</b>：插 USB 时升压关不掉会与充电抢电流、Type-C 无 D+/D−、灯板仍 3.3 V 直驱、电池座 1 A 扛不住 2.5 A 峰值、外部端子仍无 ESD 保护。另有 3 项 3.0 新增问题需确认。
+</div>
+
+<h2>一、2.0 问题单 → 3.0 修复情况</h2>
+<h3>P0：必须修，未修不允许下单</h3>
+<table>
+<tr><th style="width:56px">#</th><th style="width:34%">2.0 问题</th><th class="c" style="width:74px">3.0</th><th>证据 / 现状</th></tr>
+<tr><td class="c">P0-1</td><td>U5 ME2188A50 仅 300 mA 且已停产，供 2 W 功放 + 1 A 降压必塌</td><td class="c"><span class="ok">已修</span></td><td>改 <b>TPS61023DRLR</b>（C919459，3 A 开关、0.5–5.5 V 入、2.2–5.5 V 出，3.6 V 入约 1.5 A）；L2 改村田 <b>1 µH</b>（3.3 A / 4.7 A 饱和）；输出 100 µF</td></tr>
+<tr><td class="c">P0-2</td><td>无电池保护 IC，过放/短路无保护</td><td class="c"><span class="ok">已修</span></td><td>加 <b>XB7608AJ</b>（C2681921，内建双 MOSFET，15.5 mΩ），低边串在 BAT_N↔GND；电池座改 2P</td></tr>
+<tr><td class="c">P0-3</td><td>TP4056 TEMP 无 NTC 时分压 91%VCC → 判过冷、永久拒充</td><td class="c"><span class="ok">已修</span></td><td>板载 <b>10 k B3950</b> + 4.7 k 上拉 / 47 k 并联，25 °C 为 63.7%VCC，允许充电窗口约 <b>1–45 °C</b>（教科书级）</td></tr>
+</table>
+
+<h3>P1：首批前应修</h3>
+<table>
+<tr><th style="width:56px">#</th><th style="width:30%">问题</th><th class="c" style="width:74px">3.0</th><th>说明</th></tr>
+<tr><td class="c">P1-1</td><td>无 power-path；插 USB 时常电直供 5 V</td><td class="c"><span class="no">未修</span><br><span class="no">且更重</span></td><td>D4(SS14F)=VBUS→5 V 仍直供；<b>新问题</b>：TPS61023 无 EN 脚（U5 只有 FB/VIN/VIN/GND/SW/VOUT），插 USB 时 5 V 节点约 4.7 V &lt; FB 设定的 4.99 V → <b>升压继续工作，与 TP4056 抢电流</b>：边充边放、CV 阶段可能永不终止、满电灯不亮、电池发热</td></tr>
+<tr><td class="c">P1-2</td><td>无硬件强制关机</td><td class="c"><span class="ok">已修</span></td><td>SW4 拨动开关拉低 Q3(AO3419) 栅极，真断电；代价是断电无预警（见 N3）</td></tr>
+<tr><td class="c">P1-3</td><td>Type-C 无 D+/D−</td><td class="c"><span class="no">未修</span></td><td>仍是纯充电座；升级/取日志只能拆机走 H2 六针 UART</td></tr>
+<tr><td class="c">P1-4</td><td>3.3 V 直驱 5 V 单总线灯板</td><td class="c"><span class="no">未修</span></td><td>灯板 3 脚经 1N4007 取 5 V、2 脚经 330 Ω 接 IO47；无电平转换，V_IH 余量约 0.2 V</td></tr>
+<tr><td class="c">P1-5</td><td>单模拟麦、无 AEC</td><td class="c"><span class="no">未修</span></td><td>仍单颗驻极体（2.2 k 偏置 + 10 µF，fc≈7 Hz）</td></tr>
+<tr><td class="c">P1-6</td><td>无 RTC / 时钟保持</td><td class="c"><span class="no">未修</span></td><td>节日按日期触发需 RTC；现只能"出厂设日期 + NVS 记账"替代，精度受关机间隔限制</td></tr>
+<tr><td class="c">P1-7</td><td>2 层板 + 顶层 3V3 整板铺铜</td><td class="c"><span class="no">未修</span></td><td>仍 2 层；3.0 又加 3 A 升压 + 保护管，DCDC 环路与功放/天线共地压力更大</td></tr>
+<tr><td class="c">P1-8</td><td>外部端子无 ESD/保险</td><td class="c"><span class="part">部分</span></td><td>仅 VBUS 有 SMF5.0A；按键/灯板/喇叭/电池座/TF 全裸，儿童玩偶的线束就是 ESD 入口</td></tr>
+<tr><td class="c">P1-9</td><td>TF 自弹座 + 6P 排针儿童可达</td><td class="c"><span class="no">未修</span></td><td>需结构遮挡；拨动开关外置后也变成可触件</td></tr>
+<tr><td class="c">P1-10</td><td>U1/U3 无 3D 模型，无法校核干涉</td><td class="c"><span class="ok">已修</span></td><td>3.0 渲染与 STEP 已有模组与 SOP-8 实体</td></tr>
+</table>
+
+<h3>P2：体验 / 成本（可随批优化）</h3>
+<table>
+<tr><th style="width:56px">#</th><th style="width:30%">项</th><th class="c" style="width:74px">3.0</th><th>说明</th></tr>
+<tr><td class="c">P2-1</td><td>三颗 LED 同色</td><td class="c"><span class="no">未修</span></td><td>LED1/2/3 全为翠绿，充电与充满无法靠颜色区分</td></tr>
+<tr><td class="c">P2-2</td><td>栅极上拉漏电</td><td class="c"><span class="no">未修</span></td><td>R10 5.1 k，导通时长期漏约 0.73 mA</td></tr>
+<tr><td class="c">P2-3</td><td>扩展料上料费</td><td class="c"><span class="no">未修</span></td><td>LCSC 扩展料多，一次性上料费约 $135–145</td></tr>
+<tr><td class="c">P2-4</td><td>充电 400 mA 偏慢</td><td class="c"><span class="no">未修</span></td><td>R12=3 k；3000 mAh 约 9 h（改 600 mA 约 6 h）</td></tr>
+<tr><td class="c">P2-5</td><td>两级变换</td><td class="c"><span class="no">未修</span></td><td>VBAT→5 V(0.92)→3.3 V(0.88)，3V3 侧等效约 0.81</td></tr>
+<tr><td class="c">P2-6</td><td>无电量计</td><td class="c"><span class="no">未修</span></td><td>BAT_SENSE 半分压 + ADC，够报低电，不够报百分比</td></tr>
+<tr><td class="c">P2-7</td><td>1U 需 IPEX 天线</td><td class="c"><span class="part">未变</span></td><td>WROOM-1U-N16R8，须留天线净空与 FPC 走线</td></tr>
+<tr><td class="c">P2-8</td><td>麦克风偏置直取 3V3</td><td class="c"><span class="no">未修</span></td><td>已有 10 µF，但 3V3 系开关电源，建议 RC 或改 ES8311 MICBIAS</td></tr>
+</table>
+
+<h2>二、3.0 新增问题（2.0 没有）</h2>
+<table>
+<tr><th style="width:56px">#</th><th style="width:28%">问题</th><th>依据</th><th style="width:34%">影响 / 建议</th></tr>
+<tr><td class="c"><span class="tag t-new">N1</span></td><td><b>R37 400 Ω</b> 与 R7 400 mΩ 并联跨在 VBUS→TP4056 VCC</td><td>网表 R37 一端 VBUS、一端 TP4056 VCC；400 Ω 0.1% 薄膜</td><td>插 USB 时经 R37 白耗 3–12 mA；高度疑似误放（本意可能 400 mΩ 采样或给 VCC 加 RC）。<b>请确认</b></td></tr>
+<tr><td class="c"><span class="tag t-new">N2</span></td><td>灯板供电改用 <b>1N4007</b></td><td>D2=C3014023，Vf 0.7–1.1 V</td><td>灯板只有约 4.2 V（电池供电），亮度下降；顺带把 V_IH 降到 2.94 V，正好给 3.3 V 留余量。<b>若灯板是 5 V 规格请改 SS14/0 Ω</b></td></tr>
+<tr><td class="c"><span class="tag t-new">N3</span></td><td>拨动开关<b>硬断电且无掉电预警</b></td><td>IO15/IO16 已空置；3V3 储能约 66 µF，180 mA 下 1 V 跌落仅撑约 0.4 ms</td><td>儿童拨断瞬间若在写 TF/NVS → FAT 表或分区损坏（变砖/丢库）。建议：软件 TF 只读挂载、日志批量写；下一版把 VIN 分压到 IO15 做掉电预警并加大储能</td></tr>
+<tr><td class="c"><span class="tag t-new">N4</span></td><td>Q3 栅极<b>无软启动电容</b></td><td>SW4 直接短接栅极到 GND，仅 R10 5.1 k 上拉</td><td>合闸以 140 mΩ 给约 150 µF 充电，浪涌十几安/数十 µs，可能触发保护或烧触点。建议栅源并 100 nF（τ≈0.5 ms）+ 开关串 1 k</td></tr>
+<tr><td class="c"><span class="tag t-new">N5</span></td><td>灯板数据无电平转换 / 无 TVS</td><td>IO47—330 Ω—灯板数据脚</td><td>3.3 V 驱动 5 V 逻辑余量仅 0.2 V；线束出玩偶即 ESD 入口。建议 74AHCT1G125 + 数据线 TVS</td></tr>
+<tr><td class="c"><span class="tag t-new">N6</span></td><td>NTC 测的是<b>板温</b></td><td>NTC1 与 R8/R9/R37 全在 U4 旁</td><td>TP4056 自身 0.35 W 发热使读数高 5–10 °C，夏天可能提前停充。建议贴电池面或实测校准</td></tr>
+<tr><td class="c"><span class="tag t-new">N7</span></td><td>电池座 MX1.25 仍 <b>1 A</b></td><td>U11=C7430468</td><td>满音峰值电池侧约 2.5 A。建议 2 A 级座（XH2.54/2.0 mm）+ 24–26 AWG 线</td></tr>
+<tr><td class="c"><span class="tag t-new">N8</span></td><td>D4 SS14F 仅 1 A</td><td>D4=C18199203</td><td>插 USB 边充边放时全机电流走它，峰值 1.2 A+。建议 SS24/SS34</td></tr>
+</table>
+
+<h2>三、电源预算（3.0）</h2>
+<table class="big">
+<tr><th>轨 / 项</th><th class="c">平均</th><th class="c">峰值</th><th>说明</th></tr>
+<tr><td>3V3</td><td class="c">≈180 mA</td><td class="c">≈455 mA</td><td>S3 + TF + ES8311 手册估算</td></tr>
+<tr><td>5 V（功放 + 3V3 + 灯板）</td><td class="c">≈460–500 mA</td><td class="c">≈1.67 A</td><td>功放 2 W/4 Ω 满音 1.25 A + 3V3 折 0.34 A + 灯板 0.06 A</td></tr>
+<tr><td>电池侧</td><td class="c">≈0.75 A</td><td class="c">≈2.5 A</td><td>5 V 功率 /(3.7 V × 0.9)</td></tr>
+<tr><td>续航 2500 mAh</td><td class="c">中等 ≈9 h</td><td class="c">满音 ≈3.2 h</td><td>3000 mAh：≈10.8 h / ≈3.9 h</td></tr>
+<tr><td>充电 400 mA</td><td class="c">2500/3000/3500 mAh<br>≈7.5 / 9 / 10.5 h</td><td class="c">600 mA 后<br>≈5 / 6 / 7 h</td><td>TP4056 温升需实测</td></tr>
+</table>
+<p class="note">TPS61023 在 3.6 V 输入下 5 V 约 1.5 A；满音 1.67 A 峰值在低电量时会贴限，<b>软件必须限幅</b>（最大音量标定到 5 V 峰值 ≤1.2 A）。</p>
+
+<h2>四、能否支撑当前软件方案</h2>
+<table>
+<tr><th style="width:30%">软件需求</th><th class="c" style="width:80px">支撑</th><th>说明</th></tr>
+<tr><td>16 kHz 单声道 PCM 进（S3 本地 ASR）</td><td class="c"><span class="ok">✔</span></td><td>ES8311 支持 8–96 kHz，单端麦入，2.2 k 偏置 + 10 µF</td></tr>
+<tr><td>24 kHz PCM 出（nano TTS）</td><td class="c"><span class="ok">✔</span></td><td>ES8311 DAC → FM8002A BTL 2 W/4 Ω</td></tr>
+<tr><td>3×256 KiB PCM 池 + 流式</td><td class="c"><span class="ok">✔</span></td><td>8 MB PSRAM 够；但"模型常驻 8.9 MB vs 8 MB"仍待软件验证（非硬件问题）</td></tr>
+<tr><td>TF 读文本/音频（≥4 GB）</td><td class="c"><span class="ok">✔</span></td><td>4-bit SDIO + 22 Ω 串阻 + 10 k 上拉，带宽远高于 48 kB/s</td></tr>
+<tr><td>两路功能键 + 独立电源开关</td><td class="c"><span class="ok">✔</span></td><td>KEY1/IO4、KEY2/IO5；SW4 真断电</td></tr>
+<tr><td>完全离线</td><td class="c"><span class="ok">✔</span></td><td>无需网络</td></tr>
+<tr><td>节日按日期触发（3–4 轮）</td><td class="c"><span class="part">⚠</span></td><td>缺 RTC；可用"出厂设日期 + NVS 记账"替代，精度受关机间隔限制</td></tr>
+<tr><td>日志回捞 / 固件升级</td><td class="c"><span class="part">⚠</span></td><td>无 USB 数据，只能拆机 UART 或软件写 TF 日志</td></tr>
+<tr><td>边充边玩</td><td class="c"><span class="part">⚠</span></td><td>无 power-path，充电慢/发热，且插 USB 即自动开机</td></tr>
+</table>
+
+<h2>五、请硬件回执</h2>
+<table>
+<tr><th style="width:44px">#</th><th>问题</th><th style="width:24%">答复</th></tr>
+<tr><td class="c">1</td><td>R37 400 Ω 与 R7 并跨 VBUS→VCC，是设计意图还是误放？</td><td></td></tr>
+<tr><td class="c">2</td><td>插 USB + 开关 ON 时认可"升压与充电抢电流"？打算加 power-path（BQ24074 类），还是 VBUS 存在时切断升压 VIN（P-MOS + 检测）？</td><td></td></tr>
+<tr><td class="c">3</td><td>灯板是 5 V 还是 4.2 V 规格？D2 用 1N4007 是有意降压还是替代料？</td><td></td></tr>
+<tr><td class="c">4</td><td>电池座能否改 2 A 级（XH2.54 / 2.0 mm）？峰值 2.5 A 已超 MX1.25 的 1 A。</td><td></td></tr>
+<tr><td class="c">5</td><td>是否接受"栅极 +100 nF、开关串 1 k"的软启动改动？外置开关走线归结构还是电子？</td><td></td></tr>
+<tr><td class="c">6</td><td>Type-C 下一版是否加 D+/D−（或 pogo）？否则量产取日志只能拆机。</td><td></td></tr>
+<tr><td class="c">7</td><td>是否加 RTC（PCF8563/SD3078）？节日按日期触发需要它。</td><td></td></tr>
+<tr><td class="c">8</td><td>NTC 能否贴近电池面？现在测板温，夏天可能提前停充。</td><td></td></tr>
+<tr><td class="c">9</td><td>三颗 LED 是否改红/绿双色，以区分充电与充满？</td><td></td></tr>
+<tr><td class="c">10</td><td>是否加 IO15 掉电预警（VIN 分压）+ 加大 3V3 储能？拨动开关硬断电会写坏 TF。</td><td></td></tr>
+</table>
+
+<h2>六、电池 / TF 采购搜索（请供应链按此下单）</h2>
+<h3>电池（3.0 已不需要电芯 NTC）</h3>
+<ul>
+<li>规格：<b>1S 锂聚合物 3.7 V，充电截止 4.2 V，2500–3500 mAh</b>，放电 ≥3 A</li>
+<li>端子：<b>MX1.25 2P</b>，红=正、黑=负（黑线接 BAT_N），线长 80–120 mm，24–26 AWG</li>
+<li>建议买<b>带 PCM 保护板</b>成品包（与板载 XB7608AJ 双保险），预审 UN38.3 / IEC62133 / MSDS</li>
+<li>搜索词：<code>3.7V 2500mAh 103450 带保护板 MX1.25 2P</code>；<code>3.7V 3000mAh 锂聚合物 906090 保护板 2P 1.25</code>；<code>1S 锂电 3500mAh 804060 PCM 3A</code>；<code>3.7V 3000mAh LiPo pouch battery PCM MX1.25 2pin</code></li>
+</ul>
+<h3>TF 卡</h3>
+<ul>
+<li><b>microSDHC 8 GB（主力）/ 16 GB（宽裕）</b>，FAT32，Class 10 / U1，工业级 -25–85 °C</li>
+<li>容量：现役库 1.04 GB；1000 故事 + 240 BGM 全 WAV ≈ 3.28 GB（4 GB 只剩约 70 MB）；转 128 k AAC ≈ 1.35 GB</li>
+<li>搜索词：<code>SanDisk Industrial microSDHC 8GB</code>；<code>Kingston Industrial microSD 8GB</code>；<code>工业级 TF 卡 8G FAT32 Class10</code></li>
+</ul>
+
+<div class="foot">本单依据 .epro2 网表 + BOM + iBOM 只读推导，供硬件部门确认与回执；结论以实板回测为准。软件/固件侧对应目录：transition-20261119/hardware-3.0-review。</div>
+</body></html>

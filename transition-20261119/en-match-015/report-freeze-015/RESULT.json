@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "release": "EN-MATCH-015",
+  "content_version": "EN-USER-TEST-011",
+  "devices_opened": false,
+  "new_human_microphone_ASR_quality_tested": false,
+  "human_listening_child_or_S3_accepted": false,
+  "freeze_sha256": "08380a30f6b33b3a1dcad9cfb3d43cc846360692d2edd787241a79f4bee441fb",
+  "en_match_015_confirmation_tier": true,
+  "frozen_inputs": 565,
+  "stories": 61,
+  "story_records_verified": 20730,
+  "story_payload_files_identical_to_full_native_verified005": 183,
+  "named_media": 142,
+  "route_checks": 812,
+  "normalized_music": 81,
+  "real_native_story_boundary_segments": 122,
+  "actual_prerecorded_ASR": "go forward ten meters",
+  "M031_status": "temporary_existing_live_for_sample;user_authorized_reinclude",
+  "M031_requested_studio_version_accepted": false,
+  "elapsed_s": 24.25
+}

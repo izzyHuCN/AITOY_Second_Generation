@@ -1,0 +1,227 @@
+{
+ "passed": true,
+ "devices_opened": false,
+ "checks": [
+  {
+   "name": "patched_module_loaded",
+   "passed": true,
+   "detail": "C:\\AITOY_NEW\\Second_Generation\\transition-20261121\\a1-grammar-001\\work\\new\\english\\holiday_dialogue.py"
+  },
+  {
+   "name": "number_word_1",
+   "passed": true,
+   "detail": "one"
+  },
+  {
+   "name": "number_word_99",
+   "passed": true,
+   "detail": "ninety nine"
+  },
+  {
+   "name": "number_word_100",
+   "passed": true,
+   "detail": "one hundred"
+  },
+  {
+   "name": "number_word_101",
+   "passed": true,
+   "detail": "one hundred one"
+  },
+  {
+   "name": "number_word_240",
+   "passed": true,
+   "detail": "two hundred forty"
+  },
+  {
+   "name": "number_word_999",
+   "passed": true,
+   "detail": "nine hundred ninety nine"
+  },
+  {
+   "name": "number_word_1000",
+   "passed": true,
+   "detail": "one thousand"
+  },
+  {
+   "name": "number_word_reject_0",
+   "passed": true,
+   "detail": "ValueError"
+  },
+  {
+   "name": "number_word_reject_1001",
+   "passed": true,
+   "detail": "ValueError"
+  },
+  {
+   "name": "catalog_story_one_thousand",
+   "passed": true,
+   "detail": "('story', 1000)"
+  },
+  {
+   "name": "catalog_track_two_hundred_forty",
+   "passed": true,
+   "detail": "('music', 240)"
+  },
+  {
+   "name": "catalog_story_nine_hundred_ninety_nine",
+   "passed": true,
+   "detail": "('story', 999)"
+  },
+  {
+   "name": "catalog_story_one_hundred_and_one",
+   "passed": true,
+   "detail": "('story', 101)"
+  },
+  {
+   "name": "title_prefilter_bounded",
+   "passed": true,
+   "detail": "acoustic calls=49 result=None"
+  },
+  {
+   "name": "route_hello",
+   "passed": true,
+   "detail": "identity.hello / speak"
+  },
+  {
+   "name": "route_helo",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_hallo",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_hulo",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_kalo",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_hiya",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_howdy",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_thank_you",
+   "passed": true,
+   "detail": "identity.thanks / speak"
+  },
+  {
+   "name": "route_thank_you_buddy",
+   "passed": true,
+   "detail": "identity.thanks / speak"
+  },
+  {
+   "name": "route_what_can_you_do",
+   "passed": true,
+   "detail": "social.capabilities / speak"
+  },
+  {
+   "name": "route_i_love_you",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_tell_me_a_joke",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_are_you_a_robot",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_i_am_tired",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_can_you_sing",
+   "passed": true,
+   "detail": "social.greeting / speak"
+  },
+  {
+   "name": "route_good_by",
+   "passed": true,
+   "detail": "control.sleep / goodbye"
+  },
+  {
+   "name": "route_good_night",
+   "passed": true,
+   "detail": "control.sleep / goodbye"
+  },
+  {
+   "name": "route_see_you",
+   "passed": true,
+   "detail": "control.sleep / goodbye"
+  },
+  {
+   "name": "route_bye_bye",
+   "passed": true,
+   "detail": "control.sleep / goodbye"
+  },
+  {
+   "name": "route_w_christmas",
+   "passed": true,
+   "detail": "christmas.meaning.1 / speak"
+  },
+  {
+   "name": "route_what_is_christmas",
+   "passed": true,
+   "detail": "christmas.meaning.1 / speak"
+  },
+  {
+   "name": "route_play_christmas_music",
+   "passed": true,
+   "detail": "music.holiday_request / music"
+  },
+  {
+   "name": "route_track_one",
+   "passed": true,
+   "detail": "media.catalog_number / music"
+  },
+  {
+   "name": "route_track_eighty_one",
+   "passed": true,
+   "detail": "media.catalog_number / music"
+  },
+  {
+   "name": "route_track_aeion",
+   "passed": true,
+   "detail": "fallback.unclear / speak"
+  },
+  {
+   "name": "route_track_a_tin",
+   "passed": true,
+   "detail": "fallback.unclear / speak"
+  },
+  {
+   "name": "route_play_honta_canifuia",
+   "passed": true,
+   "detail": "media.name_confirmation / speak"
+  },
+  {
+   "name": "route_play_hotel_california",
+   "passed": true,
+   "detail": "media.exact / music"
+  },
+  {
+   "name": "greeting_does_not_swallow_request",
+   "passed": true,
+   "detail": "story / None"
+  }
+ ],
+ "patched_root": "C:\\AITOY_NEW\\Second_Generation\\transition-20261121\\a1-grammar-001\\work\\new\\english"
+}

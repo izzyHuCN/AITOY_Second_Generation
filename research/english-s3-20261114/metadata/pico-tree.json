@@ -1,0 +1,622 @@
+{
+  "sha": "4ff043750e937587194a5cfc7c8b1bfe494183ae",
+  "truncated": false,
+  "tree": [
+    {
+      "path": "CMakeLists.txt",
+      "type": "blob",
+      "sha": "750c9e0d2b17be4fe156abac2a5efb607fce09e3",
+      "size": 4104
+    },
+    {
+      "path": "Kconfig",
+      "type": "blob",
+      "sha": "186c83a7ec266da83eecbe2c44f8f263cf6fc57a",
+      "size": 1908
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "9837b28ca073f2916d096255aeefdfd7d82302fa",
+      "size": 4733
+    },
+    {
+      "path": "esp_picorsrc.c",
+      "type": "blob",
+      "sha": "d9d85b663f5c01d18f88bdd7d20122802a86a3f7",
+      "size": 5259
+    },
+    {
+      "path": "esp_picorsrc.h",
+      "type": "blob",
+      "sha": "3db82b898d2ccf8177090fa221c7bbc47bf98bc9",
+      "size": 258
+    },
+    {
+      "path": "esp_picotts.c",
+      "type": "blob",
+      "sha": "accad1a9aee07275bb66c541212d8625a87a9ce8",
+      "size": 9377
+    },
+    {
+      "path": "examples",
+      "type": "tree",
+      "sha": "b9f29aa4996fd879a874f2346ba3aee8ad74c804"
+    },
+    {
+      "path": "examples/boot_greeting",
+      "type": "tree",
+      "sha": "9206d96aa33618d676bbabb77a16ea6efb18fe65"
+    },
+    {
+      "path": "examples/boot_greeting/.gitignore",
+      "type": "blob",
+      "sha": "ff78b72c0d26eebca0b1d42e9b2fa374a0e25d52",
+      "size": 67
+    },
+    {
+      "path": "examples/boot_greeting/CMakeLists.txt",
+      "type": "blob",
+      "sha": "05ec5baa9dc8e73d24f10547a3f28d4e8399cc0e",
+      "size": 110
+    },
+    {
+      "path": "examples/boot_greeting/README.md",
+      "type": "blob",
+      "sha": "3773ef90b3ba9c04c5077791d82f8006976dd4b9",
+      "size": 912
+    },
+    {
+      "path": "examples/boot_greeting/main",
+      "type": "tree",
+      "sha": "0990b07368205e832092b983b6afa11c859a1366"
+    },
+    {
+      "path": "examples/boot_greeting/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "9311faa7205bf0f97185106816cafe9a05d68b99",
+      "size": 93
+    },
+    {
+      "path": "examples/boot_greeting/main/Kconfig",
+      "type": "blob",
+      "sha": "728be06c65a4e03d773cbe22e91f498240bb4207",
+      "size": 1196
+    },
+    {
+      "path": "examples/boot_greeting/main/boot_greeting.c",
+      "type": "blob",
+      "sha": "d1387e4e00cd409f116716a5d632010510064031",
+      "size": 1057
+    },
+    {
+      "path": "examples/boot_greeting/main/bsp",
+      "type": "tree",
+      "sha": "96f026452c1d1ef196bad12fea53baa29cffba0a"
+    },
+    {
+      "path": "examples/boot_greeting/main/bsp/bsp_err_check.h",
+      "type": "blob",
+      "sha": "01e68e3e72124883cf8b9b1ad09da3e8010c20ba",
+      "size": 1626
+    },
+    {
+      "path": "examples/boot_greeting/main/bsp/esp-box.c",
+      "type": "blob",
+      "sha": "0836ee23f878fbeb2cd4ddf81473ffe1eca89449",
+      "size": 5337
+    },
+    {
+      "path": "examples/boot_greeting/main/bsp/esp-box.h",
+      "type": "blob",
+      "sha": "203745f84d832a5a3dd731d2c4cde57e30dbaad0",
+      "size": 783
+    },
+    {
+      "path": "examples/boot_greeting/main/bsp/esp-bsp.h",
+      "type": "blob",
+      "sha": "eeef765ff18d945c78e9c4f6f7d04a195dc48e1b",
+      "size": 34
+    },
+    {
+      "path": "examples/boot_greeting/main/idf_component.yml",
+      "type": "blob",
+      "sha": "670540b6e6fcbc3c26b6ee6b3c657b4b11981969",
+      "size": 127
+    },
+    {
+      "path": "examples/boot_greeting/partitions.csv",
+      "type": "blob",
+      "sha": "ad14ffb2030b7298d8b8fdcd092f09db6065a653",
+      "size": 351
+    },
+    {
+      "path": "examples/boot_greeting/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "c19f977d691f3f36a97bcc4601c9b7234a3dd5b1",
+      "size": 773
+    },
+    {
+      "path": "idf_component.yml",
+      "type": "blob",
+      "sha": "5b00ce31a2b71683a7dc0367f793e9f747a6169d",
+      "size": 182
+    },
+    {
+      "path": "include",
+      "type": "tree",
+      "sha": "dc1d829f9d764e7ef2845951d8939fb8d7db46e6"
+    },
+    {
+      "path": "include/picotts.h",
+      "type": "blob",
+      "sha": "7eed4c7a665a4e32751de344b4137e50935c03bd",
+      "size": 2545
+    },
+    {
+      "path": "pico",
+      "type": "tree",
+      "sha": "71598e846d78e15ff2ccfc3221037ea17a9d25b6"
+    },
+    {
+      "path": "pico/lang",
+      "type": "tree",
+      "sha": "ea1785e466b3df5ca955ac3d2418120de0cf259f"
+    },
+    {
+      "path": "pico/lang/de-DE_gl0_sg.bin",
+      "type": "blob",
+      "sha": "1655704b7e91f4e688f51f8d05371418bd8bd68c",
+      "size": 634996
+    },
+    {
+      "path": "pico/lang/de-DE_ta.bin",
+      "type": "blob",
+      "sha": "3cb978ab3c257065402023cbe34a5d6e66453416",
+      "size": 440732
+    },
+    {
+      "path": "pico/lang/en-GB_kh0_sg.bin",
+      "type": "blob",
+      "sha": "57c544a12293c01b46921303009ec6d94bc2fbce",
+      "size": 584436
+    },
+    {
+      "path": "pico/lang/en-GB_ta.bin",
+      "type": "blob",
+      "sha": "5050583f3531fa8cf1274e8d4336ab53020518a4",
+      "size": 412248
+    },
+    {
+      "path": "pico/lang/en-US_lh0_sg.bin",
+      "type": "blob",
+      "sha": "b2dfc3949b4b761f5f3b66e749428a2e1e8d50c3",
+      "size": 777396
+    },
+    {
+      "path": "pico/lang/en-US_ta.bin",
+      "type": "blob",
+      "sha": "943f57ebab9c7a6a389430da3477419eeda40806",
+      "size": 650668
+    },
+    {
+      "path": "pico/lang/es-ES_ta.bin",
+      "type": "blob",
+      "sha": "3442eed85cdd55207ae2e4bc762aded8a472edc1",
+      "size": 256744
+    },
+    {
+      "path": "pico/lang/es-ES_zl0_sg.bin",
+      "type": "blob",
+      "sha": "c70257cf1b1475c82a5e623adf81f53dab038b5b",
+      "size": 605280
+    },
+    {
+      "path": "pico/lang/fr-FR_nk0_sg.bin",
+      "type": "blob",
+      "sha": "9a11e2ba6d2282d0d1e800b5068864798f7b137b",
+      "size": 833236
+    },
+    {
+      "path": "pico/lang/fr-FR_ta.bin",
+      "type": "blob",
+      "sha": "6d4d72eca99be7c60d71fc038edd787b7f1966a9",
+      "size": 381936
+    },
+    {
+      "path": "pico/lang/it-IT_cm0_sg.bin",
+      "type": "blob",
+      "sha": "62d236b1a9c9a114af09e3deb83d79b941a53605",
+      "size": 628268
+    },
+    {
+      "path": "pico/lang/it-IT_ta.bin",
+      "type": "blob",
+      "sha": "80baa46595eef72263fbb523a1a455adcd7df3c2",
+      "size": 252044
+    },
+    {
+      "path": "pico/lib",
+      "type": "tree",
+      "sha": "395803c15a3dd3293787383f8f16a894f1b2ebad"
+    },
+    {
+      "path": "pico/lib/NOTICE",
+      "type": "blob",
+      "sha": "125613bed21e98c57f2989d04e72783919baf437",
+      "size": 10712
+    },
+    {
+      "path": "pico/lib/picoacph.c",
+      "type": "blob",
+      "sha": "572507671ad80808ee4edbdcc44766d2a5e2f065",
+      "size": 56353
+    },
+    {
+      "path": "pico/lib/picoacph.h",
+      "type": "blob",
+      "sha": "266ab6e5ab97a7ef1faf57de150335fb69c78926",
+      "size": 5663
+    },
+    {
+      "path": "pico/lib/picoapi.c",
+      "type": "blob",
+      "sha": "589c0e0c3d6e9e7e3dfe42289694e9c796ff77ab",
+      "size": 26517
+    },
+    {
+      "path": "pico/lib/picoapi.h",
+      "type": "blob",
+      "sha": "aa60358a91d5597bb6f701f666c458e0011c4d94",
+      "size": 14699
+    },
+    {
+      "path": "pico/lib/picoapid.h",
+      "type": "blob",
+      "sha": "ef62701e83bdeacdeaa266eecaf2308a9409cca5",
+      "size": 1668
+    },
+    {
+      "path": "pico/lib/picobase.c",
+      "type": "blob",
+      "sha": "92465516ab328941aba47bedff6e332f46aa6dde",
+      "size": 52108
+    },
+    {
+      "path": "pico/lib/picobase.h",
+      "type": "blob",
+      "sha": "1c384e1e172b5798abc08b365d2966a26c633807",
+      "size": 6890
+    },
+    {
+      "path": "pico/lib/picocep.c",
+      "type": "blob",
+      "sha": "e544322acccbb3d28def6f44e9c2ff93befcbd13",
+      "size": 82552
+    },
+    {
+      "path": "pico/lib/picocep.h",
+      "type": "blob",
+      "sha": "79a5d7cf2643eb56244acdded66e58ccde8abba7",
+      "size": 1471
+    },
+    {
+      "path": "pico/lib/picoctrl.c",
+      "type": "blob",
+      "sha": "4754f3571d01b2224151b744c0e8064a4f2f8e89",
+      "size": 28268
+    },
+    {
+      "path": "pico/lib/picoctrl.h",
+      "type": "blob",
+      "sha": "f7b9b6ee76c6d62078ed84ac2d651c8a440eebb0",
+      "size": 2444
+    },
+    {
+      "path": "pico/lib/picodata.c",
+      "type": "blob",
+      "sha": "4878987211e10c92e6fed7297cbe656525d92853",
+      "size": 39178
+    },
+    {
+      "path": "pico/lib/picodata.h",
+      "type": "blob",
+      "sha": "210505146fe68156789ffa125fbddb4ac3d5b517",
+      "size": 30584
+    },
+    {
+      "path": "pico/lib/picodbg.c",
+      "type": "blob",
+      "sha": "8fa753bb15a6b4924f9599c3ada7474704eb002d",
+      "size": 10790
+    },
+    {
+      "path": "pico/lib/picodbg.h",
+      "type": "blob",
+      "sha": "490d3b560c1c5e97a4bca295b99498034b878c45",
+      "size": 10162
+    },
+    {
+      "path": "pico/lib/picodefs.h",
+      "type": "blob",
+      "sha": "24c59bd81db3f58fe5b80b27eefde797edfb2211",
+      "size": 6119
+    },
+    {
+      "path": "pico/lib/picodsp.h",
+      "type": "blob",
+      "sha": "67457f8462cce9f36ba6caff7306bceec33d2c62",
+      "size": 3629
+    },
+    {
+      "path": "pico/lib/picoextapi.c",
+      "type": "blob",
+      "sha": "4c5d30ce0cbe10425aeeca8e886142a4b40d9936",
+      "size": 5750
+    },
+    {
+      "path": "pico/lib/picoextapi.h",
+      "type": "blob",
+      "sha": "1768394365d12adf5311b76884cc3e23a8b3a95e",
+      "size": 4620
+    },
+    {
+      "path": "pico/lib/picofftsg.c",
+      "type": "blob",
+      "sha": "dcca01828495c63b8aa4fd54214b7c20f9653ea0",
+      "size": 96523
+    },
+    {
+      "path": "pico/lib/picofftsg.h",
+      "type": "blob",
+      "sha": "a028e75f85f6331c4996bdfc7891ea215b931ff9",
+      "size": 1364
+    },
+    {
+      "path": "pico/lib/picokdbg.c",
+      "type": "blob",
+      "sha": "c0336bafb63cb3cb82f8365dd7780887f87c3d60",
+      "size": 4128
+    },
+    {
+      "path": "pico/lib/picokdbg.h",
+      "type": "blob",
+      "sha": "c17942fe8b99ed252ccd4703c7367411ad7d8131",
+      "size": 2030
+    },
+    {
+      "path": "pico/lib/picokdt.c",
+      "type": "blob",
+      "sha": "4b24681bf7ac3878c5f621b8cc529a6ec18fcbcb",
+      "size": 93551
+    },
+    {
+      "path": "pico/lib/picokdt.h",
+      "type": "blob",
+      "sha": "3ef973cad16c3b6f921ce525e25b2be820bbbdb3",
+      "size": 20614
+    },
+    {
+      "path": "pico/lib/picokfst.c",
+      "type": "blob",
+      "sha": "560709c83679651b92f81db10e47c51520314938",
+      "size": 13851
+    },
+    {
+      "path": "pico/lib/picokfst.h",
+      "type": "blob",
+      "sha": "b391013a201be9537f86be2c174d96b0becea743",
+      "size": 7593
+    },
+    {
+      "path": "pico/lib/picoklex.c",
+      "type": "blob",
+      "sha": "3f248b5d0623fe24f5aada4f2eab6007b165c47d",
+      "size": 18460
+    },
+    {
+      "path": "pico/lib/picoklex.h",
+      "type": "blob",
+      "sha": "e186393e962156c3e266696ac817b453ab9a101b",
+      "size": 4505
+    },
+    {
+      "path": "pico/lib/picoknow.c",
+      "type": "blob",
+      "sha": "70b471c6910453b768ef2bfc6242ff17064037b6",
+      "size": 2045
+    },
+    {
+      "path": "pico/lib/picoknow.h",
+      "type": "blob",
+      "sha": "1444856fd108bbb2b1870159acf3937ea93cac03",
+      "size": 5088
+    },
+    {
+      "path": "pico/lib/picokpdf.c",
+      "type": "blob",
+      "sha": "bbdbec486ce3bfafa23f48bbcddc553f205979e3",
+      "size": 14064
+    },
+    {
+      "path": "pico/lib/picokpdf.h",
+      "type": "blob",
+      "sha": "f4508a108c2be1f3b91dfce0373527c54a293fc8",
+      "size": 4731
+    },
+    {
+      "path": "pico/lib/picokpr.c",
+      "type": "blob",
+      "sha": "408e56479bdf99f5c4bd7163227db9f19541d1e1",
+      "size": 22010
+    },
+    {
+      "path": "pico/lib/picokpr.h",
+      "type": "blob",
+      "sha": "0532b49f4397f130ae2f05d1c8472929b56ee508",
+      "size": 6394
+    },
+    {
+      "path": "pico/lib/picoktab.c",
+      "type": "blob",
+      "sha": "ca8b4708cba2f43acf423de1bd5859de346901a0",
+      "size": 36334
+    },
+    {
+      "path": "pico/lib/picoktab.h",
+      "type": "blob",
+      "sha": "71ba2abd4d470f5196bc9781373d8a807aaf2a83",
+      "size": 9242
+    },
+    {
+      "path": "pico/lib/picoos.c",
+      "type": "blob",
+      "sha": "0ab9bf895becafaf5790787932d4565984284d61",
+      "size": 71025
+    },
+    {
+      "path": "pico/lib/picoos.h",
+      "type": "blob",
+      "sha": "859e17645a18d7dd727b3de0216a5b5f1abfa9cc",
+      "size": 20042
+    },
+    {
+      "path": "pico/lib/picopal.c",
+      "type": "blob",
+      "sha": "db05e2be80bff82890b2111bdcfcc2acaed3cc06",
+      "size": 15610
+    },
+    {
+      "path": "pico/lib/picopal.h",
+      "type": "blob",
+      "sha": "f0c0439d9ff91c5441b8ea3e606ee97edbd8c330",
+      "size": 9440
+    },
+    {
+      "path": "pico/lib/picopam.c",
+      "type": "blob",
+      "sha": "d52ab49d2357cabf36b8c6e40e8ebf2822486f5d",
+      "size": 191396
+    },
+    {
+      "path": "pico/lib/picopam.h",
+      "type": "blob",
+      "sha": "18f7730267b2c3a310c34d6954a6409cab133c27",
+      "size": 2854
+    },
+    {
+      "path": "pico/lib/picopltf.h",
+      "type": "blob",
+      "sha": "9b7cffd3e90b3b0b42a488ccc66bd8a7a5d4ec3a",
+      "size": 2400
+    },
+    {
+      "path": "pico/lib/picopr.c",
+      "type": "blob",
+      "sha": "519a2f6e4530b9ae5bf2299a3141a27c5685b052",
+      "size": 142525
+    },
+    {
+      "path": "pico/lib/picopr.h",
+      "type": "blob",
+      "sha": "3ade5c979521d8349c71bf1069adf9dc8a376966",
+      "size": 1395
+    },
+    {
+      "path": "pico/lib/picorsrc.c",
+      "type": "blob",
+      "sha": "d8976b2b02b1660a9e6ba7032406619575b2fd76",
+      "size": 34109
+    },
+    {
+      "path": "pico/lib/picorsrc.h",
+      "type": "blob",
+      "sha": "4dfb19ef9176727264f6ec43b589efb5f94bad1c",
+      "size": 5400
+    },
+    {
+      "path": "pico/lib/picosa.c",
+      "type": "blob",
+      "sha": "8c58aa4caccc4790c6bdf3966336a119db3f2c1f",
+      "size": 71399
+    },
+    {
+      "path": "pico/lib/picosa.h",
+      "type": "blob",
+      "sha": "c35da2ef4af19ce94b2e6b5222835e2ce5289d03",
+      "size": 5904
+    },
+    {
+      "path": "pico/lib/picosig.c",
+      "type": "blob",
+      "sha": "6256dea54d0b6155b518289eb03d7bf4ca9a9b7f",
+      "size": 60541
+    },
+    {
+      "path": "pico/lib/picosig.h",
+      "type": "blob",
+      "sha": "3e29e8fb18cd8c630d4787d1922d0e875538e6de",
+      "size": 1893
+    },
+    {
+      "path": "pico/lib/picosig2.c",
+      "type": "blob",
+      "sha": "b698b4fbed1338d58b56f084a0006995446e5afd",
+      "size": 98441
+    },
+    {
+      "path": "pico/lib/picosig2.h",
+      "type": "blob",
+      "sha": "e2577ff8247e2e7fed6ea3dd1e7d67ff3aa1d5b4",
+      "size": 10999
+    },
+    {
+      "path": "pico/lib/picospho.c",
+      "type": "blob",
+      "sha": "577d047a7c966ac2f1d617911acaa0501c5a4f0a",
+      "size": 77464
+    },
+    {
+      "path": "pico/lib/picospho.h",
+      "type": "blob",
+      "sha": "0c4a0d8220abfe56192ce104dfe9c87277d04b05",
+      "size": 4265
+    },
+    {
+      "path": "pico/lib/picotok.c",
+      "type": "blob",
+      "sha": "7748a3f7aa67dde2b288ceb37ca1d501b1a48fe0",
+      "size": 66065
+    },
+    {
+      "path": "pico/lib/picotok.h",
+      "type": "blob",
+      "sha": "b6024086593c42fb8e4f2c9f19e98c7d60869eac",
+      "size": 2709
+    },
+    {
+      "path": "pico/lib/picotrns.c",
+      "type": "blob",
+      "sha": "2d16340a79957560b70560ef51b9941a57112036",
+      "size": 28286
+    },
+    {
+      "path": "pico/lib/picotrns.h",
+      "type": "blob",
+      "sha": "f535ce03dadd3a871641784ed3a8eeba03ba50fb",
+      "size": 7876
+    },
+    {
+      "path": "pico/lib/picowa.c",
+      "type": "blob",
+      "sha": "edbff7de0414f1c29d18e13a6e403ab6563383eb",
+      "size": 23190
+    },
+    {
+      "path": "pico/lib/picowa.h",
+      "type": "blob",
+      "sha": "d7fbcd37feea2b3efe33a1b7fd9e2e88aadc9e60",
+      "size": 3731
+    }
+  ]
+}

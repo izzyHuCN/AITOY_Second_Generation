@@ -1,0 +1,12 @@
+{
+  "applied": true,
+  "previous_trial_preserved": "history/first-live-trial-20261115",
+  "raw_user_logs_modified": false,
+  "native_DLL_modified": false,
+  "files": {
+    "router.py": "c353cdfc74f81c66321e18526c91337e5689b5a96f1cf13a126b2d79cf829172",
+    "demo.py": "9758349b74e766074728a06ce357340a13eb37cd552112b3a98d4d046377a3b3",
+    "audio_loop.py": "eb68ff61fa592f60e0abaa60921e14b68804eccf6f8c36bcca085baa6e32b4ca",
+    "event_log.py": "51c823f3a11b75ad6da49550806ba8eee4dc94d9228ee43c75ea4e3dd3f40458"
+  }
+}

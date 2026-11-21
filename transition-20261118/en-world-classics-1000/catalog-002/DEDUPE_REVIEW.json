@@ -1,0 +1,853 @@
+{
+  "near_title_pairs": [
+    {
+      "a": "S044",
+      "b": "S761",
+      "title_a": "The Three Little Pigs",
+      "title_b": "The Three Little Birds"
+    },
+    {
+      "a": "S513",
+      "b": "S859",
+      "title_a": "The Lion and the Ass",
+      "title_b": "The Lion and the Cat"
+    },
+    {
+      "a": "S449",
+      "b": "S975",
+      "title_a": "The Tiger, the Brâhman, and the Jackal",
+      "title_b": "The Tiger, the Ram, and the Jackal"
+    },
+    {
+      "a": "S193",
+      "b": "S620",
+      "title_a": "The Boy Who Became a Stone",
+      "title_b": "THE BOY WHO BECAME A ROBIN"
+    },
+    {
+      "a": "S334",
+      "b": "S495",
+      "title_a": "The Eagle and the Beaver",
+      "title_b": "The Eagle and the Beetle"
+    },
+    {
+      "a": "S448",
+      "b": "S531",
+      "title_a": "The Sparrow and the Crow",
+      "title_b": "The Swallow and the Crow"
+    },
+    {
+      "a": "S692",
+      "b": "S713",
+      "title_a": "The enchanted horse",
+      "title_b": "The Enchanted Hog"
+    },
+    {
+      "a": "S697",
+      "b": "S698",
+      "title_a": "The story of the barber's fifth brother",
+      "title_b": "The story of the barber's sixth brother"
+    },
+    {
+      "a": "S507",
+      "b": "S508",
+      "title_a": "The Goatherd and the Goat",
+      "title_b": "The Goatherd and the Wild Goats"
+    },
+    {
+      "a": "S535",
+      "b": "S769",
+      "title_a": "The Wolf and the Crane",
+      "title_b": "The Wolf and the Man"
+    },
+    {
+      "a": "S538",
+      "b": "S539",
+      "title_a": "The Wolf and the Sheep",
+      "title_b": "The Wolf and the Shepherd"
+    }
+  ],
+  "aliases": [
+    [
+      "The Fir Tree",
+      "The Fir-Tree"
+    ],
+    [
+      "The Emperor’s New Clothes",
+      "Story of the Emperor’s New Clothes",
+      "The Emperor’s New Suit"
+    ],
+    [
+      "The Princess and the Pea",
+      "The Princess on the Pea",
+      "How to Tell a True Princess",
+      "The Real Princess"
+    ],
+    [
+      "Little Red Riding Hood",
+      "Little Red Cap",
+      "Little Red-Cap"
+    ],
+    [
+      "Hansel and Gretel",
+      "Hansel and Grettel",
+      "Hansel and Grethel"
+    ],
+    [
+      "Sleeping Beauty",
+      "Briar Rose",
+      "Little Briar-Rose",
+      "The Sleeping Beauty in the Wood"
+    ],
+    [
+      "The Bremen Town Musicians",
+      "The Town Musicians of Bremen",
+      "The Travelling Musicians",
+      "The Traveling Musicians",
+      "The Bremen Town-Musicians"
+    ],
+    [
+      "The Frog Prince",
+      "The Frog King, or Iron Henry"
+    ],
+    [
+      "Rumpelstiltskin",
+      "Rumpelstiltzkin",
+      "Rumpelstilzchen"
+    ],
+    [
+      "The Town Mouse and the Country Mouse",
+      "The Country Mouse and the City Mouse",
+      "The City Mouse and the Country Mouse",
+      "The Country Mouse and the Town Mouse"
+    ],
+    [
+      "Little Thumb",
+      "Tom Thumb",
+      "Thumbling",
+      "The History of Tom Thumb",
+      "The Travels of Tom Thumb",
+      "Hop-o’-My-Thumb",
+      "Little Thumbling"
+    ],
+    [
+      "Snow White",
+      "Snow White and the Seven Dwarfs",
+      "Little Snow White",
+      "Snowdrop",
+      "The Magic Mirror",
+      "Gold-Tree and Silver-Tree"
+    ],
+    [
+      "Cinderella",
+      "Cinderella; or, the Little Glass Slipper",
+      "Cinderella, or The Little Glass Slipper",
+      "Fair, Brown, and Trembling",
+      "Katie Woodencloak"
+    ],
+    [
+      "Jack and the Beanstalk",
+      "Jack and the Bean-Stalk"
+    ],
+    [
+      "Why Dog and Cat Are Enemies",
+      "The Golden Beetle, or, Why the Dog Hates the Cat"
+    ],
+    [
+      "The Fox and the Crow",
+      "The Fox and the Raven"
+    ],
+    [
+      "Thumbelina",
+      "Little Tiny",
+      "Tiny or Thumbelina"
+    ],
+    [
+      "The Steadfast Tin Soldier",
+      "The Brave Tin Soldier",
+      "The Little Tin Soldier"
+    ],
+    [
+      "The Story of the Three Bears",
+      "The Three Bears",
+      "Goldilocks and the Three Bears"
+    ],
+    [
+      "The Tongue-Cut Sparrow",
+      "The Tongue-Cut Sparrow of Japan"
+    ],
+    [
+      "The Accomplished and Lucky Tea-Kettle",
+      "The Tea-Kettle",
+      "The Miraculous Teakettle",
+      "Bunbuku Chagama"
+    ],
+    [
+      "Ali Baba and the Forty Thieves",
+      "The Forty Thieves",
+      "The History of Ali Baba, and of the Forty Robbers Killed by One Slave"
+    ],
+    [
+      "The Voyages of Sindbad the Sailor",
+      "The Seven Voyages of Sindbad the Sailor",
+      "The Second Voyage of Sindbad the Sailor"
+    ],
+    [
+      "The Ant and the Grasshopper",
+      "The Grasshopper and the Ant",
+      "The Ants and the Grasshopper"
+    ],
+    [
+      "The Nightingale",
+      "The Emperor and the Nightingale"
+    ],
+    [
+      "Momotaro",
+      "The Story of the Son of a Peach"
+    ],
+    [
+      "The Herd Boy and the Weaving Maiden",
+      "The Star Lovers",
+      "The Cowherd and the Weaving Girl"
+    ],
+    [
+      "The Lady of the Moon",
+      "Chang’e",
+      "Chang O"
+    ],
+    [
+      "The Ape Sun Wu Kung",
+      "Sun Wu Kung",
+      "Monkey King"
+    ],
+    [
+      "The Bamboo-Cutter and the Moon-Child",
+      "The Moon Maiden",
+      "The Princess Moonbeam",
+      "Princess Kaguya",
+      "Taketori Monogatari"
+    ],
+    [
+      "The Matsuyama Mirror",
+      "The Mirror of Matsuyama",
+      "The Mirror of Matsuyama A Story of Old Japan"
+    ],
+    [
+      "Hana-saka-jiji",
+      "The Story of the Old Man Who Made Withered Trees to Flower",
+      "The Old Man Who Made Flowers Bloom"
+    ],
+    [
+      "Urashima",
+      "The Story of Urashima Taro, the Fisher Lad",
+      "Urashima Taro",
+      "Urashima, the Fisher-Boy"
+    ],
+    [
+      "The Quarrel of the Monkey and the Crab",
+      "The Monkey and the Crab",
+      "The Crab and the Monkey",
+      "The Battle of the Monkey and the Crab"
+    ],
+    [
+      "The Angel’s Robe",
+      "The Robe of Feathers",
+      "The Feather Robe"
+    ],
+    [
+      "The Talkative Tortoise",
+      "The Turtle Who Couldn’t Stop Talking",
+      "The Talkative Turtle",
+      "The Tortoise and the Geese"
+    ],
+    [
+      "East of the Sun and West of the Moon",
+      "East o’ the Sun and West o’ the Moon",
+      "East o the Sun and West o the Moon"
+    ],
+    [
+      "The Golden Touch",
+      "King Midas",
+      "Midas"
+    ],
+    [
+      "The Gorgon’s Head",
+      "Perseus and Medusa"
+    ],
+    [
+      "The Paradise of Children",
+      "Pandora’s Box"
+    ],
+    [
+      "The Pomegranate-Seeds",
+      "Proserpina",
+      "Persephone and the Pomegranate"
+    ],
+    [
+      "Eros and Psyche",
+      "Cupid and Psyche",
+      "The Trials of Psyche"
+    ],
+    [
+      "The Three Golden Apples",
+      "The Apples of the Hesperides"
+    ],
+    [
+      "The Golden Fleece",
+      "Jason and the Golden Fleece"
+    ],
+    [
+      "The Minotaur",
+      "Theseus and the Minotaur"
+    ],
+    [
+      "The Goose-Girl",
+      "The Goose Girl"
+    ],
+    [
+      "The Water of Life",
+      "Water of Life"
+    ],
+    [
+      "The Story of a Youth Who Set Out to Learn What Fear Was",
+      "The Story of the Youth Who Went Forth to Learn What Fear Was",
+      "Oh, If I Could But Shiver"
+    ],
+    [
+      "The Valiant Little Tailor",
+      "The Brave Little Tailor",
+      "The Brave Tailor"
+    ],
+    [
+      "The Wishing-Table, the Gold-Ass, and the Cudgel in the Sack",
+      "The Table, the Ass, and the Stick",
+      "The Table, the Donkey, and the Stick"
+    ],
+    [
+      "One Eye, Two Eyes, Three Eyes",
+      "Little One-Eye, Two-Eyes and Three-Eyes"
+    ],
+    [
+      "The Enchanted Stag",
+      "Little Brother and Little Sister"
+    ],
+    [
+      "The Yellow Dwarf",
+      "The Yellow Dwarf and Princess All-Fair"
+    ],
+    [
+      "The Master-Maid",
+      "The Mastermaid"
+    ],
+    [
+      "The Fair One with the Golden Locks",
+      "The Story of Pretty Goldilocks",
+      "The Fair One with Golden Locks"
+    ],
+    [
+      "The Elfin Hill",
+      "The Elfin Mound"
+    ],
+    [
+      "Little Claus and Big Claus",
+      "Great Claus and Little Claus",
+      "The Story of Big Klaus and Little Klaus"
+    ],
+    [
+      "The Pea Blossom",
+      "Five Out of One Pod",
+      "Five Peas from a Pod",
+      "A Story from a Pea Pod"
+    ],
+    [
+      "The Bell",
+      "The Bell by Hans Christian Andersen"
+    ],
+    [
+      "The Leap-Frog",
+      "The Jumpers"
+    ],
+    [
+      "The Goblin and the Grocer",
+      "The Goblin at the Grocer’s"
+    ],
+    [
+      "Why the Sea Is Salt",
+      "Why the Ocean Is Salty",
+      "Why the Sea Is Salty"
+    ],
+    [
+      "The Story of Jack the Giant-Killer",
+      "The History of Jack the Giant-Killer",
+      "Jack the Giant Killer"
+    ],
+    [
+      "The Golden Bird",
+      "The Fire-Bird, the Horse of Power, and the Princess Vasilissa"
+    ],
+    [
+      "The Tsarevna Frog",
+      "The Frog-Tsarevna",
+      "The Frog Princess (Russian)"
+    ],
+    [
+      "The She-Bear",
+      "The She Bear"
+    ],
+    [
+      "The Monkey and the Crocodile",
+      "The Crocodile and the Monkey"
+    ],
+    [
+      "The Doll in the Grass",
+      "Doll i’ the Grass"
+    ],
+    [
+      "The Wishing-Table, the Gold-Ass, and the Cudgel in the Sack",
+      "The Ass, the Table, and the Stick"
+    ],
+    [
+      "Whittington and His Cat",
+      "The History of Whittington",
+      "Dick Whittington and His Cat"
+    ],
+    [
+      "Faithful John",
+      "Trusty John"
+    ],
+    [
+      "Little Brother and Little Sister",
+      "Brother and Sister"
+    ],
+    [
+      "The Star Lovers",
+      "The Herd Boy and the Weaving Maiden",
+      "The Cowherd and the Weaver Girl"
+    ],
+    [
+      "The Story of Two Sisters Who Were Jealous of Their Younger Sister",
+      "The Golden-Haired Children"
+    ],
+    [
+      "The Elves and the Shoemaker",
+      "The Elves"
+    ],
+    [
+      "The Lion and the Jackal",
+      "The Story of Lion and Little Jackal"
+    ],
+    [
+      "The Husband of the Rat’s Daughter",
+      "The Espousal of the Rat’s Daughter",
+      "The Rat’s Wedding"
+    ]
+  ],
+  "same_story_groups_excluded": [
+    "S244/S372 bamboo cutter",
+    "S232/S376 Matsuyama mirror"
+  ],
+  "excluded_candidate_rows": [
+    {
+      "title": "Thumbling",
+      "source": "SE_GRIMM_HUNT",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The History Of Tom Thumb",
+      "source": "PG_JACOBS7439",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "How footbinding started",
+      "source": "PG_18674",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The golden beetle, or, Why the dog hates the cat",
+      "source": "PG_18674",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Matsuyama mirror",
+      "source": "PG_35853",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The moon maiden",
+      "source": "PG_35853",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Aladdin and the Wonderful Lamp",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Little Red Riding-hood",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Sleeping Beauty in the Wood",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Cinderella",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Rumpelstiltzkin",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Puss in Boots",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Little Thumb",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Forty Thieves",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Hansel and Grettel",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Blue Beard",
+      "source": "WS_The_Blue_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Jack and the Beanstalk",
+      "source": "WS_The_Red_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Rapunzel",
+      "source": "WS_The_Red_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Snowdrop",
+      "source": "WS_The_Red_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Golden Goose",
+      "source": "WS_The_Red_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Three Little Pigs",
+      "source": "WS_The_Green_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Story of the Three Bears",
+      "source": "WS_The_Green_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Story of the Emperor's New Clothes",
+      "source": "WS_The_Yellow_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "How to tell a True Princess",
+      "source": "WS_The_Yellow_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Thumbelina",
+      "source": "WS_The_Yellow_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Nightingale",
+      "source": "WS_The_Yellow_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Steadfast Tin-soldier",
+      "source": "WS_The_Yellow_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Snow-queen",
+      "source": "WS_The_Pink_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Fir-Tree",
+      "source": "WS_The_Pink_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Magic Mirror",
+      "source": "WS_The_Orange_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Ugly Duckling",
+      "source": "WS_The_Orange_Fairy_Book",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Gold-Tree and Silver-Tree",
+      "source": "WS_Celtic_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Fair, Brown, and Trembling",
+      "source": "WS_Celtic_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Addenda and Corrigenda",
+      "source": "WS_Celtic_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Jack and the Beanstalk",
+      "source": "WS_English_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Story of the Three Little Pigs",
+      "source": "WS_English_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Story of the Three Bears",
+      "source": "WS_English_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The History of Tom Thumb",
+      "source": "WS_English_Fairy_Tales",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Diffusion",
+      "source": "WS_Popular_Tales_from_the_Norse",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Norse Popular Tales",
+      "source": "WS_Popular_Tales_from_the_Norse",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Katie Woodencloak",
+      "source": "WS_Popular_Tales_from_the_Norse",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The story of the first old man and of the hind",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The story of the second old man and of the two black dogs",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The story of the first Calender, son of a king",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The story of the second Calender, son of a king",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The seven voyages of Sindbad the sailor",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Aladdin and the wonderful lamp",
+      "source": "PG_128",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "HERO TALES AND DROLLS",
+      "source": "PG_8299",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "FABLES AND ANIMAL STORIES",
+      "source": "PG_8299",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "“JUST-SO” STORIES",
+      "source": "PG_8299",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "“Nuts are Eaten Because of Ang�ngwe”: A Proverb",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "“Njiwo Died of Sleep:” A Proverb",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "“Death Begins by Some One Person”: A Proverb",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Dog, and his Human Speech, 1st Version",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Origin of the Ivory Trade, 1st Version",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Tale 5",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "Tale 14",
+      "source": "PG_58900",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Serpent’s Bride—Part I",
+      "source": "PG_75833",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Serpent’s Bride—Part II",
+      "source": "PG_75833",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Story of Semai-mai—Part I",
+      "source": "PG_75833",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The Story of Semai-mai—Part II",
+      "source": "PG_75833",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE MAGIC MIRROR",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "HANSEL AND GRETHEL",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE HISTORY OF ALI BABA, AND OF THE FORTY ROBBERS KILLED BY ONE SLAVE",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE SECOND VOYAGE OF SINDBAD THE SAILOR",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE GOLDEN GOOSE",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "TOM THUMB",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "BLUE BEARD",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "CINDERELLA; OR, THE LITTLE GLASS SLIPPER",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "PUSS IN BOOTS",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE SLEEPING BEAUTY IN THE WOOD",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "JACK AND THE BEAN-STALK",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "LITTLE RED RIDING HOOD",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE THREE BEARS",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE PRINCESS ON THE PEA",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "THE UGLY DUCKLING",
+      "source": "PG_14916",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "How the camel got his hump",
+      "source": "PG_2781",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "How the rhinoceros got his skin",
+      "source": "PG_2781",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The elephant's child",
+      "source": "PG_2781",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    },
+    {
+      "title": "The History of Tom Thumb",
+      "source": "PG_40359",
+      "reason": "baseline work, retelling, subsection, or non-story"
+    }
+  ],
+  "all_new_work_keys_unique": true,
+  "body_review_pending": true
+}

@@ -1,0 +1,152 @@
+{
+  "created_at": "2026-11-16T09:31:57.899038+08:00",
+  "target_card_bytes_decimal": 4000000000,
+  "runtime_card_modified": false,
+  "stories": [
+    {
+      "kind": "story_source_text",
+      "title": "The Tailor of Gloucester",
+      "url": "https://www.gutenberg.org/cache/epub/14868/pg14868.txt",
+      "catalog_url": "https://www.gutenberg.org/ebooks/14868",
+      "file": "pg14868.txt",
+      "bytes": 37586,
+      "sha256": "6a6276fe53dcdb762813502059f1bd3e22f2b4836650cdbc69725baf25fb846f",
+      "rights_status": "publisher says public domain USA;retain includedPGterms;commercial_packaging_and_other_jurisdictions_review_pending",
+      "product_accepted": false,
+      "ASR_TTS_preflight": false,
+      "editorial_hold": "Christmas原版；古词/Gloucester等专名需改写与G2P审核"
+    },
+    {
+      "kind": "story_source_text",
+      "title": "The Tale of Peter Rabbit",
+      "url": "https://www.gutenberg.org/cache/epub/14838/pg14838.txt",
+      "catalog_url": "https://www.gutenberg.org/ebooks/14838",
+      "file": "pg14838.txt",
+      "bytes": 25952,
+      "sha256": "2bf0e04297038fd97697dfac2b8a2db14f2b80c2012727f7ac0f28cf0b146544",
+      "rights_status": "publisher says public domain USA;retain includedPGterms;commercial_packaging_and_other_jurisdictions_review_pending",
+      "product_accepted": false,
+      "ASR_TTS_preflight": false,
+      "editorial_hold": "父亲被做成派/追赶危险等需适龄审读，不能按知名度直接入卡"
+    },
+    {
+      "kind": "story_source_text",
+      "title": "The Tale of Benjamin Bunny",
+      "url": "https://www.gutenberg.org/cache/epub/14407/pg14407.txt",
+      "catalog_url": "https://www.gutenberg.org/ebooks/14407",
+      "file": "pg14407.txt",
+      "bytes": 27242,
+      "sha256": "f1caa960abbad12e7907473e90b351122024c775f69f0d532dd469defa359004",
+      "rights_status": "publisher says public domain USA;retain includedPGterms;commercial_packaging_and_other_jurisdictions_review_pending",
+      "product_accepted": false,
+      "ASR_TTS_preflight": false,
+      "editorial_hold": "存在体罚/冒险情节，优先编辑审查而非直接入库"
+    },
+    {
+      "kind": "story_source_text",
+      "title": "The Velveteen Rabbit",
+      "url": "https://www.gutenberg.org/cache/epub/11757/pg11757.txt",
+      "catalog_url": "https://www.gutenberg.org/ebooks/11757",
+      "file": "pg11757.txt",
+      "bytes": 42222,
+      "sha256": "01c84466faf26379e7b49f364d2452d14da26fcbc9378d751b5caf3cf2580bfb",
+      "rights_status": "publisher says public domain USA;retain includedPGterms;commercial_packaging_and_other_jurisdictions_review_pending",
+      "product_accepted": false,
+      "ASR_TTS_preflight": false,
+      "editorial_hold": "疾病、失落、玩具焚烧及幻想变真需温和处理与虚构范围说明"
+    }
+  ],
+  "music": [
+    {
+      "kind": "BGM_recording_candidate",
+      "title": "Sneaky Snitch",
+      "creator": "Kevin MacLeod",
+      "ISRC": "USUAN1100772",
+      "file": "Sneaky Snitch.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+      "catalog_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "license_url": "https://incompetech.com/music/royalty-free/licenses/",
+      "license_declared": "CC BY4.0 with attribution per publishertrackgenerator;mustincludecreditsandcheckproductpackaging",
+      "duration_catalog": "00:02:17",
+      "duration_decoded": "00:02:16.55",
+      "bytes": 5466943,
+      "sha256": "db1710333d68a215277f77e4e17e1a64bf4ed38f87c70f8d0f56b16b6aa4f884",
+      "offline_decode_passed": true,
+      "speaker_played": false,
+      "child_listening_approved": false,
+      "product_accepted": false
+    },
+    {
+      "kind": "BGM_recording_candidate",
+      "title": "We Wish you a Merry Christmas",
+      "creator": "Kevin MacLeod",
+      "ISRC": "USUAN1100369",
+      "file": "We Wish You.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/We%20Wish%20You.mp3",
+      "catalog_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100369",
+      "license_url": "https://incompetech.com/music/royalty-free/licenses/",
+      "license_declared": "CC BY4.0 with attribution per publishertrackgenerator;mustincludecreditsandcheckproductpackaging",
+      "duration_catalog": "00:02:18",
+      "duration_decoded": "00:02:17.97",
+      "bytes": 5643283,
+      "sha256": "a4f44aa06c8f5965d7846f3985d327c10e523ed47bb4ecbb4b5789bdecb97a97",
+      "offline_decode_passed": true,
+      "speaker_played": false,
+      "child_listening_approved": false,
+      "product_accepted": false
+    },
+    {
+      "kind": "BGM_recording_candidate",
+      "title": "Deck the Halls A",
+      "creator": "Kevin MacLeod",
+      "ISRC": "USUAN1100263",
+      "file": "Deck the Halls A.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deck%20the%20Halls%20A.mp3",
+      "catalog_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100263",
+      "license_url": "https://incompetech.com/music/royalty-free/licenses/",
+      "license_declared": "CC BY4.0 with attribution per publishertrackgenerator;mustincludecreditsandcheckproductpackaging",
+      "duration_catalog": "00:04:07",
+      "duration_decoded": "00:04:07.51",
+      "bytes": 9738607,
+      "sha256": "5db9db19ac2c6ac190e5d26149821107d70e9e035112fe8dcc8b9205a782275e",
+      "offline_decode_passed": true,
+      "speaker_played": false,
+      "child_listening_approved": false,
+      "product_accepted": false
+    }
+  ],
+  "downloaded_source_assets": 7,
+  "downloaded_bytes": 20981835,
+  "source_files": {
+    "intake/Deck the Halls A.mp3": {
+      "bytes": 9738607,
+      "sha256": "5db9db19ac2c6ac190e5d26149821107d70e9e035112fe8dcc8b9205a782275e"
+    },
+    "intake/pg11757.txt": {
+      "bytes": 42222,
+      "sha256": "01c84466faf26379e7b49f364d2452d14da26fcbc9378d751b5caf3cf2580bfb"
+    },
+    "intake/pg14407.txt": {
+      "bytes": 27242,
+      "sha256": "f1caa960abbad12e7907473e90b351122024c775f69f0d532dd469defa359004"
+    },
+    "intake/pg14838.txt": {
+      "bytes": 25952,
+      "sha256": "2bf0e04297038fd97697dfac2b8a2db14f2b80c2012727f7ac0f28cf0b146544"
+    },
+    "intake/pg14868.txt": {
+      "bytes": 37586,
+      "sha256": "6a6276fe53dcdb762813502059f1bd3e22f2b4836650cdbc69725baf25fb846f"
+    },
+    "intake/Sneaky Snitch.mp3": {
+      "bytes": 5466943,
+      "sha256": "db1710333d68a215277f77e4e17e1a64bf4ed38f87c70f8d0f56b16b6aa4f884"
+    },
+    "intake/We Wish You.mp3": {
+      "bytes": 5643283,
+      "sha256": "a4f44aa06c8f5965d7846f3985d327c10e523ed47bb4ecbb4b5789bdecb97a97"
+    }
+  },
+  "shipping_accepted": false,
+  "next": "Editorial/rights/ASR-alias/G2P/segment-duration/audio-level/listening review before explicit content batch packaging;neverbulkfillcapacity"
+}

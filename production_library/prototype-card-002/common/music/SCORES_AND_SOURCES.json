@@ -1,0 +1,26 @@
+[
+  {
+    "music_id": "M055",
+    "title": "1",
+    "artist": "aesthetics across the color line",
+    "file": "common/music/M055.mp3",
+    "duration_seconds": 170.57141666666666,
+    "sha256": "2d27f5fe27ec0b83bf35cf65274f1446ef3b51f9e9c1402d2a0f4b6581641a44",
+    "acquisition_basis": "artist_cc_license",
+    "commercial_distribution_review": "pending_separate",
+    "child_listening_approval": "pending",
+    "source_reference": "Artist official ep page CC BY-SA4.0;credit saved;private prototype,commercialdistributionreviewseparate"
+  },
+  {
+    "music_id": "M056",
+    "title": "4",
+    "artist": "aesthetics across the color line",
+    "file": "common/music/M056.mp3",
+    "duration_seconds": 147.71825,
+    "sha256": "64404d556abecb4fd3172ec974dd22e292ebc9797e98e15123a518af8bec9dd4",
+    "acquisition_basis": "artist_cc_license",
+    "commercial_distribution_review": "pending_separate",
+    "child_listening_approval": "pending",
+    "source_reference": "Artist official ep page CC BY-SA4.0;credit saved;private prototype,commercialdistributionreviewseparate"
+  }
+]

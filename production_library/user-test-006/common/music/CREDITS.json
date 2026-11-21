@@ -1,0 +1,1059 @@
+{
+  "source": "user_provided_local_collection",
+  "music_count": 81,
+  "records": [
+    {
+      "id": "M001",
+      "artist": "Bing Crosby",
+      "title": "White Christmas",
+      "source_original_filename": "M001 - Bing Crosby - White Christmas.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "White Christmas (1942 Decca)",
+        "duration_user_note": "3:23",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=_HzJ_EoBdBI)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M002",
+      "artist": "Nat King Cole",
+      "title": "The Christmas Song",
+      "source_original_filename": "M002 - Nat King Cole - The Christmas Song.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The Christmas Song (1961 re-recording)",
+        "duration_user_note": "3:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=d_i2fFopPlw)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M003",
+      "artist": "Judy Garland",
+      "title": "Have Yourself a Merry Little Christmas",
+      "source_original_filename": "M003 - Judy Garland - Have Yourself a Merry Little Christmas.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Meet Me in St. Louis (1944)",
+        "duration_user_note": "2:38",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Tt9L2uWFI4Y)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M004",
+      "artist": "Stevie Wonder",
+      "title": "Someday at Christmas",
+      "source_original_filename": "M004 - Stevie Wonder - Someday at Christmas.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Someday at Christmas",
+        "duration_user_note": "2:53",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=0LY2_L0lpUU)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M005",
+      "artist": "Bobby Boris Pickett",
+      "title": "Monster Mash",
+      "source_original_filename": "M005 - Bobby Boris Pickett - Monster Mash.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The Original Monster Mash",
+        "duration_user_note": "3:14",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=tsPdVsIXqzU)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M006",
+      "artist": "Camille Saint-Saëns",
+      "title": "Danse macabre, Op. 40",
+      "source_original_filename": "M006 - Camille Saint-Saens - Danse macabre Op. 40.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "Danse macabre",
+        "duration_user_note": "6:59",
+        "source_user_note": "本机已有",
+        "reference_user_note": "[链接](local:C:/AITOY_NEW/Second_Generation/production_library/user-test-004/common/music/M006.mp3)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M007",
+      "artist": "The Beatles",
+      "title": "Here Comes the Sun",
+      "source_original_filename": "M007 - The Beatles - Here Comes the Sun.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Abbey Road",
+        "duration_user_note": "3:12",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=KQetemT1sWc)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M008",
+      "artist": "The Beatles",
+      "title": "Let It Be",
+      "source_original_filename": "M008 - The Beatles - Let It Be.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Let It Be",
+        "duration_user_note": "3:49",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=pvQc49Iug6k)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M009",
+      "artist": "Queen",
+      "title": "You’re My Best Friend",
+      "source_original_filename": "M009 - Queen - You're My Best Friend.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "A Night at the Opera",
+        "duration_user_note": "3:08",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=HaZpZQG2z10)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M010",
+      "artist": "Queen",
+      "title": "Somebody to Love",
+      "source_original_filename": "M010 - Queen - Somebody to Love.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "A Day at the Races",
+        "duration_user_note": "5:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=kijpcUv-b8M)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M011",
+      "artist": "The Police",
+      "title": "Every Little Thing She Does Is Magic",
+      "source_original_filename": "M011 - The Police - Every Little Thing She Does Is Magic.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Ghost In The Machine",
+        "duration_user_note": "4:20",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=aENX1Sf3fgQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M012",
+      "artist": "The Police",
+      "title": "Message in a Bottle",
+      "source_original_filename": "M012 - The Police - Message in a Bottle.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Regatta de Blanc",
+        "duration_user_note": "4:51",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=HzrRBm1C2z4)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M013",
+      "artist": "Eagles",
+      "title": "Take It Easy",
+      "source_original_filename": "M013 - Eagles - Take It Easy.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Eagles",
+        "duration_user_note": "3:32",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=5igDtWadYms)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M014",
+      "artist": "Eagles",
+      "title": "Desperado",
+      "source_original_filename": "M014 - Eagles - Desperado.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Desperado",
+        "duration_user_note": "3:33",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=-q93wc3-deU)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M015",
+      "artist": "Michael Jackson",
+      "title": "Heal the World",
+      "source_original_filename": "M015 - Michael Jackson - Heal the World.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Dangerous",
+        "duration_user_note": "6:22",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=BWf-eARnf6U)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M016",
+      "artist": "Michael Jackson",
+      "title": "Man in the Mirror",
+      "source_original_filename": "M016 - Michael Jackson - Man in the Mirror.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Bad",
+        "duration_user_note": "5:04",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=PivWY9wn5ps)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M017",
+      "artist": "Stevie Wonder",
+      "title": "Sir Duke",
+      "source_original_filename": "M017 - Stevie Wonder - Sir Duke.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Songs in the Key of Life",
+        "duration_user_note": "3:59",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=hmKshpLXnxE)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M018",
+      "artist": "Stevie Wonder",
+      "title": "Isn’t She Lovely",
+      "source_original_filename": "M018 - Stevie Wonder - Isn't She Lovely.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Songs in the Key of Life",
+        "duration_user_note": "6:35",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=RAiGYybLg5w)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M019",
+      "artist": "Prince",
+      "title": "Starfish and Coffee",
+      "source_original_filename": "M019 - Prince - Starfish and Coffee.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Sign o' the Times",
+        "duration_user_note": "2:50",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=77p9hcz2Jys)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M020",
+      "artist": "Prince",
+      "title": "Purple Rain",
+      "source_original_filename": "M020 - Prince - Purple Rain.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Purple Rain",
+        "duration_user_note": "8:42",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=uW1UIDYmYyI)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M021",
+      "artist": "John Mayer",
+      "title": "Gravity",
+      "source_original_filename": "M021 - John Mayer - Gravity.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Continuum",
+        "duration_user_note": "3:60",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=CedyjnglLlQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M022",
+      "artist": "John Mayer",
+      "title": "Waiting on the World to Change",
+      "source_original_filename": "M022 - John Mayer - Waiting on the World to Change.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Continuum",
+        "duration_user_note": "3:21",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=oBIxScJ5rlY)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M023",
+      "artist": "D’Angelo",
+      "title": "Lady",
+      "source_original_filename": "M023 - D'Angelo - Lady.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Brown Sugar",
+        "duration_user_note": "4:27",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=YBB8valskCQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M024",
+      "artist": "D’Angelo",
+      "title": "Brown Sugar",
+      "source_original_filename": "M024 - D'Angelo - Brown Sugar.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Brown Sugar",
+        "duration_user_note": "4:34",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=H_WzjiTzZBA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M025",
+      "artist": "Fujii Kaze",
+      "title": "Kirari",
+      "source_original_filename": "M025 - Fujii Kaze - Kirari.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "LOVE ALL SERVE ALL",
+        "duration_user_note": "4:00",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=TcLLpZBWsck)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M026",
+      "artist": "Fujii Kaze",
+      "title": "Garden",
+      "source_original_filename": "M026 - Fujii Kaze - Garden.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "LOVE ALL SERVE ALL",
+        "duration_user_note": "3:49",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=vkPfKnUaq5k)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M027",
+      "artist": "Sheena Ringo",
+      "title": "Marunouchi Sadistic",
+      "source_original_filename": "M027 - Sheena Ringo - Marunouchi Sadistic.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Muzai Moratorium",
+        "duration_user_note": "3:56",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Sy_08-HcR3Y)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M028",
+      "artist": "Sheena Ringo",
+      "title": "Gips",
+      "source_original_filename": "M028 - Sheena Ringo - Gips.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Shouso Strip",
+        "duration_user_note": "5:50",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=zldBTSx9JpE)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M029",
+      "artist": "Kenichiro Nishihara",
+      "title": "Beautiful Things",
+      "source_original_filename": "M029 - Kenichiro Nishihara - Beautiful Things.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "LIFE",
+        "duration_user_note": "4:38",
+        "source_user_note": "Bandcamp",
+        "reference_user_note": "[链接](https://kenichironishihara.bandcamp.com/track/beautiful-things-feat-amanda-diva)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M030",
+      "artist": "Kenichiro Nishihara",
+      "title": "Heart",
+      "source_original_filename": "M030 - Kenichiro Nishihara - Heart.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "Humming Jazz",
+        "duration_user_note": "3:41",
+        "source_user_note": "Bandcamp",
+        "reference_user_note": "[链接](https://kenichironishihara.bandcamp.com/track/heart-feat-substantial)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M031",
+      "artist": "Akina Nakamori",
+      "title": "OH NO, OH YES!",
+      "source_original_filename": "M031 - Akina Nakamori - OH NO, OH YES!.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "CRIMSON",
+        "duration_user_note": "4:37",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV1Ls411y7ST)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M032",
+      "artist": "Mariya Takeuchi",
+      "title": "プラスティック・ラヴ",
+      "source_original_filename": "M032 - Mariya Takeuchi - Plastic Love.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "VARIETY",
+        "duration_user_note": "5:09",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=T_lC2O1oIew)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M033",
+      "artist": "Kenichiro Nishihara",
+      "title": "Say You Love Me feat. Tamala",
+      "source_original_filename": "M033 - Kenichiro Nishihara feat. Tamala - Say You Love Me.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "Natural Relax presented by Folklove",
+        "duration_user_note": "4:33",
+        "source_user_note": "Bandcamp",
+        "reference_user_note": "[链接](https://kenichironishihara.bandcamp.com/track/say-you-love-me-feat-tamala)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M034",
+      "artist": "Michael Jackson",
+      "title": "Human Nature",
+      "source_original_filename": "M034 - Michael Jackson - Human Nature.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Thriller",
+        "duration_user_note": "4:08",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=ElN_4vUvTPs)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M035",
+      "artist": "Michael Jackson",
+      "title": "Rock with You",
+      "source_original_filename": "M035 - Michael Jackson - Rock with You.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Off the Wall",
+        "duration_user_note": "3:40",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=TXTpVCTUFtQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M036",
+      "artist": "Michael Jackson",
+      "title": "Black or White",
+      "source_original_filename": "M036 - Michael Jackson - Black or White.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Dangerous",
+        "duration_user_note": "4:17",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV11ZYU6YEZh)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M037",
+      "artist": "Prince",
+      "title": "Kiss",
+      "source_original_filename": "M037 - Prince - Kiss.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Parade",
+        "duration_user_note": "3:55",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=H9tEvfIsDyo)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M038",
+      "artist": "Prince",
+      "title": "1999",
+      "source_original_filename": "M038 - Prince - 1999.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "1999",
+        "duration_user_note": "6:17",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=EMDa1D3MBzk)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M039",
+      "artist": "Prince",
+      "title": "The Most Beautiful Girl in the World",
+      "source_original_filename": "M039 - Prince - The Most Beautiful Girl in the World.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The Gold Experience",
+        "duration_user_note": "4:37",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=WziompIpMj4)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M040",
+      "artist": "The Police",
+      "title": "Every Breath You Take",
+      "source_original_filename": "M040 - The Police - Every Breath You Take.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Synchronicity",
+        "duration_user_note": "4:14",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=iOT_zuDHvVk)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M041",
+      "artist": "The Police",
+      "title": "Walking on the Moon",
+      "source_original_filename": "M041 - The Police - Walking on the Moon.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Reggatta de Blanc",
+        "duration_user_note": "4:44",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=zPwMdZOlPo8)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M042",
+      "artist": "The Police",
+      "title": "Roxanne",
+      "source_original_filename": "M042 - The Police - Roxanne.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Outlandos d'Amour",
+        "duration_user_note": "3:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=3T1c7GkzRQQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M043",
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "source_original_filename": "M043 - Eagles - Hotel California.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Hotel California",
+        "duration_user_note": "6:31",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=dLl4PZtxia8)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M044",
+      "artist": "Eagles",
+      "title": "Peaceful Easy Feeling",
+      "source_original_filename": "M044 - Eagles - Peaceful Easy Feeling.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Eagles",
+        "duration_user_note": "4:18",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=QRMIgT3thFM)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M045",
+      "artist": "Eagles",
+      "title": "One of These Nights",
+      "source_original_filename": "M045 - Eagles - One of These Nights.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "One of These Nights",
+        "duration_user_note": "4:52",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=dkb811y4fkI)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M046",
+      "artist": "John Mayer",
+      "title": "Slow Dancing in a Burning Room",
+      "source_original_filename": "M046 - John Mayer - Slow Dancing in a Burning Room.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Continuum",
+        "duration_user_note": "4:02",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=rDuPhf4XoZ4)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M047",
+      "artist": "John Mayer",
+      "title": "Stop This Train",
+      "source_original_filename": "M047 - John Mayer - Stop This Train.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Continuum",
+        "duration_user_note": "4:45",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=vD3m-qh9f_U)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M048",
+      "artist": "John Mayer",
+      "title": "New Light",
+      "source_original_filename": "M048 - John Mayer - New Light.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Sob Rock",
+        "duration_user_note": "3:36",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=2PH7dK6SLC8)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M049",
+      "artist": "The Beatles",
+      "title": "In My Life",
+      "source_original_filename": "M049 - The Beatles - In My Life.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Rubber Soul",
+        "duration_user_note": "2:26",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=_HJIndFgLG4)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M050",
+      "artist": "The Beatles",
+      "title": "Blackbird",
+      "source_original_filename": "M050 - The Beatles - Blackbird.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The Beatles (White Album)",
+        "duration_user_note": "2:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=GBSu_ltDu1w)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M051",
+      "artist": "The Beatles",
+      "title": "Hey Jude",
+      "source_original_filename": "M051 - The Beatles - Hey Jude.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Hey Jude (single)",
+        "duration_user_note": "8:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=A_MjCqQoLLA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M052",
+      "artist": "Stevie Wonder",
+      "title": "Overjoyed",
+      "source_original_filename": "M052 - Stevie Wonder - Overjoyed.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "In Square Circle",
+        "duration_user_note": "3:42",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=uLAUXJBPJgA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M053",
+      "artist": "Stevie Wonder",
+      "title": "You Are the Sunshine of My Life",
+      "source_original_filename": "M053 - Stevie Wonder - You Are the Sunshine of My Life.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Talking Book",
+        "duration_user_note": "2:57",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=3wZ_b_uUAdQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M054",
+      "artist": "Stevie Wonder",
+      "title": "I Just Called to Say I Love You",
+      "source_original_filename": "M054 - Stevie Wonder - I Just Called to Say I Love You.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The Woman in Red",
+        "duration_user_note": "4:43",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=41oBGX58n5k)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M055",
+      "artist": "aesthetics across the color line",
+      "title": "1",
+      "source_original_filename": "M055 - aesthetics across the color line - 1.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "ep",
+        "duration_user_note": "2:51",
+        "source_user_note": "本机已有",
+        "reference_user_note": "[链接](local:C:/AITOY_NEW/Second_Generation/production_library/prototype-assets/music/M055-artist-cc-by-sa.mp3)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M056",
+      "artist": "aesthetics across the color line",
+      "title": "4",
+      "source_original_filename": "M056 - aesthetics across the color line - 4.mp3",
+      "version_user_note": {
+        "album_or_version_user_note": "ep",
+        "duration_user_note": "2:28",
+        "source_user_note": "本机已有",
+        "reference_user_note": "[链接](local:C:/AITOY_NEW/Second_Generation/production_library/prototype-assets/music/M056-artist-cc-by-sa.mp3)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M057",
+      "artist": "Zero 7",
+      "title": "Destiny",
+      "source_original_filename": "M057 - Zero 7 - Destiny.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Simple Things",
+        "duration_user_note": "5:46",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Xxx_MwcfbEs)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M058",
+      "artist": "Zero 7",
+      "title": "In the Waiting Line",
+      "source_original_filename": "M058 - Zero 7 - In the Waiting Line.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Simple Things",
+        "duration_user_note": "4:32",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV1PG4y1D7y6)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M059",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "title": "Salsa No. V",
+      "source_original_filename": "M059 - Klazz Brothers & Cuba Percussion - Salsa No. V.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Classic Meets Cuba",
+        "duration_user_note": "5:10",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=y-zcepv7aWQ)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M060",
+      "artist": "Klazz Brothers & Cuba Percussion",
+      "title": "Cuban Dance",
+      "source_original_filename": "M060 - Klazz Brothers & Cuba Percussion - Cuban Dance.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Classic Meets Cuba",
+        "duration_user_note": "5:23",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=ivJxM5cT5YA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M061",
+      "artist": "方大同",
+      "title": "Love Song",
+      "source_original_filename": "M061 - 方大同 - Love Song.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "未來",
+        "duration_user_note": "4:45",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Shxik4JT_hE)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M062",
+      "artist": "方大同",
+      "title": "三人游",
+      "source_original_filename": "M062 - 方大同 - 三人游.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "橙月",
+        "duration_user_note": "4:07",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=TRzwna3cU5M)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M063",
+      "artist": "万能青年旅店",
+      "title": "杀死那个石家庄人",
+      "source_original_filename": "M063 - 万能青年旅店 - 杀死那个石家庄人.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "万能青年旅店",
+        "duration_user_note": "5:44",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV1MZ421S7uj)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M064",
+      "artist": "万能青年旅店",
+      "title": "秦皇岛",
+      "source_original_filename": "M064 - 万能青年旅店 - 秦皇岛.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "万能青年旅店",
+        "duration_user_note": "8:01",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV1d7421K7Qx)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M065",
+      "artist": "Polyphia",
+      "title": "G.O.A.T.",
+      "source_original_filename": "M065 - Polyphia - G.O.A.T.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "New Levels New Devils",
+        "duration_user_note": "3:36",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=9_gkpYORQLU)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M066",
+      "artist": "Polyphia",
+      "title": "Playing God",
+      "source_original_filename": "M066 - Polyphia - Playing God.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Remember That You Will Die",
+        "duration_user_note": "3:24",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Z5NoQg8LdDk)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M067",
+      "artist": "Green Day",
+      "title": "Good Riddance (Time of Your Life)",
+      "source_original_filename": "M067 - Green Day - Good Riddance (Time of Your Life).m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Nimrod",
+        "duration_user_note": "2:31",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=CnQ8N1KacJc)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M068",
+      "artist": "Green Day",
+      "title": "Wake Me Up When September Ends",
+      "source_original_filename": "M068 - Green Day - Wake Me Up When September Ends.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "American Idiot",
+        "duration_user_note": "4:46",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=pGhwBFYtn1s)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M069",
+      "artist": "陶喆",
+      "title": "普通朋友",
+      "source_original_filename": "M069 - 陶喆 - 普通朋友.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "I'm OK",
+        "duration_user_note": "4:12",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=3L3Me4JXVqE)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M070",
+      "artist": "陶喆",
+      "title": "天天",
+      "source_original_filename": "M070 - 陶喆 - 天天.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "I'm OK",
+        "duration_user_note": "4:12",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=jFKXaWFw8FU)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M071",
+      "artist": "唐朝乐队",
+      "title": "梦回唐朝",
+      "source_original_filename": "M071 - 唐朝乐队 - 梦回唐朝.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "梦回唐朝",
+        "duration_user_note": "6:56",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Zr_o8NEQkQg)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M072",
+      "artist": "崔健",
+      "title": "快让我在雪地上撒点野",
+      "source_original_filename": "M072 - 崔健 - 快让我在雪地上撒点野.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "解决",
+        "duration_user_note": "7:40",
+        "source_user_note": "bilibili",
+        "reference_user_note": "[链接](https://www.bilibili.com/video/BV1P6zUYEEcg)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M073",
+      "artist": "Hannes Wader",
+      "title": "Die Internationale",
+      "source_original_filename": "M073 - Hannes Wader - Die Internationale.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Hannes Wader singt Arbeiterlieder",
+        "duration_user_note": "4:18",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=ijJwiC0KccA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M074",
+      "artist": "Les Misérables",
+      "title": "Do You Hear the People Sing?",
+      "source_original_filename": "M074 - Les Miserables - Do You Hear the People Sing.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "Les Miserables (1985 London cast)",
+        "duration_user_note": "1:59",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=R7ZfC8qhfLY)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M075",
+      "artist": "周杰伦",
+      "title": "青花瓷",
+      "source_original_filename": "M075 - 周杰伦 - 青花瓷.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "我很忙",
+        "duration_user_note": "4:03",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=Z8Mqw0b9ADs)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M076",
+      "artist": "周杰伦",
+      "title": "夜曲",
+      "source_original_filename": "M076 - 周杰伦 - 夜曲.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "11月的萧邦",
+        "duration_user_note": "3:54",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=6Q0Pd53mojY)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M077",
+      "artist": "周杰伦",
+      "title": "枫",
+      "source_original_filename": "M077 - 周杰伦 - 枫.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "11月的萧邦",
+        "duration_user_note": "4:45",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=qzwsQTY-99o)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M078",
+      "artist": "周杰伦",
+      "title": "发如雪",
+      "source_original_filename": "M078 - 周杰伦 - 发如雪.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "11月的萧邦",
+        "duration_user_note": "5:02",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=aaM7qG2ycjk)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M079",
+      "artist": "方大同",
+      "title": "1234567",
+      "source_original_filename": "M079 - 方大同 - 1234567.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "橙月",
+        "duration_user_note": "4:01",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=LtUMnvf2wQA)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M080",
+      "artist": "方大同",
+      "title": "小小虫",
+      "source_original_filename": "M080 - 方大同 - 小小虫.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "橙月",
+        "duration_user_note": "4:08",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=VIG9gy050Nc)"
+      },
+      "commercial_rights_review": "pending"
+    },
+    {
+      "id": "M081",
+      "artist": "方大同",
+      "title": "玩乐",
+      "source_original_filename": "M081 - 方大同 - 玩乐.m4a",
+      "version_user_note": {
+        "album_or_version_user_note": "The SOULBOY Collection",
+        "duration_user_note": "4:43",
+        "source_user_note": "YouTube",
+        "reference_user_note": "[链接](https://www.youtube.com/watch?v=5udFXvtHjJQ)"
+      },
+      "commercial_rights_review": "pending"
+    }
+  ]
+}

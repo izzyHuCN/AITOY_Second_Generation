@@ -1,0 +1,15 @@
+{
+  "epru_sha256": "149fc1f6acf12ca468c0731b09c37f8e4af9c242971dc421fcffbb61a571c40f",
+  "decoded_docs_match_archived_engineering": true,
+  "cad_modified": false,
+  "deleted_empty_records": 151,
+  "deleted_by_type": {
+    "LINE": 121,
+    "NET": 3,
+    "PAD_NET": 24,
+    "RULE_SELECTOR": 3
+  },
+  "unexpected_parse_error_lines": [],
+  "duplicate_live_record_identity_lines": [],
+  "empty_records_are_not_live_nets_or_components": true
+}

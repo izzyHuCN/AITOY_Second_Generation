@@ -1,0 +1,1132 @@
+{
+  "sha": "a714e4737d92f395e674d77728b082a8579e6de6",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "86f7c0b4c190a22e819c5883dba6c1c7b67aa32f",
+      "size": 68
+    },
+    {
+      "path": "CMakeLists.txt",
+      "type": "blob",
+      "sha": "53057f1a4e62f99c50689ead22dd849a29725df0",
+      "size": 685
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "2e0d77b0a1350ce65e20d19cf283262587b28ce5",
+      "size": 11337
+    },
+    {
+      "path": "Makefile",
+      "type": "blob",
+      "sha": "92c577214dea0ecb9d8ceeed8b81b5ce85926116",
+      "size": 300
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "0dd6591a851433b1c24c2edaf7570e6b500b5ca3",
+      "size": 23635
+    },
+    {
+      "path": "checkpoints",
+      "type": "tree",
+      "sha": "80cce0e510b3e181b2b4883b6e2e19d28e76c27f"
+    },
+    {
+      "path": "checkpoints/README.md",
+      "type": "blob",
+      "sha": "e4ac331a9652bd67ebe38a4017a16186037f73f9",
+      "size": 2984
+    },
+    {
+      "path": "checkpoints/cc-by-4.0.md",
+      "type": "blob",
+      "sha": "176bb6930255c9859428728b4b5bdeb2ee40ae21",
+      "size": 19759
+    },
+    {
+      "path": "checkpoints/model.bin",
+      "type": "blob",
+      "sha": "de9eb29b1321ef26d1554b0b520563937b9ebd02",
+      "size": 13828096
+    },
+    {
+      "path": "doc",
+      "type": "tree",
+      "sha": "51f7a0de223fcbc8336b688259fa8c899158b109"
+    },
+    {
+      "path": "doc/demo_mixed_cropped.mp4",
+      "type": "blob",
+      "sha": "88e428950b0b435ed57c81e45c7093bbb3e61a10",
+      "size": 11669712
+    },
+    {
+      "path": "doc/demo_repeated_cropped.mp4",
+      "type": "blob",
+      "sha": "61bff46864d2d999f083e17193556839ace6787b",
+      "size": 12526601
+    },
+    {
+      "path": "doc/microphone_noise.png",
+      "type": "blob",
+      "sha": "cc9f84e99590ea916be0cfe72f21cbd8bb27ac27",
+      "size": 38263
+    },
+    {
+      "path": "libs",
+      "type": "tree",
+      "sha": "2229cd05afbb8c1bb5a4d45bbd91bcb7babffe0a"
+    },
+    {
+      "path": "libs/co_inference_task",
+      "type": "tree",
+      "sha": "f242552f6c00d3507a63273f295bf86db1062374"
+    },
+    {
+      "path": "libs/co_inference_task/CMakeLists.txt",
+      "type": "blob",
+      "sha": "dafc967758773ce586ae1985a5f60b8fbeae1575",
+      "size": 226
+    },
+    {
+      "path": "libs/co_inference_task/inc",
+      "type": "tree",
+      "sha": "cb406d0133a7f4e0e49e13f6e2a9d0424c3fd151"
+    },
+    {
+      "path": "libs/co_inference_task/inc/co_inference_task.h",
+      "type": "blob",
+      "sha": "e7bbe9d67a6fa82ea1413db8c73d1679babadd3a",
+      "size": 402
+    },
+    {
+      "path": "libs/co_inference_task/src",
+      "type": "tree",
+      "sha": "358920a1bd72af66f0bd2aa8e68d5aae44e75816"
+    },
+    {
+      "path": "libs/co_inference_task/src/co_inference_task.cpp",
+      "type": "blob",
+      "sha": "b65d02ae1ce7846b341c03e5cb9f9426a012395e",
+      "size": 4690
+    },
+    {
+      "path": "libs/config",
+      "type": "tree",
+      "sha": "9a83ef1746d26578318cb81ee15a990584d10970"
+    },
+    {
+      "path": "libs/config/CMakeLists.txt",
+      "type": "blob",
+      "sha": "57e64b8df411f98e9bec4d21d7e0a43fa3fe86c1",
+      "size": 148
+    },
+    {
+      "path": "libs/config/inc_default",
+      "type": "tree",
+      "sha": "2044b9823a9a99ec90bd5650380b3882d80a354c"
+    },
+    {
+      "path": "libs/config/inc_default/config.h",
+      "type": "blob",
+      "sha": "ccec1cfa82f95a22bd67d5aa6f056b03380665bc",
+      "size": 2242
+    },
+    {
+      "path": "libs/config/inc_esp32s3",
+      "type": "tree",
+      "sha": "74d55baea3f6f8a6f836e65b13aae35f570cf3fd"
+    },
+    {
+      "path": "libs/config/inc_esp32s3/config.h",
+      "type": "blob",
+      "sha": "514078df627ec11bff3a582bf1ba5b9519598978",
+      "size": 4630
+    },
+    {
+      "path": "libs/conformer",
+      "type": "tree",
+      "sha": "9a3aac620968ba33bf2ae921a284876077c54caa"
+    },
+    {
+      "path": "libs/conformer/CMakeLists.txt",
+      "type": "blob",
+      "sha": "a2edcbd9fb256360901b88d1442853b27272fe41",
+      "size": 479
+    },
+    {
+      "path": "libs/conformer/idf_component.yml",
+      "type": "blob",
+      "sha": "f5bdb10990d6d02323f69a88865d904634d59767",
+      "size": 138
+    },
+    {
+      "path": "libs/conformer/inc",
+      "type": "tree",
+      "sha": "9af18f428323662b34110a690378f8608b041e5b"
+    },
+    {
+      "path": "libs/conformer/inc/conformer.h",
+      "type": "blob",
+      "sha": "37cdf66b27284f299475718ad1b360e19953bb48",
+      "size": 542
+    },
+    {
+      "path": "libs/conformer/inc/conformer_attention.h",
+      "type": "blob",
+      "sha": "3084353005644776336c43262d836a05162e02f3",
+      "size": 658
+    },
+    {
+      "path": "libs/conformer/inc/conformer_convolution.h",
+      "type": "blob",
+      "sha": "53ebdfa7bf2d7069950c32163e3041ce637daee8",
+      "size": 546
+    },
+    {
+      "path": "libs/conformer/inc/conformer_feedforward.h",
+      "type": "blob",
+      "sha": "ec648802568542b7aa4179f839eb394d20118500",
+      "size": 1152
+    },
+    {
+      "path": "libs/conformer/inc/conformer_layer.h",
+      "type": "blob",
+      "sha": "506422ce999b191dee46ad45e10a1c548d149953",
+      "size": 627
+    },
+    {
+      "path": "libs/conformer/inc/conformer_pos_encode.h",
+      "type": "blob",
+      "sha": "a89238033bee76c4d2eb55c54bba5e616bce27f4",
+      "size": 567
+    },
+    {
+      "path": "libs/conformer/inc/conformer_pre_encode.h",
+      "type": "blob",
+      "sha": "43d43dec255dd9da77809ccd40f5bdf064aad739",
+      "size": 440
+    },
+    {
+      "path": "libs/conformer/inc/conformer_preprocessing.h",
+      "type": "blob",
+      "sha": "16058f4e0a78c9c9ba01e086d35c4050d5c3b0ce",
+      "size": 3101
+    },
+    {
+      "path": "libs/conformer/inc/conformer_tensor_ids.h",
+      "type": "blob",
+      "sha": "5a36a0a6e20fa4eba636b1e03c128366bb267416",
+      "size": 37799
+    },
+    {
+      "path": "libs/conformer/inc/conformer_tokenizer.h",
+      "type": "blob",
+      "sha": "475b7f02e6ee8ee06311a917e1131e929164da5d",
+      "size": 407
+    },
+    {
+      "path": "libs/conformer/src",
+      "type": "tree",
+      "sha": "e2bb82861533b30006c1e18fbd8097e1eef1c9c0"
+    },
+    {
+      "path": "libs/conformer/src/conformer.cpp",
+      "type": "blob",
+      "sha": "6f0cd1e87e537ffc81b7d8a87f9c78a6360c258e",
+      "size": 908
+    },
+    {
+      "path": "libs/conformer/src/conformer_attention.cpp",
+      "type": "blob",
+      "sha": "15f608ea057edd0d0743bd0f419c33310f2da3f6",
+      "size": 9607
+    },
+    {
+      "path": "libs/conformer/src/conformer_convolution.cpp",
+      "type": "blob",
+      "sha": "90dd0ce889c8c9303322500c5da606b2397f871a",
+      "size": 4340
+    },
+    {
+      "path": "libs/conformer/src/conformer_feedforward.cpp",
+      "type": "blob",
+      "sha": "d938654051d38090995d1855c2bf9703075253ce",
+      "size": 1213
+    },
+    {
+      "path": "libs/conformer/src/conformer_layer.cpp",
+      "type": "blob",
+      "sha": "126cbb374c354fc26da7d5ecbc33bb6aa791def4",
+      "size": 5789
+    },
+    {
+      "path": "libs/conformer/src/conformer_pos_encode.cpp",
+      "type": "blob",
+      "sha": "483d1e9b2b1441fc0ebaac778747e218d10a0b77",
+      "size": 1423
+    },
+    {
+      "path": "libs/conformer/src/conformer_pre_encode.cpp",
+      "type": "blob",
+      "sha": "033214e650cb45ebb69db9cb1bc8b6605e3eb253",
+      "size": 2227
+    },
+    {
+      "path": "libs/conformer/src/conformer_preprocessing.cpp",
+      "type": "blob",
+      "sha": "e1f0f563fb4722b5ac104cbf5972fb3692ad5bfc",
+      "size": 2726
+    },
+    {
+      "path": "libs/conformer/src/conformer_tokenizer.cpp",
+      "type": "blob",
+      "sha": "0d285eab24be997ad8d17c54713895b3c258c0c7",
+      "size": 10830
+    },
+    {
+      "path": "libs/conformer/src_default",
+      "type": "tree",
+      "sha": "615ed643a5dd18682b8d47c2f9ad40b81d44cdc7"
+    },
+    {
+      "path": "libs/conformer/src_default/conformer_preprocessing_impl_default.cpp",
+      "type": "blob",
+      "sha": "e5ea0946056e17fe514ebe1f2677a42fe2c5c369",
+      "size": 893
+    },
+    {
+      "path": "libs/conformer/src_esp32s3",
+      "type": "tree",
+      "sha": "b813404bc250be13f57a093880390919eb955e9f"
+    },
+    {
+      "path": "libs/conformer/src_esp32s3/conformer_preprocessing_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "4941a453e3cbe85d658ee20753595d1011d3d5ea",
+      "size": 1146
+    },
+    {
+      "path": "libs/flash_callback",
+      "type": "tree",
+      "sha": "764cebc49912eb1e51ddbb54b27bf6a7bb5b4267"
+    },
+    {
+      "path": "libs/flash_callback/CMakeLists.txt",
+      "type": "blob",
+      "sha": "0748d453d08c87c0a7c329cda2e5b7de3a8a81c3",
+      "size": 201
+    },
+    {
+      "path": "libs/flash_callback/inc",
+      "type": "tree",
+      "sha": "8e0e042f2718acfe38ab154ffcd76bbc40dc665a"
+    },
+    {
+      "path": "libs/flash_callback/inc/flash_callback.h",
+      "type": "blob",
+      "sha": "d69beb8f3a7b37eb22ccbb3e0359b86b9282ad87",
+      "size": 819
+    },
+    {
+      "path": "libs/flash_callback/src",
+      "type": "tree",
+      "sha": "9c372cee0ab854d960b1695c83b649a1bd419dbb"
+    },
+    {
+      "path": "libs/flash_callback/src/flash_callback.cpp",
+      "type": "blob",
+      "sha": "8b729e27967f5541001127a23346e215d6046970",
+      "size": 1746
+    },
+    {
+      "path": "libs/inference_task",
+      "type": "tree",
+      "sha": "c57ff7c738171e2b5de049318d79092d09da0862"
+    },
+    {
+      "path": "libs/inference_task/CMakeLists.txt",
+      "type": "blob",
+      "sha": "009e301ad4ea2e0a9c14d2363aee4974559e6615",
+      "size": 252
+    },
+    {
+      "path": "libs/inference_task/inc",
+      "type": "tree",
+      "sha": "36f80059903486d0b49bb304f5d1be2524692f9e"
+    },
+    {
+      "path": "libs/inference_task/inc/inference_task.h",
+      "type": "blob",
+      "sha": "31227f03b68362f41f41135a9dae15d63c373186",
+      "size": 3227
+    },
+    {
+      "path": "libs/inference_task/src",
+      "type": "tree",
+      "sha": "ffdd60df8ca208daf08f29c52160d5649b7cb78b"
+    },
+    {
+      "path": "libs/inference_task/src/inference_task.cpp",
+      "type": "blob",
+      "sha": "4489f2a7a13ddd18e4fc6554cdb25de14fe9bb26",
+      "size": 4426
+    },
+    {
+      "path": "libs/led_task",
+      "type": "tree",
+      "sha": "50cd058d22f0f63b22d7bb291fdd1ef77b371773"
+    },
+    {
+      "path": "libs/led_task/CMakeLists.txt",
+      "type": "blob",
+      "sha": "37cfd55c986c8456414d754118d78d66203d66bb",
+      "size": 240
+    },
+    {
+      "path": "libs/led_task/inc",
+      "type": "tree",
+      "sha": "d2ff27ff1535dae3bda71026bef3070e08a0b8df"
+    },
+    {
+      "path": "libs/led_task/inc/led_task.h",
+      "type": "blob",
+      "sha": "d355583abfd8bd27bf6cb15dc31b61022875e41c",
+      "size": 1014
+    },
+    {
+      "path": "libs/led_task/src",
+      "type": "tree",
+      "sha": "5257f68c10754bef3b2c61d1c2decc0222f25147"
+    },
+    {
+      "path": "libs/led_task/src/led_task.cpp",
+      "type": "blob",
+      "sha": "c49c014d7cca9e9f12cdf7490af067672bb111b7",
+      "size": 992
+    },
+    {
+      "path": "libs/microphone",
+      "type": "tree",
+      "sha": "db51cbc1804fd724a3a4b2a39f14b3a9cd431941"
+    },
+    {
+      "path": "libs/microphone/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f91e24eec770d4bcd69362b2d6fb19406ad97bce",
+      "size": 237
+    },
+    {
+      "path": "libs/microphone/inc",
+      "type": "tree",
+      "sha": "11f23795b49dbf2d99707486deca2493411102d5"
+    },
+    {
+      "path": "libs/microphone/inc/microphone.h",
+      "type": "blob",
+      "sha": "e91da83f90ab1a35165f52f0380741dc96ac9dce",
+      "size": 1385
+    },
+    {
+      "path": "libs/microphone/src",
+      "type": "tree",
+      "sha": "adf9d9e973fd24bf7b0db6779ed59a9d9c98cf9e"
+    },
+    {
+      "path": "libs/microphone/src/microphone.cpp",
+      "type": "blob",
+      "sha": "8b2cd8990e2ccb6730cf4945acd3789e3088621c",
+      "size": 2211
+    },
+    {
+      "path": "libs/recording_task",
+      "type": "tree",
+      "sha": "d2a0ddcdf8cac5a8ae79f2b7effc46522477f48e"
+    },
+    {
+      "path": "libs/recording_task/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f7b8b00747c8d8dd29eaf85d88037bece94a38ef",
+      "size": 244
+    },
+    {
+      "path": "libs/recording_task/inc",
+      "type": "tree",
+      "sha": "7fb7c373fa32c104b427565ed1fc9502f6f31b59"
+    },
+    {
+      "path": "libs/recording_task/inc/recording_task.h",
+      "type": "blob",
+      "sha": "0af7b68d4aeeecb2d67e95fe659cd003f772472c",
+      "size": 2280
+    },
+    {
+      "path": "libs/recording_task/src",
+      "type": "tree",
+      "sha": "ba41df7e729cd531a21644e6b58a2124bf99c637"
+    },
+    {
+      "path": "libs/recording_task/src/recording_task.cpp",
+      "type": "blob",
+      "sha": "de04d91a3d1466e6f759e63c46bab3cdc3bfef11",
+      "size": 2025
+    },
+    {
+      "path": "libs/runner",
+      "type": "tree",
+      "sha": "962f21a38f49bc814666be0072f177fbb2c8c7b3"
+    },
+    {
+      "path": "libs/runner/CMakeLists.txt",
+      "type": "blob",
+      "sha": "ce4e672521d1b05dd7574368878d89516c2f0631",
+      "size": 205
+    },
+    {
+      "path": "libs/runner/inc",
+      "type": "tree",
+      "sha": "c35a17441a91bd56516145e761437caf21e0df13"
+    },
+    {
+      "path": "libs/runner/inc/runner.h",
+      "type": "blob",
+      "sha": "e1968905356c8f548e9d730d676a6b521825b0da",
+      "size": 1644
+    },
+    {
+      "path": "libs/runner/src",
+      "type": "tree",
+      "sha": "93b185ae44de0d1e3fd6f70001b36a8857fc4e60"
+    },
+    {
+      "path": "libs/runner/src/runner.cpp",
+      "type": "blob",
+      "sha": "697d1cf4333dd16bf729949a0de68e3b0b40b2d4",
+      "size": 335
+    },
+    {
+      "path": "libs/tlib",
+      "type": "tree",
+      "sha": "58f5e003e3b720eb879fbc0617ecd45e17754368"
+    },
+    {
+      "path": "libs/tlib/CMakeLists.txt",
+      "type": "blob",
+      "sha": "bf9562f77791dc7a79abdb01210b3cc3416a9e5b",
+      "size": 364
+    },
+    {
+      "path": "libs/tlib/inc",
+      "type": "tree",
+      "sha": "bbb5433728a47649647765b4901eb00b6af7e99d"
+    },
+    {
+      "path": "libs/tlib/inc/tlib_flash.h",
+      "type": "blob",
+      "sha": "1a7e306cbb5dc15a09178f735dc8a7af46af49ea",
+      "size": 1909
+    },
+    {
+      "path": "libs/tlib/inc/tlib_heap.h",
+      "type": "blob",
+      "sha": "13b9caca4416dc4d0b930c3702c69d2334af693a",
+      "size": 2383
+    },
+    {
+      "path": "libs/tlib/inc/tlib_tensor.h",
+      "type": "blob",
+      "sha": "695dfb2d70bc1eab1b812b3943f02ae2fc2915e8",
+      "size": 14294
+    },
+    {
+      "path": "libs/tlib/src",
+      "type": "tree",
+      "sha": "1a4dc7e732380999035aa05d163df8711506f93e"
+    },
+    {
+      "path": "libs/tlib/src/tlib_flash.cpp",
+      "type": "blob",
+      "sha": "ab6edf7c2d6f0e606f92e349e6340b97396d7f60",
+      "size": 6550
+    },
+    {
+      "path": "libs/tlib/src/tlib_heap.cpp",
+      "type": "blob",
+      "sha": "43ffa28bca56797bac208e40f92301afa6c2c309",
+      "size": 7427
+    },
+    {
+      "path": "libs/tlib/src/tlib_tensor.cpp",
+      "type": "blob",
+      "sha": "d0f461b3e6bf6233a383d63429e680491dc9d00b",
+      "size": 657
+    },
+    {
+      "path": "libs/tlib_ops",
+      "type": "tree",
+      "sha": "43ff3fce063fbf3b2ec0eda43b35bd3ae6da8a44"
+    },
+    {
+      "path": "libs/tlib_ops/CMakeLists.txt",
+      "type": "blob",
+      "sha": "bcfd5511c89015e1666f6e45c2ec990bc1f8f3bb",
+      "size": 469
+    },
+    {
+      "path": "libs/tlib_ops/inc",
+      "type": "tree",
+      "sha": "588b3b4b6bed2fbfeea04ca4c27cd25f4fb6e423"
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_add.h",
+      "type": "blob",
+      "sha": "7cd3842caca429699fb382dbc67a01fd6b14fbd7",
+      "size": 1139
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_argmax.h",
+      "type": "blob",
+      "sha": "e52b93e7f0034b18b5f813f913b6f06fdf007e0e",
+      "size": 332
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_batchnorm.h",
+      "type": "blob",
+      "sha": "e98e4f8e6d01d6632103712b86bf7addc85e98f4",
+      "size": 741
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_bmm.h",
+      "type": "blob",
+      "sha": "714c5674681e14e91d0ab35f20bfe3f33738a7e9",
+      "size": 434
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_cat.h",
+      "type": "blob",
+      "sha": "5a03492227d5f2fc0aafc3ec6516a85b8148e009",
+      "size": 1461
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_conv1d.h",
+      "type": "blob",
+      "sha": "ed95e0a23521c99b574240660b71f3f573fe9295",
+      "size": 908
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_conv2d.h",
+      "type": "blob",
+      "sha": "f734357ed3c78a5c69a539c1fda507ebef6c31db",
+      "size": 3085
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_glu.h",
+      "type": "blob",
+      "sha": "da6f1d058aba28d913b4b44d838550af15164488",
+      "size": 341
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_layernorm.h",
+      "type": "blob",
+      "sha": "5194a85c15a202a79e2ed9d6117a4e8c7953d4e2",
+      "size": 530
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_linear.h",
+      "type": "blob",
+      "sha": "5bc80632f4a45a811e618263ff3cdc9ff2ea9731",
+      "size": 3117
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_linear_impl.h",
+      "type": "blob",
+      "sha": "c5db6020744b4eabd09146af8f6201f5a937f99a",
+      "size": 1360
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_ops.h",
+      "type": "blob",
+      "sha": "a9b8d78f90264037e93a37ca744c2badcf272463",
+      "size": 397
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_quantize.h",
+      "type": "blob",
+      "sha": "5662f5914f0514d8917c3833ea32198bbd2fdb03",
+      "size": 916
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_quantize_impl.h",
+      "type": "blob",
+      "sha": "ed1b2c8667c476d70c84edddc4bbed38e23dbf46",
+      "size": 215
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_relu.h",
+      "type": "blob",
+      "sha": "a739652da9341abecb100e3e89f840388a57eb82",
+      "size": 343
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_softmax.h",
+      "type": "blob",
+      "sha": "87aa993fe9057baa214a53be47c29af45277fb70",
+      "size": 357
+    },
+    {
+      "path": "libs/tlib_ops/inc/tlib_transpose.h",
+      "type": "blob",
+      "sha": "fa6ec2a0b93d43d3e4bf35195cbe3c80d864605f",
+      "size": 1731
+    },
+    {
+      "path": "libs/tlib_ops/inc_esp32s3",
+      "type": "tree",
+      "sha": "2ae5e54638150ab7788832e133f80e77f407bd6d"
+    },
+    {
+      "path": "libs/tlib_ops/inc_esp32s3/tlib_linear_shared.h",
+      "type": "blob",
+      "sha": "c1a8d51783fb14251e1ee8a22c4733bc829dbec8",
+      "size": 3273
+    },
+    {
+      "path": "libs/tlib_ops/src",
+      "type": "tree",
+      "sha": "f73c12e61da5652d53fe932b361ec0ddd687b8f5"
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_add.cpp",
+      "type": "blob",
+      "sha": "2823889038c7bf4be083566bb2bb8e8db222a6ee",
+      "size": 1888
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_argmax.cpp",
+      "type": "blob",
+      "sha": "4d8dd1d5cd273520beac2f15f8e7275bff861da9",
+      "size": 918
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_batchnorm.cpp",
+      "type": "blob",
+      "sha": "cc6ae119951fc315e08c1bb660dc57ee87c277e1",
+      "size": 1432
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_bmm.cpp",
+      "type": "blob",
+      "sha": "6437e9de774aad15ed4022ffee5c9529f17c85a4",
+      "size": 997
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_conv1d.cpp",
+      "type": "blob",
+      "sha": "42f2f66ed00ee8bde5659fc366f387e58b91107c",
+      "size": 3052
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_conv2d.cpp",
+      "type": "blob",
+      "sha": "4fcfd9477a1ce49dbab27131b138ea75c436eb07",
+      "size": 3684
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_glu.cpp",
+      "type": "blob",
+      "sha": "bc4eb2ee11d337e0e764638a7397d6e3cb7dd7c6",
+      "size": 665
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_layernorm.cpp",
+      "type": "blob",
+      "sha": "a101b5ce8cf39564738616f0fddf00d1331a095b",
+      "size": 1549
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_linear.cpp",
+      "type": "blob",
+      "sha": "d4b449244809d844d863b2f6cd0d217fad7c6d11",
+      "size": 4764
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_quantize.cpp",
+      "type": "blob",
+      "sha": "19abc4e59d26814ffcc24d0ae27f789f98343026",
+      "size": 886
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_relu.cpp",
+      "type": "blob",
+      "sha": "8ae87b237a92f18cb80b6cce7c04aea4d61fb972",
+      "size": 394
+    },
+    {
+      "path": "libs/tlib_ops/src/tlib_softmax.cpp",
+      "type": "blob",
+      "sha": "962c3f1027992f435c3448b2b06e9f3236dbb13d",
+      "size": 1292
+    },
+    {
+      "path": "libs/tlib_ops/src_default",
+      "type": "tree",
+      "sha": "156afb6392d99d83071e4a0fe931078d3f7c56ec"
+    },
+    {
+      "path": "libs/tlib_ops/src_default/tlib_linear_impl_default.cpp",
+      "type": "blob",
+      "sha": "9617969b460284c6567338541085e3f082504967",
+      "size": 4986
+    },
+    {
+      "path": "libs/tlib_ops/src_default/tlib_quantize_impl_default.cpp",
+      "type": "blob",
+      "sha": "405e213d6de30984f19a204fc1d834fae05e87fa",
+      "size": 481
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3",
+      "type": "tree",
+      "sha": "decc4463e1c5818ce28c8eaa0bddc59a266e6a1f"
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "28afd965722e4d85ce7b2c7fb66dbad5e841c4de",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "d8d42d698198658aad5007d4c0e1167a0e4676a4",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "57ffe37dbe649061bd2d41ab031e0153baecab28",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "d69ed1c4163fd8d88b044cb4fd72d7645e688dfb",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "99250974e225e01ecc1bad7010677c7f2bd99f3b",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "4838830a0b93f061b313315380dcab3489000622",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "448e9ffa1ab1db7ee9c5729dc8433e1e0e452c3e",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "ae9f4c5092342a42d3e502e863ca2b48ac8a51c7",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift08_esp32s3.s",
+      "type": "blob",
+      "sha": "16937ac989670eb41eca1c77a91f995fcfcfa10c",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift09_esp32s3.s",
+      "type": "blob",
+      "sha": "96110fce8eb62d4501c54101a453d4ffe3de52b6",
+      "size": 962
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift10_esp32s3.s",
+      "type": "blob",
+      "sha": "3838cd13fbc03983b7123135c0bd13e380472b7b",
+      "size": 963
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift11_esp32s3.s",
+      "type": "blob",
+      "sha": "608b842126c519b487ba7dfcbcf8a2d73715d162",
+      "size": 963
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift12_esp32s3.s",
+      "type": "blob",
+      "sha": "a0ec5f8dfec670940eede0ab1da5bc2d570edae7",
+      "size": 963
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift13_esp32s3.s",
+      "type": "blob",
+      "sha": "77493a6080ca56c85dad590598dd6258b79c2753",
+      "size": 963
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift14_esp32s3.s",
+      "type": "blob",
+      "sha": "eedeb1bc438901c16b4e94cdd71539a1f922f268",
+      "size": 963
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_relu_impl_lshift_esp32s3.s",
+      "type": "blob",
+      "sha": "5bd6760c6ff7793ebe7a36c178116179b9de30c9",
+      "size": 1062
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_b_relu_impl_rshift_esp32s3.s",
+      "type": "blob",
+      "sha": "fcf7e422d6e0f26412960803ba9184787edcf5e2",
+      "size": 1062
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "b5b23f34250a229bcc13235c03542e4b29082b8d",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "504493fe4b028278c5808a12707c7d5ea6887ca3",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "7f64837f6808be4564aaf80be8ddda579404db33",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "8a1e2a9dd284752e95faed8488bc80bc952b5bd6",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "e6abdb7526bbf715ab6eb598a3ffb0d84a58a3ab",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "95b32862ae31d25124340b788d0602e34df37e72",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "6b965a2817cd5a14713d9cf2f3955e0129e42dbe",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "5313e0a22a0e01a9e5be26e86c7f74825cac0e4e",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift08_esp32s3.s",
+      "type": "blob",
+      "sha": "262fff8cbf78ad5970e33e36ba95303e2da307e3",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift09_esp32s3.s",
+      "type": "blob",
+      "sha": "d6977379ed5198610006a2f92fee130c17bf43a9",
+      "size": 795
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift10_esp32s3.s",
+      "type": "blob",
+      "sha": "e55505799ae510ba7922596df7580e02fecdbdfa",
+      "size": 796
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift11_esp32s3.s",
+      "type": "blob",
+      "sha": "5a579aa5b848ec73c25f96b7ab9c48222f402bc4",
+      "size": 796
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift12_esp32s3.s",
+      "type": "blob",
+      "sha": "081a628d83f83e670249b4ae41af48b2237195d2",
+      "size": 796
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift13_esp32s3.s",
+      "type": "blob",
+      "sha": "1641513070e3ae902c53884fcb59ac2da90a0529",
+      "size": 796
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift14_esp32s3.s",
+      "type": "blob",
+      "sha": "73f9551452330b7cb3f7c9cc47a902ec0b5f704c",
+      "size": 796
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "54e7b95ff2efbf94f35870e3d39ae06837eb94fd",
+      "size": 14877
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_impl_esp32s3.s",
+      "type": "blob",
+      "sha": "1eb072269532df8375168209b0bfcdf3c8d7f7ab",
+      "size": 1018
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_relu_impl_lshift_esp32s3.s",
+      "type": "blob",
+      "sha": "ca1a943ba4bed7f683836b7f756fa7c2de93d450",
+      "size": 914
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_relu_impl_rshift_esp32s3.s",
+      "type": "blob",
+      "sha": "50420aaed3ca53d85f171a55cdfd1bb9b06bede2",
+      "size": 914
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_linear_shared.cpp",
+      "type": "blob",
+      "sha": "2f5dc4c2641fb243d6088cd120448624faa875b8",
+      "size": 2396
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "fd124109e4f4be33ac2ecae0cda2e246ec543735",
+      "size": 1761
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "f84879f58419791c05ae9f405607372f7f6d949e",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "135be2503010e180e483110fa838ff6f2cb0d80f",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "1e28939ae9c50f1aab7eb0b0663fa24a5dd76540",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "6f296c60f4a31355a365d0159f070ef3203cd74c",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "148c43fe036c6661facf38f3ff58c7f64bce92c2",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "b16743d719fc0fa35abd71fa88c4108202814f92",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "f70b2342f9e3e1e8dd794be63d72f0c80af29e62",
+      "size": 736
+    },
+    {
+      "path": "libs/tlib_ops/src_esp32s3/tlib_quantize_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "86ab10eb93bf4daee55ff448a7e58f6c51debe8b",
+      "size": 736
+    },
+    {
+      "path": "main",
+      "type": "tree",
+      "sha": "ca52eb0b5e42b598eb900e1594503c58e0d732ed"
+    },
+    {
+      "path": "main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "c73d80c6bd47868b484928af192971951479bea2",
+      "size": 172
+    },
+    {
+      "path": "main/src",
+      "type": "tree",
+      "sha": "05cc36504b3daf49b952e3198a6de6ecabfe8636"
+    },
+    {
+      "path": "main/src/main.cpp",
+      "type": "blob",
+      "sha": "7f3c4573efbd864ca9bc014f6af66f19393f4801",
+      "size": 2159
+    },
+    {
+      "path": "main_64",
+      "type": "tree",
+      "sha": "d61879c760f6643716230e2d7540065cf3bcab19"
+    },
+    {
+      "path": "main_64/CMakeLists.txt",
+      "type": "blob",
+      "sha": "98ba2eb04840c9edc11c69319a94589577f6b009",
+      "size": 105
+    },
+    {
+      "path": "main_64/main64.cpp",
+      "type": "blob",
+      "sha": "1bfe4d46527c37dd1496cdc9da1338df52bb6a7e",
+      "size": 1611
+    },
+    {
+      "path": "partitions.csv",
+      "type": "blob",
+      "sha": "f8877070b23a46a37b971dfb6bafb84992ab29a6",
+      "size": 203
+    },
+    {
+      "path": "sdkconfig",
+      "type": "blob",
+      "sha": "3e9838ca7a67f6bda88325a4e80b338d467861b1",
+      "size": 58255
+    },
+    {
+      "path": "sdkconfig.old",
+      "type": "blob",
+      "sha": "4af9699e20c320038e6c5b7ef6986c97ecf19f7a",
+      "size": 53062
+    }
+  ]
+}

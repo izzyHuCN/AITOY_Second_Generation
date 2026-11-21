@@ -1,0 +1,328 @@
+{
+ "counts": {
+  "rows": 26,
+  "exact": 0,
+  "fuzzy85": 0,
+  "fuzzy70": 6,
+  "phonetic": 17,
+  "any70orphon": 19
+ },
+ "rows": [
+  {
+   "transcript": "stary w",
+   "exact": null,
+   "fuzzy": {
+    "label": "story:S059:The Star Lovers",
+    "ratio": 0.556,
+    "name": "Star Lovers"
+   },
+   "phonetic": {
+    "label": "classics:How One Went out to Woo",
+    "name": "How One Went out to Woo"
+   }
+  },
+  {
+   "transcript": "story w",
+   "exact": null,
+   "fuzzy": {
+    "label": "story:S060:The Proud Fox and the Crab",
+    "ratio": 0.588,
+    "name": "crab story"
+   },
+   "phonetic": {
+    "label": "classics:How One Went out to Woo",
+    "name": "How One Went out to Woo"
+   }
+  },
+  {
+   "transcript": "story one",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M055:Color One",
+    "ratio": 0.667,
+    "name": "Color One"
+   },
+   "phonetic": {
+    "label": "music:M055:Color One",
+    "name": "Color One"
+   }
+  },
+  {
+   "transcript": "track one",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:The Black Horse",
+    "ratio": 0.583,
+    "name": "The Black Horse"
+   },
+   "phonetic": {
+    "label": "music:M055:Color One",
+    "name": "Color One"
+   }
+  },
+  {
+   "transcript": "track aeion",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:The Red Etin",
+    "ratio": 0.522,
+    "name": "The Red Etin"
+   },
+   "phonetic": {
+    "label": "classics:The Inao of the Ainu",
+    "name": "The Inao of the Ainu"
+   }
+  },
+  {
+   "transcript": "track a tin",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:The Jackal and the Spring",
+    "ratio": 0.556,
+    "name": "The Jackal and the Spring"
+   },
+   "phonetic": {
+    "label": "classics:The Wonderful Tune",
+    "name": "The Wonderful Tune"
+   }
+  },
+  {
+   "transcript": "track eighty one",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M035:Rock with You",
+    "ratio": 0.552,
+    "name": "Rock with You"
+   },
+   "phonetic": {
+    "label": "music:M055:Color One",
+    "name": "Color One"
+   }
+  },
+  {
+   "transcript": "play hone califonnia",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M043:Hotel California",
+    "ratio": 0.722,
+    "name": "Hotel California"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "blay home tow california",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M043:Hotel California",
+    "ratio": 0.7,
+    "name": "Hotel California"
+   },
+   "phonetic": {
+    "label": "music:M043:Hotel California",
+    "name": "Hotel California"
+   }
+  },
+  {
+   "transcript": "play hunaeu califonnia",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M043:Hotel California",
+    "ratio": 0.579,
+    "name": "Hotel California"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "play honta canifuia",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M043:Hotel California",
+    "ratio": 0.514,
+    "name": "Hotel California"
+   },
+   "phonetic": {
+    "label": "classics:The Enchanted Knife",
+    "name": "The Enchanted Knife"
+   }
+  },
+  {
+   "transcript": "play hotel califonnia",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M043:Hotel California",
+    "ratio": 0.811,
+    "name": "Hotel California"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "yes",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M031:OH NO, OH YES!",
+    "ratio": 0.4,
+    "name": "OH NO, OH YES!"
+   },
+   "phonetic": {
+    "label": "music:M031:OH NO, OH YES!",
+    "name": "OH NO, OH YES!"
+   }
+  },
+  {
+   "transcript": "play a fair tree",
+   "exact": null,
+   "fuzzy": {
+    "label": "story:S001:The Fir Tree",
+    "ratio": 0.667,
+    "name": "fir tree"
+   },
+   "phonetic": {
+    "label": "story:S001:The Fir Tree",
+    "name": "The Fir Tree"
+   }
+  },
+  {
+   "transcript": "play de lito match grow",
+   "exact": null,
+   "fuzzy": {
+    "label": "story:S002:The Little Match Girl",
+    "ratio": 0.636,
+    "name": "The Little Match Girl"
+   },
+   "phonetic": {
+    "label": "classics:HOW MUSHROOMS FIRST GREW",
+    "name": "HOW MUSHROOMS FIRST GREW"
+   }
+  },
+  {
+   "transcript": "play the peach boy",
+   "exact": null,
+   "fuzzy": {
+    "label": "story:S010:The Peach Boy",
+    "ratio": 0.839,
+    "name": "The Peach Boy"
+   },
+   "phonetic": {
+    "label": "music:M008:Let It Be",
+    "name": "Let It Be"
+   }
+  },
+  {
+   "transcript": "synthetic first story",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:The First Monkey",
+    "ratio": 0.649,
+    "name": "The First Monkey"
+   },
+   "phonetic": {
+    "label": "story:S007:The Ugly Duckling",
+    "name": "the duckling story"
+   }
+  },
+  {
+   "transcript": "what is cremas",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M001:White Christmas",
+    "ratio": 0.621,
+    "name": "White Christmas"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "wadees cresmas",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M001:White Christmas",
+    "ratio": 0.621,
+    "name": "White Christmas"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "wat is crez mass",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:Stupid's Cries",
+    "ratio": 0.552,
+    "name": "Stupid's Cries"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "w is craz mass",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:Why the Sea Moans",
+    "ratio": 0.516,
+    "name": "Why the Sea Moans"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "wad is craz mass",
+   "exact": null,
+   "fuzzy": {
+    "label": "classics:Jack and His Comrades",
+    "ratio": 0.541,
+    "name": "Jack and His Comrades"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "what is christmas",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M001:White Christmas",
+    "ratio": 0.812,
+    "name": "White Christmas"
+   },
+   "phonetic": {
+    "label": "music:M001:White Christmas",
+    "name": "White Christmas"
+   }
+  },
+  {
+   "transcript": "one is eight",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M048:New Light",
+    "ratio": 0.667,
+    "name": "New Light"
+   },
+   "phonetic": null
+  },
+  {
+   "transcript": "w christmas",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M001:White Christmas",
+    "ratio": 0.846,
+    "name": "White Christmas"
+   },
+   "phonetic": {
+    "label": "music:M001:White Christmas",
+    "name": "White Christmas"
+   }
+  },
+  {
+   "transcript": "wot cras mas",
+   "exact": null,
+   "fuzzy": {
+    "label": "music:M001:White Christmas",
+    "ratio": 0.667,
+    "name": "White Christmas"
+   },
+   "phonetic": {
+    "label": "story:S023:The Lion and the Mouse",
+    "name": "The Lion and the Mouse"
+   }
+  }
+ ],
+ "index_size": 1436,
+ "corpus": {
+  "media": 142,
+  "classics": 1134
+ }
+}

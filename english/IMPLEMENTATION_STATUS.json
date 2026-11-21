@@ -1,0 +1,427 @@
+{
+  "updated_at": "2026-11-16T09:36:19.970457+08:00",
+  "phase": "600ms_ready_Harness_reviewed_scope_documented_voice_and_content_intake_separate",
+  "task": "EN-HOLIDAY-004",
+  "write_scope": "C:/AITOY_NEW/Second_Generation;03 owns root/transition/english",
+  "source_pins": {
+    "BabyTalk": "25c9a73b1d54a48b649b781572ac37fdad761d80",
+    "sanoTTS": "18e26b2b365bff41d211e516b0760021451438f1"
+  },
+  "required_engines": {
+    "asr": "same-source C stt_core + MMRT + CTC Citrinet int4",
+    "tts": "sanoTTS nano en_us_e12nano, actual dictionary normalization and synthesis"
+  },
+  "stages": {
+    "contract_read": "complete",
+    "core_interfaces": "complete_CORE_INTERFACES.md",
+    "dual_button_state_machine": "implemented_and_silent_boundary_checks_passed_UI_live_pending",
+    "bounded_native_sink_and_cancel": "real_C_fixed_slot_canary_cancel_and_recovery_passed",
+    "three_slot_pipeline": "real_whole_story_order_samples_slots_and_music_decode_passed_fast_checksum_not_audible",
+    "content_preflight": "4stories_272segment_long921.7386667s_all_segments_G2P_5s_guard_passed",
+    "holiday_cards_and_stories": "two_independent_overlay_ZIPs_integrity_context_16groups_checks_passed",
+    "complete_music": "two_complete_original_tracks192s171.43s_full_MP3_decode_verified",
+    "tkinter_ui": "implemented_and_imported_in_isolation_not_launched_this_contract",
+    "silent_native_validation": "16groups_passed_new_runtime_I_isolation_frozen_input104of104_unchanged",
+    "real15minute_playback": "user_log_observed272segments_completed_without_cancel_failure;listening_acceptance_pending",
+    "real1hour_stress": "pending_not_run",
+    "human_listening": "pending",
+    "real_user20": "pending13visible_ASR_decisions_no_reference_scoring",
+    "S3_and_physical_TF": "pending",
+    "talk_mode_voice_notices": "user_confirmed_solved_with_three_complete_notices_in106eventlog",
+    "talk_notice_tests": "11new_checks_passed_plus16core_checks_and_actual_native_isolated_owner_flow",
+    "ui_hold_responsiveness": "user_authorized600ms_single_shared_setting_controls_UI_progress_logs",
+    "ui_hold_tests": "13600ms+11notice+16core+isolatednativeflowpassed;Harnessreceiptindependentlyreviewed",
+    "actual_UI_hold_handfeel": "pending_user_restart004"
+  },
+  "commands": [
+    "python3.12 -m venv english/.venv",
+    "english/.venv/Scripts/python -m pip install sounddevice==0.5.3 numpy==2.3.4",
+    "english/.venv/Scripts/python -B -X utf8 english/build.py",
+    "english/run.ps1 -Devices",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/probe_audio.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/checks.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/demo.py --wav english/samples/goforward.wav --output english/output/pipeline_answer.wav",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/verify_independence.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/build.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/generate_music.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/build_holiday_content.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/verify_holiday.py --output-dir english/reports/en-holiday-frozen-check-003",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/build_talk_prompts_002.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/check_talk_notices_002.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/verify_en_holiday_002.py --output-dir transition-20261115/en-holiday-002/frozen-verification",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/verify_en_holiday_003.py --output-dir transition-20261115/en-holiday-003/frozen-verification"
+  ],
+  "failures": [
+    {
+      "operation": "GitHub LLVM release metadata API",
+      "reason": "HTTP403 rate limit",
+      "resolution": "official pinned release asset direct download succeeded"
+    },
+    {
+      "operation": "24 answer nano coverage",
+      "reason": "closest is OOV in gold dictionary",
+      "resolution": "Sun answer rewritten as two simple factual sentences; all24 synthesized"
+    },
+    {
+      "operation": "first context check",
+      "reason": "Quoted stop was normalized before direct control decision",
+      "resolution": "Quote scope precedes command matching; quoted stop tests now pass"
+    },
+    {
+      "contract": "EN-HOLIDAY-001",
+      "operation": "holiday dialogue preflight",
+      "reason": "Santa is OOV in actual gold dictionary",
+      "preserved": "reports/holiday-content-first-failure.json",
+      "resolution": "Rewrite same scoped fictional-character meaning without unknown proper-name pronunciation; current content passes"
+    },
+    {
+      "contract": "EN-HOLIDAY-001",
+      "operation": "initial long story duration",
+      "reason": "877.7227s below900",
+      "resolution": "Authored new school-poem scene;272sentences921.7387s; no repeated short fragment"
+    },
+    {
+      "contract": "EN-HOLIDAY-001",
+      "operation": "independent semantic/scheduling review",
+      "reason": "decimal/abbreviation splitting, missing request wrappers/facets, per-device recovery and logging concurrency",
+      "resolution": "Preserved review evidence in parent transition; current frozen boundary/native tests pass; physical listening remains pending"
+    },
+    {
+      "batch": "EN-HOLIDAY-002",
+      "operation": "reuse old independent probes under new output",
+      "reason": "old frozen output guard correctly rejects newbatchoutput",
+      "preserved": "../transition-20261115/en-holiday-002/REGRESSION_FIRST_FAILURE.json",
+      "resolution": "copy4probes byte-for-byte under002/newoutputguard;ownerfixtureAPIexpandedonly,assertionsunchanged;regression62+36+18+20+3passed"
+    }
+  ],
+  "source_hashes": {
+    "manifest": "SOURCE_HASHES.json",
+    "files": 3324
+  },
+  "model_hashes": {
+    "citrinet256_int4.mmrt": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+    "SANOTTS_FRONT_BLOB": {
+      "bytes": 175456,
+      "sha256": "ec5538b3bb079dcff880ed2dcbd94f2a7587669cf05ad44844dcca50dcb4273b"
+    },
+    "SANOTTS_DEC_BLOB": {
+      "bytes": 164224,
+      "sha256": "5d7fef542537263392cac522daf10b0e5039309d7985ef4e74bdced06a583c97"
+    }
+  },
+  "runtime_network_required": false,
+  "real_user_20turns_status": "pending_EN_HOLIDAY_001_no_live_trial_this_contract",
+  "next": "User restarts004 totry600ms. Explain exact current dialogue scope before adding social branches;choose prototype voice through actualcomparison;reviewcontentbeforepackaging. No old archive rerun or audio auto-launch.",
+  "downloads": {
+    "downloads\\babytalk.zip": {
+      "bytes": 27176076,
+      "sha256": "bb35bc862d4c8eea0527acaf470234db8ca812a067d9eb6fb82c07db6f9a4430"
+    },
+    "downloads\\llvm-mingw-20261104-ucrt-x86_64.zip": {
+      "bytes": 191037046,
+      "sha256": "552191b5754c49a5a20723276a6fc56541ea1922c4c50b7b669022333fc1b40f"
+    },
+    "downloads\\sanoTTS.zip": {
+      "bytes": 161070116,
+      "sha256": "166860faffd5f174d450a16943452a9b1088c9354f18a453aa075ec2019f824a"
+    }
+  },
+  "checks": {
+    "tests": 16,
+    "passed": true,
+    "frozen_run_elapsed_s": 16.421559099999286,
+    "done": "reports/en-holiday-frozen-check-003/DONE.json",
+    "full_output": "reports/en-holiday-frozen-check-003/EN-HOLIDAY-001-check-output.txt",
+    "runtime_independence": "reports/en-holiday-frozen-check-003/independence/RESULT.json",
+    "audio_devices_opened": false
+  },
+  "audio_devices": {
+    "opened_this_contract": false,
+    "demo_pid": null,
+    "audio_released": true,
+    "selection": "Defaults or explicit run.ps1 device options; no fresh device probe this round",
+    "opened_by_this_patch": false,
+    "existing_user_window": "Observed existing002process;not stopped or controlled"
+  },
+  "startup_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/AITOY_NEW/Second_Generation/english/run.ps1\" -Holiday christmas -Log",
+  "runtime_evidence": [
+    "reports/en-holiday-frozen-check-003/DONE.json",
+    "reports/en-holiday-frozen-check-003/independence/RESULT.json",
+    "reports/holiday-content-build.json",
+    "reports/holiday-common-fallback-preflight.json",
+    "packages/PACKAGES.json",
+    "FROZEN_MANIFEST.json",
+    "../transition-20261115/en-holiday-002/HARNESS_001_REVIEW.json",
+    "../transition-20261115/en-holiday-002/USER_TRIAL_001_SUMMARY.json",
+    "../transition-20261115/en-holiday-002/frozen-verification/DONE.json",
+    "../transition-20261115/en-holiday-003/USER_002_CONFIRMATION.json",
+    "../transition-20261115/en-holiday-003/frozen-verification/DONE.json"
+  ],
+  "not_accepted": [
+    "15minute_audible_playback",
+    "1hour_audible_stress",
+    "human_audio_splice_quality",
+    "current_contract_human20",
+    "S3_RTF_memory_and_stop_latency",
+    "physical_TF_4_8_16GB",
+    "power_and_charging",
+    "003_actual_mouse_hold_and_response_handfeel"
+  ],
+  "compiler": "LLVM-MinGW20261104 / clang23.1.5 / x86_64-w64-windows-gnu",
+  "active_contract": "EN-HOLIDAY-001 plus EN-HOLIDAY-002 user requested audible TalkLong greeting/farewell",
+  "voice_wake": "not_required_by_EN_HOLIDAY_001; experimental failure preserved",
+  "audio_policy": "Do not open microphone/soundcard/visible audio window without fresh user launch instruction; silent synthesis/pre-recorded ASR and offline timing tests allowed.",
+  "frozen_manifest": {
+    "path": "FROZEN_EN_HOLIDAY_004.json",
+    "sha256": "bcfe11051435fcbdb6dd281830989a4807d223785c2fb5a246a61bed94e5ab70",
+    "files": 156,
+    "new_input_changes_after_run": []
+  },
+  "packages": [
+    {
+      "holiday": "christmas",
+      "content_version": "EN-HOLIDAY-002-v1",
+      "file": "EN-HOLIDAY-002-christmas-v1.zip",
+      "bytes_zip": 5122775,
+      "bytes_expanded": 6196876,
+      "sha256": "9b2b78587643bc1ef2ddc2908b6b02b1f393f5fd069b3f8204b78294809eb51f",
+      "files": 41,
+      "voice": "en_us_e12nano",
+      "physical_TF_test": "pending"
+    },
+    {
+      "holiday": "halloween",
+      "content_version": "EN-HOLIDAY-002-v1",
+      "file": "EN-HOLIDAY-002-halloween-v1.zip",
+      "bytes_zip": 5122684,
+      "bytes_expanded": 6196792,
+      "sha256": "5a9d73015716c087eb03eeb44d6b5849ef02c006b904daca860e566193432b77",
+      "files": 41,
+      "voice": "en_us_e12nano",
+      "physical_TF_test": "pending"
+    }
+  ],
+  "long_story": {
+    "story_id": "lantern_path",
+    "segments": 272,
+    "actual_nano_seconds": 921.7386666666662,
+    "whole_PCM_saved": false,
+    "real_playback": "pending"
+  },
+  "historical_trial": "Old generic/wake first trial was all standby_ignored,0QA; preserve failure, not50percentQA",
+  "current_owner_thread": "01a1d833-6f33-7592-ab73-df8f8240a2f5",
+  "checks_002": {
+    "task": "EN-HOLIDAY-002",
+    "status": "mechanical_complete_pending_listening_review",
+    "passed": true,
+    "new_frozen_manifest_sha256": "8010adff1536812e50660f8043b3a234a4ea31ee847e76a287af1d251095408f",
+    "input_files": 145,
+    "before_mismatches": [],
+    "after_mismatches": [],
+    "elapsed_s": 6.212230799999816,
+    "runs": [
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\verify_notice_runtime_002.py",
+          "--output-dir",
+          "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\frozen-verification\\independent-notice-runtime"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "actual_nano_prompts": true,
+    "actual_audio_played": false,
+    "microphone_opened": false,
+    "native_DLL_or_model_changed": false,
+    "human_listening": "pending"
+  },
+  "prompts_002": {
+    "open": {
+      "text": "Hello! I am ready to chat.",
+      "actual_nano_seconds": 3.144
+    },
+    "close": {
+      "text": "Goodbye! Talk to you next time.",
+      "actual_nano_seconds": 3.293333333333334
+    }
+  },
+  "harness_001_review": {
+    "passed": 139,
+    "total": 139,
+    "manifest_checked": 13,
+    "mismatches": [],
+    "review": "../transition-20261115/en-holiday-002/HARNESS_001_REVIEW.json",
+    "scope": "historical001mechanical;not this002newpromptlistening"
+  },
+  "checks_003": {
+    "task": "EN-HOLIDAY-003",
+    "status": "mechanical_complete_pending_user_UI_review",
+    "passed": true,
+    "new_frozen_manifest_sha256": "8f490b92ec734d5c4a586a135bbeba9a5b9677282041b5fa6582de8ee3010c4a",
+    "input_files": 150,
+    "before_mismatches": [],
+    "after_mismatches": [],
+    "elapsed_s": 7.097439799999847,
+    "runs": [
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_003.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_003.py",
+          "--output-dir",
+          "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-003\\frozen-verification\\independent-notice-runtime"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "actual_nano_prompts": true,
+    "actual_audio_played": false,
+    "microphone_opened": false,
+    "native_DLL_or_model_changed": false,
+    "on_off_voice_feature_user_confirmed": true,
+    "actual_UI_hold_handfeel": "pending"
+  },
+  "real_wall_timer_003": {
+    "real_wall_headless_timer": {
+      "held_ms": 1000,
+      "threshold_ms": 1000,
+      "console_writer_deliberately_blocked": true,
+      "Tk_mouse_exercised": false,
+      "actual_UI_latency_accepted": false
+    }
+  },
+  "checks_004": {
+    "task": "EN-HOLIDAY-004",
+    "status": "mechanical_complete_pending_user_UI_review",
+    "passed": true,
+    "new_frozen_manifest_sha256": "bcfe11051435fcbdb6dd281830989a4807d223785c2fb5a246a61bed94e5ab70",
+    "input_files": 156,
+    "before_mismatches": [],
+    "after_mismatches": [],
+    "elapsed_s": 12.018864199999825,
+    "runs": [
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_004.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks_004.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_004.py",
+          "--output-dir",
+          "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-004\\frozen-verification\\independent-notice-runtime"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "actual_nano_prompts": true,
+    "actual_audio_played": false,
+    "microphone_opened": false,
+    "native_DLL_or_model_changed": false,
+    "on_off_voice_feature_user_confirmed": true,
+    "actual_UI_hold_handfeel": "pending"
+  },
+  "harness_004_review": {
+    "path": "../transition-20261115/en-holiday-004/HARNESS_004_REVIEW.json",
+    "receipt_verified": true,
+    "groups": [
+      13,
+      11,
+      16
+    ],
+    "isolated_flow": true,
+    "current156_mismatches": [],
+    "output_files": 77,
+    "output_bytes": 14412172
+  },
+  "archive_reminder_review": "../transition-20261115/archive-resume-review-20261116.json;alreadycomplete;fresh5remoteassetmetadata+digestmatch;noassetoperationsornewdeletion",
+  "capability_scope": "../research/voice-content-20261116/当前对话能力范围.md",
+  "user_daily_chat_feedback": "User clarified no actual daily-English trial yet;scopeprobe is text-only and no WER/user-success estimate",
+  "voice_options": "../research/voice-content-20261116/音色候选与原始链接.md;currentnano unchanged",
+  "content_intake": "../research/voice-content-20261116/INTAKE_CATALOG.json;4sourcebooks+3completeBGM;20981835B;all7notshippingapproved"
+}

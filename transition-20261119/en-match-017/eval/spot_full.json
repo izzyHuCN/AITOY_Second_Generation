@@ -1,0 +1,1714 @@
+[
+ {
+  "file": "utterance_0001_generation_1.wav",
+  "raw": "stary w",
+  "expected": "story:S001",
+  "kind": null,
+  "T": 27,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    10
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "music:M057",
+    "call": "Destiny",
+    "text": 0.429,
+    "phrase": "Destiny",
+    "score": -23.75,
+    "span": [
+     1,
+     8
+    ],
+    "T": 27,
+    "per_frame": -0.88,
+    "cover_start": 0.04,
+    "cover_end": 0.3
+   },
+   {
+    "identity": "story:S059",
+    "call": "The Star Lovers",
+    "text": 0.556,
+    "phrase": "The Star Lovers",
+    "score": -41.75,
+    "span": [
+     11,
+     24
+    ],
+    "T": 27,
+    "per_frame": -1.546,
+    "cover_start": 0.41,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "story:S023",
+    "call": "The Lion and the Mouse",
+    "text": 0.471,
+    "phrase": "The Lion and the Mouse",
+    "score": -45.75,
+    "span": [
+     11,
+     23
+    ],
+    "T": 27,
+    "per_frame": -1.694,
+    "cover_start": 0.41,
+    "cover_end": 0.85
+   },
+   {
+    "identity": "story:S054",
+    "call": "The Fox and the Tiger",
+    "text": 0.444,
+    "phrase": "The Fox and the Tiger",
+    "score": -66.25,
+    "span": [
+     11,
+     25
+    ],
+    "T": 27,
+    "per_frame": -2.454,
+    "cover_start": 0.41,
+    "cover_end": 0.93
+   },
+   {
+    "identity": "story:S050",
+    "call": "The Tongue-Cut Sparrow",
+    "text": 0.444,
+    "phrase": "The Tongue-Cut Sparrow",
+    "score": -89.0,
+    "span": [
+     6,
+     23
+    ],
+    "T": 27,
+    "per_frame": -3.296,
+    "cover_start": 0.22,
+    "cover_end": 0.85
+   },
+   {
+    "identity": "story:S060",
+    "call": "The Proud Fox and the Crab",
+    "text": 0.471,
+    "phrase": "The Proud Fox and the Crab",
+    "score": -93.75,
+    "span": [
+     11,
+     26
+    ],
+    "T": 27,
+    "per_frame": -3.472,
+    "cover_start": 0.41,
+    "cover_end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "utterance_0002_generation_1.wav",
+  "raw": "story w",
+  "expected": "story:S001",
+  "kind": "story",
+  "T": 32,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    14
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "story:S034",
+    "call": "Snow White",
+    "text": 0.471,
+    "phrase": "Snow White",
+    "score": -43.25,
+    "span": [
+     11,
+     27
+    ],
+    "T": 32,
+    "per_frame": -1.352,
+    "cover_start": 0.34,
+    "cover_end": 0.84
+   },
+   {
+    "identity": "story:S023",
+    "call": "The Lion and the Mouse",
+    "text": 0.588,
+    "phrase": "The Lion and the Mouse",
+    "score": -53.0,
+    "span": [
+     15,
+     29
+    ],
+    "T": 32,
+    "per_frame": -1.656,
+    "cover_start": 0.47,
+    "cover_end": 0.91
+   },
+   {
+    "identity": "story:S007",
+    "call": "The Ugly Duckling",
+    "text": 0.476,
+    "phrase": "The Ugly Duckling",
+    "score": -76.25,
+    "span": [
+     15,
+     28
+    ],
+    "T": 32,
+    "per_frame": -2.383,
+    "cover_start": 0.47,
+    "cover_end": 0.88
+   },
+   {
+    "identity": "story:S054",
+    "call": "The Fox and the Tiger",
+    "text": 0.556,
+    "phrase": "The Fox and the Tiger",
+    "score": -78.5,
+    "span": [
+     15,
+     30
+    ],
+    "T": 32,
+    "per_frame": -2.453,
+    "cover_start": 0.47,
+    "cover_end": 0.94
+   },
+   {
+    "identity": "story:S022",
+    "call": "The Tortoise and the Hare",
+    "text": 0.476,
+    "phrase": "The Tortoise and the Hare",
+    "score": -78.75,
+    "span": [
+     15,
+     29
+    ],
+    "T": 32,
+    "per_frame": -2.461,
+    "cover_start": 0.47,
+    "cover_end": 0.91
+   },
+   {
+    "identity": "story:S060",
+    "call": "The Proud Fox and the Crab",
+    "text": 0.588,
+    "phrase": "The Proud Fox and the Crab",
+    "score": -101.5,
+    "span": [
+     15,
+     31
+    ],
+    "T": 32,
+    "per_frame": -3.172,
+    "cover_start": 0.47,
+    "cover_end": 0.97
+   }
+  ]
+ },
+ {
+  "file": "utterance_0003_generation_1.wav",
+  "raw": "story one",
+  "expected": "story:S001",
+  "kind": "story",
+  "T": 36,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    18
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "story:S023",
+    "call": "The Lion and the Mouse",
+    "text": 0.526,
+    "phrase": "The Lion and the Mouse",
+    "score": -46.5,
+    "span": [
+     19,
+     31
+    ],
+    "T": 36,
+    "per_frame": -1.292,
+    "cover_start": 0.53,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "story:S054",
+    "call": "The Fox and the Tiger",
+    "text": 0.5,
+    "phrase": "The Fox and the Tiger",
+    "score": -68.75,
+    "span": [
+     19,
+     33
+    ],
+    "T": 36,
+    "per_frame": -1.91,
+    "cover_start": 0.53,
+    "cover_end": 0.92
+   },
+   {
+    "identity": "story:S022",
+    "call": "The Tortoise and the Hare",
+    "text": 0.476,
+    "phrase": "The Tortoise and the Hare",
+    "score": -71.5,
+    "span": [
+     19,
+     32
+    ],
+    "T": 36,
+    "per_frame": -1.986,
+    "cover_start": 0.53,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "story:S045",
+    "call": "The Story of the Three Bears",
+    "text": 0.485,
+    "phrase": "The Story of the Three Bears",
+    "score": -75.25,
+    "span": [
+     1,
+     31
+    ],
+    "T": 36,
+    "per_frame": -2.09,
+    "cover_start": 0.03,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "story:S060",
+    "call": "The Proud Fox and the Crab",
+    "text": 0.526,
+    "phrase": "The Proud Fox and the Crab",
+    "score": -92.25,
+    "span": [
+     19,
+     34
+    ],
+    "T": 36,
+    "per_frame": -2.562,
+    "cover_start": 0.53,
+    "cover_end": 0.94
+   },
+   {
+    "identity": "story:S024",
+    "call": "The Town Mouse and the Country Mouse",
+    "text": 0.545,
+    "phrase": "The Town Mouse and the Country Mouse",
+    "score": -164.25,
+    "span": [
+     1,
+     34
+    ],
+    "T": 36,
+    "per_frame": -4.562,
+    "cover_start": 0.03,
+    "cover_end": 0.94
+   }
+  ]
+ },
+ {
+  "file": "utterance_0004_generation_3.wav",
+  "raw": "track one",
+  "expected": "music:M001",
+  "kind": null,
+  "T": 29,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    12
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "music:M055",
+    "call": "Color One",
+    "text": 0.556,
+    "phrase": "Color One",
+    "score": -23.0,
+    "span": [
+     13,
+     23
+    ],
+    "T": 29,
+    "per_frame": -0.793,
+    "cover_start": 0.45,
+    "cover_end": 0.79
+   },
+   {
+    "identity": "music:M042",
+    "call": "Roxanne",
+    "text": 0.5,
+    "phrase": "Roxanne",
+    "score": -30.75,
+    "span": [
+     13,
+     25
+    ],
+    "T": 29,
+    "per_frame": -1.06,
+    "cover_start": 0.45,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "story:S059",
+    "call": "The Star Lovers",
+    "text": 0.5,
+    "phrase": "The Star Lovers",
+    "score": -42.0,
+    "span": [
+     13,
+     26
+    ],
+    "T": 29,
+    "per_frame": -1.448,
+    "cover_start": 0.45,
+    "cover_end": 0.9
+   },
+   {
+    "identity": "music:M073",
+    "call": "The Internationale",
+    "text": 0.522,
+    "phrase": "The Internationale",
+    "score": -43.25,
+    "span": [
+     13,
+     26
+    ],
+    "T": 29,
+    "per_frame": -1.491,
+    "cover_start": 0.45,
+    "cover_end": 0.9
+   },
+   {
+    "identity": "music:M036",
+    "call": "Black or White",
+    "text": 0.522,
+    "phrase": "Black or White",
+    "score": -45.5,
+    "span": [
+     13,
+     26
+    ],
+    "T": 29,
+    "per_frame": -1.569,
+    "cover_start": 0.45,
+    "cover_end": 0.9
+   },
+   {
+    "identity": "music:M010",
+    "call": "Somebody to Love",
+    "text": 0.5,
+    "phrase": "Somebody to Love",
+    "score": -72.5,
+    "span": [
+     13,
+     28
+    ],
+    "T": 29,
+    "per_frame": -2.5,
+    "cover_start": 0.45,
+    "cover_end": 0.97
+   }
+  ]
+ },
+ {
+  "file": "utterance_0005_generation_6.wav",
+  "raw": "track aeion",
+  "expected": "music:M081",
+  "kind": null,
+  "T": 38,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    21
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "music:M026",
+    "call": "Garden",
+    "text": 0.545,
+    "phrase": "Garden",
+    "score": -20.0,
+    "span": [
+     19,
+     31
+    ],
+    "T": 38,
+    "per_frame": -0.526,
+    "cover_start": 0.5,
+    "cover_end": 0.82
+   },
+   {
+    "identity": "music:M020",
+    "call": "Purple Rain",
+    "text": 0.667,
+    "phrase": "Purple Rain",
+    "score": -37.75,
+    "span": [
+     22,
+     33
+    ],
+    "T": 38,
+    "per_frame": -0.993,
+    "cover_start": 0.58,
+    "cover_end": 0.87
+   },
+   {
+    "identity": "music:M047",
+    "call": "Stop This Train",
+    "text": 0.6,
+    "phrase": "Stop This Train",
+    "score": -38.25,
+    "span": [
+     22,
+     34
+    ],
+    "T": 38,
+    "per_frame": -1.007,
+    "cover_start": 0.58,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "story:S059",
+    "call": "The Star Lovers",
+    "text": 0.545,
+    "phrase": "The Star Lovers",
+    "score": -45.0,
+    "span": [
+     22,
+     34
+    ],
+    "T": 38,
+    "per_frame": -1.184,
+    "cover_start": 0.58,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 0.533,
+    "phrase": "Hotel California",
+    "score": -71.75,
+    "span": [
+     19,
+     37
+    ],
+    "T": 38,
+    "per_frame": -1.888,
+    "cover_start": 0.5,
+    "cover_end": 0.97
+   },
+   {
+    "identity": "story:S053",
+    "call": "The Voyages of Sindbad the Sailor",
+    "text": 0.545,
+    "phrase": "The Voyages of Sindbad the Sailor",
+    "score": -120.0,
+    "span": [
+     17,
+     36
+    ],
+    "T": 38,
+    "per_frame": -3.158,
+    "cover_start": 0.45,
+    "cover_end": 0.95
+   }
+  ]
+ },
+ {
+  "file": "utterance_0006_generation_6.wav",
+  "raw": "track a tin",
+  "expected": "music:M081",
+  "kind": null,
+  "T": 41,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    23
+   ]
+  },
+  "rank": 2,
+  "scored": [
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "text": 0.75,
+    "phrase": "Goat",
+    "score": -12.25,
+    "span": [
+     24,
+     34
+    ],
+    "T": 41,
+    "per_frame": -0.299,
+    "cover_start": 0.59,
+    "cover_end": 0.83
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.571,
+    "phrase": "Play Time",
+    "score": -31.0,
+    "span": [
+     7,
+     24
+    ],
+    "T": 41,
+    "per_frame": -0.756,
+    "cover_start": 0.17,
+    "cover_end": 0.59
+   },
+   {
+    "identity": "music:M047",
+    "call": "Stop This Train",
+    "text": 0.533,
+    "phrase": "Stop This Train",
+    "score": -41.75,
+    "span": [
+     24,
+     37
+    ],
+    "T": 41,
+    "per_frame": -1.018,
+    "cover_start": 0.59,
+    "cover_end": 0.9
+   },
+   {
+    "identity": "music:M078",
+    "call": "Hair White as Snow",
+    "text": 0.5,
+    "phrase": "Hair White as Snow",
+    "score": -59.5,
+    "span": [
+     24,
+     39
+    ],
+    "T": 41,
+    "per_frame": -1.451,
+    "cover_start": 0.59,
+    "cover_end": 0.95
+   },
+   {
+    "identity": "story:S054",
+    "call": "The Fox and the Tiger",
+    "text": 0.571,
+    "phrase": "The Fox and the Tiger",
+    "score": -67.5,
+    "span": [
+     24,
+     38
+    ],
+    "T": 41,
+    "per_frame": -1.646,
+    "cover_start": 0.59,
+    "cover_end": 0.93
+   },
+   {
+    "identity": "music:M038",
+    "call": "Nineteen Ninety Nine",
+    "text": 0.545,
+    "phrase": "Nineteen Ninety Nine",
+    "score": -75.25,
+    "span": [
+     18,
+     39
+    ],
+    "T": 41,
+    "per_frame": -1.835,
+    "cover_start": 0.44,
+    "cover_end": 0.95
+   }
+  ]
+ },
+ {
+  "file": "utterance_0007_generation_6.wav",
+  "raw": "track eighty one",
+  "expected": "music:M081",
+  "kind": null,
+  "T": 35,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    17
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "music:M076",
+    "call": "Night Song",
+    "text": 0.7,
+    "phrase": "Night Song",
+    "score": -23.25,
+    "span": [
+     18,
+     30
+    ],
+    "T": 35,
+    "per_frame": -0.664,
+    "cover_start": 0.51,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "music:M048",
+    "call": "New Light",
+    "text": 0.526,
+    "phrase": "New Light",
+    "score": -23.75,
+    "span": [
+     18,
+     31
+    ],
+    "T": 35,
+    "per_frame": -0.679,
+    "cover_start": 0.51,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "music:M035",
+    "call": "Rock with You",
+    "text": 0.552,
+    "phrase": "Rock with You",
+    "score": -29.0,
+    "span": [
+     18,
+     30
+    ],
+    "T": 35,
+    "per_frame": -0.829,
+    "cover_start": 0.51,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "story:S031",
+    "call": "The Nightingale",
+    "text": 0.56,
+    "phrase": "The Nightingale",
+    "score": -29.5,
+    "span": [
+     18,
+     31
+    ],
+    "T": 35,
+    "per_frame": -0.843,
+    "cover_start": 0.51,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "music:M073",
+    "call": "The Internationale",
+    "text": 0.467,
+    "phrase": "The Internationale",
+    "score": -41.25,
+    "span": [
+     18,
+     31
+    ],
+    "T": 35,
+    "per_frame": -1.179,
+    "cover_start": 0.51,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "music:M038",
+    "call": "Nineteen Ninety Nine",
+    "text": 0.571,
+    "phrase": "Nineteen Ninety Nine",
+    "score": -81.0,
+    "span": [
+     18,
+     34
+    ],
+    "T": 35,
+    "per_frame": -2.314,
+    "cover_start": 0.51,
+    "cover_end": 0.97
+   }
+  ]
+ },
+ {
+  "file": "utterance_0008_generation_8.wav",
+  "raw": "play hone califonnia",
+  "expected": "music:M043",
+  "kind": null,
+  "T": 41,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    26
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 0.9,
+    "phrase": "play Hotel California",
+    "score": -8.75,
+    "span": [
+     1,
+     26
+    ],
+    "T": 41,
+    "per_frame": -0.213,
+    "cover_start": 0.02,
+    "cover_end": 0.63
+   },
+   {
+    "identity": "story:S057",
+    "call": "The Monkey King",
+    "text": 0.462,
+    "phrase": "play The Monkey King",
+    "score": -59.0,
+    "span": [
+     1,
+     16
+    ],
+    "T": 41,
+    "per_frame": -1.439,
+    "cover_start": 0.02,
+    "cover_end": 0.39
+   },
+   {
+    "identity": "story:S048",
+    "call": "The Duck and the Fox",
+    "text": 0.455,
+    "phrase": "play The Duck and the Fox",
+    "score": -79.5,
+    "span": [
+     27,
+     39
+    ],
+    "T": 41,
+    "per_frame": -1.939,
+    "cover_start": 0.66,
+    "cover_end": 0.95
+   },
+   {
+    "identity": "music:M075",
+    "call": "Blue and White Porcelain",
+    "text": 0.467,
+    "phrase": "play Blue and White Porcelain",
+    "score": -129.0,
+    "span": [
+     1,
+     38
+    ],
+    "T": 41,
+    "per_frame": -3.146,
+    "cover_start": 0.02,
+    "cover_end": 0.93
+   },
+   {
+    "identity": "story:S008",
+    "call": "The Emperor's New Clothes",
+    "text": 0.462,
+    "phrase": "play The Emperor's New Clothes",
+    "score": -131.0,
+    "span": [
+     1,
+     36
+    ],
+    "T": 41,
+    "per_frame": -3.195,
+    "cover_start": 0.02,
+    "cover_end": 0.88
+   },
+   {
+    "identity": "story:S053",
+    "call": "The Voyages of Sindbad the Sailor",
+    "text": 0.48,
+    "phrase": "play The Voyages of Sindbad the Sailor",
+    "score": -164.25,
+    "span": [
+     15,
+     39
+    ],
+    "T": 41,
+    "per_frame": -4.006,
+    "cover_start": 0.37,
+    "cover_end": 0.95
+   }
+  ]
+ },
+ {
+  "file": "utterance_0009_generation_8.wav",
+  "raw": "blay home tow california",
+  "expected": "music:M043",
+  "kind": null,
+  "T": 47,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    32
+   ]
+  },
+  "rank": 2,
+  "scored": [
+   {
+    "identity": "music:M063",
+    "call": "Hometown",
+    "text": 0.5,
+    "phrase": "Hometown",
+    "score": -1.0,
+    "span": [
+     8,
+     19
+    ],
+    "T": 47,
+    "per_frame": -0.021,
+    "cover_start": 0.17,
+    "cover_end": 0.4
+   },
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 1.0,
+    "phrase": "Hotel California",
+    "score": -21.0,
+    "span": [
+     8,
+     32
+    ],
+    "T": 47,
+    "per_frame": -0.447,
+    "cover_start": 0.17,
+    "cover_end": 0.68
+   },
+   {
+    "identity": "music:M010",
+    "call": "Somebody to Love",
+    "text": 0.514,
+    "phrase": "Somebody to Love",
+    "score": -59.0,
+    "span": [
+     33,
+     45
+    ],
+    "T": 47,
+    "per_frame": -1.255,
+    "cover_start": 0.7,
+    "cover_end": 0.96
+   },
+   {
+    "identity": "story:S016",
+    "call": "The Bremen Town Musicians",
+    "text": 0.5,
+    "phrase": "The Bremen Town Musicians",
+    "score": -80.75,
+    "span": [
+     33,
+     45
+    ],
+    "T": 47,
+    "per_frame": -1.718,
+    "cover_start": 0.7,
+    "cover_end": 0.96
+   },
+   {
+    "identity": "music:M022",
+    "call": "Waiting on the World to Change",
+    "text": 0.522,
+    "phrase": "Waiting on the World to Change",
+    "score": -87.5,
+    "span": [
+     33,
+     46
+    ],
+    "T": 47,
+    "per_frame": -1.862,
+    "cover_start": 0.7,
+    "cover_end": 0.98
+   },
+   {
+    "identity": "story:S053",
+    "call": "The Voyages of Sindbad the Sailor",
+    "text": 0.5,
+    "phrase": "The Voyages of Sindbad the Sailor",
+    "score": -118.75,
+    "span": [
+     26,
+     45
+    ],
+    "T": 47,
+    "per_frame": -2.527,
+    "cover_start": 0.55,
+    "cover_end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "utterance_0010_generation_8.wav",
+  "raw": "play hunaeu califonnia",
+  "expected": "music:M043",
+  "kind": null,
+  "T": 41,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    27
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 0.9,
+    "phrase": "play Hotel California",
+    "score": -8.25,
+    "span": [
+     1,
+     27
+    ],
+    "T": 41,
+    "per_frame": -0.201,
+    "cover_start": 0.02,
+    "cover_end": 0.66
+   },
+   {
+    "identity": "music:M049",
+    "call": "In My Life",
+    "text": 0.429,
+    "phrase": "play In My Life",
+    "score": -41.75,
+    "span": [
+     28,
+     38
+    ],
+    "T": 41,
+    "per_frame": -1.018,
+    "cover_start": 0.68,
+    "cover_end": 0.93
+   },
+   {
+    "identity": "music:M020",
+    "call": "Purple Rain",
+    "text": 0.429,
+    "phrase": "play Purple Rain",
+    "score": -53.0,
+    "span": [
+     28,
+     39
+    ],
+    "T": 41,
+    "per_frame": -1.293,
+    "cover_start": 0.68,
+    "cover_end": 0.95
+   },
+   {
+    "identity": "story:S058",
+    "call": "The Lady of the Moon",
+    "text": 0.474,
+    "phrase": "play The Lady of the Moon",
+    "score": -73.5,
+    "span": [
+     28,
+     40
+    ],
+    "T": 41,
+    "per_frame": -1.793,
+    "cover_start": 0.68,
+    "cover_end": 0.98
+   },
+   {
+    "identity": "story:S007",
+    "call": "The Ugly Duckling",
+    "text": 0.457,
+    "phrase": "play The Ugly Duckling",
+    "score": -90.0,
+    "span": [
+     1,
+     17
+    ],
+    "T": 41,
+    "per_frame": -2.195,
+    "cover_start": 0.02,
+    "cover_end": 0.41
+   },
+   {
+    "identity": "music:M053",
+    "call": "You Are the Sunshine of My Life",
+    "text": 0.429,
+    "phrase": "play You Are the Sunshine of My Life",
+    "score": -139.0,
+    "span": [
+     1,
+     23
+    ],
+    "T": 41,
+    "per_frame": -3.39,
+    "cover_start": 0.02,
+    "cover_end": 0.56
+   }
+  ]
+ },
+ {
+  "file": "utterance_0011_generation_8.wav",
+  "raw": "play honta canifuia",
+  "expected": "music:M043",
+  "kind": null,
+  "T": 39,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    25
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 0.6,
+    "phrase": "play Hotel California",
+    "score": -18.5,
+    "span": [
+     1,
+     25
+    ],
+    "T": 39,
+    "per_frame": -0.474,
+    "cover_start": 0.03,
+    "cover_end": 0.64
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.5,
+    "phrase": "play Play Time",
+    "score": -33.75,
+    "span": [
+     1,
+     21
+    ],
+    "T": 39,
+    "per_frame": -0.865,
+    "cover_start": 0.03,
+    "cover_end": 0.54
+   },
+   {
+    "identity": "story:S031",
+    "call": "The Nightingale",
+    "text": 0.421,
+    "phrase": "play The Nightingale",
+    "score": -41.75,
+    "span": [
+     1,
+     14
+    ],
+    "T": 39,
+    "per_frame": -1.071,
+    "cover_start": 0.03,
+    "cover_end": 0.36
+   },
+   {
+    "identity": "story:S023",
+    "call": "The Lion and the Mouse",
+    "text": 0.424,
+    "phrase": "play The Lion and the Mouse",
+    "score": -60.0,
+    "span": [
+     1,
+     14
+    ],
+    "T": 39,
+    "per_frame": -1.538,
+    "cover_start": 0.03,
+    "cover_end": 0.36
+   },
+   {
+    "identity": "story:S016",
+    "call": "The Bremen Town Musicians",
+    "text": 0.429,
+    "phrase": "play The Bremen Town Musicians",
+    "score": -95.5,
+    "span": [
+     1,
+     33
+    ],
+    "T": 39,
+    "per_frame": -2.449,
+    "cover_start": 0.03,
+    "cover_end": 0.85
+   },
+   {
+    "identity": "music:M022",
+    "call": "Waiting on the World to Change",
+    "text": 0.435,
+    "phrase": "play Waiting on the World to Change",
+    "score": -97.75,
+    "span": [
+     1,
+     36
+    ],
+    "T": 39,
+    "per_frame": -2.506,
+    "cover_start": 0.03,
+    "cover_end": 0.92
+   }
+  ]
+ },
+ {
+  "file": "utterance_0012_generation_8.wav",
+  "raw": "play hotel califonnia",
+  "expected": "music:M043",
+  "kind": null,
+  "T": 39,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    25
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "music:M043",
+    "call": "Hotel California",
+    "text": 0.938,
+    "phrase": "play Hotel California",
+    "score": -2.0,
+    "span": [
+     1,
+     25
+    ],
+    "T": 39,
+    "per_frame": -0.051,
+    "cover_start": 0.03,
+    "cover_end": 0.64
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.467,
+    "phrase": "play Play Time",
+    "score": -48.5,
+    "span": [
+     27,
+     37
+    ],
+    "T": 39,
+    "per_frame": -1.244,
+    "cover_start": 0.69,
+    "cover_end": 0.95
+   },
+   {
+    "identity": "music:M078",
+    "call": "Hair White as Snow",
+    "text": 0.462,
+    "phrase": "play Hair White as Snow",
+    "score": -91.0,
+    "span": [
+     27,
+     38
+    ],
+    "T": 39,
+    "per_frame": -2.333,
+    "cover_start": 0.69,
+    "cover_end": 0.97
+   },
+   {
+    "identity": "story:S007",
+    "call": "The Ugly Duckling",
+    "text": 0.444,
+    "phrase": "play The Ugly Duckling",
+    "score": -96.75,
+    "span": [
+     27,
+     38
+    ],
+    "T": 39,
+    "per_frame": -2.481,
+    "cover_start": 0.69,
+    "cover_end": 0.97
+   },
+   {
+    "identity": "story:S016",
+    "call": "The Bremen Town Musicians",
+    "text": 0.444,
+    "phrase": "play The Bremen Town Musicians",
+    "score": -137.25,
+    "span": [
+     25,
+     38
+    ],
+    "T": 39,
+    "per_frame": -3.519,
+    "cover_start": 0.64,
+    "cover_end": 0.97
+   },
+   {
+    "identity": "music:M075",
+    "call": "Blue and White Porcelain",
+    "text": 0.452,
+    "phrase": "play Blue and White Porcelain",
+    "score": -140.5,
+    "span": [
+     1,
+     36
+    ],
+    "T": 39,
+    "per_frame": -3.603,
+    "cover_start": 0.03,
+    "cover_end": 0.92
+   }
+  ]
+ },
+ {
+  "file": "utterance_0013_generation_8.wav",
+  "raw": "yes",
+  "expected": "control:yes",
+  "kind": null,
+  "T": 25,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    7
+   ]
+  },
+  "rank": null,
+  "scored": [
+   {
+    "identity": "music:M057",
+    "call": "Destiny",
+    "text": 0.4,
+    "phrase": "Destiny",
+    "score": -25.75,
+    "span": [
+     8,
+     18
+    ],
+    "T": 25,
+    "per_frame": -1.03,
+    "cover_start": 0.32,
+    "cover_end": 0.72
+   },
+   {
+    "identity": "music:M051",
+    "call": "Hey Jude",
+    "text": 0.364,
+    "phrase": "Hey Jude",
+    "score": -31.75,
+    "span": [
+     8,
+     22
+    ],
+    "T": 25,
+    "per_frame": -1.27,
+    "cover_start": 0.32,
+    "cover_end": 0.88
+   },
+   {
+    "identity": "music:M014",
+    "call": "Desperado",
+    "text": 0.333,
+    "phrase": "Desperado",
+    "score": -35.75,
+    "span": [
+     1,
+     18
+    ],
+    "T": 25,
+    "per_frame": -1.43,
+    "cover_start": 0.04,
+    "cover_end": 0.72
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.364,
+    "phrase": "Play Time",
+    "score": -38.5,
+    "span": [
+     8,
+     19
+    ],
+    "T": 25,
+    "per_frame": -1.54,
+    "cover_start": 0.32,
+    "cover_end": 0.76
+   },
+   {
+    "identity": "music:M031",
+    "call": "OH NO, OH YES!",
+    "text": 0.4,
+    "phrase": "OH NO, OH YES!",
+    "score": -39.75,
+    "span": [
+     8,
+     23
+    ],
+    "T": 25,
+    "per_frame": -1.59,
+    "cover_start": 0.32,
+    "cover_end": 0.92
+   },
+   {
+    "identity": "music:M052",
+    "call": "Overjoyed",
+    "text": 0.333,
+    "phrase": "Overjoyed",
+    "score": -41.5,
+    "span": [
+     8,
+     18
+    ],
+    "T": 25,
+    "per_frame": -1.66,
+    "cover_start": 0.32,
+    "cover_end": 0.72
+   }
+  ]
+ },
+ {
+  "file": "utterance_0014_generation_10.wav",
+  "raw": "play a fair tree",
+  "expected": "story:S001",
+  "kind": null,
+  "T": 35,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    18
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "story:S001",
+    "call": "The Fir Tree",
+    "text": 0.974,
+    "phrase": "play The Fir Tree",
+    "score": -8.25,
+    "span": [
+     1,
+     18
+    ],
+    "T": 35,
+    "per_frame": -0.236,
+    "cover_start": 0.03,
+    "cover_end": 0.51
+   },
+   {
+    "identity": "music:M065",
+    "call": "Goat",
+    "text": 0.5,
+    "phrase": "play Goat",
+    "score": -24.0,
+    "span": [
+     19,
+     28
+    ],
+    "T": 35,
+    "per_frame": -0.686,
+    "cover_start": 0.54,
+    "cover_end": 0.8
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.56,
+    "phrase": "play Play Time",
+    "score": -48.5,
+    "span": [
+     19,
+     33
+    ],
+    "T": 35,
+    "per_frame": -1.386,
+    "cover_start": 0.54,
+    "cover_end": 0.94
+   },
+   {
+    "identity": "music:M062",
+    "call": "Three Travelers",
+    "text": 0.5,
+    "phrase": "play Three Travelers",
+    "score": -57.75,
+    "span": [
+     19,
+     31
+    ],
+    "T": 35,
+    "per_frame": -1.65,
+    "cover_start": 0.54,
+    "cover_end": 0.89
+   },
+   {
+    "identity": "story:S015",
+    "call": "Hansel and Gretel",
+    "text": 0.526,
+    "phrase": "play Hansel and Gretel",
+    "score": -82.25,
+    "span": [
+     19,
+     34
+    ],
+    "T": 35,
+    "per_frame": -2.35,
+    "cover_start": 0.54,
+    "cover_end": 0.97
+   },
+   {
+    "identity": "story:S052",
+    "call": "Ali Baba and the Forty Thieves",
+    "text": 0.545,
+    "phrase": "play Ali Baba and the Forty Thieves",
+    "score": -118.75,
+    "span": [
+     1,
+     30
+    ],
+    "T": 35,
+    "per_frame": -3.393,
+    "cover_start": 0.03,
+    "cover_end": 0.86
+   }
+  ]
+ },
+ {
+  "file": "utterance_0015_generation_10.wav",
+  "raw": "play de lito match grow",
+  "expected": "story:S002",
+  "kind": null,
+  "T": 44,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    26
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "story:S002",
+    "call": "The Little Match Girl",
+    "text": 0.8,
+    "phrase": "play The Little Match Girl",
+    "score": -24.75,
+    "span": [
+     1,
+     26
+    ],
+    "T": 44,
+    "per_frame": -0.562,
+    "cover_start": 0.02,
+    "cover_end": 0.59
+   },
+   {
+    "identity": "music:M072",
+    "call": "Wild in the Snow",
+    "text": 0.556,
+    "phrase": "play Wild in the Snow",
+    "score": -64.5,
+    "span": [
+     27,
+     41
+    ],
+    "T": 44,
+    "per_frame": -1.466,
+    "cover_start": 0.61,
+    "cover_end": 0.93
+   },
+   {
+    "identity": "story:S010",
+    "call": "The Peach Boy",
+    "text": 0.526,
+    "phrase": "play The Peach Boy",
+    "score": -65.25,
+    "span": [
+     1,
+     38
+    ],
+    "T": 44,
+    "per_frame": -1.483,
+    "cover_start": 0.02,
+    "cover_end": 0.86
+   },
+   {
+    "identity": "music:M078",
+    "call": "Hair White as Snow",
+    "text": 0.5,
+    "phrase": "play Hair White as Snow",
+    "score": -83.5,
+    "span": [
+     27,
+     42
+    ],
+    "T": 44,
+    "per_frame": -1.898,
+    "cover_start": 0.61,
+    "cover_end": 0.95
+   },
+   {
+    "identity": "story:S054",
+    "call": "The Fox and the Tiger",
+    "text": 0.526,
+    "phrase": "play The Fox and the Tiger",
+    "score": -90.0,
+    "span": [
+     1,
+     40
+    ],
+    "T": 44,
+    "per_frame": -2.045,
+    "cover_start": 0.02,
+    "cover_end": 0.91
+   },
+   {
+    "identity": "story:S037",
+    "call": "The Nightingale and the Rose",
+    "text": 0.556,
+    "phrase": "play The Nightingale and the Rose",
+    "score": -99.25,
+    "span": [
+     27,
+     42
+    ],
+    "T": 44,
+    "per_frame": -2.256,
+    "cover_start": 0.61,
+    "cover_end": 0.95
+   }
+  ]
+ },
+ {
+  "file": "utterance_0016_generation_10.wav",
+  "raw": "play the peach boy",
+  "expected": "story:S010",
+  "kind": null,
+  "T": 34,
+  "greedy": {
+   "score": 0.0,
+   "span": [
+    1,
+    18
+   ]
+  },
+  "rank": 1,
+  "scored": [
+   {
+    "identity": "story:S010",
+    "call": "The Peach Boy",
+    "text": 1.0,
+    "phrase": "play The Peach Boy",
+    "score": 0.0,
+    "span": [
+     1,
+     18
+    ],
+    "T": 34,
+    "per_frame": 0.0,
+    "cover_start": 0.03,
+    "cover_end": 0.53
+   },
+   {
+    "identity": "music:M081",
+    "call": "Play Time",
+    "text": 0.519,
+    "phrase": "play Play Time",
+    "score": -48.0,
+    "span": [
+     19,
+     32
+    ],
+    "T": 34,
+    "per_frame": -1.412,
+    "cover_start": 0.56,
+    "cover_end": 0.94
+   },
+   {
+    "identity": "story:S056",
+    "call": "The Lotus Boy",
+    "text": 0.615,
+    "phrase": "play The Lotus Boy",
+    "score": -54.0,
+    "span": [
+     1,
+     18
+    ],
+    "T": 34,
+    "per_frame": -1.588,
+    "cover_start": 0.03,
+    "cover_end": 0.53
+   },
+   {
+    "identity": "music:M002",
+    "call": "The Christmas Song",
+    "text": 0.516,
+    "phrase": "play The Christmas Song",
+    "score": -65.5,
+    "span": [
+     15,
+     32
+    ],
+    "T": 34,
+    "per_frame": -1.926,
+    "cover_start": 0.44,
+    "cover_end": 0.94
+   },
+   {
+    "identity": "story:S058",
+    "call": "The Lady of the Moon",
+    "text": 0.529,
+    "phrase": "play The Lady of the Moon",
+    "score": -66.0,
+    "span": [
+     15,
+     29
+    ],
+    "T": 34,
+    "per_frame": -1.941,
+    "cover_start": 0.44,
+    "cover_end": 0.85
+   },
+   {
+    "identity": "story:S009",
+    "call": "The Princess and the Pea",
+    "text": 0.583,
+    "phrase": "play The Princess and the Pea",
+    "score": -74.0,
+    "span": [
+     15,
+     30
+    ],
+    "T": 34,
+    "per_frame": -2.176,
+    "cover_start": 0.44,
+    "cover_end": 0.88
+   }
+  ]
+ }
+]

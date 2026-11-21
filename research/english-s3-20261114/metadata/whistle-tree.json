@@ -1,0 +1,508 @@
+{
+  "sha": "383e0088d7140a89a9111aa985671190a9048aa3",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "23fb1e9f960a8de8cd6f2fca412cb707fd46bdc9",
+      "size": 349
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "21fdd6d3d22d0de618055902d0264d1ce04d94fa",
+      "size": 13579
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "sha": "a86c0e44579d72d3e54edc6becdf70e7624a5ae2"
+    },
+    {
+      "path": "docs/wiring.png",
+      "type": "blob",
+      "sha": "462f7201a2db7b1aaab58f9bf8b3973f0031fd4f",
+      "size": 346593
+    },
+    {
+      "path": "docs/wiring.svg",
+      "type": "blob",
+      "sha": "913289bc45e41bd47ebf35770e0fe87ef5f30b9b",
+      "size": 15374
+    },
+    {
+      "path": "engine",
+      "type": "tree",
+      "sha": "79c3895b4f179b2e47141658ae4c383a5dbd523c"
+    },
+    {
+      "path": "engine/include",
+      "type": "tree",
+      "sha": "48f906bffd9b2b1ce9bc1aa159d8ed52fcd14d55"
+    },
+    {
+      "path": "engine/include/nd_cact.h",
+      "type": "blob",
+      "sha": "b3b86dcedec3a74881b498dd441ce91e56e86134",
+      "size": 5228
+    },
+    {
+      "path": "engine/include/nd_grammar.h",
+      "type": "blob",
+      "sha": "2ae1a7e64d79d1093efdd6746d1c81f1ab0e5ef5",
+      "size": 4799
+    },
+    {
+      "path": "engine/include/nd_ledcmd.h",
+      "type": "blob",
+      "sha": "3389d2e8855eee4acc664103d5677abda2607e10",
+      "size": 1951
+    },
+    {
+      "path": "engine/include/nd_model.h",
+      "type": "blob",
+      "sha": "7f4483287f2a8331fcd46c1887dbaafb8f45f29b",
+      "size": 8335
+    },
+    {
+      "path": "engine/include/nd_quant.h",
+      "type": "blob",
+      "sha": "1c2853e5819f31f46ace71b1b606fbc87872639a",
+      "size": 9675
+    },
+    {
+      "path": "engine/include/nd_sample.h",
+      "type": "blob",
+      "sha": "a483587770a9e2522d6b7fe484987309140a35bb",
+      "size": 1914
+    },
+    {
+      "path": "engine/include/nd_tokenizer.h",
+      "type": "blob",
+      "sha": "54cd62d8767485972ae53dd6d03bdac5dba7dbce",
+      "size": 3837
+    },
+    {
+      "path": "engine/include/nd_whistle.h",
+      "type": "blob",
+      "sha": "23fff15da418a434f7e8735a4d63633c985019ae",
+      "size": 8802
+    },
+    {
+      "path": "engine/src",
+      "type": "tree",
+      "sha": "b79ee4e3122725ca64460fa382b751ef2301ac76"
+    },
+    {
+      "path": "engine/src/nd_cact.c",
+      "type": "blob",
+      "sha": "4028ac87b9bb889f8957d024148694ec002d9a6a",
+      "size": 4654
+    },
+    {
+      "path": "engine/src/nd_grammar.c",
+      "type": "blob",
+      "sha": "612adaaea916ee1a8dabd1789d0ba232fd0c8369",
+      "size": 20236
+    },
+    {
+      "path": "engine/src/nd_ledcmd.c",
+      "type": "blob",
+      "sha": "0e638caa73fd5b0e4b3f66d2f677e60623d4b728",
+      "size": 9326
+    },
+    {
+      "path": "engine/src/nd_model.c",
+      "type": "blob",
+      "sha": "46a7b5df3b8fd6b078f3194d4f6ccd8050c07972",
+      "size": 37140
+    },
+    {
+      "path": "engine/src/nd_quant.c",
+      "type": "blob",
+      "sha": "e7c2cc9aaad1739f0a433d718158661185ee512f",
+      "size": 30057
+    },
+    {
+      "path": "engine/src/nd_sample.c",
+      "type": "blob",
+      "sha": "5355ad4bb45bd75b1b0b5c218cdde0c7754de444",
+      "size": 3372
+    },
+    {
+      "path": "engine/src/nd_tokenizer.c",
+      "type": "blob",
+      "sha": "13be3c03f18eb2b684aec06fc345a25b989f48c8",
+      "size": 11905
+    },
+    {
+      "path": "engine/src/nd_whistle.c",
+      "type": "blob",
+      "sha": "cd037a2f9f4458c341f542ad50bf2dea9efa9345",
+      "size": 61772
+    },
+    {
+      "path": "esp32",
+      "type": "tree",
+      "sha": "b39464efbef2dabdfc7513d20135e4658dbf036f"
+    },
+    {
+      "path": "esp32/led_probe",
+      "type": "tree",
+      "sha": "12302565653f7941ff5926b1d51596e69dad685e"
+    },
+    {
+      "path": "esp32/led_probe/CMakeLists.txt",
+      "type": "blob",
+      "sha": "931c2a6e8872e6f5f4bc953b4de4c397cb8cfadb",
+      "size": 106
+    },
+    {
+      "path": "esp32/led_probe/main",
+      "type": "tree",
+      "sha": "b656e7be4227c7c48bcb85df24757eaaaef554a0"
+    },
+    {
+      "path": "esp32/led_probe/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "e79375b5e21ccc89946ef77220664f4f2096760f",
+      "size": 155
+    },
+    {
+      "path": "esp32/led_probe/main/main.c",
+      "type": "blob",
+      "sha": "ca3153e2dd697e7bf9d5ae4ddde0fe6e903150f3",
+      "size": 5496
+    },
+    {
+      "path": "esp32/led_probe/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "b9246540dc0fd2f37693f3ca3b0e3c68a14b67fd",
+      "size": 226
+    },
+    {
+      "path": "esp32/mic_test",
+      "type": "tree",
+      "sha": "5047f1012d1997cbc7901a88030572d96484bb8d"
+    },
+    {
+      "path": "esp32/mic_test/CMakeLists.txt",
+      "type": "blob",
+      "sha": "b336d7d592fd75cf908de364142193b47f43e907",
+      "size": 105
+    },
+    {
+      "path": "esp32/mic_test/main",
+      "type": "tree",
+      "sha": "8719e56ff9c41f53d9196cb7ce1dc767529c973b"
+    },
+    {
+      "path": "esp32/mic_test/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "0a6f458636ee7a32f5a851efa26d0a3c0ccd51d1",
+      "size": 158
+    },
+    {
+      "path": "esp32/mic_test/main/main.c",
+      "type": "blob",
+      "sha": "8f5ef27e7d960c4af3418bef0fbf2e4f449dbbb4",
+      "size": 12093
+    },
+    {
+      "path": "esp32/mic_test/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "419c3237d7e39f6cbff0fcea75b5a5b7252bf393",
+      "size": 876
+    },
+    {
+      "path": "esp32/needle_demo",
+      "type": "tree",
+      "sha": "0db2d1e35dc7845d6379a8f735541cefd57faf95"
+    },
+    {
+      "path": "esp32/needle_demo/CMakeLists.txt",
+      "type": "blob",
+      "sha": "a840862fd4cd074f2ef242aa2b23e8f539ec7a35",
+      "size": 108
+    },
+    {
+      "path": "esp32/needle_demo/components",
+      "type": "tree",
+      "sha": "555d1eeec0bdb34a75b103a8a1f981c578a7a293"
+    },
+    {
+      "path": "esp32/needle_demo/components/needle",
+      "type": "tree",
+      "sha": "e1974425cf5be21a4d9942ce8ae9221824bcb0c7"
+    },
+    {
+      "path": "esp32/needle_demo/components/needle/CMakeLists.txt",
+      "type": "blob",
+      "sha": "b248eb2768e0e572f7bf83f90f81f0e06090d3df",
+      "size": 747
+    },
+    {
+      "path": "esp32/needle_demo/main",
+      "type": "tree",
+      "sha": "dcfa95f21e1c8e19d086355ddd7bc21be8dc27a8"
+    },
+    {
+      "path": "esp32/needle_demo/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "c5eecc638fee43ac99a143d28c8c78cae2bfd8cd",
+      "size": 1187
+    },
+    {
+      "path": "esp32/needle_demo/main/main.c",
+      "type": "blob",
+      "sha": "dcbbafba688ae1fa7af7ec76d213d2b793f398d5",
+      "size": 19580
+    },
+    {
+      "path": "esp32/needle_demo/main/tools_schema.h.in",
+      "type": "blob",
+      "sha": "2f7436d9058eb4ce70f5d407eb289894e92d4118",
+      "size": 460
+    },
+    {
+      "path": "esp32/needle_demo/partitions.csv",
+      "type": "blob",
+      "sha": "543109051dcb0f993513c066d3577110a9c1f6ea",
+      "size": 232
+    },
+    {
+      "path": "esp32/needle_demo/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "4b7a115622fae4fcbae28963289731f204e10242",
+      "size": 943
+    },
+    {
+      "path": "esp32/psram_test",
+      "type": "tree",
+      "sha": "a7ca433464256542405841643a2e0e02274b1a88"
+    },
+    {
+      "path": "esp32/psram_test/CMakeLists.txt",
+      "type": "blob",
+      "sha": "5821af33bf6a4969a9a28505185e0ecbcbfb59a7",
+      "size": 107
+    },
+    {
+      "path": "esp32/psram_test/main",
+      "type": "tree",
+      "sha": "7a22b9b32587c5435a020b0d7630018b4bf7033f"
+    },
+    {
+      "path": "esp32/psram_test/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "2f8c9c9947339e601c79c743efd7316ee7e8bf43",
+      "size": 62
+    },
+    {
+      "path": "esp32/psram_test/main/main.c",
+      "type": "blob",
+      "sha": "f2036c986230e7c6bf0b35de37e10b8e006427d5",
+      "size": 978
+    },
+    {
+      "path": "esp32/psram_test/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "5e915cf734f894c3c314de7dcd40bc090e110556",
+      "size": 156
+    },
+    {
+      "path": "esp32/whistle_demo",
+      "type": "tree",
+      "sha": "2be4b4832326ea6d9ad96befec492332d60d9b96"
+    },
+    {
+      "path": "esp32/whistle_demo/CMakeLists.txt",
+      "type": "blob",
+      "sha": "dae22a170577352afc0b4bae09c87a76cc12a06b",
+      "size": 260
+    },
+    {
+      "path": "esp32/whistle_demo/main",
+      "type": "tree",
+      "sha": "70b11bfcb048a0c70c1cda0479fa5c1886727db4"
+    },
+    {
+      "path": "esp32/whistle_demo/main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "15b6e0399e7169d94d5dea3b0e579356d79992f6",
+      "size": 1135
+    },
+    {
+      "path": "esp32/whistle_demo/main/main.c",
+      "type": "blob",
+      "sha": "8801276a12b96814ebdb94e824ee0fdd17efb5bd",
+      "size": 19094
+    },
+    {
+      "path": "esp32/whistle_demo/partitions.csv",
+      "type": "blob",
+      "sha": "ba6a4f481882d6c896f22d56db9de34ec9bf9ea2",
+      "size": 525
+    },
+    {
+      "path": "esp32/whistle_demo/sdkconfig.defaults",
+      "type": "blob",
+      "sha": "d3d647db832858fbff50d4121b309ff531c2025e",
+      "size": 981
+    },
+    {
+      "path": "host",
+      "type": "tree",
+      "sha": "6cc68615c20224638a67e85b2bc03ceebc026f33"
+    },
+    {
+      "path": "host/CMakeLists.txt",
+      "type": "blob",
+      "sha": "fdcb5877eddb16db4eb07685d1b4ad4cddd5b302",
+      "size": 874
+    },
+    {
+      "path": "host/ledcmd_test.c",
+      "type": "blob",
+      "sha": "01da7932019c52db59265efa7bc800c6cdec24b6",
+      "size": 4597
+    },
+    {
+      "path": "host/nd_dump.c",
+      "type": "blob",
+      "sha": "cc3e8411ea4117952641bbbe28423eed29f736e2",
+      "size": 19493
+    },
+    {
+      "path": "host/nd_gtest.c",
+      "type": "blob",
+      "sha": "41c336a079547dc65dd92d4eb0eb0ea79f3d9339",
+      "size": 4416
+    },
+    {
+      "path": "host/wh_run.c",
+      "type": "blob",
+      "sha": "299c272c5ec5168ac4e14d8428e03ad36117ac8a",
+      "size": 12405
+    },
+    {
+      "path": "needle_demo.gif",
+      "type": "blob",
+      "sha": "1bb1aaaf97bcbf1c09f6f2000aa0c867f600b138",
+      "size": 524314
+    },
+    {
+      "path": "tests",
+      "type": "tree",
+      "sha": "ae7a4de9f3fd7a5d6a954c3d8c0cc21c02810b90"
+    },
+    {
+      "path": "tests/test_whistle_console.py",
+      "type": "blob",
+      "sha": "4e98dec8f7f2579b045abb1a6a7bc46879dd3fdf",
+      "size": 7499
+    },
+    {
+      "path": "tools",
+      "type": "tree",
+      "sha": "3367f17000dac0f18b1e99bd0ef3c4e55ceef44e"
+    },
+    {
+      "path": "tools/check_engine.py",
+      "type": "blob",
+      "sha": "4b189ebdd85748dfabe31e085e2f724fb6d72218",
+      "size": 5924
+    },
+    {
+      "path": "tools/check_tokenizer.py",
+      "type": "blob",
+      "sha": "2769454df0101cf5cac64b8934b365f33ae4e415",
+      "size": 3138
+    },
+    {
+      "path": "tools/check_whistle.py",
+      "type": "blob",
+      "sha": "3665c215c2700ad1db4638463e5426d78b61cf50",
+      "size": 5743
+    },
+    {
+      "path": "tools/eval_languages.py",
+      "type": "blob",
+      "sha": "dd6d6cb6ac2e65194b327d2ca3364af843a5354d",
+      "size": 4642
+    },
+    {
+      "path": "tools/eval_whistle.py",
+      "type": "blob",
+      "sha": "0ff6203779b3e189c2f8d3bd0eaffe019d979a5f",
+      "size": 5654
+    },
+    {
+      "path": "tools/led.json",
+      "type": "blob",
+      "sha": "1889679756307190d600a6f73eb1bfe7cb49b6f7",
+      "size": 350
+    },
+    {
+      "path": "tools/mic_capture.py",
+      "type": "blob",
+      "sha": "a3f2e3bbc61a7ede16ea8d181849fe0627368486",
+      "size": 2471
+    },
+    {
+      "path": "tools/mon.py",
+      "type": "blob",
+      "sha": "30167edad4d132643933cc4f6fff41e77ca914c9",
+      "size": 826
+    },
+    {
+      "path": "tools/needle_tui.py",
+      "type": "blob",
+      "sha": "7ad588f6952cbdeda304b974423fc7d703c7fc8c",
+      "size": 26844
+    },
+    {
+      "path": "tools/ref_forward.py",
+      "type": "blob",
+      "sha": "0395144a07252f8c0a0c0c7b95b44d922a4623a3",
+      "size": 9911
+    },
+    {
+      "path": "tools/whistle_cact.py",
+      "type": "blob",
+      "sha": "30b130e63ac1a4c735122f7805f3ec10dea9229c",
+      "size": 15466
+    },
+    {
+      "path": "tools/whistle_probe.py",
+      "type": "blob",
+      "sha": "0e5d5d2f0f52832ee087fd31a8b07da2461283c9",
+      "size": 2381
+    },
+    {
+      "path": "tools/whistle_ref.py",
+      "type": "blob",
+      "sha": "6975369089bfc96145ab84c3ca9f8ed88a93a1c5",
+      "size": 20665
+    },
+    {
+      "path": "tools/whistle_strip.py",
+      "type": "blob",
+      "sha": "ee036bc4e743502bba388537581f9a58e2311573",
+      "size": 5624
+    },
+    {
+      "path": "tools/wiring_diagram.py",
+      "type": "blob",
+      "sha": "75a6f39e9a9e931f79cac3ab1e27257337c5f55b",
+      "size": 7721
+    }
+  ]
+}

@@ -1,0 +1,3973 @@
+[
+  {
+    "ref": "U1",
+    "title": "ESP32-S3-WROOM-1U-N16R8",
+    "manufacturer_part": "ESP32-S3-WROOM-1U-N16R8",
+    "schematic_line": 5205,
+    "schematic_id": "ac6c10449fb8abb7",
+    "pcb_id": "81309b88eb86f952",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e53",
+        "net": "GND",
+        "line": 11071,
+        "name": "GND"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e54",
+        "net": "3V3",
+        "line": 11072,
+        "name": "3V3"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e55",
+        "net": "EN",
+        "line": 11073,
+        "name": "EN"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e56",
+        "net": "KEY1",
+        "line": 11074,
+        "name": "IO4"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e57",
+        "net": "KEY2",
+        "line": 11075,
+        "name": "IO5"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e58",
+        "net": "KEY3",
+        "line": 11076,
+        "name": "IO6"
+      },
+      {
+        "pin": "7",
+        "pad_id": "e59",
+        "net": "KEY4",
+        "line": 11077,
+        "name": "IO7"
+      },
+      {
+        "pin": "8",
+        "pad_id": "e60",
+        "net": "IO15",
+        "line": 11078,
+        "name": "IO15"
+      },
+      {
+        "pin": "9",
+        "pad_id": "e61",
+        "net": "IO16",
+        "line": 11079,
+        "name": "IO16"
+      },
+      {
+        "pin": "10",
+        "pad_id": "e62",
+        "net": "1303RX",
+        "line": 11080,
+        "name": "IO17"
+      },
+      {
+        "pin": "11",
+        "pad_id": "e63",
+        "net": "1303TX",
+        "line": 11081,
+        "name": "IO18"
+      },
+      {
+        "pin": "12",
+        "pad_id": "e64",
+        "net": "KEY5",
+        "line": 11082,
+        "name": "IO8"
+      },
+      {
+        "pin": "13",
+        "pad_id": "e65",
+        "net": "",
+        "line": 11083,
+        "name": "IO19"
+      },
+      {
+        "pin": "14",
+        "pad_id": "e66",
+        "net": "",
+        "line": 11084,
+        "name": "IO20"
+      },
+      {
+        "pin": "15",
+        "pad_id": "e67",
+        "net": "",
+        "line": 11085,
+        "name": "IO3"
+      },
+      {
+        "pin": "16",
+        "pad_id": "e68",
+        "net": "",
+        "line": 11086,
+        "name": "IO46"
+      },
+      {
+        "pin": "17",
+        "pad_id": "e69",
+        "net": "TF_CD",
+        "line": 11087,
+        "name": "IO9"
+      },
+      {
+        "pin": "18",
+        "pad_id": "e70",
+        "net": "$1N123",
+        "line": 11088,
+        "name": "IO10"
+      },
+      {
+        "pin": "19",
+        "pad_id": "e71",
+        "net": "$1N125",
+        "line": 11089,
+        "name": "IO11"
+      },
+      {
+        "pin": "20",
+        "pad_id": "e72",
+        "net": "SD_CLK",
+        "line": 11090,
+        "name": "IO12"
+      },
+      {
+        "pin": "21",
+        "pad_id": "e73",
+        "net": "$1N117",
+        "line": 11091,
+        "name": "IO13"
+      },
+      {
+        "pin": "22",
+        "pad_id": "e74",
+        "net": "$1N119",
+        "line": 11092,
+        "name": "IO14"
+      },
+      {
+        "pin": "23",
+        "pad_id": "e75",
+        "net": "$1N121",
+        "line": 11093,
+        "name": "IO21"
+      },
+      {
+        "pin": "24",
+        "pad_id": "e76",
+        "net": "LED",
+        "line": 11094,
+        "name": "IO47"
+      },
+      {
+        "pin": "25",
+        "pad_id": "e77",
+        "net": "FG",
+        "line": 11095,
+        "name": "IO48"
+      },
+      {
+        "pin": "26",
+        "pad_id": "e78",
+        "net": "",
+        "line": 11096,
+        "name": "IO45"
+      },
+      {
+        "pin": "27",
+        "pad_id": "e79",
+        "net": "BOOT",
+        "line": 11097,
+        "name": "IO0"
+      },
+      {
+        "pin": "28",
+        "pad_id": "e80",
+        "net": "",
+        "line": 11098,
+        "name": "IO35"
+      },
+      {
+        "pin": "29",
+        "pad_id": "e81",
+        "net": "",
+        "line": 11099,
+        "name": "IO36"
+      },
+      {
+        "pin": "30",
+        "pad_id": "e82",
+        "net": "",
+        "line": 11100,
+        "name": "IO37"
+      },
+      {
+        "pin": "31",
+        "pad_id": "e83",
+        "net": "USB",
+        "line": 11101,
+        "name": "IO38"
+      },
+      {
+        "pin": "32",
+        "pad_id": "e84",
+        "net": "KEY6",
+        "line": 11102,
+        "name": "IO39"
+      },
+      {
+        "pin": "33",
+        "pad_id": "e85",
+        "net": "",
+        "line": 11103,
+        "name": "IO40"
+      },
+      {
+        "pin": "34",
+        "pad_id": "e86",
+        "net": "",
+        "line": 11104,
+        "name": "IO41"
+      },
+      {
+        "pin": "35",
+        "pad_id": "e87",
+        "net": "",
+        "line": 11105,
+        "name": "IO42"
+      },
+      {
+        "pin": "36",
+        "pad_id": "e88",
+        "net": "RXD",
+        "line": 11106,
+        "name": "RXD0"
+      },
+      {
+        "pin": "37",
+        "pad_id": "e89",
+        "net": "TXD",
+        "line": 11107,
+        "name": "TXD0"
+      },
+      {
+        "pin": "38",
+        "pad_id": "e90",
+        "net": "",
+        "line": 11108,
+        "name": "IO2"
+      },
+      {
+        "pin": "39",
+        "pad_id": "e91",
+        "net": "BAT_SENSE",
+        "line": 11109,
+        "name": "IO1"
+      },
+      {
+        "pin": "40",
+        "pad_id": "e92",
+        "net": "GND",
+        "line": 11110,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e93",
+        "net": "GND",
+        "line": 11111,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e94",
+        "net": "GND",
+        "line": 11112,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e95",
+        "net": "GND",
+        "line": 11113,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e96",
+        "net": "GND",
+        "line": 11114,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e97",
+        "net": "GND",
+        "line": 11115,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e98",
+        "net": "GND",
+        "line": 11116,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e99",
+        "net": "GND",
+        "line": 11117,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e100",
+        "net": "GND",
+        "line": 11118,
+        "name": "GND"
+      },
+      {
+        "pin": "41",
+        "pad_id": "e101",
+        "net": "GND",
+        "line": 11119,
+        "name": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 5227,
+    "schematic_id": "3f9a92330ddec586",
+    "pcb_id": "0e8b3af569411255",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "3V3",
+        "line": 10421,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10422,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "title": "FCC0402X105K100AT",
+    "manufacturer_part": "FCC0402X105K100AT",
+    "schematic_line": 5257,
+    "schematic_id": "ca52225ba75ff617",
+    "pcb_id": "2ca829b96592c52e",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "EN",
+        "line": 10428,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10429,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R1",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 5282,
+    "schematic_id": "2670b72fcfdeb3e6",
+    "pcb_id": "4200b3caff7f719e",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "EN",
+        "line": 10728,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10729,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW1",
+    "title": "TS-1187F-1516",
+    "manufacturer_part": "TS-1187F-1516",
+    "schematic_line": 5309,
+    "schematic_id": "9b73f1a034016d34",
+    "pcb_id": "1fd163ea22eae13a",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e12",
+        "net": "GND",
+        "line": 10978,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e13",
+        "net": "",
+        "line": 10979,
+        "name": "2"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e14",
+        "net": "",
+        "line": 10980,
+        "name": "3"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e15",
+        "net": "$1N7",
+        "line": 10981,
+        "name": "4"
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 5319,
+    "schematic_id": "d4aa13d24516d04d",
+    "pcb_id": "3b415262c7c58d0d",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10435,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N7",
+        "line": 10436,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R2",
+    "title": "FRC0402F0000TS",
+    "manufacturer_part": "FRC0402F0000TS",
+    "schematic_line": 5372,
+    "schematic_id": "02a7fd0b21910123",
+    "pcb_id": "561813a0e2161f61",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "EN",
+        "line": 10734,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N7",
+        "line": 10735,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "U4",
+    "title": "ME6209A33PG",
+    "manufacturer_part": "ME6209A33PG",
+    "schematic_line": 5467,
+    "schematic_id": "72317dbe6c1b23a4",
+    "pcb_id": "b9eec327ee4fd42a",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e10",
+        "net": "GND",
+        "line": 11164,
+        "name": "VSS"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e11",
+        "net": "3V3",
+        "line": 11165,
+        "name": "VOUT"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "5V",
+        "line": 11166,
+        "name": "VIN"
+      }
+    ]
+  },
+  {
+    "ref": "U5",
+    "title": "ME2188A50PG",
+    "manufacturer_part": "ME2188A50PG",
+    "schematic_line": 5623,
+    "schematic_id": "75b76f3902660f50",
+    "pcb_id": "9267c45d21240dc9",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e10",
+        "net": "GND",
+        "line": 11172,
+        "name": "GND"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e11",
+        "net": "$1N34",
+        "line": 11173,
+        "name": "LX"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "5V",
+        "line": 11174,
+        "name": "VOUT"
+      }
+    ]
+  },
+  {
+    "ref": "C12",
+    "title": "ERG16V100M5X11",
+    "manufacturer_part": "ERG16V100M5X11",
+    "schematic_line": 5672,
+    "schematic_id": "828afa371b767c7f",
+    "pcb_id": "ebc4b3319b17b152",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 10491,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e14",
+        "net": "5V",
+        "line": 10492,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C5",
+    "title": "FCC0402X106M6R3AT",
+    "manufacturer_part": "FCC0402X106M6R3AT",
+    "schematic_line": 5754,
+    "schematic_id": "da2c61b257684d6e",
+    "pcb_id": "01378ce29b905442",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "VIN",
+        "line": 10442,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10443,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C6",
+    "title": "FCC0402X105K100AT",
+    "manufacturer_part": "FCC0402X105K100AT",
+    "schematic_line": 5768,
+    "schematic_id": "e906eb6ce2375093",
+    "pcb_id": "ddb865872eb8bff8",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "VIN",
+        "line": 10449,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10450,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C7",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 5800,
+    "schematic_id": "f5ca4c5ca96941a7",
+    "pcb_id": "c9abc6e507332785",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "VIN",
+        "line": 10456,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10457,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C8",
+    "title": "FCC0402X106M6R3AT",
+    "manufacturer_part": "FCC0402X106M6R3AT",
+    "schematic_line": 5828,
+    "schematic_id": "a4854d2170f715c1",
+    "pcb_id": "0ff3632cb5b4c5a5",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "5V",
+        "line": 10463,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10464,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C9",
+    "title": "FCC0402X106M6R3AT",
+    "manufacturer_part": "FCC0402X106M6R3AT",
+    "schematic_line": 5839,
+    "schematic_id": "1d3f0c2cd9c18030",
+    "pcb_id": "c18a86e79f7dd73a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "3V3",
+        "line": 10470,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10471,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "U2",
+    "title": "CI1303",
+    "manufacturer_part": "CI1303",
+    "schematic_line": 5851,
+    "schematic_id": "c1001f11db02c14d",
+    "pcb_id": "a4ad5b046100c244",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e52",
+        "net": "$1N61",
+        "line": 11124,
+        "name": "AVDD"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e53",
+        "net": "$1N63",
+        "line": 11125,
+        "name": "VIN5V"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e54",
+        "net": "$1N66",
+        "line": 11126,
+        "name": "VDD33"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e55",
+        "net": "$1N67",
+        "line": 11127,
+        "name": "VDD11"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e56",
+        "net": "GND",
+        "line": 11128,
+        "name": "GND"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e57",
+        "net": "",
+        "line": 11129,
+        "name": "XIN"
+      },
+      {
+        "pin": "7",
+        "pad_id": "e58",
+        "net": "",
+        "line": 11130,
+        "name": "XOUT"
+      },
+      {
+        "pin": "8",
+        "pad_id": "e59",
+        "net": "GND",
+        "line": 11131,
+        "name": "GND"
+      },
+      {
+        "pin": "9",
+        "pad_id": "e60",
+        "net": "$1N76",
+        "line": 11132,
+        "name": "PA2"
+      },
+      {
+        "pin": "10",
+        "pad_id": "e61",
+        "net": "$1N77",
+        "line": 11133,
+        "name": "PA3"
+      },
+      {
+        "pin": "11",
+        "pad_id": "e62",
+        "net": "",
+        "line": 11134,
+        "name": "PA5"
+      },
+      {
+        "pin": "12",
+        "pad_id": "e63",
+        "net": "$1N240",
+        "line": 11135,
+        "name": "PA4"
+      },
+      {
+        "pin": "13",
+        "pad_id": "e64",
+        "net": "",
+        "line": 11136,
+        "name": "PA6"
+      },
+      {
+        "pin": "14",
+        "pad_id": "e65",
+        "net": "$1N103",
+        "line": 11137,
+        "name": "PB5"
+      },
+      {
+        "pin": "15",
+        "pad_id": "e66",
+        "net": "$1N102",
+        "line": 11138,
+        "name": "PB6"
+      },
+      {
+        "pin": "16",
+        "pad_id": "e67",
+        "net": "$1N58",
+        "line": 11139,
+        "name": "AIN2"
+      },
+      {
+        "pin": "17",
+        "pad_id": "e68",
+        "net": "HPOUT",
+        "line": 11140,
+        "name": "HPOUT"
+      },
+      {
+        "pin": "18",
+        "pad_id": "e69",
+        "net": "",
+        "line": 11141,
+        "name": "MICPR"
+      },
+      {
+        "pin": "19",
+        "pad_id": "e70",
+        "net": "",
+        "line": 11142,
+        "name": "MICNR"
+      },
+      {
+        "pin": "20",
+        "pad_id": "e71",
+        "net": "MICN_L",
+        "line": 11143,
+        "name": "MICNL"
+      },
+      {
+        "pin": "21",
+        "pad_id": "e72",
+        "net": "MICP_L",
+        "line": 11144,
+        "name": "MICPL"
+      },
+      {
+        "pin": "22",
+        "pad_id": "e73",
+        "net": "MICBIAS",
+        "line": 11145,
+        "name": "MICBIAS"
+      },
+      {
+        "pin": "23",
+        "pad_id": "e74",
+        "net": "$1N69",
+        "line": 11146,
+        "name": "VCM"
+      },
+      {
+        "pin": "24",
+        "pad_id": "e75",
+        "net": "GND",
+        "line": 11147,
+        "name": "AGND"
+      }
+    ]
+  },
+  {
+    "ref": "U3",
+    "title": "FM8002A",
+    "manufacturer_part": "FM8002A",
+    "schematic_line": 5862,
+    "schematic_id": "4eec489297e1be83",
+    "pcb_id": "edb3ce92bd04861f",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e25",
+        "net": "$1N245",
+        "line": 11152,
+        "name": "SHUTDOWN"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e26",
+        "net": "$1N43",
+        "line": 11153,
+        "name": "BYPASS"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e27",
+        "net": "$1N43",
+        "line": 11154,
+        "name": "+IN"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e28",
+        "net": "$1N45",
+        "line": 11155,
+        "name": "-IN"
+      },
+      {
+        "pin": "8",
+        "pad_id": "e29",
+        "net": "$1N49",
+        "line": 11156,
+        "name": "VO2"
+      },
+      {
+        "pin": "7",
+        "pad_id": "e30",
+        "net": "GND",
+        "line": 11157,
+        "name": "GND"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e31",
+        "net": "5V",
+        "line": 11158,
+        "name": "VDD"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e32",
+        "net": "$1N48",
+        "line": 11159,
+        "name": "VO1"
+      }
+    ]
+  },
+  {
+    "ref": "MIC1",
+    "title": "MIC-4013-G-G00",
+    "manufacturer_part": "MIC-4013-G-G00",
+    "schematic_line": 5872,
+    "schematic_id": "d89c6a11c980877a",
+    "pcb_id": "77a8990a204856b2",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e8",
+        "net": "$1N36",
+        "line": 10705,
+        "name": "+"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e9",
+        "net": "$1N37",
+        "line": 10706,
+        "name": "-"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e10",
+        "net": "$1N37",
+        "line": 10707,
+        "name": "-"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e11",
+        "net": "$1N37",
+        "line": 10708,
+        "name": "-"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N37",
+        "line": 10709,
+        "name": "-"
+      }
+    ]
+  },
+  {
+    "ref": "R3",
+    "title": "FRC0402F2201TS",
+    "manufacturer_part": "FRC0402F2201TS",
+    "schematic_line": 5882,
+    "schematic_id": "11c19eb4411baf3d",
+    "pcb_id": "e7cf02a8ec142c2f",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N36",
+        "line": 10740,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "MICBIAS",
+        "line": 10741,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R4",
+    "title": "FRC0402F2201TS",
+    "manufacturer_part": "FRC0402F2201TS",
+    "schematic_line": 5892,
+    "schematic_id": "feb4922110021ffc",
+    "pcb_id": "3c293512aa290b17",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N37",
+        "line": 10746,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 10747,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C10",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 5902,
+    "schematic_id": "91484a8db9f31dc8",
+    "pcb_id": "fb0b9e82d583a216",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "MICP_L",
+        "line": 10477,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N36",
+        "line": 10478,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C11",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 5929,
+    "schematic_id": "3bbf906f45f9dda2",
+    "pcb_id": "cf3675e6f42a83a4",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "MICN_L",
+        "line": 10484,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N37",
+        "line": 10485,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C13",
+    "title": "CC0402JRNPO9BN330",
+    "manufacturer_part": "CC0402JRNPO9BN330",
+    "schematic_line": 6001,
+    "schematic_id": "03c5e0e7fc4139bd",
+    "pcb_id": "b67a8aacb21e12da",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "$1N36",
+        "line": 10497,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N37",
+        "line": 10498,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C14",
+    "title": "FCC0402X105K100AT",
+    "manufacturer_part": "FCC0402X105K100AT",
+    "schematic_line": 6016,
+    "schematic_id": "6682bab008dfba27",
+    "pcb_id": "f97a1aad2dc8f38d",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "$1N43",
+        "line": 10504,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10505,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R5",
+    "title": "0402WGF2202TCE",
+    "manufacturer_part": "0402WGF2202TCE",
+    "schematic_line": 6066,
+    "schematic_id": "34c669cc172f3151",
+    "pcb_id": "055cb8b0e8766d1c",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N48",
+        "line": 10752,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N45",
+        "line": 10753,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R6",
+    "title": "FRC0402F4701TS",
+    "manufacturer_part": "FRC0402F4701TS",
+    "schematic_line": 6077,
+    "schematic_id": "0e4f9c2b49142ae7",
+    "pcb_id": "81a117406af0de45",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N45",
+        "line": 10758,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N251",
+        "line": 10759,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C16",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6117,
+    "schematic_id": "08cd07182d36a3e4",
+    "pcb_id": "f596ece9c813a625",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "5V",
+        "line": 10514,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10515,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW4",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 6156,
+    "schematic_id": "c7b6c0c6e6562ce1",
+    "pcb_id": "e3ec5660800b04d0",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N49",
+        "line": 11002,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "$1N48",
+        "line": 11003,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11004,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11005,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "C17",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6252,
+    "schematic_id": "4a28a6c00c78ff71",
+    "pcb_id": "dc5dd43336118ccb",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10522,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N61",
+        "line": 10523,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C18",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6284,
+    "schematic_id": "5c567f7a3d34fe54",
+    "pcb_id": "9e2308222b4923e4",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10529,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N63",
+        "line": 10530,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R7",
+    "title": "FRC0402F4R70TS",
+    "manufacturer_part": "FRC0402F4R70TS",
+    "schematic_line": 6298,
+    "schematic_id": "d06345620e344758",
+    "pcb_id": "36ea820de3af670a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N63",
+        "line": 10764,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "5V",
+        "line": 10765,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "D1",
+    "title": "SMF6.0A_C2688146",
+    "manufacturer_part": "SMF6.0A",
+    "schematic_line": 6311,
+    "schematic_id": "40ebfc87a83d1912",
+    "pcb_id": "86e5ce4e451fb444",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 10655,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e14",
+        "net": "5V",
+        "line": 10656,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C19",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6357,
+    "schematic_id": "5fa3539ac96d8d65",
+    "pcb_id": "56050d8f3b6de8aa",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10536,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N66",
+        "line": 10537,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C20",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6367,
+    "schematic_id": "d63fdf5fc3a0b0f4",
+    "pcb_id": "09b660b5f524f0c9",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "$1N67",
+        "line": 10543,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10544,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C21",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6409,
+    "schematic_id": "3861bec2e590fa6b",
+    "pcb_id": "06042eab62ad6eab",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10550,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "MICBIAS",
+        "line": 10551,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C22",
+    "title": "CGA0402X5R475M250GT",
+    "manufacturer_part": "CGA0402X5R475M250GT",
+    "schematic_line": 6419,
+    "schematic_id": "7a1dd630f59fc11c",
+    "pcb_id": "61ef0d53c904583a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10557,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N69",
+        "line": 10558,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "H1",
+    "title": "LAIL-PZ2.54-4P-L",
+    "manufacturer_part": "LAIL-PZ2.54-4P-L",
+    "schematic_line": 6460,
+    "schematic_id": "9dc7365b516ca7f0",
+    "pcb_id": "9edb3b7025c9775c",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N204",
+        "line": 10673,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e14",
+        "net": "GND",
+        "line": 10674,
+        "name": "2"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e15",
+        "net": "$1N105",
+        "line": 10675,
+        "name": "3"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e16",
+        "net": "$1N104",
+        "line": 10676,
+        "name": "4"
+      }
+    ]
+  },
+  {
+    "ref": "R8",
+    "title": "FRC0402F1000TS",
+    "manufacturer_part": "FRC0402F1000TS",
+    "schematic_line": 6510,
+    "schematic_id": "89be820430f84433",
+    "pcb_id": "ef1513d4c14b32a1",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N76",
+        "line": 10770,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "1303TX",
+        "line": 10771,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R9",
+    "title": "FRC0402F4700TS",
+    "manufacturer_part": "FRC0402F4700TS",
+    "schematic_line": 6521,
+    "schematic_id": "7c282cff02071c61",
+    "pcb_id": "29b039308bf200ec",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N77",
+        "line": 10776,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "1303RX",
+        "line": 10777,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "L2",
+    "title": "SLW4020S220MST",
+    "manufacturer_part": "SLW4020S220MST",
+    "schematic_line": 6568,
+    "schematic_id": "b60bfb9096c1c853",
+    "pcb_id": "a66faa89e9a10609",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e9",
+        "net": "$1N34",
+        "line": 10693,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e10",
+        "net": "VIN",
+        "line": 10694,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "U6",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 6578,
+    "schematic_id": "b4a38cd356981759",
+    "pcb_id": "be3e1e787f697e32",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "VBAT",
+        "line": 11180,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11181,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11182,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11183,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "Q1",
+    "title": "AO3415",
+    "manufacturer_part": "AO3415",
+    "schematic_line": 6679,
+    "schematic_id": "4704f8db9c50a079",
+    "pcb_id": "072b59799a480c80",
+    "pins": [
+      {
+        "pin": "3",
+        "pad_id": "e4",
+        "net": "VIN",
+        "line": 10714,
+        "name": "D"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e5",
+        "net": "VBAT",
+        "line": 10715,
+        "name": "S"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e6",
+        "net": "$1N88",
+        "line": 10716,
+        "name": "G"
+      }
+    ]
+  },
+  {
+    "ref": "R10",
+    "title": "FRC0402F5101TS",
+    "manufacturer_part": "FRC0402F5101TS",
+    "schematic_line": 6689,
+    "schematic_id": "8de98a4d8637af6f",
+    "pcb_id": "e596378ca435d092",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "VBAT",
+        "line": 10782,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N88",
+        "line": 10783,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "D2",
+    "title": "1N4148W_C81598",
+    "manufacturer_part": "1N4148W",
+    "schematic_line": 6703,
+    "schematic_id": "37626ae1a1abb81e",
+    "pcb_id": "e2e8a7f413b003af",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N88",
+        "line": 10661,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N95",
+        "line": 10662,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "D3",
+    "title": "1N4148W_C81598",
+    "manufacturer_part": "1N4148W",
+    "schematic_line": 6714,
+    "schematic_id": "4a8dec662e605526",
+    "pcb_id": "035588a1cea24950",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "IO15",
+        "line": 10667,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N95",
+        "line": 10668,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "U7",
+    "title": "AO3416",
+    "manufacturer_part": "AO3416",
+    "schematic_line": 6734,
+    "schematic_id": "42bd0f2f3919cb16",
+    "pcb_id": "e64b4134739fa07b",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e9",
+        "net": "$1N97",
+        "line": 11188,
+        "name": "G"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e10",
+        "net": "GND",
+        "line": 11189,
+        "name": "S"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e11",
+        "net": "$1N88",
+        "line": 11190,
+        "name": "D"
+      }
+    ]
+  },
+  {
+    "ref": "SW2",
+    "title": "TS-1187F-1516",
+    "manufacturer_part": "TS-1187F-1516",
+    "schematic_line": 6766,
+    "schematic_id": "d6cc70821dadc790",
+    "pcb_id": "d87b2e5c827d7abd",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e12",
+        "net": "$1N95",
+        "line": 10986,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e13",
+        "net": "",
+        "line": 10987,
+        "name": "2"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e14",
+        "net": "",
+        "line": 10988,
+        "name": "3"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e15",
+        "net": "GND",
+        "line": 10989,
+        "name": "4"
+      }
+    ]
+  },
+  {
+    "ref": "R11",
+    "title": "FRC0402F1001TS",
+    "manufacturer_part": "FRC0402F1001TS",
+    "schematic_line": 6828,
+    "schematic_id": "f5f0ada932ef7e8a",
+    "pcb_id": "cca89131732da1f5",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "IO16",
+        "line": 10788,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N97",
+        "line": 10789,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R12",
+    "title": "FRC0402F1000TS",
+    "manufacturer_part": "FRC0402F1000TS",
+    "schematic_line": 6884,
+    "schematic_id": "13546908b53e57bd",
+    "pcb_id": "7de4b09afe592a06",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N104",
+        "line": 10794,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N103",
+        "line": 10795,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R13",
+    "title": "FRC0402F4700TS",
+    "manufacturer_part": "FRC0402F4700TS",
+    "schematic_line": 6913,
+    "schematic_id": "b4c7d7da47cd7b50",
+    "pcb_id": "19a0c59a8e7b92b7",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N105",
+        "line": 10800,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N102",
+        "line": 10801,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "CARD1",
+    "title": "TF PUSH",
+    "manufacturer_part": "TF PUSH",
+    "schematic_line": 6960,
+    "schematic_id": "b5d91cfc2f87c8d2",
+    "pcb_id": "5e43e6611afbb603",
+    "pins": [
+      {
+        "pin": "8",
+        "pad_id": "e27",
+        "net": "SD_D1",
+        "line": 10638,
+        "name": "DAT1"
+      },
+      {
+        "pin": "7",
+        "pad_id": "e28",
+        "net": "SD_D0",
+        "line": 10639,
+        "name": "DAT0"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e29",
+        "net": "GND",
+        "line": 10640,
+        "name": "VSS"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e30",
+        "net": "$1N128",
+        "line": 10641,
+        "name": "CLX"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e31",
+        "net": "3V3",
+        "line": 10642,
+        "name": "VDD"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e32",
+        "net": "SD_CMD",
+        "line": 10643,
+        "name": "CMD"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e33",
+        "net": "SD_D3",
+        "line": 10644,
+        "name": "CD/DAT3"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e34",
+        "net": "SD_D2",
+        "line": 10645,
+        "name": "DAT2"
+      },
+      {
+        "pin": "CD",
+        "pad_id": "e35",
+        "net": "TF_CD",
+        "line": 10646,
+        "name": "CD"
+      },
+      {
+        "pin": "10",
+        "pad_id": "e36",
+        "net": "GND",
+        "line": 10647,
+        "name": "10"
+      },
+      {
+        "pin": "11",
+        "pad_id": "e37",
+        "net": "GND",
+        "line": 10648,
+        "name": "11"
+      },
+      {
+        "pin": "12",
+        "pad_id": "e38",
+        "net": "GND",
+        "line": 10649,
+        "name": "12"
+      },
+      {
+        "pin": "13",
+        "pad_id": "e39",
+        "net": "GND",
+        "line": 10650,
+        "name": "13"
+      }
+    ]
+  },
+  {
+    "ref": "C23",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 7052,
+    "schematic_id": "097a4e317d2aef7f",
+    "pcb_id": "06173af0a24b7b65",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "TF_CD",
+        "line": 10564,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10565,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R20",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7102,
+    "schematic_id": "ecbe1212e9910578",
+    "pcb_id": "1aad5b5a0b0530bc",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N117",
+        "line": 10842,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "SD_D0",
+        "line": 10843,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R21",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7117,
+    "schematic_id": "1e288c99a810d0ab",
+    "pcb_id": "61a7b1f26efa458f",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N119",
+        "line": 10848,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "SD_D1",
+        "line": 10849,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R22",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7136,
+    "schematic_id": "660897d58f6c3c07",
+    "pcb_id": "6e1a3d59800c7ce2",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N121",
+        "line": 10854,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "SD_D2",
+        "line": 10855,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R23",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7155,
+    "schematic_id": "ad6a8413e7463bea",
+    "pcb_id": "87df4f9a86d51d34",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N123",
+        "line": 10860,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "SD_D3",
+        "line": 10861,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R24",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7174,
+    "schematic_id": "7615646fbcdef248",
+    "pcb_id": "d0f4b8e21d60ac01",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N125",
+        "line": 10866,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "SD_CMD",
+        "line": 10867,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C24",
+    "title": "FCC0402X106M6R3AT",
+    "manufacturer_part": "FCC0402X106M6R3AT",
+    "schematic_line": 7217,
+    "schematic_id": "f11a1e9865cc9505",
+    "pcb_id": "aedd96b240cb195a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10571,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "3V3",
+        "line": 10572,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C25",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 7245,
+    "schematic_id": "d52b70b94427a0a4",
+    "pcb_id": "fbadb55b8166b42a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10578,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "3V3",
+        "line": 10579,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW3",
+    "title": "TS-1187F-1516",
+    "manufacturer_part": "TS-1187F-1516",
+    "schematic_line": 7339,
+    "schematic_id": "de59d66ebf154040",
+    "pcb_id": "49a531589e12e5ab",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e12",
+        "net": "BOOT",
+        "line": 10994,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e13",
+        "net": "",
+        "line": 10995,
+        "name": "2"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e14",
+        "net": "",
+        "line": 10996,
+        "name": "3"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e15",
+        "net": "GND",
+        "line": 10997,
+        "name": "4"
+      }
+    ]
+  },
+  {
+    "ref": "R26",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 7375,
+    "schematic_id": "0e9230d83d97dba9",
+    "pcb_id": "69805fb0e5fcf781",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "BOOT",
+        "line": 10878,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10879,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "H2",
+    "title": "LAIL-PZ2.54-6P-L",
+    "manufacturer_part": "LAIL-PZ2.54-6P-L",
+    "schematic_line": 7439,
+    "schematic_id": "ef23eba90223417b",
+    "pcb_id": "e27c3df65ffeb49a",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e15",
+        "net": "3V3",
+        "line": 10682,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e16",
+        "net": "GND",
+        "line": 10683,
+        "name": "2"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e17",
+        "net": "TXD",
+        "line": 10684,
+        "name": "3"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e18",
+        "net": "RXD",
+        "line": 10685,
+        "name": "4"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e19",
+        "net": "EN",
+        "line": 10686,
+        "name": "5"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e20",
+        "net": "BOOT",
+        "line": 10687,
+        "name": "6"
+      }
+    ]
+  },
+  {
+    "ref": "R25",
+    "title": "FRC0402F22R0TS",
+    "manufacturer_part": "FRC0402F22R0TS",
+    "schematic_line": 7549,
+    "schematic_id": "e2171bd5ca164409",
+    "pcb_id": "adb28ad438d44ea5",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_CLK",
+        "line": 10872,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N128",
+        "line": 10873,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW8",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 7604,
+    "schematic_id": "e89395bda3ed79da",
+    "pcb_id": "b62f7f171ee6272f",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY2",
+        "line": 11034,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11035,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11036,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11037,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "SW9",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 7647,
+    "schematic_id": "97d5d68a13209faf",
+    "pcb_id": "55615c90d5c8794b",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY3",
+        "line": 11042,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11043,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11044,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11045,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "SW5",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 7689,
+    "schematic_id": "70b41c1d81daccb2",
+    "pcb_id": "ae989a9f197940ae",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY4",
+        "line": 11010,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11011,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11012,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11013,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "SW6",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 7731,
+    "schematic_id": "c5c9ab89436f3b79",
+    "pcb_id": "b4a0068c72c3b574",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY5",
+        "line": 11018,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11019,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11020,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11021,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "SW7",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 7773,
+    "schematic_id": "5421e0f93ed4bac5",
+    "pcb_id": "5188a00bad82f94f",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY1",
+        "line": 11026,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11027,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11028,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11029,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "R19",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8201,
+    "schematic_id": "df181027f6008f91",
+    "pcb_id": "606008258c288194",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_D2",
+        "line": 10836,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10837,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R14",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8263,
+    "schematic_id": "85de32a2496c60b1",
+    "pcb_id": "f667f69357654d43",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_D3",
+        "line": 10806,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10807,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R15",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8292,
+    "schematic_id": "c4a95aaaa7cf4d80",
+    "pcb_id": "4ec1b54fba993b27",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_CMD",
+        "line": 10812,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10813,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R16",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8321,
+    "schematic_id": "605003b469f54379",
+    "pcb_id": "5512d7acc6e7de29",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_D0",
+        "line": 10818,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10819,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R17",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8350,
+    "schematic_id": "7db6fe9670674cf5",
+    "pcb_id": "f70306c4b7f813ff",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "SD_D1",
+        "line": 10824,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10825,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R18",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8379,
+    "schematic_id": "02f54356fe8e021a",
+    "pcb_id": "7bdcae194f610466",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "TF_CD",
+        "line": 10830,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "3V3",
+        "line": 10831,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW10",
+    "title": "ZX-ZH1.5-2PWT",
+    "manufacturer_part": "ZX-ZH1.5-2PWT",
+    "schematic_line": 8433,
+    "schematic_id": "6043d065b8999ac3",
+    "pcb_id": "4c86f7c43b898b3d",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY6",
+        "line": 11050,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11051,
+        "name": "2"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e20",
+        "net": "GND",
+        "line": 11052,
+        "name": "4"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e21",
+        "net": "GND",
+        "line": 11053,
+        "name": "3"
+      }
+    ]
+  },
+  {
+    "ref": "C1",
+    "title": "FCC0805X226M250FT",
+    "manufacturer_part": "FCC0805X226M250FT",
+    "schematic_line": 8599,
+    "schematic_id": "bc298ae6d3727b78",
+    "pcb_id": "937698c3de24fcd6",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e15",
+        "net": "3V3",
+        "line": 10415,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e16",
+        "net": "GND",
+        "line": 10416,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R27",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8629,
+    "schematic_id": "661a75e65a917548",
+    "pcb_id": "0f00f6847989ab89",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10884,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY1",
+        "line": 10885,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R28",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8659,
+    "schematic_id": "b7d7117ab28fab82",
+    "pcb_id": "48f9b8f3d119d788",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10890,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY2",
+        "line": 10891,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R29",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8689,
+    "schematic_id": "eb0f6be0da2af23a",
+    "pcb_id": "1834d2ce18b9be84",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10896,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY3",
+        "line": 10897,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R30",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8719,
+    "schematic_id": "e4b15f60727f5491",
+    "pcb_id": "6626c507870ae12d",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10902,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY4",
+        "line": 10903,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R31",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8748,
+    "schematic_id": "1d3f0361873eceb1",
+    "pcb_id": "ac771328026354a9",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10908,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY5",
+        "line": 10909,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R32",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 8777,
+    "schematic_id": "e898445a74526fb5",
+    "pcb_id": "f0ebd2b17da6d534",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "3V3",
+        "line": 10914,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "KEY6",
+        "line": 10915,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C26",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8806,
+    "schematic_id": "98ea816693c51357",
+    "pcb_id": "5fac791149372848",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10585,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY6",
+        "line": 10586,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C27",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8834,
+    "schematic_id": "5fd6377e4de669f9",
+    "pcb_id": "9fb1d4fa856c7f13",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10592,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY5",
+        "line": 10593,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C28",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8861,
+    "schematic_id": "6bcd496d8533dd89",
+    "pcb_id": "e0a92317e3876b2f",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10599,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY4",
+        "line": 10600,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C29",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8888,
+    "schematic_id": "e326430540469d98",
+    "pcb_id": "0cc43b50f163a7e1",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10606,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY3",
+        "line": 10607,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C30",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8915,
+    "schematic_id": "d71501236636cef3",
+    "pcb_id": "d340d460dc89a49b",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10613,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY2",
+        "line": 10614,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C31",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 8942,
+    "schematic_id": "8f376b2438df61be",
+    "pcb_id": "1996d8343a5fe184",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 10620,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "KEY1",
+        "line": 10621,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "SW11",
+    "title": "ZX-ZH1.5-3PWT",
+    "manufacturer_part": "ZX-ZH1.5-3PWT",
+    "schematic_line": 9029,
+    "schematic_id": "ec5a01dfc9a6996e",
+    "pcb_id": "e832e667abc9c2ba",
+    "pins": [
+      {
+        "pin": "5",
+        "pad_id": "e19",
+        "net": "GND",
+        "line": 11058,
+        "name": "5"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e20",
+        "net": "5V",
+        "line": 11059,
+        "name": "3"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e21",
+        "net": "$1N224",
+        "line": 11060,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e22",
+        "net": "GND",
+        "line": 11061,
+        "name": "1"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e23",
+        "net": "GND",
+        "line": 11062,
+        "name": "4"
+      }
+    ]
+  },
+  {
+    "ref": "R36",
+    "title": "FRC0402F1001TS",
+    "manufacturer_part": "FRC0402F1001TS",
+    "schematic_line": 9099,
+    "schematic_id": "f271c5169a0c1499",
+    "pcb_id": "698df54f05ae0d22",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N231",
+        "line": 10931,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "FG",
+        "line": 10932,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "LED1",
+    "title": "GL0603UG01",
+    "manufacturer_part": "GL0603UG01",
+    "schematic_line": 9135,
+    "schematic_id": "636e6da376a40a32",
+    "pcb_id": "a44720b32cce2043",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e21",
+        "net": "$1N231",
+        "line": 10699,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e22",
+        "net": "GND",
+        "line": 10700,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "R38",
+    "title": "FRC0402F1003TS",
+    "manufacturer_part": "FRC0402F1003TS",
+    "schematic_line": 9172,
+    "schematic_id": "4597a15f357036c2",
+    "pcb_id": "433dc81d6752e088",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "BAT_SENSE",
+        "line": 10941,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "VIN",
+        "line": 10942,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R39",
+    "title": "FRC0402F1003TS",
+    "manufacturer_part": "FRC0402F1003TS",
+    "schematic_line": 9183,
+    "schematic_id": "45d450196dd45801",
+    "pcb_id": "9ff873a7f3cfa675",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "BAT_SENSE",
+        "line": 10948,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 10949,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C33",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 9201,
+    "schematic_id": "58bfffc7b0e5e4df",
+    "pcb_id": "5b986a698543aa82",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "BAT_SENSE",
+        "line": 10630,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 10631,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R40",
+    "title": "FRC0402F2201TS",
+    "manufacturer_part": "FRC0402F2201TS",
+    "schematic_line": 9287,
+    "schematic_id": "ceaea5eb0218e044",
+    "pcb_id": "8a304fcfdd1491ad",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N240",
+        "line": 10954,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N241",
+        "line": 10955,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R41",
+    "title": "FRC0402F2201TS",
+    "manufacturer_part": "FRC0402F2201TS",
+    "schematic_line": 9316,
+    "schematic_id": "b8805b49fc01d90d",
+    "pcb_id": "a1255287c86c231a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N241",
+        "line": 10960,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 10961,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "TPPG",
+    "title": "Test-Point",
+    "manufacturer_part": null,
+    "schematic_line": 9356,
+    "schematic_id": "ac8bcf2a7e7f1e40",
+    "pcb_id": "effb06d1d2a2cc64",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e2",
+        "net": "$1N241",
+        "line": 11067,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R33",
+    "title": "FRC0402F1001TS",
+    "manufacturer_part": "FRC0402F1001TS",
+    "schematic_line": 9385,
+    "schematic_id": "acf0b823f7c794fb",
+    "pcb_id": "f3b0ff6d4da48299",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "MUTE",
+        "line": 10920,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N58",
+        "line": 10921,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "Q2",
+    "title": "S8050_C20069125",
+    "manufacturer_part": "S8050",
+    "schematic_line": 9421,
+    "schematic_id": "716def5a14a4c84c",
+    "pcb_id": "1e318ff100778a39",
+    "pins": [
+      {
+        "pin": "3",
+        "pad_id": "e4",
+        "net": "$1N245",
+        "line": 10721,
+        "name": "C"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e5",
+        "net": "GND",
+        "line": 10722,
+        "name": "E"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e6",
+        "net": "MUTE",
+        "line": 10723,
+        "name": "B"
+      }
+    ]
+  },
+  {
+    "ref": "R42",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 9444,
+    "schematic_id": "6d8b250cd4ed07ed",
+    "pcb_id": "e0b11da75ce0b766",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "5V",
+        "line": 10966,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N245",
+        "line": 10967,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R43",
+    "title": "FRC0402F3300TS",
+    "manufacturer_part": "FRC0402F3300TS",
+    "schematic_line": 9499,
+    "schematic_id": "92d9c05f765f04ec",
+    "pcb_id": "f1de05de0d7d9fc7",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "LED",
+        "line": 10972,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N224",
+        "line": 10973,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "USB1",
+    "title": "LCK-TCF832-L735YL-G1",
+    "manufacturer_part": "LCK-TCF832-L735YL-G1",
+    "schematic_line": 9533,
+    "schematic_id": "9be829cf7a365dd2",
+    "pcb_id": "f78b759c2ba7633b",
+    "pins": [
+      {
+        "pin": "B1A12",
+        "pad_id": "e30",
+        "net": "GND",
+        "line": 11574,
+        "name": "GND"
+      },
+      {
+        "pin": "B4A9",
+        "pad_id": "e31",
+        "net": "VBUS",
+        "line": 11575,
+        "name": "VBUS"
+      },
+      {
+        "pin": "B5",
+        "pad_id": "e32",
+        "net": "$1N268",
+        "line": 11576,
+        "name": "CC2"
+      },
+      {
+        "pin": "A8",
+        "pad_id": "e33",
+        "net": "",
+        "line": 11577,
+        "name": "SBU1"
+      },
+      {
+        "pin": "B6",
+        "pad_id": "e34",
+        "net": "",
+        "line": 11578,
+        "name": "DP2"
+      },
+      {
+        "pin": "A7",
+        "pad_id": "e35",
+        "net": "",
+        "line": 11579,
+        "name": "DN1"
+      },
+      {
+        "pin": "A6",
+        "pad_id": "e36",
+        "net": "",
+        "line": 11580,
+        "name": "DP1"
+      },
+      {
+        "pin": "B7",
+        "pad_id": "e37",
+        "net": "",
+        "line": 11581,
+        "name": "DN2"
+      },
+      {
+        "pin": "A5",
+        "pad_id": "e38",
+        "net": "$1N267",
+        "line": 11582,
+        "name": "CC1"
+      },
+      {
+        "pin": "B8",
+        "pad_id": "e39",
+        "net": "",
+        "line": 11583,
+        "name": "SBU2"
+      },
+      {
+        "pin": "A4B9",
+        "pad_id": "e40",
+        "net": "VBUS",
+        "line": 11584,
+        "name": "VBUS"
+      },
+      {
+        "pin": "A1B12",
+        "pad_id": "e41",
+        "net": "GND",
+        "line": 11585,
+        "name": "GND"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e42",
+        "net": "GND",
+        "line": 11586,
+        "name": "EH"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e43",
+        "net": "GND",
+        "line": 11587,
+        "name": "EH"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e44",
+        "net": "GND",
+        "line": 11588,
+        "name": "EH"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e45",
+        "net": "GND",
+        "line": 11589,
+        "name": "EH"
+      }
+    ]
+  },
+  {
+    "ref": "U8",
+    "title": "CN3085",
+    "manufacturer_part": "CN3085",
+    "schematic_line": 9543,
+    "schematic_id": "344fc59e229215bb",
+    "pcb_id": "ccd214595a61700c",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e5",
+        "net": "GND",
+        "line": 11557,
+        "name": "TEMP"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e6",
+        "net": "$1N262",
+        "line": 11558,
+        "name": "ISET"
+      },
+      {
+        "pin": "3",
+        "pad_id": "e7",
+        "net": "GND",
+        "line": 11559,
+        "name": "GND"
+      },
+      {
+        "pin": "4",
+        "pad_id": "e8",
+        "net": "VBUS",
+        "line": 11560,
+        "name": "VIN"
+      },
+      {
+        "pin": "8",
+        "pad_id": "e9",
+        "net": "$1N260",
+        "line": 11561,
+        "name": "FB"
+      },
+      {
+        "pin": "7",
+        "pad_id": "e10",
+        "net": "$1N255",
+        "line": 11562,
+        "name": "CHRG#"
+      },
+      {
+        "pin": "6",
+        "pad_id": "e11",
+        "net": "$1N253",
+        "line": 11563,
+        "name": "RC"
+      },
+      {
+        "pin": "5",
+        "pad_id": "e12",
+        "net": "VBAT",
+        "line": 11564,
+        "name": "BAT"
+      },
+      {
+        "pin": "9",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 11565,
+        "name": "EP"
+      },
+      {
+        "pin": "e14",
+        "pad_id": "e14",
+        "net": "GND",
+        "line": 11566,
+        "name": null
+      },
+      {
+        "pin": "e15",
+        "pad_id": "e15",
+        "net": "GND",
+        "line": 11567,
+        "name": null
+      },
+      {
+        "pin": "e16",
+        "pad_id": "e16",
+        "net": "GND",
+        "line": 11568,
+        "name": null
+      },
+      {
+        "pin": "e17",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 11569,
+        "name": null
+      }
+    ]
+  },
+  {
+    "ref": "C15",
+    "title": "RVT1H1R0M0405_C72491",
+    "manufacturer_part": "RVT1H1R0M0405",
+    "schematic_line": 9553,
+    "schematic_id": "ac3c4aeec03b1706",
+    "pcb_id": "777af2722f2c6cf5",
+    "pins": [
+      {
+        "pin": "1",
+        "pad_id": "e17",
+        "net": "VBUS",
+        "line": 11440,
+        "name": "1"
+      },
+      {
+        "pin": "2",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 11441,
+        "name": "2"
+      }
+    ]
+  },
+  {
+    "ref": "R35",
+    "title": "FRC0402F4704TS",
+    "manufacturer_part": "FRC0402F4704TS",
+    "schematic_line": 9563,
+    "schematic_id": "bbc312dfd81b070a",
+    "pcb_id": "52c9ec644e973387",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "VBUS",
+        "line": 11503,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N253",
+        "line": 11504,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C32",
+    "title": "FCC0805X225K250FT",
+    "manufacturer_part": "FCC0805X225K250FT",
+    "schematic_line": 9573,
+    "schematic_id": "0a0bb283ffdde9a5",
+    "pcb_id": "75fda1f661a7deed",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e15",
+        "net": "$1N253",
+        "line": 11446,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e16",
+        "net": "GND",
+        "line": 11447,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R37",
+    "title": "FRC0402F3300TS",
+    "manufacturer_part": "FRC0402F3300TS",
+    "schematic_line": 9599,
+    "schematic_id": "e9fd1adebc082e81",
+    "pcb_id": "3799e586789935c0",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "VBUS",
+        "line": 11509,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N254",
+        "line": 11510,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "LED2",
+    "title": "GL0603UG01",
+    "manufacturer_part": "GL0603UG01",
+    "schematic_line": 9609,
+    "schematic_id": "6351f0c9bafc99b4",
+    "pcb_id": "9f989ce073331d39",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e21",
+        "net": "$1N254",
+        "line": 11491,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e22",
+        "net": "$1N255",
+        "line": 11492,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "C35",
+    "title": "FCC0402X106M6R3AT",
+    "manufacturer_part": "FCC0402X106M6R3AT",
+    "schematic_line": 9660,
+    "schematic_id": "9012214e78fa8029",
+    "pcb_id": "3303e3a1c673d18a",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "VBAT",
+        "line": 11459,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "GND",
+        "line": 11460,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R44",
+    "title": "0402WGF2612TCE",
+    "manufacturer_part": "0402WGF2612TCE",
+    "schematic_line": 9706,
+    "schematic_id": "9f1404c4bb7e9d10",
+    "pcb_id": "bc5273bc9c43fc8b",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "VBAT",
+        "line": 11515,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N260",
+        "line": 11516,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R45",
+    "title": "FRC0402F1002TS",
+    "manufacturer_part": "FRC0402F1002TS",
+    "schematic_line": 9726,
+    "schematic_id": "63ba8cf9da1ce170",
+    "pcb_id": "8059f8dde59787ec",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "GND",
+        "line": 11521,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "$1N260",
+        "line": 11522,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R46",
+    "title": "FRC1206F8R20TS",
+    "manufacturer_part": "FRC1206F8R20TS",
+    "schematic_line": 9771,
+    "schematic_id": "1e46a6f6c99cad11",
+    "pcb_id": "a552533d5f72a477",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e11",
+        "net": "$1N262",
+        "line": 11527,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e12",
+        "net": "GND",
+        "line": 11528,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R47",
+    "title": "FRC1206F8R20TS",
+    "manufacturer_part": "FRC1206F8R20TS",
+    "schematic_line": 9782,
+    "schematic_id": "c9f320655f8f3d19",
+    "pcb_id": "6dfae56d761ec328",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e11",
+        "net": "GND",
+        "line": 11533,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e12",
+        "net": "$1N262",
+        "line": 11534,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R48",
+    "title": "FRC0402F5101TS",
+    "manufacturer_part": "FRC0402F5101TS",
+    "schematic_line": 9852,
+    "schematic_id": "46091decf8fe08d8",
+    "pcb_id": "f34b924ecd98295d",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N267",
+        "line": 11539,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 11540,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "R49",
+    "title": "FRC0402F5101TS",
+    "manufacturer_part": "FRC0402F5101TS",
+    "schematic_line": 9881,
+    "schematic_id": "7f99101ba172e113",
+    "pcb_id": "03076f4e377c9569",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "$1N268",
+        "line": 11545,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 11546,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "D4",
+    "title": "SS14F_C18199203",
+    "manufacturer_part": "SS14F",
+    "schematic_line": 10007,
+    "schematic_id": "c5621074f4570783",
+    "pcb_id": "fc1a7140757159e3",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e5",
+        "net": "VBUS",
+        "line": 11473,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e6",
+        "net": "5V",
+        "line": 11474,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "D5",
+    "title": "SMF5.0A_C19077497",
+    "manufacturer_part": "SMF5.0A",
+    "schematic_line": 10017,
+    "schematic_id": "de0df367d7f6cd5a",
+    "pcb_id": "72731b85df898ced",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e8",
+        "net": "GND",
+        "line": 11479,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e9",
+        "net": "VBUS",
+        "line": 11480,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "R50",
+    "title": "FRC0402F1003TS",
+    "manufacturer_part": "FRC0402F1003TS",
+    "schematic_line": 10062,
+    "schematic_id": "f03d5fefb03570eb",
+    "pcb_id": "b4cfa0ba7d65d74b",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "VBUS",
+        "line": 11551,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "USB",
+        "line": 11552,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C36",
+    "title": "FCC0402B104K160AT",
+    "manufacturer_part": "FCC0402B104K160AT",
+    "schematic_line": 10078,
+    "schematic_id": "c8453b54165bf549",
+    "pcb_id": "51d6721c8a83b6e9",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "GND",
+        "line": 11466,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "USB",
+        "line": 11467,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "D6",
+    "title": "SS14F_C18199203",
+    "manufacturer_part": "SS14F",
+    "schematic_line": 10159,
+    "schematic_id": "e6e00d2722763c97",
+    "pcb_id": "48a8766222781d0c",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e5",
+        "net": "$1N204",
+        "line": 11485,
+        "name": "A"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e6",
+        "net": "5V",
+        "line": 11486,
+        "name": "K"
+      }
+    ]
+  },
+  {
+    "ref": "R34",
+    "title": "FRC0402F1503TS",
+    "manufacturer_part": "FRC0402F1503TS",
+    "schematic_line": 10170,
+    "schematic_id": "1fa07f9e5e0c6183",
+    "pcb_id": "3b499a28e7ebbc0e",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e12",
+        "net": "USB",
+        "line": 11497,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e13",
+        "net": "GND",
+        "line": 11498,
+        "name": "1"
+      }
+    ]
+  },
+  {
+    "ref": "C34",
+    "title": "FCC0402X105K100AT",
+    "manufacturer_part": "FCC0402X105K100AT",
+    "schematic_line": 10181,
+    "schematic_id": "6bf3848407a9af4c",
+    "pcb_id": "e76bba6c32a7612f",
+    "pins": [
+      {
+        "pin": "2",
+        "pad_id": "e17",
+        "net": "HPOUT",
+        "line": 11452,
+        "name": "2"
+      },
+      {
+        "pin": "1",
+        "pad_id": "e18",
+        "net": "$1N251",
+        "line": 11453,
+        "name": "1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "archive_and_profile.py",
+      "bytes": 7258,
+      "sha256": "9032bccfa7d4976e07074c36155ec5b79ec0401704b0e6a9e1b8cecc713c24ea"
+    },
+    {
+      "path": "board-profile.observed.json",
+      "bytes": 4562,
+      "sha256": "2412996b23f7827da554ee9fa06cd36f1312ed9c53381fd4ebce03cbb48a31e0"
+    },
+    {
+      "path": "components.json",
+      "bytes": 223069,
+      "sha256": "ff60700044f3cfc50931eddc4b69ae99e40d7c4b51e26983500bdba2e395316c"
+    },
+    {
+      "path": "electrical-review-points.json",
+      "bytes": 1077,
+      "sha256": "04ffbf4165843e113a000a2bf51029ee18c9d0eca9a3e8b4b967f5c5375ae36e"
+    },
+    {
+      "path": "input-manifest.json",
+      "bytes": 1320,
+      "sha256": "e5f3673efb5f1e24ad66dc7819b44452efa3ac8048771c7afc1b106c3fd429bd"
+    },
+    {
+      "path": "inputs/3D_Board1_PCB1_2026-11-14.step",
+      "bytes": 33638049,
+      "sha256": "b3961cdf3cfe205e6f7b9111e7020b1c1b80194f6147733bec5462fb85302566"
+    },
+    {
+      "path": "inputs/PCB_Board1_PCB1_2026-11-14.png",
+      "bytes": 402851,
+      "sha256": "5fe8bb7ca13da12e2f48a0ecb8b58b4199e2e22904ab49facf3d6ef214261331"
+    },
+    {
+      "path": "inputs/二代_AI机芯_2026-11-14.epro2",
+      "bytes": 784409,
+      "sha256": "a9e3bb8e2c79c00c9edb556863675853d9c9ece7eb082c296ce49fa5b58ce8ed"
+    },
+    {
+      "path": "parse-integrity.json",
+      "bytes": 453,
+      "sha256": "9a9f1c5fb4408b3d960b0e8ab9c4e41cf7ee649385a0a7e33d21901c31804247"
+    },
+    {
+      "path": "parsed-docs.json",
+      "bytes": 4192110,
+      "sha256": "6049f64863febe52070f6df42a2c6719926eb0ff73ca1977dbc7ca65acfa4157"
+    },
+    {
+      "path": "pin-net-table.json",
+      "bytes": 81716,
+      "sha256": "3f8b32742c6e6f0fc2d0416733f8d274b6671bac7f9a6b43e16b6aea880020df"
+    },
+    {
+      "path": "services-contract.draft.json",
+      "bytes": 4123,
+      "sha256": "d156fff36793f297e5b00ad2081e5afed67b0486b5117793f325f6d952c65f23"
+    },
+    {
+      "path": "step-board-geometry.json",
+      "bytes": 742,
+      "sha256": "058913f9934fb2c5a59409e917d32e2d8fb48686f1227eb599b9d3bd02dc0de8"
+    },
+    {
+      "path": "硬件软件颗粒度对齐.md",
+      "bytes": 14063,
+      "sha256": "5de0e3515697eb5b34e765c546846c59f7ebedd60274c14b74a2953c46f93f0c"
+    }
+  ],
+  "count": 14,
+  "originals_modified": false,
+  "hardware_tested": false
+}

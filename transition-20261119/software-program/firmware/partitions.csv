@@ -1,0 +1,11 @@
+# 二代 3.1 板分区草案（16MB flash）
+# 依据：上游 mmrt 实测 ASR 权重 9.8MB（int8）/ 5.85MB（int4），TTS int8 权重 0.34MB，
+# G2P 词表 3.4MB。默认按 int8；余量不足改 int4（契约 §11 决策点 D-1）。
+# Name,     Type, SubType, Offset,   Size,     Flags
+nvs,        data, nvs,     0x9000,   0x6000,
+phy_init,   data, phy,     0xf000,   0x1000,
+factory,    app,  factory, 0x10000,  0x200000,
+asr_model,  data, 0x40,    0x210000, 0x9C0000,
+tts_model,  data, 0x41,    0xBD0000, 0x60000,
+g2p_lex,    data, 0x42,    0xC30000, 0x360000,
+storage,    data, spiffs,  0xF90000, 0x70000,

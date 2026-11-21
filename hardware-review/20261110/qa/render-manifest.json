@@ -1,0 +1,17 @@
+{
+  "docx_sha256": "38b149f3d5ab2cc4a3c28e595ed351a7cf6779932b3084c40a7bd690f0fdb30e",
+  "pdf_sha256": "ce378e2ab6075c1785946077023546fb0d3126699b8af2b4052e020998907f36",
+  "render_engine": "Microsoft Word native isolated process then packaged render_docx.py rasterizer",
+  "reason": "canonical renderer first attempt failed: LibreOffice soffice.exe not on PATH; no bundled Windows LibreOffice",
+  "page_count": 6,
+  "pages": [
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-1.png",
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-2.png",
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-3.png",
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-4.png",
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-5.png",
+    "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\qa\\pages-38b149f3d5\\page-6.png"
+  ],
+  "visual_review": "passed_all_6_pages",
+  "visual_findings": "No title rule, clipping, overlaps, missing Chinese glyphs or orphan table header; latest 6 pages reviewed individually."
+}

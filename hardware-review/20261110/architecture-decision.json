@@ -1,0 +1,20 @@
+{
+  "decision_date": "2026-11-10",
+  "decision_source": "owner explicitly selected text storage",
+  "card_primary_content": "text_question_answer_mapping_and_indexes",
+  "card_nominal_bytes": 16000000000,
+  "runtime": "offline",
+  "asr_family": "CI13",
+  "asr_specific_model_owner": "hardware_team",
+  "full_text_output_verified": false,
+  "retrieval_mcu": "hardware_team_to_select",
+  "retrieval_algorithm": "must satisfy entity/facet/negation/context requirements; not frozen to current CPU BGE",
+  "output": "answer_text_to_local_TTS",
+  "per_answer_prerecorded_audio_required": false,
+  "TTS_model_voice_and_location": "hardware_team_to_confirm",
+  "TTS_engine_verified_on_board": false,
+  "same_chip_ASR_TTS_assumed": false,
+  "english_product": "separate monolingual later phase; capabilities must be independently verified",
+  "generative_LLM_in_gen2": false,
+  "board_release_verified": false
+}

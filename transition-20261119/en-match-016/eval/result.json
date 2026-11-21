@@ -1,0 +1,297 @@
+{
+ "rows": [
+  {
+   "kind": "pos",
+   "phrase": "what is craz mas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is cremas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "wadees cresmas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "wat is crez mass",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "w is craz mass",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "wot cras mas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is craz mass",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is crisms",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is crismas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "why do people celebrate craz mas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "tell me about craz mas",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what does craz mas mean",
+   "expected": "christmas",
+   "decision": "christmas.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is holloween",
+   "expected": "halloween",
+   "decision": "halloween.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is hallowen",
+   "expected": "halloween",
+   "decision": "halloween.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "tell me about hallowen",
+   "expected": "halloween",
+   "decision": "halloween.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "pos",
+   "phrase": "what is hlloween",
+   "expected": "halloween",
+   "decision": "halloween.meaning.1",
+   "repaired": true,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a cross",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is the mass",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a crema",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a crime",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a mask",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is music",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a car",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a story",
+   "decision": "fallback.unclear",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a gift",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is snow",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a tree",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a hen",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is heaven",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is hollow",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a castle",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a horse",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a cat",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a pumpkin",
+   "decision": "fallback.knowledge",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "tell me about school",
+   "decision": "fallback.unclear",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "what is a christmas tree",
+   "decision": "christmas.tree.1",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "play a christmas song later",
+   "decision": "fallback.clarify",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "play craz mas music",
+   "decision": "music.button_help",
+   "repaired": false,
+   "ok": true
+  },
+  {
+   "kind": "neg",
+   "phrase": "read a story about a crime",
+   "decision": "fallback.unclear",
+   "repaired": false,
+   "ok": true
+  }
+ ],
+ "failures": [],
+ "positives": 16,
+ "negatives": 23,
+ "passed": 39
+}

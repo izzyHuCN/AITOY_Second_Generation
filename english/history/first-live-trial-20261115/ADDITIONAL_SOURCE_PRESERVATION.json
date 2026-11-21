@@ -1,0 +1,12 @@
+{
+  "native/host_engine.c": {
+    "sha256": "ebc44f4c7bd6a088fbc609924faec5fbdae10057117abeb39dbc2989b2b77f19",
+    "verified_exact_prior_manifest": true,
+    "method": "Reverse local KWS binding additions then verify exact SHA256 against pre-trial delivery manifest"
+  },
+  "build.py": {
+    "sha256": "33d32730985439b750ec90413696bb218711f8e105a93fecd42e276c927ad069",
+    "verified_exact_prior_manifest": true,
+    "method": "Reverse local KWS binding additions then verify exact SHA256 against pre-trial delivery manifest"
+  }
+}

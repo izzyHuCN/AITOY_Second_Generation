@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>二代 AI 机芯 2.0 硬件问题确认单</title>
+<style>
+:root{--ink:#1a1c1f;--muted:#6b7280;--line:#e3e6ea;--p0:#c0392b;--p1:#c47f17;--p2:#3b6ea5;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+.page{max-width:960px;margin:24px auto;background:var(--bg);padding:40px 44px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:24px;margin:0 0 6px;letter-spacing:.3px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 4px}
+.lead{border-left:3px solid var(--p0);padding:10px 14px;background:#fbf3f2;margin:18px 0 8px;font-size:14px}
+h2{font-size:18px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:15px;margin:18px 0 8px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0 6px}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#f7f8fa;font-weight:600;white-space:nowrap}
+td.c{white-space:nowrap;font-weight:600}
+.tag{display:inline-block;font-size:11px;color:#fff;border-radius:3px;padding:1px 6px;margin-right:4px;vertical-align:1px}
+.p0{background:var(--p0)}.p1{background:var(--p1)}.p2{background:var(--p2)}
+ul{margin:6px 0 6px 20px;padding:0}li{margin:3px 0}
+code{background:#f2f3f5;border-radius:3px;padding:1px 5px;font-size:12.5px;font-family:Consolas,monospace}
+.note{background:#f7f8fa;border:1px solid var(--line);border-radius:4px;padding:12px 14px;font-size:13.5px}
+.small{color:var(--muted);font-size:12.5px}
+footer{margin-top:28px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media print{body{background:#fff}.page{box-shadow:none;margin:0;max-width:none;padding:12mm 12mm}h2{page-break-after:avoid}table{page-break-inside:auto}}
+</style></head><body><div class="page">
+
+<h1>二代 AI 机芯 2.0 — 硬件问题确认单</h1>
+<p class="meta">日期：2026-11-18　对象：AI机芯_2.0.epro2（2026-11-18 版）　提出方：软件/固件侧</p>
+<p class="meta">依据：PCB 网表（重建，76 网络 / 47 位号 / 221 条位号-网络记录）、BOM_Board1_PCB1_2026-11-18、InteractiveBOM（LCSC 全参数）、2.0 渲染图、3D STEP</p>
+<p class="meta">口径：只读分析，<strong>未上电、未接电池、未量测</strong>；电流/效率/续航按器件手册典型值估算，请以实板回填</p>
+
+<div class="lead"><strong>总体结论：</strong>架构方向与当前英文软件方案一致，可作 EVT 基线（S3 直连 ES8311 + PA_EN 归 S3 + 4 位 SDIO TF + 双键/独立电源键 + 1S 锂电）；但<strong>电源链路是硬伤</strong>，5V 升压 300 mA 且停产，同时供 2 W 功放与 1 A 降压必然塌陷；电池/充电链路另有 3 处会让整机"用不了"。</div>
+
+<h2>一、P0：不改不建议下单</h2>
+<table>
+<tr><th>#</th><th>问题</th><th>判断依据（可查）</th><th>后果</th><th>建议改法</th></tr>
+<tr><td class="c"><span class="tag p0">P0-1</span></td><td><strong>5V 升压功率不足且已停产</strong></td><td>U5 = ME2188A50PG（LCSC C236770），标称 <strong>300 mA</strong>、状态<strong>停产</strong>；下游 U3 FM8002A（2 W/4 Ω，峰值约 0.7 A）+ U16 SY8088（1 A，供 S3+TF+codec）；L2 22 µH 仅 620 mA 额定 / 1.05 A 饱和</td><td>不放音时 5V 已需约 140 mA；一放音即超限 → 5V 塌陷 → 3V3 跟跌 → S3 复位 / 音频断续。2 W 峰值需 0.47 A，物理上不够</td><td>换 ≥1.5 A 升压（TPS61023 / SY7088 / SGM6603-5.0 / FP6291 级），L2 换 ≥2 A；或 3V3 改电池直供 buck-boost（TPS63020 级），5V 只给功放</td></tr>
+<tr><td class="c"><span class="tag p0">P0-2</span></td><td><strong>无电池保护</strong></td><td>全板无 DW01A/8205A 一类保护 IC；TP4056 只做充电管理，放电侧无过放/过流保护</td><td>过放损坏电芯、鼓包风险；儿童产品不可接受</td><td>电池包必须自带 PCM 保护板（写入采购规格），或板上加保护 IC</td></tr>
+<tr><td class="c"><span class="tag p0">P0-3</span></td><td><strong>充电依赖 10 kΩ NTC，否则永久拒充</strong></td><td>TP4056 TEMP 分压 R8 4.7 k 上拉 VCC、R9 47 k 下拉；无 NTC 时 TEMP≈91 % VCC &gt; 80 % 门限 → 判"过冷"、充电挂起</td><td>采购到不带 NTC 的电池包 → 整机充不进电，现象酷似"坏板"</td><td>电池必须 10 kΩ NTC（B≈3950）三线；现分压对应充电窗口约 <strong>11–48 °C</strong>（fail-safe 合理，写清即可）</td></tr>
+</table>
+
+<h2>二、P1：首版前应解决</h2>
+<table>
+<tr><th>#</th><th>问题</th><th>依据</th><th>影响</th><th>建议</th></tr>
+<tr><td class="c"><span class="tag p1">P1-1</span></td><td><strong>无电源路径管理</strong></td><td>插 USB 时 D4(SS14F) 把 VBUS 直接接到 5V 轨；TP4056 无输入限流</td><td>系统峰值约 1.1 A 从 USB 口取，超 500 mA 充电器能力 → 跌落/复位；边充边用发烫、充电周期反复</td><td>换带 power-path 的充电 IC（BQ24074/BQ25895/ETA9740 类）</td></tr>
+<tr><td class="c"><span class="tag p1">P1-2</span></td><td><strong>无硬件强制关机</strong></td><td>保持靠 IO16→U7(AO3416)→Q1(AO3415)；死机后 IO16 仍高</td><td>电池不可拆，死机只能等耗尽；电源键须按住到固件拉高 IO16，儿童轻点易"没反应"</td><td>长按 8 s 硬件断电或可触及复位孔；结构给明确按压窗口</td></tr>
+<tr><td class="c"><span class="tag p1">P1-3</span></td><td><strong>Type-C 无 D+/D−</strong></td><td>USB1(LCK-TCF832) D+/D− 未接 S3</td><td>无法 USB 烧录/拷卡，量产靠 H2 夹具，售后无法升级</td><td>接 D+/D−（S3 原生 USB）或保留 pogo 测试点</td></tr>
+<tr><td class="c"><span class="tag p1">P1-4</span></td><td><strong>3.3 V 直驱 5 V 单总线灯板</strong></td><td>IO47 → R43 330 Ω → U15；灯板 5 V 经 D1 供电</td><td>WS2812 类 V_IH≈0.7×VDD=3.5 V，3.3 V 临界偏欠 → 偶发花灯/不亮</td><td>加电平转换（74HCT1G125/2N7001T）或灯板改 3.3–4.5 V</td></tr>
+<tr><td class="c"><span class="tag p1">P1-5</span></td><td><strong>单麦、无 AEC</strong></td><td>仅 MIC1（4 mm 模拟驻极体）单端进 ES8311</td><td>放音时难可靠"打断"；儿童识别率是头号产品风险</td><td>要打断则需双麦或回声参考+AEC；不需要请在需求写明</td></tr>
+<tr><td class="c"><span class="tag p1">P1-6</span></td><td><strong>无 RTC / 时钟保持</strong></td><td>全板无 RTC，S3 内部 RTC 掉电不保</td><td>节日、生日等按日期触发的功能无法可靠实现（完全离线、无网络校时）</td><td>加 RTC（PCF8563/SD3078，带纽扣或超级电容），或明确"NVS 存时间+手动校时"并接受误差</td></tr>
+<tr><td class="c"><span class="tag p1">P1-7</span></td><td><strong>2 层板 + 顶层 3V3 整板铺铜</strong></td><td>板框 40×40 mm，仅两层；底层 GND、顶层 3V3</td><td>2 W D 类功放 + 1 A 降压 + 2.4 GHz 天线共存 → 音频噪底与 RF 风险</td><td>改 4 层（GND 完整），或功放/降压/天线区顶层改 GND</td></tr>
+<tr><td class="c"><span class="tag p1">P1-8</span></td><td><strong>外露端子无 ESD/过流保护</strong></td><td>按键(U9/U10)、灯板(U15)、喇叭(U8)、电池(U6) 端子直进 IO/功放</td><td>毛绒环境静电易打死 IO；电池线短路无保险</td><td>端子加 TVS；VBAT 串 2 A 自恢复 PTC</td></tr>
+<tr><td class="c"><span class="tag p1">P1-9</span></td><td><strong>儿童安全可达性</strong></td><td>TF 自弹式卡座（C393941）；H2 为 2.54 mm 6P 排针</td><td>"小零件/裸露针脚"，6–9 岁产品（CPSIA）需评估</td><td>结构遮挡：卡座加门或螺丝固定、排针贴膜或改内藏 pogo；TF 卡做防吞测试</td></tr>
+<tr><td class="c"><span class="tag p1">P1-10</span></td><td><strong>U1/U3 缺 3D 模型</strong></td><td>渲染与 STEP 中 U1(WROOM-1U)、U3(FM8002A SOP-8) 无实体，只剩焊盘</td><td>结构干涉、模组高度 3.1 mm、天线净空无法校核</td><td>补 3D 模型（乐鑫官方 STEP + 通用 SOP-8），见附注</td></tr>
+</table>
+
+<h2>三、P2：体验/成本</h2>
+<table>
+<tr><th>#</th><th>项</th><th>说明</th><th>建议</th></tr>
+<tr><td class="c"><span class="tag p2">P2-1</span></td><td>三颗 LED 同色</td><td>LED1/LED2/LED3 全为 GL0603UG01 翠绿；LED2/LED3 为充电/充满指示</td><td>CHRG 红、STDBY 绿</td></tr>
+<tr><td class="c"><span class="tag p2">P2-2</span></td><td>栅极上拉漏电</td><td>R10 5.1 k 开机态持续漏约 0.7 mA</td><td>改 100 k</td></tr>
+<tr><td class="c"><span class="tag p2">P2-3</span></td><td>扩展料比例高</td><td>47 位号中 45 个为 JLC 扩展料（约 $3/种，一次性约 $135）</td><td>阻容换基础库</td></tr>
+<tr><td class="c"><span class="tag p2">P2-4</span></td><td>充电流偏慢</td><td>R12=3 kΩ → 400 mA，3000 mAh 约 7.5 h</td><td>提到 550–700 mA（R12≈2 k/1.8 k）+ ESOP-8 热评估</td></tr>
+<tr><td class="c"><span class="tag p2">P2-5</span></td><td>两级变换效率</td><td>3.7→5→3.3 V，效率约 0.77</td><td>见 P0-1 方案 B（buck-boost 直供 3V3）</td></tr>
+<tr><td class="c"><span class="tag p2">P2-6</span></td><td>无电量计</td><td>BAT_SENSE 100 k/100 k 半分压（IO1），锂电平台期电压平坦</td><td>按"电压+负载模型"做低电提示，或加库仑计</td></tr>
+<tr><td class="c"><span class="tag p2">P2-7</span></td><td>模组天线</td><td>1U 为外置天线，需 IPEX + FPC</td><td>完全离线可评估 WROOM-1（PCB 天线）</td></tr>
+<tr><td class="c"><span class="tag p2">P2-8</span></td><td>麦克风偏置直取 3V3</td><td>R3 2.2 k 上拉到开关电源 3V3（C13 10 µF）</td><td>加 RC/LDO 隔离或改差分麦</td></tr>
+</table>
+
+<h2>四、请硬件同事书面确认（回执）</h2>
+<table>
+<tr><th>#</th><th>问题</th><th>答复</th></tr>
+<tr><td>1</td><td>U5 与 L2 是否已改型？5V 轨目标电流、实测纹波与塌陷点（带 0.7 A 负载）？</td><td></td></tr>
+<tr><td>2</td><td>电池型号/容量/尺寸/保护配置/NTC（B 值）；充电电流是否上调？</td><td></td></tr>
+<tr><td>3</td><td>是否加 power-path 与硬件强制关机（长按断电/复位孔）？</td><td></td></tr>
+<tr><td>4</td><td>Type-C 是否接 D+/D−，或保留 pogo？</td><td></td></tr>
+<tr><td>5</td><td>灯板器件型号、工作电压、单灯电流、总功率；数据线电平方案？</td><td></td></tr>
+<tr><td>6</td><td>是否改 4 层？音频与 RF 是否有实测（THD+N、底噪、麦灵敏度、天线效率）？</td><td></td></tr>
+<tr><td>7</td><td>FM8002A 的 +IN 与 BYP（U3 引脚 2/3）短接经 C41 偏置，是否与手册典型应用一致？R30/R31=20 k/20 k（BTL 增益约 2）能否达 2 W？</td><td></td></tr>
+<tr><td>8</td><td>结构：40×40 固定方式、声孔/麦孔、按键与电源键可达性、TF 是否用户可达、天线位置？</td><td></td></tr>
+<tr><td>9</td><td>认证计划：FCC（若启用无线）、CPSIA（美国 6–9 岁）、UN38.3？</td><td></td></tr>
+<tr><td>10</td><td>采购料号是否为 <strong>ESP32-S3-WROOM-1U-N16R8</strong>（16 MB Flash + 8 MB PSRAM）？发成 N8R2 则 6 MB 模型分区不成立</td><td></td></tr>
+</table>
+
+<h2>五、采购规格（请硬件/采购对齐）</h2>
+<h3>电池（1S 锂电）</h3>
+<ul>
+<li>3.7 V 标称 / 4.2 V 满充，<strong>单节</strong>（不可用 AA/碱性/镍氢）</li>
+<li>容量 <strong>2500–3500 mAh</strong>（2000 mAh 仅约 2.8 h 连续放音）</li>
+<li>持续放电 ≥2 A（峰值约 1.7 A）</li>
+<li><strong>必须带 PCM 保护板 + 10 kΩ NTC（B≈3950）三线</strong>，插头 <strong>MX1.25 3P</strong></li>
+<li>搜索词：<code>3.7V 3000mAh 锂电池 带保护板 10K NTC 三线 MX1.25</code>、<code>3.7V 3000mAh LiPo with PCM and 10K NTC 3-wire JST 1.25</code></li>
+</ul>
+<h3>TF 卡</h3>
+<ul>
+<li>microSDHC <strong>8 GB 主力 / 16 GB 宽裕</strong>，FAT32（32 KB 簇），Class 10 / U1 / A1，工业级宽温</li>
+<li>容量依据：现役 1.04 GB；目标 1000 篇 + 240 首 BGM <strong>全 WAV 约 3.28 GB（4 GB 只剩 70 MB）</strong>；转 128 k AAC 约 1.35 GB</li>
+<li>搜索词：<code>工业级 TF卡 8GB FAT32 Class10 U1</code>、<code>SanDisk Industrial microSD 8GB</code>、<code>Kingston Industrial microSDHC 8GB</code></li>
+</ul>
+
+<h2>六、上板后的验证顺序（每步都有止损点）</h2>
+<ul>
+<li>① 空板电源：3V3/5V 纹波；5V 带 0.7 A 负载看塌陷点（&lt;4.5 V 不通过）。</li>
+<li>② 3V3 余量：S3 满载 + TF 写入 + codec 同时动作。</li>
+<li>③ ES8311 录放：16 k 录 / 24 k 放、16 k↔24 k 切换时延、PA 静音时延（≤150 ms）、底噪与 THD+N。</li>
+<li>④ TF：4/8/16 GB 各 3–5 张，插拔 200 次 + 断电 50 次 + 满容量读校验。</li>
+<li>⑤ 系统级：RTF ≤0.5、15 分钟与 1 小时长播、充电中放音、低电关机、按键时序。</li>
+</ul>
+
+<div class="note"><strong>附注：渲染图里 U1、U3 为什么没有"芯片"</strong><br>
+不是漏贴或漏画——<strong>渲染由封装绑定的 3D 模型决定，模型缺失时只画铜箔焊盘</strong>。三项可自证：
+① 网表里 U1 有 <strong>41 个焊盘全部在网</strong>（含 pad41 散热焊盘 ×9 GND 过孔）、U3 有 <strong>8 个焊盘全部在网</strong>；
+② BOM 两位号都有 LCSC 料号（U1 = C3013946 / ESP32-S3-WROOM-1U-N16R8；U3 = C94625 / FM8002A）；
+③ <code>.epro2</code> 文档本身不含 3D 模型数据（全文件检索无 3D 字段），模型来自元件库——这两颗库里没有模型，导出 STEP 时也就一起丢了。<br>
+<strong>影响</strong>：结构干涉、模组高度（3.1 mm）、天线净空无法校核。请补：乐鑫官方 ESP32-S3-WROOM-1U 的 STEP；SOP-8 通用模型（4.9×3.9 mm，引脚跨距 6.0 mm）。</div>
+
+<footer>本单由软件/固件侧基于 .epro2 只读逆向生成，结论均可由实板五项回填修正。</footer>
+</div></body></html>

@@ -1,0 +1,93 @@
+{
+  "stories": [
+    {
+      "story_id": "S022",
+      "title": "The Tortoise and the Hare",
+      "holiday": "general",
+      "aliases": [
+        "the tortoise and the hare",
+        "the hare and the tortoise",
+        "tortoise story"
+      ],
+      "text": "common/stories/S022.txt",
+      "segments": "common/stories/S022.segments.json",
+      "author": "Aesop",
+      "source_title": "The Hare and the Tortoise",
+      "edition": "V. S. Vernon Jones English translation, 1912; Project Gutenberg 11339",
+      "original_source_sha256": "0a2e7b971b00b76164071563e7e4bfa9cf962118ef67db9259020fc7c3b83602",
+      "source_reference": "harness/en-classics-intake-002/sources/aesop11339.txt",
+      "adaptation": "faithfulabridgedEnglishsample,notverbatimoriginal",
+      "edits": "Simplified vocabulary and shortened repeated dialogue; kept teasing, race, hare sleeping, tortoise winning and source moral. Not a verbatim translation.",
+      "commercial_distribution_review": "pending_separate",
+      "human_editorial_and_listening": "pending"
+    },
+    {
+      "story_id": "S023",
+      "title": "The Lion and the Mouse",
+      "holiday": "general",
+      "aliases": [
+        "the lion and the mouse",
+        "lion and mouse",
+        "lion story"
+      ],
+      "text": "common/stories/S023.txt",
+      "segments": "common/stories/S023.segments.json",
+      "author": "Aesop",
+      "source_title": "The Lion and the Mouse",
+      "edition": "V. S. Vernon Jones English translation, 1912; Project Gutenberg 11339",
+      "original_source_sha256": "0a2e7b971b00b76164071563e7e4bfa9cf962118ef67db9259020fc7c3b83602",
+      "source_reference": "harness/en-classics-intake-002/sources/aesop11339.txt",
+      "adaptation": "faithfulabridgedEnglishsample,notverbatimoriginal",
+      "edits": "Shortened prose; softened explicit lethal-threat wording while retaining capture, release, hunter net, mouse rescue and promised help. No new ending.",
+      "commercial_distribution_review": "pending_separate",
+      "human_editorial_and_listening": "pending"
+    },
+    {
+      "story_id": "S054",
+      "title": "The Fox and the Tiger",
+      "holiday": "general",
+      "aliases": [
+        "the fox and the tiger",
+        "fox and tiger",
+        "tiger story"
+      ],
+      "text": "common/stories/S054.txt",
+      "segments": "common/stories/S054.segments.json",
+      "author": "Chinese traditional fable",
+      "source_title": "The Fox and the Tiger",
+      "edition": "The Chinese Fairy Book, Richard Wilhelm/Frederick H. Martens, 1921; Project Gutenberg 29939",
+      "original_source_sha256": "4a9de7b9026435fff34d48367b909388242f8a3c903efd100df66d270738e1ef",
+      "source_reference": "harness/en-classics-intake-002/sources/chinese29939.txt",
+      "adaptation": "faithfulabridgedEnglishsample,notverbatimoriginal",
+      "edits": "Simplified dialogue; retained this edition's human travelers, not substituted animals from another version. Kept final explanation of borrowed fear.",
+      "commercial_distribution_review": "pending_separate",
+      "human_editorial_and_listening": "pending"
+    },
+    {
+      "story_id": "S060",
+      "title": "The Proud Fox and the Crab",
+      "holiday": "general",
+      "aliases": [
+        "the proud fox and the crab",
+        "the fox and the crab",
+        "fox and crab",
+        "crab story"
+      ],
+      "text": "common/stories/S060.txt",
+      "segments": "common/stories/S060.segments.json",
+      "author": "Chinese fable; Mary Hayes Davis and Chow-Leung collection",
+      "source_title": "The Proud Fox and the Crab",
+      "edition": "Chinese Fables and Folk Stories, 1908; Project Gutenberg 74897",
+      "original_source_sha256": "3a68b198cd8278b1abeb61c717125f4b1b7a20437021a646c68b48be21dc96cf",
+      "source_reference": "harness/en-classics-intake-002/sources/chinese74897.txt",
+      "adaptation": "faithfulabridgedEnglishsample,notverbatimoriginal",
+      "edits": "Abridged repeated insults and size debate; kept fox's consent to weighting his tail, crab holding tail, race, and fox's shame. Does not add friendship/apology absent from source. Native dictionary rejects went; final sentence shortened to retain shame without the departure clause. First failure preserved.",
+      "commercial_distribution_review": "pending_separate",
+      "human_editorial_and_listening": "pending"
+    }
+  ],
+  "voice_id": "en_us_e12nano",
+  "engine_abi": "babytalk-citrinet-int4+nano-e12-fixedpcm-v1",
+  "content_version": "EN-PROTOTYPE-001",
+  "usage": "private_prototype_not_child_or_commercial_accepted"
+}

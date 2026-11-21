@@ -1,0 +1,120 @@
+{
+  "updated_at": "2026-11-15T10:30:16.477868+08:00",
+  "phase": "ready_for_user_parent_launch_single_visible_demo",
+  "task": "BabyTalk English offline PC demo",
+  "write_scope": "C:/AITOY_NEW/Second_Generation/english",
+  "source_pins": {
+    "BabyTalk": "25c9a73b1d54a48b649b781572ac37fdad761d80",
+    "sanoTTS": "18e26b2b365bff41d211e516b0760021451438f1"
+  },
+  "required_engines": {
+    "asr": "same-source C stt_core + MMRT + CTC Citrinet int4",
+    "tts": "sanoTTS nano en_us_e12nano, actual dictionary normalization and synthesis"
+  },
+  "stages": {
+    "source_verification": "passed_pinned_archives_model_and_voice_blob_hashes",
+    "independent_environment": "passed_independent_python312_venv",
+    "host_c_build": "passed_actual_native_DLL",
+    "real_wav_asr": "passed_human_prerecorded_go_forward_ten_meters",
+    "new_text_nano_tts": "passed_new_text_actual_24khz_synthesis_and_device_playback",
+    "english_24point_library": "passed_24_topics_72_variants_6_domains_and_24_native_syntheses",
+    "microphone_loop": "implemented_default_capture_playback_cancel_single_instance_verified_live_20_pending",
+    "real_user_20turns": "pending_actual_user",
+    "runtime_independence": "passed_isolated_runtime_copy_python_I_real_ASR_read_library_nano"
+  },
+  "commands": [
+    "python3.12 -m venv english/.venv",
+    "english/.venv/Scripts/python -m pip install sounddevice==0.5.3 numpy==2.3.4",
+    "english/.venv/Scripts/python -B -X utf8 english/build.py",
+    "english/run.ps1 -Devices",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/probe_audio.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/checks.py",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/demo.py --wav english/samples/goforward.wav --output english/output/pipeline_answer.wav",
+    "english/.venv/Scripts/python.exe -B -X utf8 english/verify_independence.py"
+  ],
+  "failures": [
+    {
+      "operation": "GitHub LLVM release metadata API",
+      "reason": "HTTP403 rate limit",
+      "resolution": "official pinned release asset direct download succeeded"
+    },
+    {
+      "operation": "24 answer nano coverage",
+      "reason": "closest is OOV in gold dictionary",
+      "resolution": "Sun answer rewritten as two simple factual sentences; all24 synthesized"
+    },
+    {
+      "operation": "first context check",
+      "reason": "Quoted stop was normalized before direct control decision",
+      "resolution": "Quote scope precedes command matching; quoted stop tests now pass"
+    }
+  ],
+  "source_hashes": {
+    "manifest": "SOURCE_HASHES.json",
+    "files": 3324
+  },
+  "model_hashes": {
+    "citrinet256_int4.mmrt": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+    "SANOTTS_FRONT_BLOB": {
+      "bytes": 175456,
+      "sha256": "ec5538b3bb079dcff880ed2dcbd94f2a7587669cf05ad44844dcca50dcb4273b"
+    },
+    "SANOTTS_DEC_BLOB": {
+      "bytes": 164224,
+      "sha256": "5d7fef542537263392cac522daf10b0e5039309d7985ef4e74bdced06a583c97"
+    }
+  },
+  "runtime_network_required": false,
+  "real_user_20turns_status": "pending_no_actual_user_interaction_yet",
+  "next": "Parent launches one visible run.ps1 window; user speaks Hello Buddy and conducts actual20 rounds/listening review. No resident audio process left by this chat.",
+  "downloads": {
+    "downloads\\babytalk.zip": {
+      "bytes": 27176076,
+      "sha256": "bb35bc862d4c8eea0527acaf470234db8ca812a067d9eb6fb82c07db6f9a4430"
+    },
+    "downloads\\llvm-mingw-20261104-ucrt-x86_64.zip": {
+      "bytes": 191037046,
+      "sha256": "552191b5754c49a5a20723276a6fc56541ea1922c4c50b7b669022333fc1b40f"
+    },
+    "downloads\\sanoTTS.zip": {
+      "bytes": 161070116,
+      "sha256": "166860faffd5f174d450a16943452a9b1088c9354f18a453aa075ec2019f824a"
+    }
+  },
+  "checks": {
+    "command": "C:/AITOY_NEW/Second_Generation/english/.venv/Scripts/python.exe -B -X utf8 C:/AITOY_NEW/Second_Generation/english/checks.py",
+    "result": "14 tests passed",
+    "text_variants": 72,
+    "semantic_boundaries": 34,
+    "unknown_or_unsupported": 16,
+    "actor_time_recipient_context": 15,
+    "native_24_answer_syntheses": 24,
+    "evidence": "reports/check-evidence.json"
+  },
+  "audio_devices": {
+    "default_input_id": 1,
+    "default_output_id": 4,
+    "both": "HECATE GM400",
+    "capture_and_playback_released": true,
+    "demo_pid": null
+  },
+  "startup_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/AITOY_NEW/Second_Generation/english/run.ps1\" -Log20Turns",
+  "runtime_evidence": [
+    "reports/native-smoke.json",
+    "reports/check-evidence.json",
+    "reports/model-verification.json",
+    "reports/audio-device-probe.json",
+    "SOURCE_HASHES.json",
+    "downloads/PROVENANCE.json",
+    "reports/runtime-independence.json"
+  ],
+  "not_accepted": [
+    "actual_user20turns",
+    "subjective_voice_quality",
+    "target_children_and_noise_accuracy",
+    "ESP32_deployment",
+    "physical_TF",
+    "hardware_power_memory"
+  ],
+  "compiler": "LLVM-MinGW20261104 / clang23.1.5 / x86_64-w64-windows-gnu"
+}

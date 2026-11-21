@@ -1,0 +1,67 @@
+{
+  "stories": [
+    {
+      "story_id": "lantern_path",
+      "title": "The Lantern Path",
+      "holiday": "christmas",
+      "aliases": [
+        "lantern path",
+        "the lantern path",
+        "lantern story"
+      ],
+      "text": "common/stories/lantern_path.txt",
+      "segments": "common/stories/lantern_path.segments.json",
+      "source": "Original English story authored by Codex for this project,2026-11-15",
+      "rights": "Machine-assisted original text; no claim of exclusive copyright or third-party adaptation license",
+      "adapted_classic": false
+    },
+    {
+      "story_id": "blue_scarf",
+      "title": "The Blue Scarf",
+      "holiday": "christmas",
+      "aliases": [
+        "blue scarf",
+        "the blue scarf",
+        "scarf story"
+      ],
+      "text": "common/stories/blue_scarf.txt",
+      "segments": "common/stories/blue_scarf.segments.json",
+      "source": "Original English story authored by Codex for this project,2026-11-15",
+      "rights": "Machine-assisted original text; no claim of exclusive copyright or third-party adaptation license",
+      "adapted_classic": false
+    },
+    {
+      "story_id": "kind_pumpkin",
+      "title": "The Kind Pumpkin",
+      "holiday": "halloween",
+      "aliases": [
+        "kind pumpkin",
+        "the kind pumpkin",
+        "pumpkin story"
+      ],
+      "text": "common/stories/kind_pumpkin.txt",
+      "segments": "common/stories/kind_pumpkin.segments.json",
+      "source": "Original English story authored by Codex for this project,2026-11-15",
+      "rights": "Machine-assisted original text; no claim of exclusive copyright or third-party adaptation license",
+      "adapted_classic": false
+    },
+    {
+      "story_id": "owl_bridge",
+      "title": "The Owl Bridge",
+      "holiday": "halloween",
+      "aliases": [
+        "owl bridge",
+        "the owl bridge",
+        "owl story"
+      ],
+      "text": "common/stories/owl_bridge.txt",
+      "segments": "common/stories/owl_bridge.segments.json",
+      "source": "Original English story authored by Codex for this project,2026-11-15",
+      "rights": "Machine-assisted original text; no claim of exclusive copyright or third-party adaptation license",
+      "adapted_classic": false
+    }
+  ],
+  "voice_id": "en_us_e12nano",
+  "engine_abi": "babytalk-citrinet-int4+nano-e12-fixedpcm-v1",
+  "content_version": "EN-HOLIDAY-001-v1"
+}

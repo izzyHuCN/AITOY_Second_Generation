@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "content_version": "EN-HOLIDAY-002-v1",
+  "voice_id": "en_us_e12nano",
+  "prompts": {
+    "open": {
+      "text": "Hello! I am ready to chat.",
+      "segments": [
+        {
+          "text": "Hello!",
+          "sha256": "334d016f755cd6dc58c53a86e183882f8ec14f52fb05345887c8a5edd42c87b7",
+          "pause_ms": 100,
+          "phoneme_ids": [
+            1,
+            22,
+            42,
+            26,
+            54,
+            15,
+            4,
+            2
+          ],
+          "phoneme_text_sha256": "334d016f755cd6dc58c53a86e183882f8ec14f52fb05345887c8a5edd42c87b7",
+          "phoneme_profile": "pinned_nano_g2p_numpy_build_v1",
+          "samples": 28160,
+          "PCM_sha256": "a608c0f97b1710385db3c06fc920144134c02260f4c2a2a4b0494843f1a2738f"
+        },
+        {
+          "text": "I am ready to chat.",
+          "sha256": "2b072c62bb892e9ffb91a6a5a22c6b8336e5ceb0b19c84f4c2c4d0f3f35b831f",
+          "pause_ms": 100,
+          "phoneme_ids": [
+            1,
+            55,
+            14,
+            3,
+            39,
+            27,
+            3,
+            47,
+            54,
+            43,
+            20,
+            23,
+            3,
+            31,
+            42,
+            3,
+            53,
+            54,
+            36,
+            31,
+            9,
+            2
+          ],
+          "phoneme_text_sha256": "2b072c62bb892e9ffb91a6a5a22c6b8336e5ceb0b19c84f4c2c4d0f3f35b831f",
+          "phoneme_profile": "pinned_nano_g2p_numpy_build_v1",
+          "samples": 42496,
+          "PCM_sha256": "228f1593140c341cf02149542a177f7cf655be191ebc3a9dec713a26ff1f03f1"
+        }
+      ],
+      "actual_nano_seconds": 3.144
+    },
+    "close": {
+      "text": "Goodbye! Talk to you next time.",
+      "segments": [
+        {
+          "text": "Goodbye!",
+          "sha256": "1cb7b221b7adda1cf4c4724b32369394580480c84ab835795d608ac59aa13002",
+          "pause_ms": 100,
+          "phoneme_ids": [
+            1,
+            45,
+            55,
+            49,
+            20,
+            19,
+            54,
+            14,
+            4,
+            2
+          ],
+          "phoneme_text_sha256": "1cb7b221b7adda1cf4c4724b32369394580480c84ab835795d608ac59aa13002",
+          "phoneme_profile": "pinned_nano_g2p_numpy_build_v1",
+          "samples": 30464,
+          "PCM_sha256": "a061731bb38a7d9c0f6330b6c033b623ede58c44330787f67a96c2414e97e317"
+        },
+        {
+          "text": "Talk to you next time.",
+          "sha256": "bf5553b6f36aa7e5f7e1bdd6fe2f1f59a250e6355eca9fb2298157d91abf1199",
+          "pause_ms": 100,
+          "phoneme_ids": [
+            1,
+            31,
+            54,
+            41,
+            25,
+            3,
+            31,
+            42,
+            3,
+            24,
+            32,
+            3,
+            28,
+            54,
+            43,
+            25,
+            30,
+            31,
+            3,
+            31,
+            54,
+            14,
+            27,
+            9,
+            2
+          ],
+          "phoneme_text_sha256": "bf5553b6f36aa7e5f7e1bdd6fe2f1f59a250e6355eca9fb2298157d91abf1199",
+          "phoneme_profile": "pinned_nano_g2p_numpy_build_v1",
+          "samples": 43776,
+          "PCM_sha256": "5489a169e82aa3887237a9504981efc4e0c91605d0df7a0fdc37f17815b6628b"
+        }
+      ],
+      "actual_nano_seconds": 3.293333333333334
+    }
+  },
+  "production": "Actual nano synthesis at runtime; no prerecorded prompt replaces TTS",
+  "human_listening": "pending"
+}

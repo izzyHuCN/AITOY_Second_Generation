@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "content_version": "EN-HOLIDAY-002-v1",
+  "voice_id": "en_us_e12nano",
+  "prompts": {
+    "open": {
+      "text": "Hello! I am ready to chat.",
+      "segments": [
+        {
+          "text": "Hello!",
+          "source_start": 0,
+          "source_end": 6,
+          "sha256": "334d016f755cd6dc58c53a86e183882f8ec14f52fb05345887c8a5edd42c87b7",
+          "pause_ms": 100,
+          "number": 0,
+          "samples": 28160,
+          "duration_s": 1.1733333333333333,
+          "g2p_ms": 0.243,
+          "synth_ms": 7.607,
+          "prepare_ms": 12.033200000587385,
+          "peak": 2732,
+          "clipped_samples": 0,
+          "arena_peak": 70576,
+          "callbacks": 109,
+          "phonemes": 8,
+          "rtf": 0.010255568182318793,
+          "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+          "pcm_slot_bytes": 262144
+        },
+        {
+          "text": "I am ready to chat.",
+          "source_start": 7,
+          "source_end": 26,
+          "sha256": "2b072c62bb892e9ffb91a6a5a22c6b8336e5ceb0b19c84f4c2c4d0f3f35b831f",
+          "pause_ms": 100,
+          "number": 1,
+          "samples": 42496,
+          "duration_s": 1.7706666666666666,
+          "g2p_ms": 0.053,
+          "synth_ms": 16.04,
+          "prepare_ms": 16.156100002262974,
+          "peak": 2802,
+          "clipped_samples": 0,
+          "arena_peak": 81328,
+          "callbacks": 165,
+          "phonemes": 22,
+          "rtf": 0.009124303465133456,
+          "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+          "pcm_slot_bytes": 262144
+        }
+      ],
+      "actual_nano_seconds": 3.144
+    },
+    "close": {
+      "text": "Goodbye! Talk to you next time.",
+      "segments": [
+        {
+          "text": "Goodbye!",
+          "source_start": 0,
+          "source_end": 8,
+          "sha256": "1cb7b221b7adda1cf4c4724b32369394580480c84ab835795d608ac59aa13002",
+          "pause_ms": 100,
+          "number": 0,
+          "samples": 30464,
+          "duration_s": 1.2693333333333334,
+          "g2p_ms": 0.043,
+          "synth_ms": 12.304,
+          "prepare_ms": 12.409099999786122,
+          "peak": 3159,
+          "clipped_samples": 0,
+          "arena_peak": 72304,
+          "callbacks": 118,
+          "phonemes": 10,
+          "rtf": 0.009776076680503771,
+          "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+          "pcm_slot_bytes": 262144
+        },
+        {
+          "text": "Talk to you next time.",
+          "source_start": 9,
+          "source_end": 31,
+          "sha256": "bf5553b6f36aa7e5f7e1bdd6fe2f1f59a250e6355eca9fb2298157d91abf1199",
+          "pause_ms": 100,
+          "number": 1,
+          "samples": 43776,
+          "duration_s": 1.824,
+          "g2p_ms": 0.092,
+          "synth_ms": 17.268,
+          "prepare_ms": 17.431299998861505,
+          "peak": 2625,
+          "clipped_samples": 0,
+          "arena_peak": 82288,
+          "callbacks": 170,
+          "phonemes": 25,
+          "rtf": 0.00955663377130565,
+          "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+          "pcm_slot_bytes": 262144
+        }
+      ],
+      "actual_nano_seconds": 3.293333333333334
+    }
+  },
+  "production": "Actual nano synthesis at runtime; no prerecorded prompt replaces TTS",
+  "human_listening": "pending"
+}

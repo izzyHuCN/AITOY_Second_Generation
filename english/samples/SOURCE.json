@@ -1,0 +1,8 @@
+{
+  "url": "https://raw.githubusercontent.com/cmusphinx/pocketsphinx/master/test/data/goforward.raw",
+  "upstream": "CMU PocketSphinx human prerecorded test sample; no ASR implementation imported",
+  "reference": "go forward ten meters",
+  "format_conversion": "raw signed16 little-endian mono16000 to WAV header only",
+  "raw_sha256": "f15c60ec54059d8b66e410d0064945a0b0a04ea56e1ddca1958e493c0cf70e71",
+  "wav_sha256": "97ec638609b9c7eeb616764b4e5713d7ed2d0a8e1a2f8246631d9074d47aaf11"
+}

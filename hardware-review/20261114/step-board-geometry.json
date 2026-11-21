@@ -1,0 +1,27 @@
+{
+  "source": "C:\\Users\\26922\\Desktop\\3D_Board1_PCB1_2026-11-14.step",
+  "units": "mm, confirmed from SI_UNIT(.MILLI.,.METRE.)",
+  "board_product": "Board~lOdc",
+  "board_product_id": 57,
+  "representation_id": 60,
+  "solid_id": 61,
+  "reachable_cartesian_points": 1803,
+  "control_point_bounds": {
+    "min": [
+      0.01270002540005,
+      -39.98737871475,
+      0.0
+    ],
+    "max": [
+      39.987378714757,
+      -0.01270002540005,
+      1.600050800102
+    ],
+    "extent": [
+      39.97467868935695,
+      39.97467868934995,
+      1.600050800102
+    ]
+  },
+  "method": "reachable CARTESIAN_POINT control points of Board solid only; excludes component solids; not an OCCT collision/tolerance evaluation"
+}

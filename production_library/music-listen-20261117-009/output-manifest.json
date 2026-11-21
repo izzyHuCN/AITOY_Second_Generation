@@ -1,0 +1,425 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "LISTENING_INDEX.json",
+      "bytes": 61124,
+      "sha256": "429598c80e51b07d74222017ac862376659a98d2cdbeb1a385ed760ce7e409ae"
+    },
+    {
+      "path": "M001 - White Christmas.wav",
+      "bytes": 9724596,
+      "sha256": "8f8d5c7ec543b5279041eacb61995ef2e03c501ba650b26d1ce5dccb4cf124da"
+    },
+    {
+      "path": "M002 - The Christmas Song.wav",
+      "bytes": 9079040,
+      "sha256": "c24184c2c80656fea8317074714173d82a0041ab2d3d1b66515800d300a416c7"
+    },
+    {
+      "path": "M003 - Have Yourself a Merry Little Christmas.wav",
+      "bytes": 7584644,
+      "sha256": "5c6f413930092a0468a48beef758c73e1e1757ab1d7340c75d3968d5e260fbb5"
+    },
+    {
+      "path": "M004 - Someday at Christmas.wav",
+      "bytes": 8280128,
+      "sha256": "a829e477f4ce5bfd9da32056e24e3ea3213af62e58549006947b73a0b680ac6c"
+    },
+    {
+      "path": "M005 - Monster Mash.wav",
+      "bytes": 9324470,
+      "sha256": "fe607433432734119ce7f06c4765be29bec41468d4f2e766a875ec2eeb8dd897"
+    },
+    {
+      "path": "M006 - Dance of Death.wav",
+      "bytes": 20114070,
+      "sha256": "c89f677c1bed0a054e68adf2be30c07efab2f9808a822a16bccc7acaf3292156"
+    },
+    {
+      "path": "M007 - Here Comes the Sun.wav",
+      "bytes": 9207440,
+      "sha256": "cb8a5080c3e28983ce1b8ef0fd3beaa00e80792d9c6de421060973c72ec74269"
+    },
+    {
+      "path": "M008 - Let It Be.wav",
+      "bytes": 10978472,
+      "sha256": "0aa90d94f3b4ec32110a28c339b9dd3f2642af9118d5dbb4bf6729a6f7ca39d4"
+    },
+    {
+      "path": "M009 - You're My Best Friend.wav",
+      "bytes": 8758018,
+      "sha256": "e1133f7fdd2776876a4a9b7099433d629d95cf20928521ca7ed025ca730182e3"
+    },
+    {
+      "path": "M010 - Somebody to Love.wav",
+      "bytes": 14561218,
+      "sha256": "129518f19dfb0ca6415a1f30849b8b16eafba1418701c23c4dd88f843262d37e"
+    },
+    {
+      "path": "M011 - Every Little Thing She Does Is Magic.wav",
+      "bytes": 12502074,
+      "sha256": "39dcfea6fe53207c042cf329506ef4cdd732599f6b52cc1060a128d999bb8e1c"
+    },
+    {
+      "path": "M012 - Message in a Bottle.wav",
+      "bytes": 13948770,
+      "sha256": "dd526221898a015712b720f84acbe11afec094c24031b9047ff6539dfd72b38c"
+    },
+    {
+      "path": "M013 - Take It Easy.wav",
+      "bytes": 10192710,
+      "sha256": "00f9d7f772ad0142a779ef6ccf49de830aba308460b8a1ccded385687bdf0df4"
+    },
+    {
+      "path": "M014 - Desperado.wav",
+      "bytes": 10235062,
+      "sha256": "53199593c0e3a00357d4661355d3a7393f0cfacace6e14a584332200effdc8e2"
+    },
+    {
+      "path": "M015 - Heal the World.wav",
+      "bytes": 18343470,
+      "sha256": "ad68520bc2936344b5c89ce0f918b885d1e10c2ec51ae347d70830ba98e2efcb"
+    },
+    {
+      "path": "M016 - Man in the Mirror.wav",
+      "bytes": 14574036,
+      "sha256": "fe84d6555934eb0f8d430bcbd8f9463540336808ad021eaf9540f2620fe586a1"
+    },
+    {
+      "path": "M017 - Sir Duke.wav",
+      "bytes": 11494514,
+      "sha256": "c13117dfd588ad85305eb4f1a529a67c2127430e0b76be905b14ddb4c16468d8"
+    },
+    {
+      "path": "M018 - Isn't She Lovely.wav",
+      "bytes": 18940874,
+      "sha256": "6eb02b032fed15cdecee7b7808c3e7bfdb93acb5daf756f07cfb14331537a594"
+    },
+    {
+      "path": "M019 - Starfish and Coffee.wav",
+      "bytes": 8180932,
+      "sha256": "49b817fba8c460cf791139d6654be610f73ae09f765fa6400a929d1f1dae8ef3"
+    },
+    {
+      "path": "M020 - Purple Rain.wav",
+      "bytes": 25037506,
+      "sha256": "f88c426e09e2ea2d2411ba5b44cc1b697db6224248ebd1a2cf8b7f0a5c7ff87d"
+    },
+    {
+      "path": "M021 - Gravity.wav",
+      "bytes": 11509002,
+      "sha256": "152bbf40643b8b5bad65b95934d9102b2693eb624025b8775bedb691e472f033"
+    },
+    {
+      "path": "M022 - Waiting on the World to Change.wav",
+      "bytes": 9668868,
+      "sha256": "9acc58a15b4f205e816664ed6b00b08f35b726b443f091d34ff7c008b6c096c8"
+    },
+    {
+      "path": "M023 - Lady.wav",
+      "bytes": 12835326,
+      "sha256": "2e2f743e752b987b194802238b04a8f521711c149918dcc8de65362f29220470"
+    },
+    {
+      "path": "M024 - Brown Sugar.wav",
+      "bytes": 13129570,
+      "sha256": "bd8a06b04034ffd65b7ed71bade44f1dfb8e768a9d1ac794b57efade5676007d"
+    },
+    {
+      "path": "M025 - Shining.wav",
+      "bytes": 11542440,
+      "sha256": "ff3d010b9183c27c1384165f0bb021aae7483b5164d7e56ea53815dede2e0e7f"
+    },
+    {
+      "path": "M026 - Garden.wav",
+      "bytes": 11009680,
+      "sha256": "1566f5c3e5b001e2991483017ef13e03f3beebe310ff58f2b74b637f261278ed"
+    },
+    {
+      "path": "M027 - City Rhythm.wav",
+      "bytes": 11308382,
+      "sha256": "cb4ea6aba2d1f4ef0464d6a13b4be9f0dfe8c09ea3365d3601a9f2e06dc51f63"
+    },
+    {
+      "path": "M028 - Bandage.wav",
+      "bytes": 16777518,
+      "sha256": "0f2609127024359b02abcdffd8cda71d53db2b09c83d80282ba267ef48bffd2b"
+    },
+    {
+      "path": "M029 - Beautiful Things.wav",
+      "bytes": 13360078,
+      "sha256": "d00ab9bdd6e20e23ff19710ea708d50fa15a5a9dfa3b1cea4049d4b1a9676694"
+    },
+    {
+      "path": "M030 - Heart.wav",
+      "bytes": 10585038,
+      "sha256": "f4c7b84410871c95c1eb71f8c0a43bb42856f770f797a69b75e6d94eb432f610"
+    },
+    {
+      "path": "M032 - Plastic Love.wav",
+      "bytes": 14815896,
+      "sha256": "d6d1b5c19ff904b39f64ed199f6d0d3e5d7aae8521731b4495e8ec16e7d7151f"
+    },
+    {
+      "path": "M033 - Say You Love Me.wav",
+      "bytes": 13102798,
+      "sha256": "ab8e1eb80885f225482b446522d655b5a573838eb6c3546322ed817bac0c919e"
+    },
+    {
+      "path": "M034 - Human Nature.wav",
+      "bytes": 11843172,
+      "sha256": "ae9924cc56791d846ba402e005beb08cd5f7176787d8dc8dac6dec56e9ac60bf"
+    },
+    {
+      "path": "M035 - Rock with You.wav",
+      "bytes": 10551598,
+      "sha256": "08d3ab7a645a84e36b7ea0209937e558287e5a91c017210cb42c5bf9e5969efb"
+    },
+    {
+      "path": "M036 - Black or White.wav",
+      "bytes": 12323918,
+      "sha256": "7af888fe7699844415271f4232380f285cf97da6ffe0062aebd6a9b3e12bbf4b"
+    },
+    {
+      "path": "M037 - Kiss.wav",
+      "bytes": 11248156,
+      "sha256": "b9f294446f4bc7a93e534ad468fc341f15af0d7ec927092ccc1e104d30237a82"
+    },
+    {
+      "path": "M038 - Nineteen Ninety Nine.wav",
+      "bytes": 18099382,
+      "sha256": "eddac95a6caa84eb625c38990c9f9ab61a5a8e1eee6a43d6ce707b4570a7825d"
+    },
+    {
+      "path": "M039 - The Most Beautiful Girl in the World.wav",
+      "bytes": 13281150,
+      "sha256": "178a9ebd2c9e5e2f7ec69bb5be85b90ae2a24a1e1b0cef917dded58442964254"
+    },
+    {
+      "path": "M040 - Every Breath You Take.wav",
+      "bytes": 12183310,
+      "sha256": "15bde08cd5f6ae7dc1074ff748bcd64dd9aaf24423f5347a6dfc76305fdaa81a"
+    },
+    {
+      "path": "M041 - Walking on the Moon.wav",
+      "bytes": 13617746,
+      "sha256": "43f2a172b957992a0d6aaf6ccd21822fd9cde9bf02aa45574cd478b58583cdf7"
+    },
+    {
+      "path": "M042 - Roxanne.wav",
+      "bytes": 9059404,
+      "sha256": "2df789753aa24dbfed2dcae1d4b67e600842f1ea48e047c81354344bf18776e7"
+    },
+    {
+      "path": "M043 - Hotel California.wav",
+      "bytes": 18787066,
+      "sha256": "03cfe9451cdbbc55951dd37cecaa9bad727250f7836417e12018288d17286b62"
+    },
+    {
+      "path": "M044 - Peaceful Easy Feeling.wav",
+      "bytes": 12378358,
+      "sha256": "f23f475220dfd7dd424b4e782aeb7f028f3ed8e9cbd2b4d80e685ecaaa391c1a"
+    },
+    {
+      "path": "M045 - One of These Nights.wav",
+      "bytes": 14011184,
+      "sha256": "a3c32bfe0a092d9ad17c2fa1e8c47f240a9469042588c6d46f4195f4733528e4"
+    },
+    {
+      "path": "M046 - Slow Dancing in a Burning Room.wav",
+      "bytes": 11620458,
+      "sha256": "750f19b24227c3730d2cb6eb6ad44a0d1779b1293e7096c42570a3848c660989"
+    },
+    {
+      "path": "M047 - Stop This Train.wav",
+      "bytes": 13684620,
+      "sha256": "7af9907745429432d3c2b844be5c75f3a81b11bd7ddab9af7d82d12a73729d36"
+    },
+    {
+      "path": "M048 - New Light.wav",
+      "bytes": 10391100,
+      "sha256": "58c2f133f73fec45b9a7795de7d6f901f6817386906c1c94a99e9f96594e8e59"
+    },
+    {
+      "path": "M049 - In My Life.wav",
+      "bytes": 7022908,
+      "sha256": "2915b2f9776d2d209e4b75e5ace9d31799aa887a4524bdb23f1b05662deae916"
+    },
+    {
+      "path": "M050 - Blackbird.wav",
+      "bytes": 6252748,
+      "sha256": "3bd841b761681bbb1b4e7ed1351eeb52baabb77fdcb77949fad108bf57fbd015"
+    },
+    {
+      "path": "M051 - Hey Jude.wav",
+      "bytes": 23497186,
+      "sha256": "4dbd1529e9520ca2c21b4be97248a9113a898f99085f5491322eeed3345abbb6"
+    },
+    {
+      "path": "M052 - Overjoyed.wav",
+      "bytes": 10656366,
+      "sha256": "ff9b82a6a0cc6dda820d6f287ed61240013307d2a59e937f1e5c3acde8a2c468"
+    },
+    {
+      "path": "M053 - You Are the Sunshine of My Life.wav",
+      "bytes": 8501926,
+      "sha256": "64211ca131559ac1ba85d0b2047160f97e76cb119e88a4cd4ad8947dd610aba6"
+    },
+    {
+      "path": "M054 - I Just Called to Say I Love You.wav",
+      "bytes": 13606600,
+      "sha256": "9294e84d14450f4415729e4e68d37d0ad26e6c6bdd76a5a7c3ed7e1a9fbe930e"
+    },
+    {
+      "path": "M055 - Color One.wav",
+      "bytes": 8187506,
+      "sha256": "905ce7da6ace3a1f7d6d65755f12965a9c8809f1a2258934c3f1440b86535780"
+    },
+    {
+      "path": "M056 - Color Four.wav",
+      "bytes": 7090554,
+      "sha256": "cb7defa1d94414a01f12e6f86c8e135c8505f4262bdbf987333f3b02408e074d"
+    },
+    {
+      "path": "M057 - Destiny.wav",
+      "bytes": 16603646,
+      "sha256": "a4dc42e2bea35eda680f612c4cf5bbfd9c3276dca56b6a18fb054bdaea3e178d"
+    },
+    {
+      "path": "M058 - In the Waiting Line.wav",
+      "bytes": 13037050,
+      "sha256": "dd0ebfebda2e5fbe05adba07a770d47a6fbb25d6db915bea39cdb9a859e1b7d9"
+    },
+    {
+      "path": "M059 - Salsa Number Five.wav",
+      "bytes": 14848954,
+      "sha256": "614e5de530dcce4869a5f663e31dd651bc1c41ef65f102e82f5e9a9fa1425b77"
+    },
+    {
+      "path": "M060 - Cuban Dance.wav",
+      "bytes": 15480172,
+      "sha256": "004b002ead3d8c0a4355df6f72f06d4c06aa6c758f0a136ff563167ce392b27e"
+    },
+    {
+      "path": "M061 - Love Song.wav",
+      "bytes": 13661214,
+      "sha256": "f9034ac7682321a0de07fdacd18e3f783fa072c2a4b9c61ad85e2e9ed15109a0"
+    },
+    {
+      "path": "M062 - Three Travelers.wav",
+      "bytes": 11841140,
+      "sha256": "f6eaf446175af98563059cdd44f4fd39ddc729ec3452ef2f36b8df782ab30d53"
+    },
+    {
+      "path": "M063 - Hometown.wav",
+      "bytes": 16526398,
+      "sha256": "a4c0a7c46fe5145aec73b58cd7da86b519880297953472a99e971391805c9a26"
+    },
+    {
+      "path": "M064 - Seaside City.wav",
+      "bytes": 23107646,
+      "sha256": "16261e90b0377cb148ea32c90d6c5ff1e585fd944031f49f52c93a3d88074cd4"
+    },
+    {
+      "path": "M065 - Goat.wav",
+      "bytes": 10348748,
+      "sha256": "b3ad64c741f02d7718d385fa9bddbdbc4a57965b62564ab334cf445e13a9774c"
+    },
+    {
+      "path": "M066 - Playing God.wav",
+      "bytes": 9790354,
+      "sha256": "ee0cbd4ed909bf98692341d2f637dbcd611a4ee06d86c6cc5c655d664425dcf8"
+    },
+    {
+      "path": "M067 - Good Riddance.wav",
+      "bytes": 7222420,
+      "sha256": "8fdb07459c71a97ca6ef6a415e2f8f12385c8e7942722ae477498f01760d16a4"
+    },
+    {
+      "path": "M068 - Wake Me Up When September Ends.wav",
+      "bytes": 13720286,
+      "sha256": "22b8c53f9c9bdbac787f91e7e5a2e588a8cba4bae35decd7c346dd8f7dd035f5"
+    },
+    {
+      "path": "M069 - Ordinary Friends.wav",
+      "bytes": 12118666,
+      "sha256": "282c24802739ab86b81dfbb71890919c6fd2061e1b557017bb42494dcd2d257c"
+    },
+    {
+      "path": "M070 - Every Day.wav",
+      "bytes": 12107520,
+      "sha256": "dbcac41eed9e6293476d0b047adf420c67a8bb66aa6b52a5efc95c87c5741005"
+    },
+    {
+      "path": "M071 - Dynasty Dream.wav",
+      "bytes": 19945090,
+      "sha256": "279808078c6472352920ccb4d3363d1328e0c021ffe229e004a6c75a544be9fa"
+    },
+    {
+      "path": "M072 - Wild in the Snow.wav",
+      "bytes": 21991546,
+      "sha256": "2d8e915576833d674c834286d4d1a3f05a6a9394545d6e57f8d4b82facbb8fe6"
+    },
+    {
+      "path": "M073 - The Internationale.wav",
+      "bytes": 12376128,
+      "sha256": "50c20e56fea93939cce1fca3b63cbf7150d551d869d348ca05749bc2a5185731"
+    },
+    {
+      "path": "M074 - Do You Hear the People Sing.wav",
+      "bytes": 5701042,
+      "sha256": "671146f3769472e6c103823cc04eabf370c8363830fde6067de1107a9cb717cd"
+    },
+    {
+      "path": "M075 - Blue and White Porcelain.wav",
+      "bytes": 11669498,
+      "sha256": "a177f7d80b39f54c4dc34d94179531a1091860852a86b25e7df37d0f285eca61"
+    },
+    {
+      "path": "M076 - Night Song.wav",
+      "bytes": 11229248,
+      "sha256": "089b6aca4ebd80fa00b05df60775f01f20132654e2e383043ee5181abcc0b78c"
+    },
+    {
+      "path": "M077 - Maple Leaf.wav",
+      "bytes": 13689078,
+      "sha256": "353e0467c4c49de1725ddbebc8a01f84625817b120fc98d0f5f37093414497d0"
+    },
+    {
+      "path": "M078 - Hair White as Snow.wav",
+      "bytes": 14483758,
+      "sha256": "0641e93e03306cb7691824427c05c009b6ba24f20898252f237336ab0a32d114"
+    },
+    {
+      "path": "M079 - Counting to Seven.wav",
+      "bytes": 11584792,
+      "sha256": "1a01e9fd187fd3d8ba34a08e1d59700504e24f763382a8ecdd658886243f66be"
+    },
+    {
+      "path": "M080 - Little Bug.wav",
+      "bytes": 11779926,
+      "sha256": "a60642a82ba293c0ccc6255ce8f527698bda19749262e1f9118d13909f7afb68"
+    },
+    {
+      "path": "M081 - Play Time.wav",
+      "bytes": 12445130,
+      "sha256": "860a3c1ae223f42f4b5b2410c8d3769447853c951d90765faed0d874c1d8ae2a"
+    },
+    {
+      "path": "先读我.txt",
+      "bytes": 493,
+      "sha256": "8f5bc36bf060e507462eacf8c3112bf666669b254e6acc411e087c9471c93d4f"
+    },
+    {
+      "path": "播放列表.m3u8",
+      "bytes": 7820,
+      "sha256": "6f993855c984f44cd2373d8dddcac3c92fc76893d878fa2836a4e15c8d0b6ae3"
+    },
+    {
+      "path": "点这里试听.html",
+      "bytes": 24015,
+      "sha256": "3a41f85e8f7fee4c00832293e50ea7e5d713a8a4cb71d49e6376e8872e3520a7"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "content_version": "EN-USER-TEST-011",
+  "ready_for_user_test": true,
+  "card_relative_to_english": "../production_library/user-test-011",
+  "freeze_sha256": "7f365301abbd5f4a11fa88f6dfaed15abc4cb658ad54b5ec636f160e1c5c607e",
+  "music": 81,
+  "stories": 61,
+  "M031_temporary_existing_live_sample": true,
+  "actual_human_audio_or_S3_tested": false
+}

@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/izzyHuCN/aitoy-firmware/blob/main/esp-spot/example/xiaozhi_wakeword_up/main/boards/esp-spot/config.h",
+  "git_blob_sha": "808948f1c2a45444b2ae8962c724f770e62045f0",
+  "history_not_live_board": true,
+  "board": "ESP-Spot S3",
+  "module": "ESP32-S3-WROOM-1-N16R8 (historical README)",
+  "audio_codec": "ES8311",
+  "s3_audio_defines": [
+    "#define AUDIO_I2S_GPIO_MCLK      GPIO_NUM_NC",
+    "#define AUDIO_I2S_GPIO_WS        GPIO_NUM_17",
+    "#define AUDIO_I2S_GPIO_BCLK      GPIO_NUM_16",
+    "#define AUDIO_I2S_GPIO_DIN       GPIO_NUM_15",
+    "#define AUDIO_I2S_GPIO_DOUT      GPIO_NUM_18",
+    "#define AUDIO_CODEC_PA_PIN       GPIO_NUM_40",
+    "#define AUDIO_CODEC_I2C_SDA_PIN  GPIO_NUM_2",
+    "#define AUDIO_CODEC_I2C_SCL_PIN  GPIO_NUM_1"
+  ],
+  "historical_input_hz": 16000,
+  "historical_output_hz": 16000,
+  "sd_socket_unconfirmed": true,
+  "new_ci_board_bsp_must_not_be_applied": true
+}

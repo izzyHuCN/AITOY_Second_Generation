@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-14",
+  "scope": "read-only public engineering sources; no model weights downloaded or code executed",
+  "files": [
+    {
+      "key": "tlack/babytalk/README.md",
+      "path": "sources/tlack/babytalk/README.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/README.md",
+      "git_blob_sha": "a3b05179c41403c9b9c1f3b5d04bca8a032f2ee1",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/README.md",
+      "path": "sources/tlack/babytalk/components/README.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/README.md",
+      "git_blob_sha": "37ba653432aaf5588a169d4b1aa086fce842382e",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/models/README.md",
+      "path": "sources/tlack/babytalk/models/README.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/models/README.md",
+      "git_blob_sha": "a6dccd0707b5cf308df3fb144f051accdff41408",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/sanotts/LICENSES.md",
+      "path": "sources/tlack/babytalk/components/sanotts/LICENSES.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/sanotts/LICENSES.md",
+      "git_blob_sha": "ecc34117d7ad3edf4774ab467776d032bb950a88",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/docs/BENCHMARKS.md",
+      "path": "sources/tlack/babytalk/docs/BENCHMARKS.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/docs/BENCHMARKS.md",
+      "git_blob_sha": "c4aca4415b1b06824acb92d1d654e98b20cca5dc",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/docs/TTS_VOICES.md",
+      "path": "sources/tlack/babytalk/docs/TTS_VOICES.md",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/docs/TTS_VOICES.md",
+      "git_blob_sha": "b31937cf1526afa6de89fe4341c84c6a9479cea5",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "path": "sources/tlack/babytalk/mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/mpy/boards/SENTRY_S3_STT/partitions-stt.csv",
+      "git_blob_sha": "a27b8d3d0ea7732488f38cf0c4f9f86ef0b697bd",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/stt_engine/stt_engine.c",
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.c",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/stt_engine/stt_engine.c",
+      "git_blob_sha": "c59dee1bcb06fb29fe2580105ff5d8991585597e",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/stt_engine/stt_engine.h",
+      "path": "sources/tlack/babytalk/components/stt_engine/stt_engine.h",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/stt_engine/stt_engine.h",
+      "git_blob_sha": "fab9080cf4b7ef07eb7ae8aa6a9a8d5d3d5b594a",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/sanotts/tts_engine.c",
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.c",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/sanotts/tts_engine.c",
+      "git_blob_sha": "9b973a2ee70f688223505367f0689139e091e9d8",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/sanotts/tts_engine.h",
+      "path": "sources/tlack/babytalk/components/sanotts/tts_engine.h",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/sanotts/tts_engine.h",
+      "git_blob_sha": "1feda4f0dff9cbb1d3e1dc0ef3b52c7feaeb559b",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "tlack/babytalk/components/sanotts/CMakeLists.txt",
+      "path": "sources/tlack/babytalk/components/sanotts/CMakeLists.txt",
+      "url": "https://github.com/tlack/babytalk/blob/25c9a73b1d54a48b649b781572ac37fdad761d80/components/sanotts/CMakeLists.txt",
+      "git_blob_sha": "15cfa527ea96ea4e1cc2b933633abff5f2ce7bd6",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/oido/README.md",
+      "path": "sources/lokutor-ai/oido/README.md",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/README.md",
+      "git_blob_sha": "008c7b77c56598509cb71cbf0b9dff10237c9c07",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/oido/results/v2/numbers.json",
+      "path": "sources/lokutor-ai/oido/results/v2/numbers.json",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/results/v2/numbers.json",
+      "git_blob_sha": "f4ddab5b3e3adc4e40e14325938db8a9355f487c",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/oido/esp32/firmware/partitions.csv",
+      "path": "sources/lokutor-ai/oido/esp32/firmware/partitions.csv",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/esp32/firmware/partitions.csv",
+      "git_blob_sha": "12d5eea026b00be7c0eec912f29b028c28feb422",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/oido/models/LICENSE-WEIGHTS",
+      "path": "sources/lokutor-ai/oido/models/LICENSE-WEIGHTS",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/models/LICENSE-WEIGHTS",
+      "git_blob_sha": "c37e63ead046dbbb4754b123c36706dd9469cc60",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/oido/models/TERMS.md",
+      "path": "sources/lokutor-ai/oido/models/TERMS.md",
+      "url": "https://github.com/lokutor-ai/oido/blob/c8d60325ba8bffd4bad65a9ac63c713ee64d1aae/models/TERMS.md",
+      "git_blob_sha": "7f387f78cbe4d266168f376c74a29c06f7ff1ec9",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/ito/README.md",
+      "path": "sources/lokutor-ai/ito/README.md",
+      "url": "https://github.com/lokutor-ai/ito/blob/d7c27659dbc5ace2f338b18e0db5fb88fd8ba838/README.md",
+      "git_blob_sha": "bfaf4de9894d6b604c7bf6ae580f23c499271181",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/ito/esp32/FRONTEND.md",
+      "path": "sources/lokutor-ai/ito/esp32/FRONTEND.md",
+      "url": "https://github.com/lokutor-ai/ito/blob/d7c27659dbc5ace2f338b18e0db5fb88fd8ba838/esp32/FRONTEND.md",
+      "git_blob_sha": "3c7a07de8a56d01c1ccd65b8b2d7aa7f887eb62d",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lokutor-ai/ito/esp32/firmware/partitions.csv",
+      "path": "sources/lokutor-ai/ito/esp32/firmware/partitions.csv",
+      "url": "https://github.com/lokutor-ai/ito/blob/d7c27659dbc5ace2f338b18e0db5fb88fd8ba838/esp32/firmware/partitions.csv",
+      "git_blob_sha": "c535fe028c52b464c31a922d2cec6f083454a362",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "iamankushpandit/esp_ai/README.md",
+      "path": "sources/iamankushpandit/esp_ai/README.md",
+      "url": "https://github.com/iamankushpandit/esp_ai/blob/main/README.md",
+      "git_blob_sha": "99445339721f4c4362f7a0b99eaef655f36aa6bb",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "iamankushpandit/esp_ai/THIRD_PARTY.md",
+      "path": "sources/iamankushpandit/esp_ai/THIRD_PARTY.md",
+      "url": "https://github.com/iamankushpandit/esp_ai/blob/main/THIRD_PARTY.md",
+      "git_blob_sha": "e67ba39d649568832e3b5b5d08a05403855c50d9",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "iamankushpandit/esp_ai/docs/MEMORY_BUDGET.md",
+      "path": "sources/iamankushpandit/esp_ai/docs/MEMORY_BUDGET.md",
+      "url": "https://github.com/iamankushpandit/esp_ai/blob/35b2b77088a511a9fdaf3ee5f06ac7ed7bd069cc/docs/MEMORY_BUDGET.md",
+      "git_blob_sha": "bfff9b4c07d3262197075d11caa956a077def159",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Ampixa/sanoTTS/LICENSE.MIT",
+      "path": "sources/Ampixa/sanoTTS/LICENSE.MIT",
+      "url": "https://github.com/Ampixa/sanoTTS/blob/c1fc3589ecb9bce72e90648321e594747f997c87/LICENSE.MIT",
+      "git_blob_sha": "be72b4ff5206d100d503d9d6e5ab51b980650530",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Ampixa/sanoTTS/mcu/ports/esp32s3/README.md",
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/README.md",
+      "url": "https://github.com/Ampixa/sanoTTS/blob/c1fc3589ecb9bce72e90648321e594747f997c87/mcu/ports/esp32s3/README.md",
+      "git_blob_sha": "f86fe699fc680f3b9c4d42f705bfb5346ebfc9e1",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Ampixa/sanoTTS/mcu/ports/esp32s3/measurements/README.md",
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/measurements/README.md",
+      "url": "https://github.com/Ampixa/sanoTTS/blob/c1fc3589ecb9bce72e90648321e594747f997c87/mcu/ports/esp32s3/measurements/README.md",
+      "git_blob_sha": "4124ccb32cee3d514627de054b5d58d598d52c1c",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Ampixa/sanoTTS/mcu/ports/esp32s3/firmware/main/CMakeLists.txt",
+      "path": "sources/Ampixa/sanoTTS/mcu/ports/esp32s3/firmware/main/CMakeLists.txt",
+      "url": "https://github.com/Ampixa/sanoTTS/blob/c1fc3589ecb9bce72e90648321e594747f997c87/mcu/ports/esp32s3/firmware/main/CMakeLists.txt",
+      "git_blob_sha": "2151b082b2951ca6a9db1f83f54e611dc630d66b",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Milliwatt-Labs/leokani-arduino/README.md",
+      "path": "sources/Milliwatt-Labs/leokani-arduino/README.md",
+      "url": "https://github.com/Milliwatt-Labs/leokani-arduino/blob/main/README.md",
+      "git_blob_sha": "5dded34daaae3a0e4d4ca7bb52c8ad89a7597072",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "Milliwatt-Labs/leokani-arduino/NOTICE.md",
+      "path": "sources/Milliwatt-Labs/leokani-arduino/NOTICE.md",
+      "url": "https://github.com/Milliwatt-Labs/leokani-arduino/blob/main/NOTICE.md",
+      "git_blob_sha": "dc8304ae72a6c5082c9a3ef49994d3a1d574c79b",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "DiUS/esp-picotts/README.md",
+      "path": "sources/DiUS/esp-picotts/README.md",
+      "url": "https://github.com/DiUS/esp-picotts/blob/main/README.md",
+      "git_blob_sha": "9837b28ca073f2916d096255aeefdfd7d82302fa",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "andrisgauracs/whistle-esp32/README.md",
+      "path": "sources/andrisgauracs/whistle-esp32/README.md",
+      "url": "https://github.com/andrisgauracs/whistle-esp32/blob/383e0088d7140a89a9111aa985671190a9048aa3/README.md",
+      "git_blob_sha": "21fdd6d3d22d0de618055902d0264d1ce04d94fa",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lspr98/conformer-stt-s3/README.md",
+      "path": "sources/lspr98/conformer-stt-s3/README.md",
+      "url": "https://github.com/lspr98/conformer-stt-s3/blob/a714e4737d92f395e674d77728b082a8579e6de6/README.md",
+      "git_blob_sha": "0dd6591a851433b1c24c2edaf7570e6b500b5ca3",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    },
+    {
+      "key": "lspr98/conformer-stt-s3/checkpoints/README.md",
+      "path": "sources/lspr98/conformer-stt-s3/checkpoints/README.md",
+      "url": "https://github.com/lspr98/conformer-stt-s3/blob/a714e4737d92f395e674d77728b082a8579e6de6/checkpoints/README.md",
+      "git_blob_sha": "e4ac331a9652bd67ebe38a4017a16186037f73f9",
+      "transport": "github_connector_fetch_file",
+      "encoding": "utf-8"
+    }
+  ]
+}

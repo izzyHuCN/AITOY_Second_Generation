@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-14",
+  "status": "english_sample_candidate_selected_source_feasibility_checked_board_validation_pending",
+  "user_priority": "first reliable working sample, English overseas first, reuse prior control/state lessons",
+  "noncommercial_not_a_technical_rejection_criterion_for_this_research": true,
+  "selected_first_prototype": {
+    "name": "BabyTalk native C ESP-IDF with Citrinet int4 and nano text TTS",
+    "repo": "https://github.com/tlack/babytalk",
+    "commit": "25c9a73b1d54a48b649b781572ac37fdad761d80",
+    "reason": "single project exposes actual PCM-to-text and text-to-PCM plus shared memory lifecycle",
+    "not_product_final_engine": true
+  },
+  "comparators": [
+    {
+      "name": "Oido v2 A/B plus Ito",
+      "asr_commit": "c8d60325ba8bffd4bad65a9ac63c713ee64d1aae",
+      "tts_commit": "d7c27659dbc5ace2f338b18e0db5fb88fd8ba838",
+      "integration_verified": false
+    },
+    {
+      "name": "Conformer plus Pico, use Ivy storage and codec reference",
+      "asr_commit": "a714e4737d92f395e674d77728b082a8579e6de6",
+      "pico_commit": "4ff043750e937587194a5cfc7c8b1bfe494183ae",
+      "ivy_commit": "35b2b77088a511a9fdaf3ee5f06ac7ed7bd069cc"
+    }
+  ],
+  "user_hardware": {
+    "new_ci_board": "design only not assembled",
+    "old_s3_board_available_for_test": true,
+    "historical_identity": "ESP-Spot S3 N16R8 ES8311, from original board README/config; current unit unverified",
+    "sd_socket_or_expansion": "unconfirmed",
+    "old_pinmap_not_equal_new_ci_pinmap": true
+  },
+  "checks": {
+    "exact_source_git_blobs": 33,
+    "git_mismatches": 0,
+    "static_checks": 8,
+    "static_failures": 0
+  },
+  "measured_on_this_project_board": {
+    "asr": false,
+    "tts": false,
+    "tf_retrieval": false,
+    "power_or_charging": false
+  },
+  "actions_not_performed": [
+    "model weights download",
+    "SDK install",
+    "firmware compile",
+    "serial open",
+    "recording",
+    "audio synthesis",
+    "flashing",
+    "PCB edits",
+    "database expansion",
+    "cloud changes"
+  ],
+  "next": "G0 identify actual old board / verify record-playback and TF conditions; then build isolated BabyTalk native C adapter; never use new CI board GPIOs on old ES8311 board",
+  "deliverables": [
+    "给硬件部门_英文S3方案与链接.md",
+    "首台样品验证路线.md",
+    "links.json",
+    "source-and-budget-audit.json",
+    "old-spot-hardware-evidence.json"
+  ]
+}

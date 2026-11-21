@@ -1,0 +1,20 @@
+{
+  "failures": [
+    {
+      "path": "sources/lokutor-ai/oido/results/v2/numbers.json",
+      "failure": "local snapshot added terminal LF absent in upstream Git object",
+      "before_git_blob": "01bb4ae45729ebf82dec8121d194c75e71446c5c",
+      "expected_git_blob": "f4ddab5b3e3adc4e40e14325938db8a9355f487c",
+      "correction": "remove exactly one added LF; preserve upstream bytes"
+    },
+    {
+      "path": "sources/lspr98/conformer-stt-s3/checkpoints/README.md",
+      "failure": "local snapshot added terminal LF absent in upstream Git object",
+      "before_git_blob": "068c8e78f41d8b014f6435184d14dbe1d5c94e7a",
+      "expected_git_blob": "e4ac331a9652bd67ebe38a4017a16186037f73f9",
+      "correction": "remove exactly one added LF; preserve upstream bytes"
+    }
+  ],
+  "source_content_not_edited": true,
+  "reason": "exact archive transport correction before final audit"
+}

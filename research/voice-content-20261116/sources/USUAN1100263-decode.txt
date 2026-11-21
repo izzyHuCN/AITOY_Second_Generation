@@ -1,0 +1,49 @@
+Input #0, mp3, from 'research\voice-content-20261116\intake\Deck the Halls A.mp3':
+  Metadata:
+    artist          : Kevin MacLeod
+    TCM             : Traditional
+    title           : Deck the Halls A
+    genre           : Holiday
+    comment-eng     : incompetech.com
+    comment-iTunPGAP-eng: 0
+    encoded_by      : iTunes v7.0.0.70
+    comment-iTunNORM-eng:  0000007D 0000004F 000011AF 00000F03 0002F868 00022049 0000758B 00004B7B 0002F84E 0002F868
+    comment-iTunSMPB-eng:  00000000 00000210 000007D4 0000000000A67F1C 00000000 009252ED 00000000 00000000 00000000 00000000 00000000 00000000
+    album           : Christmas
+    date            : 2005
+  Duration: 00:04:07.51, start: 0.000000, bitrate: 314 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 310 kb/s
+  Stream #0:1: Video: mjpeg (Baseline), yuvj444p(pc, bt470bg/unknown/unknown), 400x400 [SAR 72:72 DAR 1:1], 90k tbr, 90k tbn (attached pic)
+    Metadata:
+      comment         : Other
+[out#0/null @ 000002146b4c2500] Discarding format metadata 'comment-iTunPGAP-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunPGAP-eng' to keep it.
+[out#0/null @ 000002146b4c2500] Discarding format metadata 'comment-iTunSMPB-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunSMPB-eng' to keep it.
+[out#0/null @ 000002146b4c2500] Discarding format metadata 'comment-iTunNORM-eng' because a stream is being re-encoded. Use '-keep_metadata comment-iTunNORM-eng' to keep it.
+[out#0/null @ 000002146b4c2500] Discarding format metadata 'encoded_by' because a stream is being re-encoded. Use '-keep_metadata encoded_by' to keep it.
+Stream mapping:
+  Stream #0:1 -> #0:0 (mjpeg (native) -> wrapped_avframe (native))
+  Stream #0:0 -> #0:1 (mp3 (mp3float) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    artist          : Kevin MacLeod
+    TCM             : Traditional
+    title           : Deck the Halls A
+    genre           : Holiday
+    comment-eng     : incompetech.com
+    date            : 2005
+    album           : Christmas
+    encoder         : Lavf63.7.100
+  Stream #0:0: Video: wrapped_avframe, yuvj444p(pc, bt470bg/unknown/unknown, progressive), 400x400 [SAR 72:72 DAR 1:1], q=2-31, 200 kb/s, 90k fps, 90k tbn (attached pic)
+    Metadata:
+      encoder         : Lavc63.13.100 wrapped_avframe
+      comment         : Other
+    Side data:
+      ICC Profile: (3144 bytes)
+      EXIF metadata: (288 bytes)
+  Stream #0:1: Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s
+    Metadata:
+      encoder         : Lavc63.13.100 pcm_s16le
+frame=    1 fps=0.0 q=-0.0 size=N/A time=00:03:06.09 bitrate=N/A speed= 361x elapsed=0:00:00.51    
+[out#0/null @ 000002146b4c2500] video:0KiB audio:42633KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:04:07.48 bitrate=N/A speed= 364x elapsed=0:00:00.67    

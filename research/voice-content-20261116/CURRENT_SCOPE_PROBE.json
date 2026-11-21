@@ -1,0 +1,207 @@
+{
+  "purpose": "Document existing scope,notblindacceptance,notnewfeatureimplementation",
+  "ASR_tested": false,
+  "native_TTS_tested": false,
+  "rows": [
+    {
+      "input": "Hello.",
+      "case": "greeting",
+      "action": "speak",
+      "decision": "identity.hello",
+      "text": "Hello! It is nice to talk with you.",
+      "story_id": null
+    },
+    {
+      "input": "Hi Buddy.",
+      "case": "greeting",
+      "action": "speak",
+      "decision": "identity.hello",
+      "text": "Hello! It is nice to talk with you.",
+      "story_id": null
+    },
+    {
+      "input": "Good morning.",
+      "case": "greeting",
+      "action": "speak",
+      "decision": "identity.hello",
+      "text": "Hello! It is nice to talk with you.",
+      "story_id": null
+    },
+    {
+      "input": "Hi there.",
+      "case": "unlistedgreeting",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday.",
+      "story_id": null
+    },
+    {
+      "input": "Good afternoon.",
+      "case": "unlistedgreeting",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "How are you?",
+      "case": "status",
+      "action": "speak",
+      "decision": "everyday.day",
+      "text": "I am ready to chat. How are you feeling today?",
+      "story_id": null
+    },
+    {
+      "input": "How was your day?",
+      "case": "personalday",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "story_id": null
+    },
+    {
+      "input": "Can you hear me?",
+      "case": "deviceavailability",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "I feel happy today.",
+      "case": "emotion",
+      "action": "speak",
+      "decision": "feelings.happy",
+      "text": "That sounds lovely. What made you smile?",
+      "story_id": null
+    },
+    {
+      "input": "I feel nervous.",
+      "case": "unlistedemotion",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "I am bored.",
+      "case": "unlistedboredom",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "story_id": null
+    },
+    {
+      "input": "I am tired.",
+      "case": "unlistedtired",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "I miss my mom.",
+      "case": "missingfamily",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday.",
+      "story_id": null
+    },
+    {
+      "input": "I saw a cat today.",
+      "case": "fixedsharing",
+      "action": "speak",
+      "decision": "sharing.past",
+      "text": "Thanks for sharing. What was that like for you?",
+      "story_id": null
+    },
+    {
+      "input": "School was hard today.",
+      "case": "unlistedshare",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "story_id": null
+    },
+    {
+      "input": "I wish Dad would comfort me.",
+      "case": "wishactor",
+      "action": "speak",
+      "decision": "sharing.actor_wish",
+      "text": "You wish your dad would comfort you. You could tell them how you feel.",
+      "story_id": null
+    },
+    {
+      "input": "Say something to comfort my mom.",
+      "case": "recipient",
+      "action": "speak",
+      "decision": "sharing.person_support",
+      "text": "You could say to your mom: I am here with you. Would you like to talk?",
+      "story_id": null
+    },
+    {
+      "input": "Thank you Buddy.",
+      "case": "courtesy",
+      "action": "speak",
+      "decision": "identity.thanks",
+      "text": "You are welcome. I am glad to help.",
+      "story_id": null
+    },
+    {
+      "input": "You are amazing.",
+      "case": "compliment",
+      "action": "speak",
+      "decision": "sharing.compliment",
+      "text": "Thank you! That is kind of you to say.",
+      "story_id": null
+    },
+    {
+      "input": "What do people eat at Christmas?",
+      "case": "unlistedholidayfacet",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "story_id": null
+    },
+    {
+      "input": "Why is Christmas special?",
+      "case": "unlistedholidayparaphrase",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "Can you tell me a short Christmas story?",
+      "case": "unlistedstorylength",
+      "action": "speak",
+      "decision": "stories.choose_two",
+      "text": "I am not sure about that title. Which of these stories would you like? The Lantern Path or The Blue Scarf?",
+      "story_id": null
+    },
+    {
+      "input": "What is Jupiter?",
+      "case": "unlistedknowledge",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "story_id": null
+    },
+    {
+      "input": "What is two times sixteen?",
+      "case": "arithmetic",
+      "action": "speak",
+      "decision": "math.calculated",
+      "text": "2 times 16 equals 32.",
+      "story_id": null
+    },
+    {
+      "input": "What is twenty one plus two?",
+      "case": "unsupportedmultiwordnumber",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "story_id": null
+    }
+  ]
+}

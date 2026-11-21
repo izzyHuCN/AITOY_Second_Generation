@@ -1,0 +1,51 @@
+{
+  "mode": "private_engineering_sample",
+  "commercial_signoff_blocks_native_preflight": false,
+  "adaptation_policy": "Faithful abridged English retellings of named classic source tales; not newly invented plots or verbatim original editions. Source/edition/edit notes retained. Human review pending.",
+  "stories": [
+    {
+      "story_id": "S022",
+      "title": "The Tortoise and the Hare",
+      "author": "Aesop",
+      "source": "harness/en-classics-intake-002/sources/aesop11339.txt",
+      "source_title": "The Hare and the Tortoise",
+      "edition": "V. S. Vernon Jones English translation, 1912; Project Gutenberg 11339",
+      "aliases": ["the tortoise and the hare", "the hare and the tortoise", "tortoise story"],
+      "edits": "Simplified vocabulary and shortened repeated dialogue; kept teasing, race, hare sleeping, tortoise winning and source moral. Not a verbatim translation.",
+      "text": "A hare laughed at a tortoise for walking slowly.\nThe tortoise asked the hare to run a race.\nThe hare thought the race would be easy.\nA fox chose the path and watched the race.\nThe hare and the tortoise started together.\nSoon the hare was far ahead.\nHe decided to rest and fell asleep.\nThe tortoise kept moving along the path.\nHe did not stop to rest.\nAt last the tortoise reached the finish.\nThe hare woke up and ran as fast as possible.\nBut the tortoise had already won the race.\nSlow and steady wins the race."
+    },
+    {
+      "story_id": "S023",
+      "title": "The Lion and the Mouse",
+      "author": "Aesop",
+      "source": "harness/en-classics-intake-002/sources/aesop11339.txt",
+      "source_title": "The Lion and the Mouse",
+      "edition": "V. S. Vernon Jones English translation, 1912; Project Gutenberg 11339",
+      "aliases": ["the lion and the mouse", "lion and mouse", "lion story"],
+      "edits": "Shortened prose; softened explicit lethal-threat wording while retaining capture, release, hunter net, mouse rescue and promised help. No new ending.",
+      "text": "A little mouse ran over a sleeping lion.\nThe lion woke up and caught the mouse.\nThe mouse asked the lion to let him go.\nHe promised to help the lion one day.\nThe lion laughed at the thought.\nHow could such a little mouse help him?\nBut he opened his paw and let the mouse go.\nLater the lion was caught in a hunter's net.\nThe lion roared and tried to get free.\nThe mouse heard him and ran to help.\nHe bit through the ropes with his small teeth.\nSoon the lion could walk out of the net.\nThe little mouse had kept his promise.\nEven a small friend can give great help."
+    },
+    {
+      "story_id": "S054",
+      "title": "The Fox and the Tiger",
+      "author": "Chinese traditional fable",
+      "source": "harness/en-classics-intake-002/sources/chinese29939.txt",
+      "source_title": "The Fox and the Tiger",
+      "edition": "The Chinese Fairy Book, Richard Wilhelm/Frederick H. Martens, 1921; Project Gutenberg 29939",
+      "aliases": ["the fox and the tiger", "fox and tiger", "tiger story"],
+      "edits": "Simplified dialogue; retained this edition's human travelers, not substituted animals from another version. Kept final explanation of borrowed fear.",
+      "text": "One day a fox met a tiger.\nThe tiger showed his teeth and stretched out his claws.\nThe fox said that his own courage was greater.\nHe asked the tiger to walk behind him.\nHe said the people would be afraid of the fox.\nThe tiger agreed to follow him along a road.\nThe people saw the tiger and ran away.\nThe fox said the people were afraid of him.\nThe tiger believed the fox and ran away too.\nBut the people had really been afraid of the tiger.\nThe fox had borrowed the tiger's power."
+    },
+    {
+      "story_id": "S060",
+      "title": "The Proud Fox and the Crab",
+      "author": "Chinese fable; Mary Hayes Davis and Chow-Leung collection",
+      "source": "harness/en-classics-intake-002/sources/chinese74897.txt",
+      "source_title": "The Proud Fox and the Crab",
+      "edition": "Chinese Fables and Folk Stories, 1908; Project Gutenberg 74897",
+      "aliases": ["the proud fox and the crab", "the fox and the crab", "fox and crab", "crab story"],
+      "edits": "Abridged repeated insults and size debate; kept fox's consent to weighting his tail, crab holding tail, race, and fox's shame. Does not add friendship/apology absent from source. Native dictionary rejects went; final sentence shortened to retain shame without the departure clause. First failure preserved.",
+      "text": "A proud fox laughed at a little crab.\nHe said the crab moved far too slowly.\nThe crab asked the fox to run a race.\nThe fox was sure that he could win.\nHe began to boast about his speed and cleverness.\nThe crab said the fox's fine tail helped him run.\nHe asked to hang a weight on the tail.\nThe fox agreed because he felt so confident.\nThe crab moved behind him and held his tail.\nThen the crab called out that he was ready.\nThe fox ran until he was tired.\nWhen he stopped, the crab was beside him.\nThe crab asked why the fox was not ahead.\nThe fox lowered his head in shame."
+    }
+  ]
+}

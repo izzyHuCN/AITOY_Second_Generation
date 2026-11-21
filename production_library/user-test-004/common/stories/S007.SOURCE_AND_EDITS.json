@@ -1,0 +1,136 @@
+{
+  "story_id": "S007",
+  "title": "The Ugly Duckling",
+  "author": "Hans Christian Andersen",
+  "source_url": "https://www.gutenberg.org/ebooks/27200",
+  "source_book": "Fairy Tales of Hans Christian Andersen",
+  "translator": "Not named in captured front matter;exact translation attribution still to verify",
+  "source_file_sha256": "a99067e7affc2e406e335bbed3dc6a2fb5ca5a8592dad1cfadd41d11afe0c63d",
+  "body_heading_line": 34588,
+  "next_main_heading_line": 34947,
+  "edits": [
+    {
+      "source": "Chickie short legs",
+      "replacement": "Little short legs",
+      "occurrences": 1
+    },
+    {
+      "source": "clapped her hands",
+      "replacement": "beat her hands together",
+      "occurrences": 1
+    },
+    {
+      "source": "grew colder and colder",
+      "replacement": "grew very cold",
+      "occurrences": 1
+    },
+    {
+      "source": "espied",
+      "replacement": "saw",
+      "occurrences": 1
+    },
+    {
+      "source": "fancied himself",
+      "replacement": "thought himself",
+      "occurrences": 1
+    },
+    {
+      "source": "replied the mother",
+      "replacement": "answered the mother",
+      "occurrences": 1
+    },
+    {
+      "source": "sportsmen",
+      "replacement": "hunters",
+      "occurrences": 1
+    },
+    {
+      "source": "the tallest of them",
+      "replacement": "the highest of them",
+      "occurrences": 1
+    },
+    {
+      "source": "she went away",
+      "replacement": "she walked away",
+      "occurrences": 1
+    },
+    {
+      "source": "So it went on",
+      "replacement": "So it continued",
+      "occurrences": 1
+    },
+    {
+      "source": "wherever they went",
+      "replacement": "wherever they moved",
+      "occurrences": 1
+    },
+    {
+      "source": "he went into the water",
+      "replacement": "he jumped into the water",
+      "occurrences": 1
+    },
+    {
+      "source": "in the river than to climb",
+      "replacement": "in the river, than to climb",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "paddling under them as easily",
+      "replacement": "paddling under them, as easily",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "only remained standing because",
+      "replacement": "only remained standing, because",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "door was not quite closed in consequence",
+      "replacement": "door was not quite closed, in consequence",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "express an opinion when sensible",
+      "replacement": "express an opinion, when sensible",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "spread their glorious wings and flew",
+      "replacement": "spread their glorious wings, and flew",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "from those cold regions to warmer",
+      "replacement": "from those cold regions, to warmer",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "all the misery and privations which",
+      "replacement": "all the misery and privations, which",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "their long green branches down to the stream",
+      "replacement": "their long green branches, down to the stream",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    },
+    {
+      "source": "because it enabled him to enjoy so much better all the pleasure and happiness around him",
+      "replacement": "because he could now enjoy all the happiness around him",
+      "occurrences": 1,
+      "reason": "Natural clause punctuation for5s capacity;last edit simplifies repeated joy wording,without new plot"
+    }
+  ],
+  "adaptation": "Full source plot/body with logged dictionary and natural-clause punctuation edits;not verbatim edition or new plot",
+  "age_and_listening": "adult_engineering_listening_pending;source includes bullying,hunting and distress",
+  "commercial_rights": "pending_separate_from_engineering"
+}

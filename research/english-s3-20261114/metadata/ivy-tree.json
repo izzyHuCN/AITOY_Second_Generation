@@ -1,0 +1,2584 @@
+{
+  "sha": "35b2b77088a511a9fdaf3ee5f06ac7ed7bd069cc",
+  "truncated": false,
+  "tree": [
+    {
+      "path": ".github",
+      "type": "tree",
+      "sha": "5eba2081a5251e8617db529eba50ee2a857adafb"
+    },
+    {
+      "path": ".github/workflows",
+      "type": "tree",
+      "sha": "1498c5d2e0410bc6c24459c35fe350db71814798"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "type": "blob",
+      "sha": "cf63f5e931654c94dba17bd5e110ef03a52f3b18",
+      "size": 6826
+    },
+    {
+      "path": ".gitignore",
+      "type": "blob",
+      "sha": "cd0a7131108b2f7fbea3c21bf0dbd548317236ef",
+      "size": 269
+    },
+    {
+      "path": "CMakeLists.txt",
+      "type": "blob",
+      "sha": "a5cdebe3b74221909a6cf2cb6ff646d5ec74f8ab",
+      "size": 654
+    },
+    {
+      "path": "LICENSE",
+      "type": "blob",
+      "sha": "3877ae0a7ff6f94ac222fd704e112723db776114",
+      "size": 35823
+    },
+    {
+      "path": "LICENSE.exception",
+      "type": "blob",
+      "sha": "9f38dccad5fe3871b18f9fbb97bb189b13a0d9ec",
+      "size": 2841
+    },
+    {
+      "path": "NOTICE.md",
+      "type": "blob",
+      "sha": "04c1fd128c86eaeed7b56958eb1286c6e976e121",
+      "size": 5935
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "99445339721f4c4362f7a0b99eaef655f36aa6bb",
+      "size": 8525
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "type": "blob",
+      "sha": "e67ba39d649568832e3b5b5d08a05403855c50d9",
+      "size": 9361
+    },
+    {
+      "path": "THIRD_PARTY",
+      "type": "tree",
+      "sha": "e8a41cdfe39de6e49a0d1e723d7051a8b33e1d69"
+    },
+    {
+      "path": "THIRD_PARTY/cardputer-ai.MIT.txt",
+      "type": "blob",
+      "sha": "8269dc1d63c95f47693518e143fe9fef016eeeeb",
+      "size": 1323
+    },
+    {
+      "path": "THIRD_PARTY/conformer-stt-s3.Apache-2.0.txt",
+      "type": "blob",
+      "sha": "fa2b6c30c885f8b0135b7e66f23422679f8f856b",
+      "size": 11539
+    },
+    {
+      "path": "THIRD_PARTY/esp32-ai.MIT.txt",
+      "type": "blob",
+      "sha": "bb7e92517fb01e5c53f013d0722cfa8e5a97255a",
+      "size": 1096
+    },
+    {
+      "path": "THIRD_PARTY/esp32-tinyllm.MIT.txt",
+      "type": "blob",
+      "sha": "ad27631c770aa83fb69a1f3225b252fdf045ad39",
+      "size": 1136
+    },
+    {
+      "path": "THIRD_PARTY/espressif-sdk.ESPRESSIF-MIT.txt",
+      "type": "blob",
+      "sha": "8e206f3bc38f5fa84a4956f2d5030ca17daea0d7",
+      "size": 1187
+    },
+    {
+      "path": "THIRD_PARTY/svox-pico.Apache-2.0-NOTICE.txt",
+      "type": "blob",
+      "sha": "a4c18fd13bdf528bd723e7f16b0f0015aabd0b18",
+      "size": 10902
+    },
+    {
+      "path": "assets",
+      "type": "tree",
+      "sha": "6a9387d601aea8baa43d283f8f4abfcb5fba60df"
+    },
+    {
+      "path": "assets/ivy_ai_logo.svg",
+      "type": "blob",
+      "sha": "8e5f0a45148429bbfbf328379dac5ad9fbab4f24",
+      "size": 5788
+    },
+    {
+      "path": "components",
+      "type": "tree",
+      "sha": "c8ec1e336796708d2503d2131673b3d7c731ab32"
+    },
+    {
+      "path": "components/board",
+      "type": "tree",
+      "sha": "8611f97ee4c18a619c107eac47947695c58783f4"
+    },
+    {
+      "path": "components/board/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f20ce52378d7778f4b3e7bd7c6fa2c0b9d29d369",
+      "size": 856
+    },
+    {
+      "path": "components/board/board_audio.c",
+      "type": "blob",
+      "sha": "e3efedf8b6a9609941e85974b1d9fba9d74a1e49",
+      "size": 7265
+    },
+    {
+      "path": "components/board/board_battery.c",
+      "type": "blob",
+      "sha": "a1dd19781d26932f7ac63af1ad4539744342ba4d",
+      "size": 1588
+    },
+    {
+      "path": "components/board/board_i2c.c",
+      "type": "blob",
+      "sha": "b80577823062c8307493c5f76ab3cf378d872618",
+      "size": 1522
+    },
+    {
+      "path": "components/board/board_lcd.c",
+      "type": "blob",
+      "sha": "26b073d0c0e38f81caf8543b173e986de4485b6b",
+      "size": 7112
+    },
+    {
+      "path": "components/board/board_priv.h",
+      "type": "blob",
+      "sha": "c24e6a59596e170d30d29e1885c4b10dd2a9ba8d",
+      "size": 720
+    },
+    {
+      "path": "components/board/board_sd.c",
+      "type": "blob",
+      "sha": "7d708f8655c4fba8fe49bf4c791017a45bd86ffd",
+      "size": 2843
+    },
+    {
+      "path": "components/board/board_touch.c",
+      "type": "blob",
+      "sha": "5d169e46604b0c9dfe7a8e5c9929c026f5d2e1e0",
+      "size": 2269
+    },
+    {
+      "path": "components/board/include",
+      "type": "tree",
+      "sha": "95536d665833b0136c304d1b97dee4d5efed4d1b"
+    },
+    {
+      "path": "components/board/include/board.h",
+      "type": "blob",
+      "sha": "c1efe47163c319ddc42fb27fa5debb184ef9dca7",
+      "size": 3502
+    },
+    {
+      "path": "components/board/include/board_lcd_stream.h",
+      "type": "blob",
+      "sha": "48a6cbfddb5eb65a328978367a14334789c903f0",
+      "size": 1420
+    },
+    {
+      "path": "components/story_core",
+      "type": "tree",
+      "sha": "ea6ac34bdee8d277543cb54225ef283811f67f49"
+    },
+    {
+      "path": "components/story_core/CMakeLists.txt",
+      "type": "blob",
+      "sha": "319c7956a2c3ea4519ee467c95c94d5892a6a0a2",
+      "size": 675
+    },
+    {
+      "path": "components/story_core/include",
+      "type": "tree",
+      "sha": "7aa387ea18e1ec433031d1d3c3a20e1310f93cea"
+    },
+    {
+      "path": "components/story_core/include/story_arena.h",
+      "type": "blob",
+      "sha": "fb12b03b50e2a92c5cd5a425bd42ef05d2f84aae",
+      "size": 2590
+    },
+    {
+      "path": "components/story_core/include/story_log.h",
+      "type": "blob",
+      "sha": "aa6958faaa4e2063f843d5e069c80f3b7ce52134",
+      "size": 1149
+    },
+    {
+      "path": "components/story_core/include/story_mem.h",
+      "type": "blob",
+      "sha": "ae71620b0348dadf020627440eeb997caadd6981",
+      "size": 1431
+    },
+    {
+      "path": "components/story_core/story_arena.c",
+      "type": "blob",
+      "sha": "3f83bda4d4eb11f938474c70cc94632dcb97875c",
+      "size": 3057
+    },
+    {
+      "path": "components/story_core/story_mem.c",
+      "type": "blob",
+      "sha": "d86864ea170b12a269b068cfc9ae1477c21205c6",
+      "size": 2463
+    },
+    {
+      "path": "components/story_llm",
+      "type": "tree",
+      "sha": "e1e85df05aba955385c7f215ee6be93bbe485913"
+    },
+    {
+      "path": "components/story_llm/CMakeLists.txt",
+      "type": "blob",
+      "sha": "c30455ced086e6cf7c325388da6a58144378780c",
+      "size": 766
+    },
+    {
+      "path": "components/story_llm/LICENSE.cardputer-ai",
+      "type": "blob",
+      "sha": "8269dc1d63c95f47693518e143fe9fef016eeeeb",
+      "size": 1323
+    },
+    {
+      "path": "components/story_llm/dot_q4_pie.S",
+      "type": "blob",
+      "sha": "beba082154a2a0d92c22962eeddce5025e3468fa",
+      "size": 3707
+    },
+    {
+      "path": "components/story_llm/gguf_llm.c",
+      "type": "blob",
+      "sha": "4828e9a9753fb9bdc3413becdc5edaab9747f9dd",
+      "size": 40673
+    },
+    {
+      "path": "components/story_llm/include",
+      "type": "tree",
+      "sha": "9f0f7f4c9bfe565c8f8813b9335a16de32eaeb5a"
+    },
+    {
+      "path": "components/story_llm/include/gguf_llm.h",
+      "type": "blob",
+      "sha": "4d403e6547b06146c31ea33f891c9e28b4c2952e",
+      "size": 4709
+    },
+    {
+      "path": "components/story_llm/include/neo.h",
+      "type": "blob",
+      "sha": "d3509a47f7d1934f98802181fb407910eacea557",
+      "size": 3487
+    },
+    {
+      "path": "components/story_llm/include/story_intent.h",
+      "type": "blob",
+      "sha": "dc12c40896380ec43e78e922b18e4889d374ae61",
+      "size": 1994
+    },
+    {
+      "path": "components/story_llm/include/story_llm.h",
+      "type": "blob",
+      "sha": "ddac090ffd35d789debe13a57b2ee2cff904cfe7",
+      "size": 3530
+    },
+    {
+      "path": "components/story_llm/neo.c",
+      "type": "blob",
+      "sha": "ca9848cccfaeb73fb682198ebaa64451920910e9",
+      "size": 21448
+    },
+    {
+      "path": "components/story_llm/story_intent.c",
+      "type": "blob",
+      "sha": "658edee05fc6a2d12601bc446c80cfa563d2fcba",
+      "size": 7140
+    },
+    {
+      "path": "components/story_llm/story_llm.c",
+      "type": "blob",
+      "sha": "953de9ad66d1efa61ad1e58fe240d0d01dcd8342",
+      "size": 10391
+    },
+    {
+      "path": "components/story_stt",
+      "type": "tree",
+      "sha": "9fe7bb2327405598791446b661731ffffcbb7968"
+    },
+    {
+      "path": "components/story_stt/CMakeLists.txt",
+      "type": "blob",
+      "sha": "bdf9a1a2208eb5472ec89aa8323f09a3b429bb63",
+      "size": 1260
+    },
+    {
+      "path": "components/story_stt/LICENSE.conformer-stt-s3",
+      "type": "blob",
+      "sha": "fa2b6c30c885f8b0135b7e66f23422679f8f856b",
+      "size": 11539
+    },
+    {
+      "path": "components/story_stt/MODEL_LICENSE_CC-BY-4.0.md",
+      "type": "blob",
+      "sha": "cb965c408d02be03a89d73a24768b0fb38a050ac",
+      "size": 20185
+    },
+    {
+      "path": "components/story_stt/MODEL_README.md",
+      "type": "blob",
+      "sha": "a0f0194b9cb5cbea8b8c49a4f3458824d6be03b7",
+      "size": 2996
+    },
+    {
+      "path": "components/story_stt/cfg",
+      "type": "tree",
+      "sha": "d8c9081809ef3d0d3f69a3caf47694036ed13e3c"
+    },
+    {
+      "path": "components/story_stt/cfg/config.h",
+      "type": "blob",
+      "sha": "c315ac2d89c0fdea445a168c852526672dbf3164",
+      "size": 1735
+    },
+    {
+      "path": "components/story_stt/conformer",
+      "type": "tree",
+      "sha": "395bdf5fe38bfe12dc3b58e9eebba4f4983fc4de"
+    },
+    {
+      "path": "components/story_stt/conformer/inc",
+      "type": "tree",
+      "sha": "4b36a2df4521baccc8b022fe0d5a42e8a8dc2f89"
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer.h",
+      "type": "blob",
+      "sha": "1382a188a2fb9266faa873b4789cce9f40049776",
+      "size": 565
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_attention.h",
+      "type": "blob",
+      "sha": "63a8a8b784a0c2f01a4e4fd7875ff9a07e70041e",
+      "size": 679
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_convolution.h",
+      "type": "blob",
+      "sha": "42c86a8647294931fb22d2f018236db7a1b2bf77",
+      "size": 566
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_feedforward.h",
+      "type": "blob",
+      "sha": "666b52b2222fcfde63fd1c886e4416da6db62807",
+      "size": 1185
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_layer.h",
+      "type": "blob",
+      "sha": "d2f5985114363c716c7f4003687f2ceb77843981",
+      "size": 648
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_pos_encode.h",
+      "type": "blob",
+      "sha": "f91569c21c4d04b3e0cd8e6d26fb3b35acd0aa57",
+      "size": 589
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_pre_encode.h",
+      "type": "blob",
+      "sha": "91ae78a45b14bd9ed6d611661ab8d0e447ba3110",
+      "size": 459
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_preprocessing.h",
+      "type": "blob",
+      "sha": "94e2fd975a775e693536b77340d5173b6f96ffd9",
+      "size": 3183
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_tensor_ids.h",
+      "type": "blob",
+      "sha": "e5a049dd84439413440cdd45e7087577f136b7db",
+      "size": 38465
+    },
+    {
+      "path": "components/story_stt/conformer/inc/conformer_tokenizer.h",
+      "type": "blob",
+      "sha": "45626759cc5de4ca6183cb67f361f441d4c42462",
+      "size": 424
+    },
+    {
+      "path": "components/story_stt/conformer/src",
+      "type": "tree",
+      "sha": "91abb9b932095101c6d5002d9820071c087ff903"
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer.cpp",
+      "type": "blob",
+      "sha": "8551aad20fae0f926378a5d90a2ec9e1c5905681",
+      "size": 944
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_attention.cpp",
+      "type": "blob",
+      "sha": "e0254d816a960fa460a2c153cfdc33436a503f92",
+      "size": 9815
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_convolution.cpp",
+      "type": "blob",
+      "sha": "fc01e8814dfce7335f17ffb8440dbe150da50b5e",
+      "size": 4417
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_feedforward.cpp",
+      "type": "blob",
+      "sha": "203788fd4baafc09eb1d6b48bd04ec8eec516e3b",
+      "size": 1246
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_layer.cpp",
+      "type": "blob",
+      "sha": "cfdc462b796a5c49aef77bbe43795ccf7985d53e",
+      "size": 5889
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_pos_encode.cpp",
+      "type": "blob",
+      "sha": "48a31dbff03d088511ebe4634e8e3a2921630135",
+      "size": 1463
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_pre_encode.cpp",
+      "type": "blob",
+      "sha": "664a0c821a88452afccca41d660701633c145211",
+      "size": 2279
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_preprocessing.cpp",
+      "type": "blob",
+      "sha": "b14a022f1a27df7ce3b6e6dbd262b8fea5770f70",
+      "size": 2808
+    },
+    {
+      "path": "components/story_stt/conformer/src/conformer_tokenizer.cpp",
+      "type": "blob",
+      "sha": "5333539b459b2dcf32853f4609dbff5212346475",
+      "size": 10960
+    },
+    {
+      "path": "components/story_stt/conformer/src_default",
+      "type": "tree",
+      "sha": "335137d1ce0816b156f13ab4bc75e261c8f9eade"
+    },
+    {
+      "path": "components/story_stt/conformer/src_default/conformer_preprocessing_impl_default.cpp",
+      "type": "blob",
+      "sha": "cd92dc87545a0ddb4e0fd7ed2c47515e0f54d60a",
+      "size": 920
+    },
+    {
+      "path": "components/story_stt/conformer/src_esp32s3",
+      "type": "tree",
+      "sha": "b182fb0748be053cc48cee8625aa725a31467b75"
+    },
+    {
+      "path": "components/story_stt/conformer/src_esp32s3/conformer_preprocessing_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "62dd5ee9e1d85eec5a1a8cdfd083a06b0bd5cb3a",
+      "size": 1177
+    },
+    {
+      "path": "components/story_stt/idf_component.yml",
+      "type": "blob",
+      "sha": "b53e13770e289d7fdef682a5f5f2afd895205a73",
+      "size": 757
+    },
+    {
+      "path": "components/story_stt/include",
+      "type": "tree",
+      "sha": "0e238ba9891f549d5d8c00e7ae3d9ca30f3024bf"
+    },
+    {
+      "path": "components/story_stt/include/story_stt.h",
+      "type": "blob",
+      "sha": "5ab3a3159f2aa68b8a4c65292c3834dd388071c8",
+      "size": 2395
+    },
+    {
+      "path": "components/story_stt/stt_engine.cpp",
+      "type": "blob",
+      "sha": "82765a104d2d9622679cdc74a2a47f9ba7c3285d",
+      "size": 10317
+    },
+    {
+      "path": "components/story_stt/tlib",
+      "type": "tree",
+      "sha": "1509cad1a05c4d8c8af094691ecbabe087d404bb"
+    },
+    {
+      "path": "components/story_stt/tlib/inc",
+      "type": "tree",
+      "sha": "f3ff1240857b5d6cc0de06c520793af69697cf11"
+    },
+    {
+      "path": "components/story_stt/tlib/inc/tlib_flash.h",
+      "type": "blob",
+      "sha": "76d30987efdd63416360247e7c8b42f322d5b2f7",
+      "size": 2080
+    },
+    {
+      "path": "components/story_stt/tlib/inc/tlib_heap.h",
+      "type": "blob",
+      "sha": "3ec578c6b3b99586ea733f00ba23ab43f2d96f69",
+      "size": 3069
+    },
+    {
+      "path": "components/story_stt/tlib/inc/tlib_tensor.h",
+      "type": "blob",
+      "sha": "8a74002b6f942df9639be8b0877c3c3037a11f3b",
+      "size": 14709
+    },
+    {
+      "path": "components/story_stt/tlib/src",
+      "type": "tree",
+      "sha": "e4c7527c944c40ecc75cf50551aaa93f4d7cf47a"
+    },
+    {
+      "path": "components/story_stt/tlib/src/tlib_flash_sd.cpp",
+      "type": "blob",
+      "sha": "465d4c49875b31776b37954e19ddbe12fa9c21d6",
+      "size": 9918
+    },
+    {
+      "path": "components/story_stt/tlib/src/tlib_heap.cpp",
+      "type": "blob",
+      "sha": "2370dd1ad41fa11e1424945f4ee5ad4e0d174d4c",
+      "size": 9724
+    },
+    {
+      "path": "components/story_stt/tlib/src/tlib_tensor.cpp",
+      "type": "blob",
+      "sha": "2f2728e75f9177e17a0dd746de659326435e7666",
+      "size": 687
+    },
+    {
+      "path": "components/story_stt/tlib_ops",
+      "type": "tree",
+      "sha": "90190fa9a613aad9dafb4be816f6da96e00b45e8"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc",
+      "type": "tree",
+      "sha": "f05033a0363145ec2f16d12eccf62bd49a61859e"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_add.h",
+      "type": "blob",
+      "sha": "5884e859fdd3eb28b9ff271b12902790331cab80",
+      "size": 1180
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_argmax.h",
+      "type": "blob",
+      "sha": "d3f448ebdf4a228ddc6cb748cc74a2e4163f5db1",
+      "size": 351
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_batchnorm.h",
+      "type": "blob",
+      "sha": "056878a6a170d4b16481262e05e4c1d0af030535",
+      "size": 765
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_bmm.h",
+      "type": "blob",
+      "sha": "7899c7711cfbd65be6d7a43499fc89bddbb93113",
+      "size": 454
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_cat.h",
+      "type": "blob",
+      "sha": "4d2210e063636af7dfbe029498247daa889b7b80",
+      "size": 1512
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_conv1d.h",
+      "type": "blob",
+      "sha": "80bbfe3a68821cfd19356f5b16dc3a924d78fc9b",
+      "size": 937
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_conv2d.h",
+      "type": "blob",
+      "sha": "82ea5d6e5a06c817c813a79598b0e0c1d1dc0205",
+      "size": 3146
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_glu.h",
+      "type": "blob",
+      "sha": "985a1ecfd1db8d3db3c98991b85a909992032a1f",
+      "size": 362
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_layernorm.h",
+      "type": "blob",
+      "sha": "964018c99250d45c10ac929db7655cb42ee9a8a4",
+      "size": 553
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_linear.h",
+      "type": "blob",
+      "sha": "7c77c97a5e30fb9d99d2edae4dca55616b8cdd5d",
+      "size": 3200
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_linear_impl.h",
+      "type": "blob",
+      "sha": "d27db7a0c843147d964277a186ab3f11c7ccd1fa",
+      "size": 1378
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_ops.h",
+      "type": "blob",
+      "sha": "689830dfcb09af3ed643398c3f0b9423ed09ac5a",
+      "size": 416
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_quantize.h",
+      "type": "blob",
+      "sha": "adb040a000c8f912e89744769e7c93670121d2a8",
+      "size": 950
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_quantize_impl.h",
+      "type": "blob",
+      "sha": "a80c4a194bda393954bc579c15c85b7c38e9c08f",
+      "size": 226
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_relu.h",
+      "type": "blob",
+      "sha": "cafa8e1bea7fcddd7a9568131cc52c2c7bfe2290",
+      "size": 362
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_softmax.h",
+      "type": "blob",
+      "sha": "77e33ce51712297e9e19ea8d0fc59b351ce9e219",
+      "size": 376
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc/tlib_transpose.h",
+      "type": "blob",
+      "sha": "38388f69b61e33bcd2530fdfece2752d3409b419",
+      "size": 1788
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc_esp32s3",
+      "type": "tree",
+      "sha": "3c0769bcb6d11da153223535efda53d35916052d"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/inc_esp32s3/tlib_linear_shared.h",
+      "type": "blob",
+      "sha": "f4c945375ea80865b527aa8dd308b55207b0f9db",
+      "size": 3391
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src",
+      "type": "tree",
+      "sha": "abc288d83719aaa79063cbd3425b30d2e8220e5c"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_add.cpp",
+      "type": "blob",
+      "sha": "63d6a01ece232b10d8b8b5f9662cdebc88a92d28",
+      "size": 1961
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_argmax.cpp",
+      "type": "blob",
+      "sha": "fa61379d00dd7aee1588a9b34f16a6478c8f8a53",
+      "size": 959
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_batchnorm.cpp",
+      "type": "blob",
+      "sha": "7d66d42c18b789275c583d9d52065a09cd0e84a2",
+      "size": 1479
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_bmm.cpp",
+      "type": "blob",
+      "sha": "9dba6c90bdef5b47f87f018c1817af415bc802d9",
+      "size": 1031
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_conv1d.cpp",
+      "type": "blob",
+      "sha": "6d65836f0da761c08f659dd417c472d52df3e4e7",
+      "size": 3144
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_conv2d.cpp",
+      "type": "blob",
+      "sha": "6f0f0a6bba638d7428a49842e952df2046bba52e",
+      "size": 5290
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_glu.cpp",
+      "type": "blob",
+      "sha": "427957ec015cca76cbd1ab871985487d5bffbce2",
+      "size": 695
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_layernorm.cpp",
+      "type": "blob",
+      "sha": "efc05308f300bb4e81068b003ec32348c5823c10",
+      "size": 1607
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_linear.cpp",
+      "type": "blob",
+      "sha": "dc6a3e09a6542a5f21ce006a4bf159cc33327a28",
+      "size": 4927
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_quantize.cpp",
+      "type": "blob",
+      "sha": "812ceb012cd6f5f5365f89147a619f2ae6c4fb0d",
+      "size": 924
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_relu.cpp",
+      "type": "blob",
+      "sha": "773e9e112273a193a24dedf1fcf4b9da7fc0529c",
+      "size": 414
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src/tlib_softmax.cpp",
+      "type": "blob",
+      "sha": "30e8ff486249cf6cd0f82801737122a3fa426ac1",
+      "size": 1346
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_default",
+      "type": "tree",
+      "sha": "bfd9d5e196d981fdb44d30e73db6c0f50e21eb75"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_default/tlib_linear_impl_default.cpp",
+      "type": "blob",
+      "sha": "094e463e710368f1d5b1ea43b3aaaddd70bde228",
+      "size": 5145
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_default/tlib_quantize_impl_default.cpp",
+      "type": "blob",
+      "sha": "13b9ce9c1f22a79b7206c47dd381d9cad6fbbb84",
+      "size": 502
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3",
+      "type": "tree",
+      "sha": "1ad1a6145b2d108b0fdebf1b6e1f590c40f0250d"
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "24c405b08bd3f298ad27a14cca5499114ff43181",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "d2971c0620d574404fb783fd6cc813ff3e3e799f",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "ee8f017923ea2502cb915f2dd6fda9de8dd3224f",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "eff0f5011c850f87c920febfc1223499593f8062",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "0f70c90af9df238cf5b91888c87ba7023fa6b355",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "1c92070de994f7b538551f535b797c335938a11b",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "4a58e57359690269cb31e35041856d724a6f9d71",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "3dba889c9decb58b6dac7d0d565f3c12bd14ec61",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift08_esp32s3.s",
+      "type": "blob",
+      "sha": "77e8abe8c3a9a8bf0a780089aee695e95205ec68",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift09_esp32s3.s",
+      "type": "blob",
+      "sha": "b7caecaff99e1e1352876ed5bc0b98e7acae478e",
+      "size": 1005
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift10_esp32s3.s",
+      "type": "blob",
+      "sha": "b3abe19e4e08eb2d0b3686d5d671802f3f3e4634",
+      "size": 1006
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift11_esp32s3.s",
+      "type": "blob",
+      "sha": "c69b8e28922e96ddf95953f66f351e8c3d8df667",
+      "size": 1006
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift12_esp32s3.s",
+      "type": "blob",
+      "sha": "b50676f04df0d80ea9b0612073bb055258558a1c",
+      "size": 1006
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift13_esp32s3.s",
+      "type": "blob",
+      "sha": "f1269cfb97a27497a2649b371590450b009ed5f5",
+      "size": 1006
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_deq_impl_shift14_esp32s3.s",
+      "type": "blob",
+      "sha": "e1c65d89c5059e461774f8631e4654785d9beaa3",
+      "size": 1006
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_relu_impl_lshift_esp32s3.s",
+      "type": "blob",
+      "sha": "1ef84d9cbafd9e8b63e89dbbbeef80bca11c6053",
+      "size": 1110
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_b_relu_impl_rshift_esp32s3.s",
+      "type": "blob",
+      "sha": "7394f77d16e7c48ab33278610acbb61f422d5d14",
+      "size": 1110
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "41b9486622b6c36c293eb0aaf602fff0ede86a75",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "5f54f428289c6d95aa91735674d8584c38cb0712",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "228b3a3b6dfceae66a453eb7dd5e6367884c6d01",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "7bf9e5edb4f6cd5b28d8d94c6c270554fd3ae818",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "d67fa65d443e2f26a80a13de8b02a07797ee477c",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "99f1c144595b8f13325d179d0fc6da9562f42420",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "f22aa68200a8402a31016fadae56cc71fbd8f636",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "a432986eb244f8ce27ca5655a76e69ca14ddb09b",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift08_esp32s3.s",
+      "type": "blob",
+      "sha": "93f315822f0d2efeab343f00d8c23dc146173203",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift09_esp32s3.s",
+      "type": "blob",
+      "sha": "4e943d246814ca0af9d3f258aceac07d03ab0df1",
+      "size": 832
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift10_esp32s3.s",
+      "type": "blob",
+      "sha": "2348e801f7d2be02d1a628fbe2adcc24200f0b93",
+      "size": 833
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift11_esp32s3.s",
+      "type": "blob",
+      "sha": "415929235fdd2d82a0bce648db1db6a677a13680",
+      "size": 833
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift12_esp32s3.s",
+      "type": "blob",
+      "sha": "78f057bcd2d03f10afea545d1cba37a9102a500e",
+      "size": 833
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift13_esp32s3.s",
+      "type": "blob",
+      "sha": "41336ecfd37156c9b4b94d23e0625bc50c5a2175",
+      "size": 833
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_deq_impl_shift14_esp32s3.s",
+      "type": "blob",
+      "sha": "cf7f836ca73c20f1f881ebec7585e1ca0c9a5842",
+      "size": 833
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "1f7c53e6398c4aabc0071ea8d3847af7cbe87607",
+      "size": 15148
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_impl_esp32s3.s",
+      "type": "blob",
+      "sha": "89c656a377e28b7491cb812d49c5144396d3d890",
+      "size": 1063
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_relu_impl_lshift_esp32s3.s",
+      "type": "blob",
+      "sha": "de4d762fe8765cf8b4aebad6fa69f5b8a5fd093a",
+      "size": 957
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_relu_impl_rshift_esp32s3.s",
+      "type": "blob",
+      "sha": "8d498ddb446369df65e15a3d937bc8f3840e8fd8",
+      "size": 957
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_linear_shared.cpp",
+      "type": "blob",
+      "sha": "a7a55f10acbc180c04208d6e4536c5088e1003ef",
+      "size": 2729
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_impl_esp32s3.cpp",
+      "type": "blob",
+      "sha": "72642b522020aa8465e45f022838bc5d416e9be1",
+      "size": 1818
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift00_esp32s3.s",
+      "type": "blob",
+      "sha": "b36b47a0b958b5c6aca96bdc2be6ed367a7a21ff",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift01_esp32s3.s",
+      "type": "blob",
+      "sha": "2445c01df6b6805f48db286c98db75d8617678b6",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift02_esp32s3.s",
+      "type": "blob",
+      "sha": "127a0ba9497ef2d5c25a2533837903d3a82ccea9",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift03_esp32s3.s",
+      "type": "blob",
+      "sha": "f5e88527776fbcc740ba3e8d85b19ea60d3d3e33",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift04_esp32s3.s",
+      "type": "blob",
+      "sha": "561e0aa854d96e57faf05721e518d2bb3a1df96a",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift05_esp32s3.s",
+      "type": "blob",
+      "sha": "f46ed374fd07d80a5295e3b4e24ff01ca16932cd",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift06_esp32s3.s",
+      "type": "blob",
+      "sha": "dedc7ef2207c3f9115ce2f806eecb498384c23c7",
+      "size": 768
+    },
+    {
+      "path": "components/story_stt/tlib_ops/src_esp32s3/tlib_quantize_shift07_esp32s3.s",
+      "type": "blob",
+      "sha": "b320862c9474adf17d78bce2658253597fa19be4",
+      "size": 768
+    },
+    {
+      "path": "components/story_tts",
+      "type": "tree",
+      "sha": "ada1157f79aa0dee95baafcc046ad15383c93131"
+    },
+    {
+      "path": "components/story_tts/CMakeLists.txt",
+      "type": "blob",
+      "sha": "3f3fcf5e8a7849cf094e9b99ed61c7e318926ba5",
+      "size": 1594
+    },
+    {
+      "path": "components/story_tts/esp_picorsrc.c",
+      "type": "blob",
+      "sha": "2b398d3a88fe0c1a260b45b7c874e14e1f6af891",
+      "size": 5662
+    },
+    {
+      "path": "components/story_tts/esp_picorsrc.h",
+      "type": "blob",
+      "sha": "515a765d6c87758d75b9072a8ac874308e5bf819",
+      "size": 268
+    },
+    {
+      "path": "components/story_tts/include",
+      "type": "tree",
+      "sha": "6631d43ad4f8895ccfad85bab6598acf0ee73825"
+    },
+    {
+      "path": "components/story_tts/include/story_tts.h",
+      "type": "blob",
+      "sha": "e729c5e325fb0a57c99ae7502ed8c16edcefd0db",
+      "size": 1619
+    },
+    {
+      "path": "components/story_tts/pico",
+      "type": "tree",
+      "sha": "d94cb1d7df277daca0841ef3f467abda102e5808"
+    },
+    {
+      "path": "components/story_tts/pico/lib",
+      "type": "tree",
+      "sha": "ac80a17f4a4dfff3be74c629245eb28c18004721"
+    },
+    {
+      "path": "components/story_tts/pico/lib/NOTICE",
+      "type": "blob",
+      "sha": "a4c18fd13bdf528bd723e7f16b0f0015aabd0b18",
+      "size": 10902
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoacph.c",
+      "type": "blob",
+      "sha": "572507671ad80808ee4edbdcc44766d2a5e2f065",
+      "size": 56353
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoacph.h",
+      "type": "blob",
+      "sha": "e9d27391cfeeb00bfe70baff2ed25123856fdef3",
+      "size": 5868
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoapi.c",
+      "type": "blob",
+      "sha": "589c0e0c3d6e9e7e3dfe42289694e9c796ff77ab",
+      "size": 26517
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoapi.h",
+      "type": "blob",
+      "sha": "761d8e31184630467979f46b717fe7b7d30f52f2",
+      "size": 15171
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoapid.h",
+      "type": "blob",
+      "sha": "3fa142961f8b50288ba4d39940f105acdf1005ab",
+      "size": 1738
+    },
+    {
+      "path": "components/story_tts/pico/lib/picobase.c",
+      "type": "blob",
+      "sha": "92465516ab328941aba47bedff6e332f46aa6dde",
+      "size": 52108
+    },
+    {
+      "path": "components/story_tts/pico/lib/picobase.h",
+      "type": "blob",
+      "sha": "d14f533ad18be030a6b5b453b16aa2d1aade782d",
+      "size": 7061
+    },
+    {
+      "path": "components/story_tts/pico/lib/picocep.c",
+      "type": "blob",
+      "sha": "e544322acccbb3d28def6f44e9c2ff93befcbd13",
+      "size": 82552
+    },
+    {
+      "path": "components/story_tts/pico/lib/picocep.h",
+      "type": "blob",
+      "sha": "3e18db9d3b17d2503b1867cd234d9e76d3956eca",
+      "size": 1525
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoctrl.c",
+      "type": "blob",
+      "sha": "4754f3571d01b2224151b744c0e8064a4f2f8e89",
+      "size": 28268
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoctrl.h",
+      "type": "blob",
+      "sha": "67c5a58dded51241426c4e132ca1ccd19931b8a7",
+      "size": 2545
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodata.c",
+      "type": "blob",
+      "sha": "4878987211e10c92e6fed7297cbe656525d92853",
+      "size": 39178
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodata.h",
+      "type": "blob",
+      "sha": "4793c62b00a0fe44cf47ee8b8ebdf4c840ab8c06",
+      "size": 31227
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodbg.c",
+      "type": "blob",
+      "sha": "8fa753bb15a6b4924f9599c3ada7474704eb002d",
+      "size": 10790
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodbg.h",
+      "type": "blob",
+      "sha": "1eeb6c514883df8c0ac56555b72c1877adfc646e",
+      "size": 10473
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodefs.h",
+      "type": "blob",
+      "sha": "38ed95bea9d158755df5bec8d36efcd1187bd409",
+      "size": 6298
+    },
+    {
+      "path": "components/story_tts/pico/lib/picodsp.h",
+      "type": "blob",
+      "sha": "b5a8269739cb264850c7ec8f52e7b0dcc56fb59b",
+      "size": 3741
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoextapi.c",
+      "type": "blob",
+      "sha": "4c5d30ce0cbe10425aeeca8e886142a4b40d9936",
+      "size": 5750
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoextapi.h",
+      "type": "blob",
+      "sha": "b64f177129c6962912b78b68140f9a2e05b0e48a",
+      "size": 4783
+    },
+    {
+      "path": "components/story_tts/pico/lib/picofftsg.c",
+      "type": "blob",
+      "sha": "dcca01828495c63b8aa4fd54214b7c20f9653ea0",
+      "size": 96523
+    },
+    {
+      "path": "components/story_tts/pico/lib/picofftsg.h",
+      "type": "blob",
+      "sha": "bbf3175e3268efb3288d07d083dd5c922f2977ed",
+      "size": 1418
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokdbg.c",
+      "type": "blob",
+      "sha": "c0336bafb63cb3cb82f8365dd7780887f87c3d60",
+      "size": 4128
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokdbg.h",
+      "type": "blob",
+      "sha": "97951a4392288280f70b85c9a171bafe0d417fc8",
+      "size": 2112
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokdt.c",
+      "type": "blob",
+      "sha": "4b24681bf7ac3878c5f621b8cc529a6ec18fcbcb",
+      "size": 93551
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokdt.h",
+      "type": "blob",
+      "sha": "4cbbd98d9ee5ca0a8ed319b289159abd18d41715",
+      "size": 21079
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokfst.c",
+      "type": "blob",
+      "sha": "560709c83679651b92f81db10e47c51520314938",
+      "size": 13851
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokfst.h",
+      "type": "blob",
+      "sha": "5fa136f0363621d386038960143a5b5c490cad89",
+      "size": 7762
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoklex.c",
+      "type": "blob",
+      "sha": "3f248b5d0623fe24f5aada4f2eab6007b165c47d",
+      "size": 18460
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoklex.h",
+      "type": "blob",
+      "sha": "6bf36d0b4ccbe6c97350e68aba753c463f59aea9",
+      "size": 4634
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoknow.c",
+      "type": "blob",
+      "sha": "70b471c6910453b768ef2bfc6242ff17064037b6",
+      "size": 2045
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoknow.h",
+      "type": "blob",
+      "sha": "aa10bfcc9bede63284acd637a89ae73721f8dbfe",
+      "size": 5278
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokpdf.c",
+      "type": "blob",
+      "sha": "bbdbec486ce3bfafa23f48bbcddc553f205979e3",
+      "size": 14064
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokpdf.h",
+      "type": "blob",
+      "sha": "4d6316fc4ed986ec5a4cf3ff3e044c592a608809",
+      "size": 4891
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokpr.c",
+      "type": "blob",
+      "sha": "408e56479bdf99f5c4bd7163227db9f19541d1e1",
+      "size": 22010
+    },
+    {
+      "path": "components/story_tts/pico/lib/picokpr.h",
+      "type": "blob",
+      "sha": "ab4f1bf892eb4b30a23657b72c4712f06c547eec",
+      "size": 6541
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoktab.c",
+      "type": "blob",
+      "sha": "ca8b4708cba2f43acf423de1bd5859de346901a0",
+      "size": 36334
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoktab.h",
+      "type": "blob",
+      "sha": "e47bfcfffc55417b302966741f0dd15028b4c556",
+      "size": 9466
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoos.c",
+      "type": "blob",
+      "sha": "626dcd3563a376e85b9ccbaf024694707f71a2e6",
+      "size": 70993
+    },
+    {
+      "path": "components/story_tts/pico/lib/picoos.h",
+      "type": "blob",
+      "sha": "4f00ddb27f3675a321e753ce76b900d9d533f9a3",
+      "size": 20592
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopal.c",
+      "type": "blob",
+      "sha": "876904d885c5e2937a0bfdba5549ee9cd2465a7b",
+      "size": 15594
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopal.h",
+      "type": "blob",
+      "sha": "45fa6192ff72d089dbbf4b0de19cbfe69f8519e2",
+      "size": 9729
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopam.c",
+      "type": "blob",
+      "sha": "d52ab49d2357cabf36b8c6e40e8ebf2822486f5d",
+      "size": 191396
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopam.h",
+      "type": "blob",
+      "sha": "32e68619cf27e7129ad9bc2a86ad2ccc9b7e1cbd",
+      "size": 2933
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopltf.h",
+      "type": "blob",
+      "sha": "019593f08e9be86fa8bf6f217528f08bb0892b69",
+      "size": 2483
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopr.c",
+      "type": "blob",
+      "sha": "519a2f6e4530b9ae5bf2299a3141a27c5685b052",
+      "size": 142525
+    },
+    {
+      "path": "components/story_tts/pico/lib/picopr.h",
+      "type": "blob",
+      "sha": "d2b95bbf830507e5514454414838429fefe0474b",
+      "size": 1458
+    },
+    {
+      "path": "components/story_tts/pico/lib/picorsrc.c",
+      "type": "blob",
+      "sha": "d8976b2b02b1660a9e6ba7032406619575b2fd76",
+      "size": 34109
+    },
+    {
+      "path": "components/story_tts/pico/lib/picorsrc.h",
+      "type": "blob",
+      "sha": "ac21c288eb05993c2a69ab3799014c29121985b4",
+      "size": 5585
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosa.c",
+      "type": "blob",
+      "sha": "8c58aa4caccc4790c6bdf3966336a119db3f2c1f",
+      "size": 71399
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosa.h",
+      "type": "blob",
+      "sha": "95a19207244576460093632b2a888f3049970e06",
+      "size": 6120
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosig.c",
+      "type": "blob",
+      "sha": "6256dea54d0b6155b518289eb03d7bf4ca9a9b7f",
+      "size": 60541
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosig.h",
+      "type": "blob",
+      "sha": "3f77c4c41ddd1950423d11981887d58f1f2419e3",
+      "size": 1957
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosig2.c",
+      "type": "blob",
+      "sha": "b698b4fbed1338d58b56f084a0006995446e5afd",
+      "size": 98441
+    },
+    {
+      "path": "components/story_tts/pico/lib/picosig2.h",
+      "type": "blob",
+      "sha": "9a64ec55b2c85011834fa6c89ff47a86c6000c0a",
+      "size": 11228
+    },
+    {
+      "path": "components/story_tts/pico/lib/picospho.c",
+      "type": "blob",
+      "sha": "577d047a7c966ac2f1d617911acaa0501c5a4f0a",
+      "size": 77464
+    },
+    {
+      "path": "components/story_tts/pico/lib/picospho.h",
+      "type": "blob",
+      "sha": "118c17ed012b4d265435231711eb6e66bade42f8",
+      "size": 4440
+    },
+    {
+      "path": "components/story_tts/pico/lib/picotok.c",
+      "type": "blob",
+      "sha": "7748a3f7aa67dde2b288ceb37ca1d501b1a48fe0",
+      "size": 66065
+    },
+    {
+      "path": "components/story_tts/pico/lib/picotok.h",
+      "type": "blob",
+      "sha": "3bc84a0cdbe2c67af59199c6df40f5fa2028fcea",
+      "size": 2824
+    },
+    {
+      "path": "components/story_tts/pico/lib/picotrns.c",
+      "type": "blob",
+      "sha": "2d16340a79957560b70560ef51b9941a57112036",
+      "size": 28286
+    },
+    {
+      "path": "components/story_tts/pico/lib/picotrns.h",
+      "type": "blob",
+      "sha": "4380442ebc2c316820b73eb55fec854eb1b90984",
+      "size": 8067
+    },
+    {
+      "path": "components/story_tts/pico/lib/picowa.c",
+      "type": "blob",
+      "sha": "edbff7de0414f1c29d18e13a6e403ab6563383eb",
+      "size": 23190
+    },
+    {
+      "path": "components/story_tts/pico/lib/picowa.h",
+      "type": "blob",
+      "sha": "03bc21d5cb778f9f47d451024fe1753a2578b19f",
+      "size": 3866
+    },
+    {
+      "path": "components/story_tts/story_tts.c",
+      "type": "blob",
+      "sha": "1fe60aadfb73e9b51efc74eb25faf55bb121e158",
+      "size": 4367
+    },
+    {
+      "path": "components/story_ui",
+      "type": "tree",
+      "sha": "b62256024bdab6657249166978f9252b16117182"
+    },
+    {
+      "path": "components/story_ui/CMakeLists.txt",
+      "type": "blob",
+      "sha": "f96b6b9b92ed92756a88e3f35449fa7be742f14c",
+      "size": 677
+    },
+    {
+      "path": "components/story_ui/font_8x13.h",
+      "type": "blob",
+      "sha": "064fdf63d4c4f7d2187220a76af18aafb9a2205a",
+      "size": 9811
+    },
+    {
+      "path": "components/story_ui/include",
+      "type": "tree",
+      "sha": "3630c30b91f815d546bc914dabf3a8786e2cfc80"
+    },
+    {
+      "path": "components/story_ui/include/ui.h",
+      "type": "blob",
+      "sha": "8650caff62af79b93c622d24c82e581fc7ec2057",
+      "size": 5207
+    },
+    {
+      "path": "components/story_ui/ui.c",
+      "type": "blob",
+      "sha": "ada1d7c79f0c331553bebe1ed253138b76b7d34f",
+      "size": 5620
+    },
+    {
+      "path": "components/story_ui/ui_wrap.c",
+      "type": "blob",
+      "sha": "75155a582190072cf84f9bee117822b69f25e98f",
+      "size": 4141
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "sha": "605e81b74364efa13b81617d346cf6e85f30f78e"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "type": "blob",
+      "sha": "b51822e31a5e455009808bb00d62c80fc8d72d47",
+      "size": 5285
+    },
+    {
+      "path": "docs/FEATURED.md",
+      "type": "blob",
+      "sha": "90aed288c52a6c2f446e4ab16d081c2d8f44e834",
+      "size": 9750
+    },
+    {
+      "path": "docs/GGUF.md",
+      "type": "blob",
+      "sha": "027f9a1e9457a08d000c52bf982edc364206038c",
+      "size": 3783
+    },
+    {
+      "path": "docs/GUME_PARITY_SPIKE.md",
+      "type": "blob",
+      "sha": "b29e187cd759abfd6c3623763c1de866979cd77e",
+      "size": 31032
+    },
+    {
+      "path": "docs/GUME_QUESTIONS.md",
+      "type": "blob",
+      "sha": "26848f77aa9d67ca5cb4786ba9cc128ea7790858",
+      "size": 14482
+    },
+    {
+      "path": "docs/LICENSING_AUDIT.md",
+      "type": "blob",
+      "sha": "20343c17bfba938d9de068a23ed58f47516d7058",
+      "size": 17898
+    },
+    {
+      "path": "docs/MEMORY_BUDGET.md",
+      "type": "blob",
+      "sha": "bfff9b4c07d3262197075d11caa956a077def159",
+      "size": 6326
+    },
+    {
+      "path": "docs/MODELS.md",
+      "type": "blob",
+      "sha": "64429385c9fc9e3084e649ea7c31cf67ee51dc81",
+      "size": 8790
+    },
+    {
+      "path": "docs/REFERENCE_NOTES.md",
+      "type": "blob",
+      "sha": "52d496f607447602d804419b1464c7b748800a2b",
+      "size": 3149
+    },
+    {
+      "path": "docs/STAGE_E_RESULTS.md",
+      "type": "blob",
+      "sha": "15b7ec58412466cff6f22c83700072cfd7282b39",
+      "size": 3870
+    },
+    {
+      "path": "docs/assets",
+      "type": "tree",
+      "sha": "fafaf45b8daeea2f996109efcf5af3d22f2723bc"
+    },
+    {
+      "path": "docs/assets/demo-3m.gif",
+      "type": "blob",
+      "sha": "97c1ae78caed3ed58f61ee3bcb2d463dfa802fff",
+      "size": 136105
+    },
+    {
+      "path": "docs/assets/demo-8m.gif",
+      "type": "blob",
+      "sha": "475b7e99c98eeff2122835ff158616d6a8fefa5a",
+      "size": 18077
+    },
+    {
+      "path": "docs/assets/demo-v4.gif",
+      "type": "blob",
+      "sha": "a0c7b718f4389bdb1684c31a2517b44c8a242c0f",
+      "size": 189359
+    },
+    {
+      "path": "docs/assets/demo-v5.gif",
+      "type": "blob",
+      "sha": "0b7d1173f7944a317c599e37bdd5fc31231c1b3f",
+      "size": 245730
+    },
+    {
+      "path": "docs/assets/demo-v6.gif",
+      "type": "blob",
+      "sha": "9457d0153a5787161e2d1e14359c4d6ff8f53c16",
+      "size": 33353
+    },
+    {
+      "path": "docs/assets/demo-v7.gif",
+      "type": "blob",
+      "sha": "dd9dc8956558576f77e77d0b0fd4409a479bf5f3",
+      "size": 270953
+    },
+    {
+      "path": "docs/assets/featured",
+      "type": "tree",
+      "sha": "98fe2139c1e6a44a712c909c8fad493794b9e68c"
+    },
+    {
+      "path": "docs/assets/featured/adafruit.jpg",
+      "type": "blob",
+      "sha": "783365591793b5e079c0c9c687dd08f3f6010350",
+      "size": 85007
+    },
+    {
+      "path": "docs/assets/featured/aivibe.jpg",
+      "type": "blob",
+      "sha": "86a572a48d6d12a80fb0fba368f5ae5091e98b29",
+      "size": 72291
+    },
+    {
+      "path": "docs/assets/featured/bigton.jpg",
+      "type": "blob",
+      "sha": "4e5287b7d8cb16a7227e328cfb3677d104c24f43",
+      "size": 64427
+    },
+    {
+      "path": "docs/assets/featured/bsky_googleoss.jpg",
+      "type": "blob",
+      "sha": "a765bf6a478bfc347258eaa5ccd0b9323d656aeb",
+      "size": 93783
+    },
+    {
+      "path": "docs/assets/featured/deeo.jpg",
+      "type": "blob",
+      "sha": "cc0928b29f0de839594f0fe01bc046139e918a74",
+      "size": 78101
+    },
+    {
+      "path": "docs/assets/featured/efy.jpg",
+      "type": "blob",
+      "sha": "ff34f5a561b4edd7018e1823c8baccb9894a6d47",
+      "size": 72009
+    },
+    {
+      "path": "docs/assets/featured/esp32diy.jpg",
+      "type": "blob",
+      "sha": "f9048e2d6038751d72dd8de1d0871531cf3ea0a4",
+      "size": 48825
+    },
+    {
+      "path": "docs/assets/featured/esp32thinks.jpg",
+      "type": "blob",
+      "sha": "884b6b08a2626be5c31c227dc8e791168bf753cf",
+      "size": 92404
+    },
+    {
+      "path": "docs/assets/featured/fb_somossupremos.jpg",
+      "type": "blob",
+      "sha": "6626ead2394085c64bf082283af3f9eddc902bf7",
+      "size": 41669
+    },
+    {
+      "path": "docs/assets/featured/googleoss.jpg",
+      "type": "blob",
+      "sha": "d5652561f6ae0713ec6db4eaa52baeb4ed2ace66",
+      "size": 62798
+    },
+    {
+      "path": "docs/assets/featured/hardwarelab.jpg",
+      "type": "blob",
+      "sha": "9fb9a793867f3fa9ca07ffa5254330746aaa07fa",
+      "size": 48966
+    },
+    {
+      "path": "docs/assets/featured/ig_neuraldrop.jpg",
+      "type": "blob",
+      "sha": "1bcdaacf8ba482b2bb8245f7de3c904e687162ae",
+      "size": 50431
+    },
+    {
+      "path": "docs/assets/featured/jaysserver.jpg",
+      "type": "blob",
+      "sha": "e292f7fb92666d74bf0a4ae80b5fc786d555b582",
+      "size": 55722
+    },
+    {
+      "path": "docs/assets/featured/kaiyuanbang.jpg",
+      "type": "blob",
+      "sha": "f7c3bd30694f03118a64c45003d362666d819d90",
+      "size": 107866
+    },
+    {
+      "path": "docs/assets/featured/linkedin_blockseblock.jpg",
+      "type": "blob",
+      "sha": "695b556bef3e5dc4b372639a740f2d76d62c7cdf",
+      "size": 40128
+    },
+    {
+      "path": "docs/assets/featured/mattcarp.jpg",
+      "type": "blob",
+      "sha": "d0782bc6fe597fa256c70ad7215f1a3fbc2fe00c",
+      "size": 129029
+    },
+    {
+      "path": "docs/assets/featured/mecha.jpg",
+      "type": "blob",
+      "sha": "a56e471630b9a99cd4777714bdbe7ed5a5f073e7",
+      "size": 53433
+    },
+    {
+      "path": "docs/assets/featured/osfy.jpg",
+      "type": "blob",
+      "sha": "ffcc7cf01e697021297db36d62b2188995ce4b70",
+      "size": 90286
+    },
+    {
+      "path": "docs/assets/featured/reddit.jpg",
+      "type": "blob",
+      "sha": "c81f83e2f27ed8b20cda95596eb23d10c96c45cc",
+      "size": 47121
+    },
+    {
+      "path": "docs/assets/featured/voiceaispace.jpg",
+      "type": "blob",
+      "sha": "1decebb23e9d9c0de5aff2f0d267454ab083c9d0",
+      "size": 71371
+    },
+    {
+      "path": "docs/assets/featured/wisevoter.jpg",
+      "type": "blob",
+      "sha": "2acc0d21bbdfa2bccff656d4908ff8dda6ce572c",
+      "size": 70481
+    },
+    {
+      "path": "docs/assets/featured/worldprogramming.jpg",
+      "type": "blob",
+      "sha": "1e10c6077e138dea000147e8bc37fbef428b2531",
+      "size": 81010
+    },
+    {
+      "path": "docs/assets/featured/x_xiaomovps.jpg",
+      "type": "blob",
+      "sha": "86f2aabfc34342a88aa52b5731e4b3e93205993e",
+      "size": 79638
+    },
+    {
+      "path": "docs/assets/featured/yt_neuraldrop.jpg",
+      "type": "blob",
+      "sha": "c213052bb1af29ce7f7eebf43b2b358342cf709c",
+      "size": 60343
+    },
+    {
+      "path": "docs/assets/ivy_ai_logo.svg",
+      "type": "blob",
+      "sha": "8e5f0a45148429bbfbf328379dac5ad9fbab4f24",
+      "size": 5788
+    },
+    {
+      "path": "docs/index.html",
+      "type": "blob",
+      "sha": "76dd1223ffbe954e2ae3595194b3923a32304b00",
+      "size": 106586
+    },
+    {
+      "path": "docs/ivy_ai_logo.svg",
+      "type": "blob",
+      "sha": "7ed4fe16bc182e7af839370654fb8e21446438b6",
+      "size": 5788
+    },
+    {
+      "path": "docs/ivy_leaf.svg",
+      "type": "blob",
+      "sha": "ea5b137121984a9c971c0c272a809f3a1e856740",
+      "size": 4360
+    },
+    {
+      "path": "docs/refnotes",
+      "type": "tree",
+      "sha": "22ca1d52b79c6c66ff7bdcf3185924b3345740f4"
+    },
+    {
+      "path": "docs/refnotes/hardware.md",
+      "type": "blob",
+      "sha": "a58aa73c6e3ff4ecd347cc87b262877fc2dd25c7",
+      "size": 24781
+    },
+    {
+      "path": "docs/refnotes/llm.md",
+      "type": "blob",
+      "sha": "85b8248662349ea56e2fcc7c3d8e4267dd4b34b2",
+      "size": 39553
+    },
+    {
+      "path": "docs/refnotes/stt.md",
+      "type": "blob",
+      "sha": "ad0d5a1bf119770a2d802731f1df9ba288fb12a9",
+      "size": 30173
+    },
+    {
+      "path": "docs/refnotes/wake_tts.md",
+      "type": "blob",
+      "sha": "e98e9776eb0fd09932cbf04c138adcdfc69ad9a0",
+      "size": 31802
+    },
+    {
+      "path": "docs/ui_preview.png",
+      "type": "blob",
+      "sha": "a0b3a59c5432349df910560180b691826efa4e30",
+      "size": 25985
+    },
+    {
+      "path": "docs/ui_strip.png",
+      "type": "blob",
+      "sha": "abae3197ed2c39a23632776ca1dd5cd8cdb3f656",
+      "size": 24353
+    },
+    {
+      "path": "host",
+      "type": "tree",
+      "sha": "c054ecfc104504d0fbf6e9ad4aa5dd68b902b446"
+    },
+    {
+      "path": "host/check.h",
+      "type": "blob",
+      "sha": "25be3e68f2d8520170fc972abe8a413e82052d09",
+      "size": 800
+    },
+    {
+      "path": "host/gguf_run.c",
+      "type": "blob",
+      "sha": "aba54a26ea0411c1a3e8fafdffd1ee95daca9432",
+      "size": 3474
+    },
+    {
+      "path": "host/kid_battery.txt",
+      "type": "blob",
+      "sha": "47cc404ed8ace00a6f63c614d79739fb21e4e925",
+      "size": 1144
+    },
+    {
+      "path": "host/llm_battery.txt",
+      "type": "blob",
+      "sha": "519c0aad031039962997d9ccfa051e1bf99cd0f9",
+      "size": 590
+    },
+    {
+      "path": "host/llm_chat.c",
+      "type": "blob",
+      "sha": "976a7d3c5a73bdd4f491e8d92c300966d84960f7",
+      "size": 3593
+    },
+    {
+      "path": "host/llm_eval.c",
+      "type": "blob",
+      "sha": "b2c32048120b4694a6d7ff7f34221c7dcc8990ea",
+      "size": 3163
+    },
+    {
+      "path": "host/stubs",
+      "type": "tree",
+      "sha": "67c492300f7dc875498fd845689dbb499d45c33c"
+    },
+    {
+      "path": "host/stubs/esp_err.h",
+      "type": "blob",
+      "sha": "ccfe94fe51e09ff83aaeaae3255ea5ab2bf1bff6",
+      "size": 627
+    },
+    {
+      "path": "host/stubs/esp_log.h",
+      "type": "blob",
+      "sha": "31d02dbbae6703eef89553798cd61b5e590dc9a5",
+      "size": 716
+    },
+    {
+      "path": "host/test_arena.c",
+      "type": "blob",
+      "sha": "6464a160466b60fbf97afe9d012620b622dbf276",
+      "size": 1740
+    },
+    {
+      "path": "host/test_intent.c",
+      "type": "blob",
+      "sha": "6ef738569324a594f3203939d6c46123b175d6c9",
+      "size": 3891
+    },
+    {
+      "path": "host/test_wrap.c",
+      "type": "blob",
+      "sha": "36e07c8f5e029b69010bfcbcb9f579631d9c2c5e",
+      "size": 3024
+    },
+    {
+      "path": "host/ui_preview.c",
+      "type": "blob",
+      "sha": "ea9b4b8928056ec771cdfb77a24fbe081cd69a98",
+      "size": 8131
+    },
+    {
+      "path": "main",
+      "type": "tree",
+      "sha": "7cd5b0b73ba108d7c9cbab3144379886ec970f86"
+    },
+    {
+      "path": "main/CMakeLists.txt",
+      "type": "blob",
+      "sha": "541968b51d45a5d8925652b2c5a824ccd6f40e7c",
+      "size": 952
+    },
+    {
+      "path": "main/app_ui.c",
+      "type": "blob",
+      "sha": "ab559497787661ca9671e7b24a9e3785f9e1712b",
+      "size": 60942
+    },
+    {
+      "path": "main/app_ui.h",
+      "type": "blob",
+      "sha": "d57e394aa012d887500437d993156ce76496492d",
+      "size": 7698
+    },
+    {
+      "path": "main/battery.c",
+      "type": "blob",
+      "sha": "94f85a25f00cf00c803e8541a6f8af4b1272173f",
+      "size": 4755
+    },
+    {
+      "path": "main/battery.h",
+      "type": "blob",
+      "sha": "e3abd2f0ac8e6fbac0e9535332601d0459d2529f",
+      "size": 1460
+    },
+    {
+      "path": "main/builtin.c",
+      "type": "blob",
+      "sha": "1424bf22bdd36f7014fb50723728549a22a26860",
+      "size": 4310
+    },
+    {
+      "path": "main/builtin.h",
+      "type": "blob",
+      "sha": "4a9a856ce05aefcf0e86371ab9398846ff88f202",
+      "size": 1389
+    },
+    {
+      "path": "main/console.c",
+      "type": "blob",
+      "sha": "469d1f0ec6fcd23fefc65a11465fa2044a2c406e",
+      "size": 1722
+    },
+    {
+      "path": "main/console.h",
+      "type": "blob",
+      "sha": "eb2d3300593f4f7c6e8e0351bccbfcfc2b6bb29e",
+      "size": 826
+    },
+    {
+      "path": "main/hear.c",
+      "type": "blob",
+      "sha": "0ac175aac2a0b08d2c14d3913b129872937be0aa",
+      "size": 8598
+    },
+    {
+      "path": "main/hear.h",
+      "type": "blob",
+      "sha": "2d247c6da701dc2b234b1ba3842043835a2c5dfc",
+      "size": 2131
+    },
+    {
+      "path": "main/hwtest.c",
+      "type": "blob",
+      "sha": "19d6f03572bf354be52e6e2a3d0f3a42443d3203",
+      "size": 8903
+    },
+    {
+      "path": "main/hwtest.h",
+      "type": "blob",
+      "sha": "5614f2722d6e440968b8e93b9c51ab3535712d58",
+      "size": 613
+    },
+    {
+      "path": "main/idf_component.yml",
+      "type": "blob",
+      "sha": "8b39dbf783ad398ec7d09c4d835d24cc1911e1e3",
+      "size": 691
+    },
+    {
+      "path": "main/logo_data.h",
+      "type": "blob",
+      "sha": "5c62cc59a4b0fe33c9c690e5916cf06255086763",
+      "size": 233069
+    },
+    {
+      "path": "main/main.c",
+      "type": "blob",
+      "sha": "30ba00afe7c51f26175ea02d72fab05411285765",
+      "size": 21975
+    },
+    {
+      "path": "main/models.c",
+      "type": "blob",
+      "sha": "bfa32b9f92b0edcdb849a41d80efeab587f84dbf",
+      "size": 5450
+    },
+    {
+      "path": "main/models.h",
+      "type": "blob",
+      "sha": "82eac716e6bd4509b5252e600ae6de0373410727",
+      "size": 1483
+    },
+    {
+      "path": "main/net.c",
+      "type": "blob",
+      "sha": "66f9cbbb0927e4b1c7ae950e0856858dddec477d",
+      "size": 14917
+    },
+    {
+      "path": "main/net.h",
+      "type": "blob",
+      "sha": "6f13148e97f8c98928d4256f23cf9949e2e6ecae",
+      "size": 2720
+    },
+    {
+      "path": "main/phase.c",
+      "type": "blob",
+      "sha": "3f486696dc50cdfec8c2736083fec58580a64d0e",
+      "size": 6865
+    },
+    {
+      "path": "main/phase.h",
+      "type": "blob",
+      "sha": "d2f8df6ab696a2ba1a1667893b3d396ff9e10ef1",
+      "size": 1865
+    },
+    {
+      "path": "main/pipeline.c",
+      "type": "blob",
+      "sha": "e8550be08d094ba9931c433e46874aa75a428826",
+      "size": 19056
+    },
+    {
+      "path": "main/pipeline.h",
+      "type": "blob",
+      "sha": "fb5e5f1e4c286678c40ae4741262e725009905bd",
+      "size": 2200
+    },
+    {
+      "path": "main/prefs.c",
+      "type": "blob",
+      "sha": "cd09a9af69ba0d6e54d2ca28db59495f26fd55a8",
+      "size": 2885
+    },
+    {
+      "path": "main/prefs.h",
+      "type": "blob",
+      "sha": "62f0b78a6c5db90d31bd6d5c303bffca7c41c8b8",
+      "size": 1525
+    },
+    {
+      "path": "main/speak.c",
+      "type": "blob",
+      "sha": "80691a10b28f1d1a3bdf3f37970380f1dcaab85d",
+      "size": 4110
+    },
+    {
+      "path": "main/speak.h",
+      "type": "blob",
+      "sha": "cb29387dd150e6f8f9416b3ef20bcd54127028d6",
+      "size": 1242
+    },
+    {
+      "path": "main/think.c",
+      "type": "blob",
+      "sha": "2f3b8b4862af9a3c9b987905fc0b20b02a0fbcc3",
+      "size": 7723
+    },
+    {
+      "path": "main/think.h",
+      "type": "blob",
+      "sha": "98622b0c3b77d66d275be57c77b8f9006a7fdb50",
+      "size": 1601
+    },
+    {
+      "path": "main/timer.c",
+      "type": "blob",
+      "sha": "f5d0014db1b94f9076f4e91c72605b890aa05489",
+      "size": 1905
+    },
+    {
+      "path": "main/timer.h",
+      "type": "blob",
+      "sha": "d7c859045d2a99b270bcaf365ea0b0f5ec245b79",
+      "size": 1169
+    },
+    {
+      "path": "main/touch_ui.c",
+      "type": "blob",
+      "sha": "8fadaa4a50820b777ccb867629ceb773c5c1c414",
+      "size": 13817
+    },
+    {
+      "path": "main/touch_ui.h",
+      "type": "blob",
+      "sha": "796361fb8e5df1f56770d3cff61ac390a7b47dbc",
+      "size": 2039
+    },
+    {
+      "path": "main/upload.c",
+      "type": "blob",
+      "sha": "dcb7adfe5000a763864f21159d1ea663bd0c4b31",
+      "size": 3251
+    },
+    {
+      "path": "main/upload.h",
+      "type": "blob",
+      "sha": "450294efe82c45c2aaafa051ac92220c14f2c596",
+      "size": 679
+    },
+    {
+      "path": "main/wake.c",
+      "type": "blob",
+      "sha": "18ae5b54744a56ca3a87fd2a5c4959084837f5f9",
+      "size": 4497
+    },
+    {
+      "path": "main/wake.h",
+      "type": "blob",
+      "sha": "1e2e0af5e36c4f9a0f0651e3de059f145ea50720",
+      "size": 1642
+    },
+    {
+      "path": "partitions.csv",
+      "type": "blob",
+      "sha": "79d5c2ebf9a22e09e9854007935b3b4f2ca6cb8b",
+      "size": 903
+    },
+    {
+      "path": "sdkconfig.defaults",
+      "type": "blob",
+      "sha": "095e2cdf88e4725c5b89b980167dc9c32da52575",
+      "size": 2433
+    },
+    {
+      "path": "site",
+      "type": "tree",
+      "sha": "e26a8e897a990bd50cc65134fc320dcbe3b4a7ab"
+    },
+    {
+      "path": "site/_build",
+      "type": "tree",
+      "sha": "19de5366a23ec32570a5b5ade04934b381f6892d"
+    },
+    {
+      "path": "site/_build/assets",
+      "type": "tree",
+      "sha": "5c346971b762b56b2088e20da40c50b335e09140"
+    },
+    {
+      "path": "site/_build/assets/demo-3m.gif",
+      "type": "blob",
+      "sha": "97c1ae78caed3ed58f61ee3bcb2d463dfa802fff",
+      "size": 136105
+    },
+    {
+      "path": "site/_build/assets/demo-8m.gif",
+      "type": "blob",
+      "sha": "475b7e99c98eeff2122835ff158616d6a8fefa5a",
+      "size": 18077
+    },
+    {
+      "path": "site/_build/assets/demo-v4.gif",
+      "type": "blob",
+      "sha": "a0c7b718f4389bdb1684c31a2517b44c8a242c0f",
+      "size": 189359
+    },
+    {
+      "path": "site/_build/assets/demo-v5.gif",
+      "type": "blob",
+      "sha": "0b7d1173f7944a317c599e37bdd5fc31231c1b3f",
+      "size": 245730
+    },
+    {
+      "path": "site/_build/assets/demo-v6.gif",
+      "type": "blob",
+      "sha": "9457d0153a5787161e2d1e14359c4d6ff8f53c16",
+      "size": 33353
+    },
+    {
+      "path": "site/_build/assets/demo-v7.gif",
+      "type": "blob",
+      "sha": "dd9dc8956558576f77e77d0b0fd4409a479bf5f3",
+      "size": 270953
+    },
+    {
+      "path": "site/_build/assets/ivy_ai_logo.svg",
+      "type": "blob",
+      "sha": "8e5f0a45148429bbfbf328379dac5ad9fbab4f24",
+      "size": 5788
+    },
+    {
+      "path": "site/_build/index.html",
+      "type": "blob",
+      "sha": "8e1812ef36a8b1dc1d680977e88488ea2b1ce2f0",
+      "size": 104073
+    },
+    {
+      "path": "site/assets",
+      "type": "tree",
+      "sha": "5365abcf6680664755e644f82d1d806a93b7be94"
+    },
+    {
+      "path": "site/assets/demo-3m.gif",
+      "type": "blob",
+      "sha": "97c1ae78caed3ed58f61ee3bcb2d463dfa802fff",
+      "size": 136105
+    },
+    {
+      "path": "site/assets/demo-8m.gif",
+      "type": "blob",
+      "sha": "475b7e99c98eeff2122835ff158616d6a8fefa5a",
+      "size": 18077
+    },
+    {
+      "path": "site/assets/demo-v4.gif",
+      "type": "blob",
+      "sha": "a0c7b718f4389bdb1684c31a2517b44c8a242c0f",
+      "size": 189359
+    },
+    {
+      "path": "site/assets/demo-v5.gif",
+      "type": "blob",
+      "sha": "0b7d1173f7944a317c599e37bdd5fc31231c1b3f",
+      "size": 245730
+    },
+    {
+      "path": "site/assets/demo-v6.gif",
+      "type": "blob",
+      "sha": "9457d0153a5787161e2d1e14359c4d6ff8f53c16",
+      "size": 33353
+    },
+    {
+      "path": "site/assets/demo-v7.gif",
+      "type": "blob",
+      "sha": "dd9dc8956558576f77e77d0b0fd4409a479bf5f3",
+      "size": 270953
+    },
+    {
+      "path": "site/assets/featured",
+      "type": "tree",
+      "sha": "98fe2139c1e6a44a712c909c8fad493794b9e68c"
+    },
+    {
+      "path": "site/assets/featured/adafruit.jpg",
+      "type": "blob",
+      "sha": "783365591793b5e079c0c9c687dd08f3f6010350",
+      "size": 85007
+    },
+    {
+      "path": "site/assets/featured/aivibe.jpg",
+      "type": "blob",
+      "sha": "86a572a48d6d12a80fb0fba368f5ae5091e98b29",
+      "size": 72291
+    },
+    {
+      "path": "site/assets/featured/bigton.jpg",
+      "type": "blob",
+      "sha": "4e5287b7d8cb16a7227e328cfb3677d104c24f43",
+      "size": 64427
+    },
+    {
+      "path": "site/assets/featured/bsky_googleoss.jpg",
+      "type": "blob",
+      "sha": "a765bf6a478bfc347258eaa5ccd0b9323d656aeb",
+      "size": 93783
+    },
+    {
+      "path": "site/assets/featured/deeo.jpg",
+      "type": "blob",
+      "sha": "cc0928b29f0de839594f0fe01bc046139e918a74",
+      "size": 78101
+    },
+    {
+      "path": "site/assets/featured/efy.jpg",
+      "type": "blob",
+      "sha": "ff34f5a561b4edd7018e1823c8baccb9894a6d47",
+      "size": 72009
+    },
+    {
+      "path": "site/assets/featured/esp32diy.jpg",
+      "type": "blob",
+      "sha": "f9048e2d6038751d72dd8de1d0871531cf3ea0a4",
+      "size": 48825
+    },
+    {
+      "path": "site/assets/featured/esp32thinks.jpg",
+      "type": "blob",
+      "sha": "884b6b08a2626be5c31c227dc8e791168bf753cf",
+      "size": 92404
+    },
+    {
+      "path": "site/assets/featured/fb_somossupremos.jpg",
+      "type": "blob",
+      "sha": "6626ead2394085c64bf082283af3f9eddc902bf7",
+      "size": 41669
+    },
+    {
+      "path": "site/assets/featured/googleoss.jpg",
+      "type": "blob",
+      "sha": "d5652561f6ae0713ec6db4eaa52baeb4ed2ace66",
+      "size": 62798
+    },
+    {
+      "path": "site/assets/featured/hardwarelab.jpg",
+      "type": "blob",
+      "sha": "9fb9a793867f3fa9ca07ffa5254330746aaa07fa",
+      "size": 48966
+    },
+    {
+      "path": "site/assets/featured/ig_neuraldrop.jpg",
+      "type": "blob",
+      "sha": "1bcdaacf8ba482b2bb8245f7de3c904e687162ae",
+      "size": 50431
+    },
+    {
+      "path": "site/assets/featured/jaysserver.jpg",
+      "type": "blob",
+      "sha": "e292f7fb92666d74bf0a4ae80b5fc786d555b582",
+      "size": 55722
+    },
+    {
+      "path": "site/assets/featured/kaiyuanbang.jpg",
+      "type": "blob",
+      "sha": "f7c3bd30694f03118a64c45003d362666d819d90",
+      "size": 107866
+    },
+    {
+      "path": "site/assets/featured/linkedin_blockseblock.jpg",
+      "type": "blob",
+      "sha": "695b556bef3e5dc4b372639a740f2d76d62c7cdf",
+      "size": 40128
+    },
+    {
+      "path": "site/assets/featured/mattcarp.jpg",
+      "type": "blob",
+      "sha": "d0782bc6fe597fa256c70ad7215f1a3fbc2fe00c",
+      "size": 129029
+    },
+    {
+      "path": "site/assets/featured/mecha.jpg",
+      "type": "blob",
+      "sha": "a56e471630b9a99cd4777714bdbe7ed5a5f073e7",
+      "size": 53433
+    },
+    {
+      "path": "site/assets/featured/osfy.jpg",
+      "type": "blob",
+      "sha": "ffcc7cf01e697021297db36d62b2188995ce4b70",
+      "size": 90286
+    },
+    {
+      "path": "site/assets/featured/reddit.jpg",
+      "type": "blob",
+      "sha": "c81f83e2f27ed8b20cda95596eb23d10c96c45cc",
+      "size": 47121
+    },
+    {
+      "path": "site/assets/featured/voiceaispace.jpg",
+      "type": "blob",
+      "sha": "1decebb23e9d9c0de5aff2f0d267454ab083c9d0",
+      "size": 71371
+    },
+    {
+      "path": "site/assets/featured/wisevoter.jpg",
+      "type": "blob",
+      "sha": "2acc0d21bbdfa2bccff656d4908ff8dda6ce572c",
+      "size": 70481
+    },
+    {
+      "path": "site/assets/featured/worldprogramming.jpg",
+      "type": "blob",
+      "sha": "1e10c6077e138dea000147e8bc37fbef428b2531",
+      "size": 81010
+    },
+    {
+      "path": "site/assets/featured/x_xiaomovps.jpg",
+      "type": "blob",
+      "sha": "86f2aabfc34342a88aa52b5731e4b3e93205993e",
+      "size": 79638
+    },
+    {
+      "path": "site/assets/featured/yt_neuraldrop.jpg",
+      "type": "blob",
+      "sha": "c213052bb1af29ce7f7eebf43b2b358342cf709c",
+      "size": 60343
+    },
+    {
+      "path": "site/index.template.html",
+      "type": "blob",
+      "sha": "4807d421da0f314edddc4fc10b9d8e48b1669d21",
+      "size": 67915
+    },
+    {
+      "path": "tools",
+      "type": "tree",
+      "sha": "7c00518d573db4166470fe78d6e6bc9260cdf8e6"
+    },
+    {
+      "path": "tools/check_licenses.py",
+      "type": "blob",
+      "sha": "2e6ed5e4b2f449057fc75f1d85d2fece2cfb5ab1",
+      "size": 12363
+    },
+    {
+      "path": "tools/gen_demo_gifs.py",
+      "type": "blob",
+      "sha": "ef12681ad0f2f0461e9c5c2b1c1e611693d757e3",
+      "size": 12986
+    },
+    {
+      "path": "tools/gen_font.py",
+      "type": "blob",
+      "sha": "c4ec635c1ee116a611120f28fe049cb07ee569f5",
+      "size": 5015
+    },
+    {
+      "path": "tools/gen_logo.py",
+      "type": "blob",
+      "sha": "ca1ed987d2f3d1460d703ddfdc78a5297257c9a2",
+      "size": 5216
+    },
+    {
+      "path": "tools/gen_site.py",
+      "type": "blob",
+      "sha": "56049f383f5599fc3af8fc92089fb4702e7f24b4",
+      "size": 38586
+    },
+    {
+      "path": "tools/gguf",
+      "type": "tree",
+      "sha": "70b11e4c03df0d8f62a92035a35401bc4cce8b23"
+    },
+    {
+      "path": "tools/gguf/hf_llama_to_gguf.py",
+      "type": "blob",
+      "sha": "c56f54b68fb84cff993730a01b8de2ea918ccf72",
+      "size": 7497
+    },
+    {
+      "path": "tools/gguf/ref_llama.py",
+      "type": "blob",
+      "sha": "dc8ce4496b77682eb4c876e05a80a8aaebe5d8be",
+      "size": 6334
+    },
+    {
+      "path": "tools/gguf/shrink_vocab.py",
+      "type": "blob",
+      "sha": "38e917318cfc7af807325f06434a144bf945805b",
+      "size": 6442
+    },
+    {
+      "path": "tools/hosttest.ps1",
+      "type": "blob",
+      "sha": "ceecb5f5683367abd4e7b6196d98204066298cf0",
+      "size": 2103
+    },
+    {
+      "path": "tools/idf.ps1",
+      "type": "blob",
+      "sha": "47b779b81fc93eabe8000b0dd84a11b9a587b43c",
+      "size": 837
+    },
+    {
+      "path": "tools/kid",
+      "type": "tree",
+      "sha": "c8bbef1c788dd65e5e4ec0264199a60997e7c845"
+    },
+    {
+      "path": "tools/kid/finetune_kid.py",
+      "type": "blob",
+      "sha": "b30ea1684828649223c7c4ac0c1ce6dda558930f",
+      "size": 7815
+    },
+    {
+      "path": "tools/kid/gen_kid_data.py",
+      "type": "blob",
+      "sha": "1a7e07cb9e311ad29d422d0cb9a4268318ea8cff",
+      "size": 26329
+    },
+    {
+      "path": "tools/kid/gume_extract.py",
+      "type": "blob",
+      "sha": "803a888d04ee21d7b3e1450ca01c811aab4a686d",
+      "size": 76724
+    },
+    {
+      "path": "tools/kid/mac_train.sh",
+      "type": "blob",
+      "sha": "027b4fcd5ed38538519260e98d3be964c79afbbf",
+      "size": 2015
+    },
+    {
+      "path": "tools/sd_put.py",
+      "type": "blob",
+      "sha": "e98dff1156e08e7f82032c5cd7d2810983de421b",
+      "size": 5700
+    },
+    {
+      "path": "tools/serial_cmd.py",
+      "type": "blob",
+      "sha": "2db038d4c963073839d940ed706f6044c7d9ad1a",
+      "size": 2586
+    },
+    {
+      "path": "training",
+      "type": "tree",
+      "sha": "1e828712fb9da503d646065c4983cf831471a375"
+    },
+    {
+      "path": "training/README.md",
+      "type": "blob",
+      "sha": "a98aa26068dbf91712f5a526c9d09137112f946a",
+      "size": 4092
+    },
+    {
+      "path": "training/story_kid_bundle.zip",
+      "type": "blob",
+      "sha": "3d232725917eb0e653172d06979fb6c4898719d1",
+      "size": 1525670
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-14",
+  "original": "C:\\Users\\26922\\Documents\\xwechat_files\\wxid_wjer1f9z7owy22_4184\\msg\\file\\2026-11\\最新二代_AI机芯_2026-11-14.epro2",
+  "sha256": "407fd04b231ebc621be06d56abac05af07c97bb5faacd2aecf94be24a8c6c0bc",
+  "bytes": 786604,
+  "source_original_unmodified": true,
+  "pcb_components_old": 122,
+  "pcb_components_new": 122,
+  "pcb_ref_pin_net_changes": [],
+  "C12": {
+    "old": {
+      "Manufacturer Part": "ERG16V100M5X11",
+      "Supplier Part": "C47344171",
+      "Value": "100uF",
+      "Voltage Rating": "16V",
+      "Footprint": "6e2d88432da17321",
+      "Supplier Footprint": "插件,D5xL11mm"
+    },
+    "new": {
+      "Manufacturer Part": "FVH010ADA101M0554",
+      "Supplier Part": "C7469983",
+      "Value": "100uF",
+      "Voltage Rating": "10V",
+      "Footprint": "73d15d1128aa2038",
+      "Supplier Footprint": "5x5.4"
+    }
+  },
+  "charger": "CN3085",
+  "charger_device_unchanged": true,
+  "charge_parameters": {
+    "R35": {
+      "old": "4.7MΩ",
+      "new": "4.7MΩ"
+    },
+    "R44": {
+      "old": "26.1kΩ",
+      "new": "26.1kΩ"
+    },
+    "R45": {
+      "old": "10kΩ",
+      "new": "10kΩ"
+    },
+    "R46": {
+      "old": "8.2Ω",
+      "new": "8.2Ω"
+    },
+    "R47": {
+      "old": "8.2Ω",
+      "new": "8.2Ω"
+    }
+  },
+  "battery_requirement_series": 3,
+  "battery_chemistry_frozen": false,
+  "alkaline_question_is_not_a_product_decision": true,
+  "hardware_tested": false,
+  "electrical_erc_drc_performed": false,
+  "note": "PCB tracks/vias/pours changed with capacitor replacement; net names matched by designator+pin, not pad IDs. No continuity or layout approval inferred."
+}

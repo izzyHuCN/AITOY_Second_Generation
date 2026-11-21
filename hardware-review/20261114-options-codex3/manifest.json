@@ -1,0 +1,20 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": "source-index.json",
+      "bytes": 6931,
+      "sha256": "33db350b74fc36b69397de8fe00838d7f8494f80c90bb9e51e4ca77297ecb16e"
+    },
+    {
+      "path": "旧ESPSpot板_独立测试范围.md",
+      "bytes": 2758,
+      "sha256": "79f0dc3b5ef44989a99e99b9137effc25a86fd7071fb1e82ac00bd5ab570c9a3"
+    },
+    {
+      "path": "给硬件部门_端侧语音方案与链接.md",
+      "bytes": 8878,
+      "sha256": "8ec5c6b5063467375484dbaf12be33bd4b4c9b4abcc73ea4c3ceb4f04f87dcec"
+    }
+  ]
+}

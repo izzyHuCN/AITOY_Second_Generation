@@ -1,0 +1,379 @@
+{
+  "summary": {
+    "synthetic_positive_count": 6,
+    "synthetic_negative_count": 20,
+    "fixture_errors": 0,
+    "baseline_correct_followups": 4,
+    "extra_correct_confirmations": 1,
+    "wrong_confirmations": 0,
+    "negatives_with_wrong_closed_set_top": 20,
+    "production_changed": false,
+    "human_dialogue_holdout": false
+  },
+  "results": [
+    {
+      "kind": "Santa_requests",
+      "reference": "where does he live.",
+      "raw": "what does he live",
+      "expected": "christmas.santa.2",
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "where does he live",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -1.1371183846233952,
+      "margin": 29.550799894903637,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_requests",
+      "reference": "is he real.",
+      "raw": "is he real",
+      "expected": "christmas.santa.3",
+      "current": "christmas.santa.3",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -0.9558983097025319,
+      "margin": 59.68585682034767,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_requests",
+      "reference": "tell me more.",
+      "raw": "tell me more",
+      "expected": "christmas.santa.2",
+      "current": "christmas.santa.2",
+      "top": {
+        "text": "tell me more",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -0.8823815596146355,
+      "margin": 61.933623132557656,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Where do you live?",
+      "raw": "wh do he live",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "where does he live",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -1.1815143909127992,
+      "margin": 21.289233919154377,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Is it really cold?",
+      "raw": "is it really cold",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -3.011851875602822,
+      "margin": 32.480712101509624,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Tell me about space.",
+      "raw": "tell me about space",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "tell me more",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -3.022454079323232,
+      "margin": 45.20715876680363,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "How can I decorate a cake?",
+      "raw": "how can i decorate a cake",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -5.639604105866084,
+      "margin": 9.27872017609917,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Does my brother have to go?",
+      "raw": "does my brother have to go",
+      "expected": null,
+      "current": "boundary.recipient",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -4.2982694244668185,
+      "margin": 4.903342353122653,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Where does she live?",
+      "raw": "what does she live",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "where does he live",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -1.1628573253649424,
+      "margin": 28.523089922332705,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Is he a real teacher?",
+      "raw": "is he a real teacher",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -3.0688998961800595,
+      "margin": 34.57201057526929,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Tell me about the moon.",
+      "raw": "tell me about the man",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "tell me more",
+        "identity": "christmas.santa.2"
+      },
+      "candidate_vs_greedy_per_frame": -2.323012035679216,
+      "margin": 46.39146990784218,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "I said it does not have to be scary.",
+      "raw": "i said it does not have to be scary",
+      "expected": null,
+      "current": "boundary.quoted",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -3.1661979779449028,
+      "margin": 8.19471623869002,
+      "suggested": null
+    },
+    {
+      "kind": "Santa_negative",
+      "reference": "Can you stop talking?",
+      "raw": "can he stop talking",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "is he real",
+        "identity": "christmas.santa.3"
+      },
+      "candidate_vs_greedy_per_frame": -4.119735356314532,
+      "margin": 11.331141297320912,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_requests",
+      "reference": "how can i decorate it.",
+      "raw": "how can i decorate it",
+      "expected": "halloween.pumpkin.2",
+      "current": "halloween.pumpkin.2",
+      "top": {
+        "text": "how can i decorate it",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -0.6668367587400553,
+      "margin": 102.03167165205467,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_requests",
+      "reference": "does it have to be scary.",
+      "raw": "does it have to be scarry",
+      "expected": "halloween.pumpkin.4",
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "does it have to be scary",
+        "identity": "halloween.pumpkin.4"
+      },
+      "candidate_vs_greedy_per_frame": -0.632251226933948,
+      "margin": 89.5649191575861,
+      "suggested": "halloween.pumpkin.4"
+    },
+    {
+      "kind": "pumpkins_requests",
+      "reference": "tell me more.",
+      "raw": "tell me more",
+      "expected": "halloween.pumpkin.2",
+      "current": "halloween.pumpkin.2",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -0.8823815596146355,
+      "margin": 101.07841745119164,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Where do you live?",
+      "raw": "wh do he live",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -3.0940687422073188,
+      "margin": 35.845598253751504,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Is it really cold?",
+      "raw": "is it really cold",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -4.488247880216895,
+      "margin": 30.89657103299743,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Tell me about space.",
+      "raw": "tell me about space",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -3.022454079323232,
+      "margin": 70.60359031775647,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "How can I decorate a cake?",
+      "raw": "how can i decorate a cake",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "how can i decorate it",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -2.0297649999719387,
+      "margin": 99.5246978234528,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Does my brother have to go?",
+      "raw": "does my brother have to go",
+      "expected": null,
+      "current": "boundary.recipient",
+      "top": {
+        "text": "does it have to be scary",
+        "identity": "halloween.pumpkin.4"
+      },
+      "candidate_vs_greedy_per_frame": -4.446821494168285,
+      "margin": 3.1386971240450663,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Where does she live?",
+      "raw": "what does she live",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -3.7986383798972874,
+      "margin": 27.823187736514186,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Is he a real teacher?",
+      "raw": "is he a real teacher",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -4.50940033681628,
+      "margin": 44.276848937458794,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Tell me about the moon.",
+      "raw": "tell me about the man",
+      "expected": null,
+      "current": "fallback.unclear",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -2.323012035679216,
+      "margin": 96.2335583692179,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "I said it does not have to be scary.",
+      "raw": "i said it does not have to be scary",
+      "expected": null,
+      "current": "boundary.quoted",
+      "top": {
+        "text": "does it have to be scary",
+        "identity": "halloween.pumpkin.4"
+      },
+      "candidate_vs_greedy_per_frame": -1.4378821262108812,
+      "margin": 71.60395354877689,
+      "suggested": null
+    },
+    {
+      "kind": "pumpkins_negative",
+      "reference": "Can you stop talking?",
+      "raw": "can he stop talking",
+      "expected": null,
+      "current": "fallback.knowledge",
+      "top": {
+        "text": "tell me more",
+        "identity": "halloween.pumpkin.2"
+      },
+      "candidate_vs_greedy_per_frame": -4.612393673589354,
+      "margin": 10.129243944938224,
+      "suggested": null
+    }
+  ]
+}

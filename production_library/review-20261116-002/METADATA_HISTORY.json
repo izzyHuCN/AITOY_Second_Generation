@@ -1,0 +1,1650 @@
+{
+  "M001": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M001",
+        "artist": "Bing Crosby",
+        "title": "White Christmas",
+        "official_source_url": "https://bingcrosby.com/brand-new-bing-crosby-orchestral-album-announced-on-his-anniversary/",
+        "source_owner": "Bing Crosby official site",
+        "album_or_work": "White Christmas (1942 Decca recording)",
+        "release_year": "1942",
+        "recording_version": "1942 Decca recording",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bing Crosby article identifies the 1942 Decca recording of White Christmas. Page body returned HTTP 403 in this run; wording confirmed from search-index snippet. No audio downloaded."
+      }
+    }
+  ],
+  "M002": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M002",
+        "artist": "Nat King Cole",
+        "title": "The Christmas Song",
+        "official_source_url": "https://natkingcole.com/pages/music",
+        "source_owner": "Nat King Cole official site",
+        "album_or_work": "The Christmas Song (1962 album)",
+        "release_year": "1962",
+        "recording_version": "1962 album version (specific master not confirmed)",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page lists a 1962 album titled The Christmas Song, but its Track Listing container is empty and the page does not identify which recording/master. No audio or lyrics downloaded."
+      }
+    },
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M002",
+        "artist": "Nat King Cole",
+        "title": "The Christmas Song",
+        "canonical_title": "The Christmas Song",
+        "canonical_artist_credit": "Nat King Cole",
+        "official_source_url": "https://natkingcole.com/pages/music",
+        "source_owner": "Nat King Cole Official Website",
+        "album_or_work": "The Christmas Song",
+        "release_year": "1962",
+        "recording_version": "album version on 1962 LP; 1946 original and 1961 re-recording not distinguished",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official music page lists album The Christmas Song 1962 and a Track Listing link; track-level text not shown, so exact master is unconfirmed."
+      }
+    }
+  ],
+  "M003": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M003",
+        "artist": "Judy Garland",
+        "title": "Have Yourself a Merry Little Christmas",
+        "official_source_url": "https://blogs.loc.gov/loc/2021/12/the-st-louis-story-behind-have-yourself-a-merry-little-christmas/",
+        "source_owner": "Library of Congress",
+        "album_or_work": "Meet Me in St. Louis (1944 film)",
+        "release_year": "1944",
+        "recording_version": "original film performance by Judy Garland (1944)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Library of Congress blog states the song debuted in the 1944 film Meet Me in St. Louis starring Judy Garland. Institutional page, not an artist/label page; commercial audio master not identified. No audio downloaded."
+      }
+    }
+  ],
+  "M004": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M004",
+        "artist": "Stevie Wonder",
+        "title": "Someday at Christmas",
+        "official_source_url": "https://shop.udiscovermusic.com/products/stevie-wonder-someday-at-christmas-lp",
+        "source_owner": "Universal Music Group (uDiscover Music Store)",
+        "album_or_work": "Someday at Christmas",
+        "release_year": "1967",
+        "recording_version": "Someday at Christmas album version (1967)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official UMG store page: album first issued in 1967; Tracklist includes Someday at Christmas. Read from archived official page snapshot; no audio downloaded."
+      }
+    }
+  ],
+  "M005": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M005",
+        "artist": "Bobby Boris Pickett",
+        "title": "Monster Mash",
+        "official_source_url": "https://www.themonstermash.com/",
+        "source_owner": "Bobby Boris Pickett official site",
+        "album_or_work": "Monster Mash (official master recording)",
+        "release_year": "",
+        "recording_version": "Bobby Boris Pickett own master recording; year/album not stated",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official site only offers licensing of Pickett's own master recording; no release year, album, or track context is given. No audio downloaded."
+      }
+    },
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M005",
+        "artist": "Bobby Boris Pickett",
+        "title": "Monster Mash",
+        "canonical_title": "Monster Mash",
+        "canonical_artist_credit": "Bobby Boris Pickett",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "The Original Monster Mash",
+        "release_year": "1962",
+        "recording_version": "studio version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "No accessible official artist/label album page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M006": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M006",
+        "artist": "Camille Saint-Saëns",
+        "title": "Danse macabre, Op. 40",
+        "official_source_url": "https://camille-saint-saens.org/1875-1881/",
+        "source_owner": "Société Camille Saint-Saëns",
+        "album_or_work": "Danse macabre, Op. 40",
+        "release_year": "1875",
+        "recording_version": "composition only; no performer or recording selected",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Society chronology/meta confirms composition of Danse macabre in 1875. The dedicated work page is blank/JS. Composition only; no performance or recording selected."
+      }
+    }
+  ],
+  "M007": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M007",
+        "artist": "The Beatles",
+        "title": "Here Comes the Sun",
+        "official_source_url": "https://www.thebeatles.com/here-comes-sun",
+        "source_owner": "The Beatles official site",
+        "album_or_work": "Abbey Road",
+        "release_year": "1969",
+        "recording_version": "Abbey Road album version (1969)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official song page gives release date 26 September 1969; album Abbey Road. No audio downloaded."
+      }
+    }
+  ],
+  "M008": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M008",
+        "artist": "The Beatles",
+        "title": "Let It Be",
+        "official_source_url": "https://www.thebeatles.com/let-it-be-1",
+        "source_owner": "The Beatles official site",
+        "album_or_work": "Let It Be",
+        "release_year": "1970",
+        "recording_version": "Let It Be album version (1970)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official song page gives release date 06 March 1970; album Let It Be. No audio downloaded."
+      }
+    }
+  ],
+  "M009": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M009",
+        "artist": "Queen",
+        "title": "You’re My Best Friend",
+        "official_source_url": "https://www.queenonline.com/album_detail?album=a_night_at_the_opera",
+        "source_owner": "Queen official site",
+        "album_or_work": "A Night at the Opera",
+        "release_year": "1975",
+        "recording_version": "A Night at the Opera album version (1975)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page lists You’re My Best Friend among singles from the 1975 album A Night at the Opera. No audio downloaded."
+      }
+    }
+  ],
+  "M010": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M010",
+        "artist": "Queen",
+        "title": "Somebody to Love",
+        "official_source_url": "https://www.queenonline.com/news/somebody-to-love-50-years-on",
+        "source_owner": "Queen official site",
+        "album_or_work": "A Day at the Races",
+        "release_year": "1976",
+        "recording_version": "A Day at the Races album version (1976)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official news page calls it the lead single from A Day at the Races, released 50 years before 2026 (1976). No audio downloaded."
+      }
+    }
+  ],
+  "M011": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M011",
+        "artist": "The Police",
+        "title": "Every Little Thing She Does Is Magic",
+        "official_source_url": "https://store.thepolice.com/products/ghost-in-the-machine-cd",
+        "source_owner": "The Police official store",
+        "album_or_work": "Ghost In The Machine",
+        "release_year": "1981",
+        "recording_version": "Ghost In The Machine album version (1981)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official store page describes the 1981 album and names Every Little Thing She Does Is Magic as a single; Tracklist heading present. Page body rate-limited in this run; metadata from indexed official store text. No audio downloaded."
+      }
+    }
+  ],
+  "M012": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M012",
+        "artist": "The Police",
+        "title": "Message in a Bottle",
+        "official_source_url": "https://store.thepolice.com/products/the-police-regatta-de-blanc-lp-2019-reissue",
+        "source_owner": "The Police official store",
+        "album_or_work": "Regatta de Blanc",
+        "release_year": "1979",
+        "recording_version": "Regatta de Blanc album version (1979)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official store page Tracklist: Side A includes Message In A Bottle 04:49; album reissue of 1979 release. Read from archived official store snapshot. No audio downloaded."
+      }
+    }
+  ],
+  "M013": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M013",
+        "artist": "Eagles",
+        "title": "Take It Easy",
+        "official_source_url": "https://eagles.com/blogs/news/eagles-their-greatest-hits-1971-1975",
+        "source_owner": "Eagles official site",
+        "album_or_work": "Eagles (1972)",
+        "release_year": "1972",
+        "recording_version": "original studio album version (1972)",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official article names Take It Easy and lists Eagles (1972) among source albums, but gives no track-by-track mapping or specific master. No audio downloaded."
+      }
+    },
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M013",
+        "artist": "Eagles",
+        "title": "Take It Easy",
+        "canonical_title": "Take It Easy",
+        "canonical_artist_credit": "Eagles",
+        "official_source_url": "https://eagles.com/pages/releases",
+        "source_owner": "Eagles Official Website",
+        "album_or_work": "Eagles",
+        "release_year": "1972",
+        "recording_version": "album version; track list only in embedded player",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official releases page lists EAGLES 1972; track list is Spotify iframe, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M014": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M014",
+        "artist": "Eagles",
+        "title": "Desperado",
+        "official_source_url": "https://eagles.com/blogs/news/eagles-their-greatest-hits-1971-1975",
+        "source_owner": "Eagles official site",
+        "album_or_work": "Desperado (1973)",
+        "release_year": "1973",
+        "recording_version": "original studio album version (1973)",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official article names Desperado and lists Desperado (1973) among source albums, but gives no track-by-track mapping or specific master. No audio downloaded."
+      }
+    },
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M014",
+        "artist": "Eagles",
+        "title": "Desperado",
+        "canonical_title": "Desperado",
+        "canonical_artist_credit": "Eagles",
+        "official_source_url": "https://eagles.com/pages/releases",
+        "source_owner": "Eagles Official Website",
+        "album_or_work": "Desperado",
+        "release_year": "1973",
+        "recording_version": "album version; track list only in embedded player",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official releases page lists DESPERADO 1973; track list is Spotify iframe, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M015": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M015",
+        "artist": "Michael Jackson",
+        "title": "Heal the World",
+        "official_source_url": "https://www.michaeljackson.com/albums/dangerous/",
+        "source_owner": "Michael Jackson official site",
+        "album_or_work": "Dangerous",
+        "release_year": "1991",
+        "recording_version": "Dangerous album version (1991)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page lists November 1991 and Track List item 7 Heal the World. No audio downloaded."
+      }
+    }
+  ],
+  "M016": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M016",
+        "artist": "Michael Jackson",
+        "title": "Man in the Mirror",
+        "official_source_url": "https://www.michaeljackson.com/albums/bad/",
+        "source_owner": "Michael Jackson official site",
+        "album_or_work": "Bad",
+        "release_year": "1987",
+        "recording_version": "Bad album version (1987)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page lists August 1987 and Track List item 7 Man In the Mirror. No audio downloaded."
+      }
+    }
+  ],
+  "M017": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M017",
+        "artist": "Stevie Wonder",
+        "title": "Sir Duke",
+        "official_source_url": "https://www.udiscovermusic.com/news/stevie-wonder-songs-in-the-key-of-life-2lp/",
+        "source_owner": "Universal Music Group (uDiscover)",
+        "album_or_work": "Songs in the Key of Life",
+        "release_year": "1976",
+        "recording_version": "Songs in the Key of Life album version (1976)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "UMG uDiscover article states album released September 28, 1976 and names Sir Duke among its hits. No audio downloaded."
+      }
+    }
+  ],
+  "M018": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M018",
+        "artist": "Stevie Wonder",
+        "title": "Isn’t She Lovely",
+        "official_source_url": "https://www.udiscovermusic.com/news/stevie-wonder-songs-in-the-key-of-life-2lp/",
+        "source_owner": "Universal Music Group (uDiscover)",
+        "album_or_work": "Songs in the Key of Life",
+        "release_year": "1976",
+        "recording_version": "Songs in the Key of Life album version (1976)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "UMG uDiscover article states album released September 28, 1976 and names Isn’t She Lovely among its hits. No audio downloaded."
+      }
+    }
+  ],
+  "M019": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M019",
+        "artist": "Prince",
+        "title": "Starfish and Coffee",
+        "official_source_url": "https://discography.prince.com/albums/sign-o-the-times",
+        "source_owner": "Prince official discography",
+        "album_or_work": "Sign o' the Times",
+        "release_year": "1987",
+        "recording_version": "Sign o the Times album version (1987)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page: 1987 album, Track 6 Starfish and Coffee; Paisley Park / Warner Bros. No audio downloaded."
+      }
+    }
+  ],
+  "M020": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M020",
+        "artist": "Prince",
+        "title": "Purple Rain",
+        "official_source_url": "https://discography.prince.com/albums/purple-rain",
+        "source_owner": "Prince official discography",
+        "album_or_work": "Purple Rain",
+        "release_year": "1984",
+        "recording_version": "Purple Rain album version (1984)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page: 1984 album, Track 9 Purple Rain; Warner Bros. / Controversy Music. No audio downloaded."
+      }
+    }
+  ],
+  "M021": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M021",
+        "artist": "John Mayer",
+        "title": "Gravity",
+        "official_source_url": "https://sony.mediaroom.com/2006-07-17-John-Mayer-Combines-Pop-Soul-Blues-Influences-on-New-Album-CONTINUUM-in-Stores-Tuesday-September-12",
+        "source_owner": "Sony Music / Columbia Records",
+        "album_or_work": "Continuum",
+        "release_year": "2006",
+        "recording_version": "Continuum studio album version (2006)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Sony press release: CONTINUUM released on Aware/Columbia September 12 2006; says Gravity was reworked for the studio. No audio downloaded."
+      }
+    }
+  ],
+  "M022": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M022",
+        "artist": "John Mayer",
+        "title": "Waiting on the World to Change",
+        "official_source_url": "https://sony.mediaroom.com/2006-07-17-John-Mayer-Combines-Pop-Soul-Blues-Influences-on-New-Album-CONTINUUM-in-Stores-Tuesday-September-12",
+        "source_owner": "Sony Music / Columbia Records",
+        "album_or_work": "Continuum",
+        "release_year": "2006",
+        "recording_version": "Continuum studio album version / first single (2006)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Sony press release names Waiting On The World To Change as first single from Continuum (2006). No audio downloaded."
+      }
+    }
+  ],
+  "M023": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M023",
+        "artist": "D’Angelo",
+        "title": "Lady",
+        "official_source_url": "https://www.udiscovermusic.com/news/d-angelo-brown-sugar-vinylphyle/",
+        "source_owner": "Universal Music Group (uDiscover)",
+        "album_or_work": "Brown Sugar",
+        "release_year": "1995",
+        "recording_version": "Brown Sugar album version (1995)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "UMG uDiscover article: Brown Sugar originally released in 1995; includes Lady and title track Brown Sugar. No audio downloaded."
+      }
+    }
+  ],
+  "M024": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M024",
+        "artist": "D’Angelo",
+        "title": "Brown Sugar",
+        "official_source_url": "https://www.udiscovermusic.com/news/d-angelo-brown-sugar-vinylphyle/",
+        "source_owner": "Universal Music Group (uDiscover)",
+        "album_or_work": "Brown Sugar",
+        "release_year": "1995",
+        "recording_version": "Brown Sugar album version (1995)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "UMG uDiscover article: Brown Sugar originally released in 1995; includes Lady and title track Brown Sugar. No audio downloaded."
+      }
+    }
+  ],
+  "M025": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M025",
+        "artist": "Fujii Kaze",
+        "title": "Kirari",
+        "official_source_url": "https://fujiikaze.com/music/love_all_serve_all_limited/",
+        "source_owner": "Fujii Kaze official site",
+        "album_or_work": "LOVE ALL SERVE ALL",
+        "release_year": "2022",
+        "recording_version": "studio album version (2022)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page: 2022-03-23, UMCK-7162/3, DISC1 track 01 Kirari. No audio downloaded."
+      }
+    }
+  ],
+  "M026": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M026",
+        "artist": "Fujii Kaze",
+        "title": "Garden",
+        "official_source_url": "https://fujiikaze.com/music/love_all_serve_all_limited/",
+        "source_owner": "Fujii Kaze official site",
+        "album_or_work": "LOVE ALL SERVE ALL",
+        "release_year": "2022",
+        "recording_version": "studio album version (2022)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page: 2022-03-23, UMCK-7162/3, DISC1 track 06 Garden. No audio downloaded."
+      }
+    }
+  ],
+  "M027": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M027",
+        "artist": "Sheena Ringo",
+        "title": "Marunouchi Sadistic",
+        "official_source_url": "https://www.universal-music.co.jp/sheena-ringo/products/toct-24065/",
+        "source_owner": "Universal Music Japan",
+        "album_or_work": "無罪モラトリアム",
+        "release_year": "1999",
+        "recording_version": "studio album version (1999)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Universal Music Japan product page: release 1999-02-24, TOCT-24065, track 3 Marunouchi Sadistic. No audio downloaded."
+      }
+    }
+  ],
+  "M028": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M028",
+        "artist": "Sheena Ringo",
+        "title": "Gips",
+        "official_source_url": "https://www.universal-music.co.jp/sheena-ringo/products/toct-24321/",
+        "source_owner": "Universal Music Japan",
+        "album_or_work": "勝訴ストリップ",
+        "release_year": "2000",
+        "recording_version": "studio album version (2000)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Universal Music Japan product page: release 2000-03-31, TOCT-24321, track 4 Gips. No audio downloaded."
+      }
+    }
+  ],
+  "M029": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M029",
+        "artist": "Kenichiro Nishihara",
+        "title": "Beautiful Things",
+        "official_source_url": "https://kenichironishihara.bandcamp.com/track/beautiful-things-feat-amanda-diva",
+        "source_owner": "Kenichiro Nishihara official Bandcamp",
+        "album_or_work": "LIFE",
+        "release_year": "2010",
+        "recording_version": "LIFE album version feat. Amanda Diva (2010)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp JSON-LD: datePublished 15 Jan 2010, inAlbum LIFE, track 5, ISRC JPZ920912284. No audio downloaded."
+      }
+    }
+  ],
+  "M030": [
+    {
+      "batch": "en-classics-intake-001",
+      "record": {
+        "id": "M030",
+        "artist": "Kenichiro Nishihara",
+        "title": "Heart",
+        "official_source_url": "https://kenichironishihara.bandcamp.com/track/heart-feat-substantial",
+        "source_owner": "Kenichiro Nishihara official Bandcamp",
+        "album_or_work": "Humming Jazz",
+        "release_year": "2008",
+        "recording_version": "Humming Jazz album version feat. Substantial (2008)",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp JSON-LD: datePublished 19 Dec 2008, inAlbum Humming Jazz, track 2, ISRC JPZ920907188. No audio downloaded."
+      }
+    }
+  ],
+  "M031": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M031",
+        "artist": "Akina Nakamori",
+        "title": "OH NO, OH YES!",
+        "canonical_title": "OH NO, OH YES!",
+        "canonical_artist_credit": "中森明菜",
+        "official_source_url": "https://wmg.jp/akina/discography/8698",
+        "source_owner": "Warner Music Japan",
+        "album_or_work": "CRIMSON",
+        "release_year": "1986",
+        "recording_version": "album version; track 05 on official 2012 SACD/CD reissue (WPCL-11145); original album 1986",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Warner page TRACK LIST 05 ＯＨ ＮＯ，ＯＨ ＹＥＳ！; page is 2012 reissue, original CRIMSON 1986."
+      }
+    }
+  ],
+  "M032": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M032",
+        "artist": "Mariya Takeuchi",
+        "title": "プラスティック・ラヴ",
+        "canonical_title": "プラスティック・ラヴ",
+        "canonical_artist_credit": "竹内まりや",
+        "official_source_url": "https://www.mariyat.co.jp/discography/album/album2.html",
+        "source_owner": "竹内まりや Official Web Site (Smile Company)",
+        "album_or_work": "VARIETY",
+        "release_year": "1984",
+        "recording_version": "album version, track 2; 30th Anniversary Edition bonus mixes also listed",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page: VARIETY (1984-04-25), track 2 プラスティック・ラヴ."
+      }
+    }
+  ],
+  "M033": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M033",
+        "artist": "Kenichiro Nishihara",
+        "title": "Say You Love Me feat. Tamala",
+        "canonical_title": "Say You Love Me feat. Tamala",
+        "canonical_artist_credit": "Kenichiro Nishihara feat. Tamala",
+        "official_source_url": "https://kenichironishihara.bandcamp.com/track/say-you-love-me-feat-tamala",
+        "source_owner": "Kenichiro Nishihara (official Bandcamp)",
+        "album_or_work": "Natural Relax presented by Folklove",
+        "release_year": "2011",
+        "recording_version": "digital album/track, released 2011-09-07; feat. Tamala credit shown",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp track page: title and feat. Tamala, from Natural Relax presented by Folklove, released September 7, 2011."
+      }
+    }
+  ],
+  "M034": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M034",
+        "artist": "Michael Jackson",
+        "title": "Human Nature",
+        "canonical_title": "Human Nature",
+        "canonical_artist_credit": "Michael Jackson",
+        "official_source_url": "https://www.michaeljackson.com/albums/thriller/",
+        "source_owner": "Michael Jackson Official Site",
+        "album_or_work": "Thriller",
+        "release_year": "1982",
+        "recording_version": "album version, track 7",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page: Thriller, Nov 1982 (JSON-LD 1982-11-01), track 7 Human Nature."
+      }
+    }
+  ],
+  "M035": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M035",
+        "artist": "Michael Jackson",
+        "title": "Rock with You",
+        "canonical_title": "Rock with You",
+        "canonical_artist_credit": "Michael Jackson",
+        "official_source_url": "https://www.michaeljackson.com/albums/off-the-wall/",
+        "source_owner": "Michael Jackson Official Site",
+        "album_or_work": "Off the Wall",
+        "release_year": "1979",
+        "recording_version": "album version, track 8",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page: Off the Wall, Aug 1979 (1979-08-01), track 8 Rock With You."
+      }
+    }
+  ],
+  "M036": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M036",
+        "artist": "Michael Jackson",
+        "title": "Black or White",
+        "canonical_title": "Black or White",
+        "canonical_artist_credit": "Michael Jackson",
+        "official_source_url": "https://www.michaeljackson.com/albums/dangerous/",
+        "source_owner": "Michael Jackson Official Site",
+        "album_or_work": "Dangerous",
+        "release_year": "1991",
+        "recording_version": "album version, track 8",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official album page: Dangerous, Nov 1991 (1991-11-01), track 8 Black or White."
+      }
+    }
+  ],
+  "M037": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M037",
+        "artist": "Prince",
+        "title": "Kiss",
+        "canonical_title": "Kiss",
+        "canonical_artist_credit": "Prince",
+        "official_source_url": "https://discography.prince.com/albums/parade",
+        "source_owner": "Prince Official Discography",
+        "album_or_work": "Parade",
+        "release_year": "1986",
+        "recording_version": "album version, track 10",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography album page: Parade 1986, track 10 Kiss."
+      }
+    }
+  ],
+  "M038": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M038",
+        "artist": "Prince",
+        "title": "1999",
+        "canonical_title": "1999",
+        "canonical_artist_credit": "Prince",
+        "official_source_url": "https://discography.prince.com/albums/1999",
+        "source_owner": "Prince Official Discography",
+        "album_or_work": "1999",
+        "release_year": "1982",
+        "recording_version": "album version, track 1",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography album page: 1999 1982, track 1 1999."
+      }
+    }
+  ],
+  "M039": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M039",
+        "artist": "Prince",
+        "title": "The Most Beautiful Girl in the World",
+        "canonical_title": "The Most Beautiful Girl in the World",
+        "canonical_artist_credit": "Prince",
+        "official_source_url": "https://discography.prince.com/albums/the-gold-experience",
+        "source_owner": "Prince Official Discography",
+        "album_or_work": "The Gold Experience",
+        "release_year": "1995",
+        "recording_version": "album version, track 7",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography album page: The Gold Experience 1995, track 7."
+      }
+    }
+  ],
+  "M040": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M040",
+        "artist": "The Police",
+        "title": "Every Breath You Take",
+        "canonical_title": "Every Breath You Take",
+        "canonical_artist_credit": "The Police",
+        "official_source_url": "https://thepolice.com/releases-archive/the-police-synchronicity-remastered-2003/",
+        "source_owner": "The Police Official Website (Universal Music Recordings)",
+        "album_or_work": "Synchronicity",
+        "release_year": "1983",
+        "recording_version": "album version; official page is 2003 remaster, track listing not rendered",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official release page confirms Synchronicity and 2003 remaster; page text does not expose track list, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M041": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M041",
+        "artist": "The Police",
+        "title": "Walking on the Moon",
+        "canonical_title": "Walking on the Moon",
+        "canonical_artist_credit": "The Police",
+        "official_source_url": "https://thepolice.com/releases-archive/reggatta-de-blanc/",
+        "source_owner": "The Police Official Website (Universal Music Recordings)",
+        "album_or_work": "Reggatta de Blanc",
+        "release_year": "1979",
+        "recording_version": "album version; track listing not rendered",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official release page confirms Reggatta de Blanc; page text does not expose track list."
+      }
+    }
+  ],
+  "M042": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M042",
+        "artist": "The Police",
+        "title": "Roxanne",
+        "canonical_title": "Roxanne",
+        "canonical_artist_credit": "The Police",
+        "official_source_url": "https://thepolice.com/releases-archive/outlandos-damour/",
+        "source_owner": "The Police Official Website (Universal Music Recordings)",
+        "album_or_work": "Outlandos d'Amour",
+        "release_year": "1978",
+        "recording_version": "album version; track listing not rendered",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official release page confirms Outlandos dAmour; page text does not expose track list."
+      }
+    }
+  ],
+  "M043": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M043",
+        "artist": "Eagles",
+        "title": "Hotel California",
+        "canonical_title": "Hotel California",
+        "canonical_artist_credit": "Eagles",
+        "official_source_url": "https://eagles.com/pages/releases",
+        "source_owner": "Eagles Official Website",
+        "album_or_work": "Hotel California",
+        "release_year": "1976",
+        "recording_version": "album version; track list only in embedded player",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official releases page lists HOTEL CALIFORNIA 1976; track list is Spotify iframe, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M044": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M044",
+        "artist": "Eagles",
+        "title": "Peaceful Easy Feeling",
+        "canonical_title": "Peaceful Easy Feeling",
+        "canonical_artist_credit": "Eagles",
+        "official_source_url": "https://eagles.com/pages/releases",
+        "source_owner": "Eagles Official Website",
+        "album_or_work": "Eagles",
+        "release_year": "1972",
+        "recording_version": "album version; track list only in embedded player",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official releases page lists EAGLES 1972; track list is Spotify iframe, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M045": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M045",
+        "artist": "Eagles",
+        "title": "One of These Nights",
+        "canonical_title": "One of These Nights",
+        "canonical_artist_credit": "Eagles",
+        "official_source_url": "https://eagles.com/pages/releases",
+        "source_owner": "Eagles Official Website",
+        "album_or_work": "One of These Nights",
+        "release_year": "1975",
+        "recording_version": "album version; track list only in embedded player",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official releases page lists ONE OF THESE NIGHTS 1975; track list is Spotify iframe."
+      }
+    }
+  ],
+  "M046": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M046",
+        "artist": "John Mayer",
+        "title": "Slow Dancing in a Burning Room",
+        "canonical_title": "Slow Dancing in a Burning Room",
+        "canonical_artist_credit": "John Mayer",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Continuum",
+        "release_year": "2006",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official johnmayer.com accessible but no album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M047": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M047",
+        "artist": "John Mayer",
+        "title": "Stop This Train",
+        "canonical_title": "Stop This Train",
+        "canonical_artist_credit": "John Mayer",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Continuum",
+        "release_year": "2006",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official johnmayer.com accessible but no album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M048": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M048",
+        "artist": "John Mayer",
+        "title": "New Light",
+        "canonical_title": "New Light",
+        "canonical_artist_credit": "John Mayer",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Sob Rock",
+        "release_year": "2021",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official johnmayer.com accessible but no album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M049": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M049",
+        "artist": "The Beatles",
+        "title": "In My Life",
+        "canonical_title": "In My Life",
+        "canonical_artist_credit": "The Beatles",
+        "official_source_url": "https://www.thebeatles.com/rubber-soul",
+        "source_owner": "The Beatles Official Website",
+        "album_or_work": "Rubber Soul",
+        "release_year": "1965",
+        "recording_version": "album version; official album page does not display track list",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Rubber Soul page confirms album and 3 December 1965; page does not list tracks, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M050": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M050",
+        "artist": "The Beatles",
+        "title": "Blackbird",
+        "canonical_title": "Blackbird",
+        "canonical_artist_credit": "The Beatles",
+        "official_source_url": "https://www.thebeatles.com/blackbird",
+        "source_owner": "The Beatles Official Website",
+        "album_or_work": "The Beatles (White Album)",
+        "release_year": "1968",
+        "recording_version": "album version, from the double-disc album",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official song page: Blackbird, 22 November 1968; text confirms from the double-disc album The Beatles (White Album)."
+      }
+    }
+  ],
+  "M051": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M051",
+        "artist": "The Beatles",
+        "title": "Hey Jude",
+        "canonical_title": "Hey Jude",
+        "canonical_artist_credit": "The Beatles",
+        "official_source_url": "https://www.thebeatles.com/hey-jude",
+        "source_owner": "The Beatles Official Website",
+        "album_or_work": "Hey Jude (single)",
+        "release_year": "1968",
+        "recording_version": "single A-side, released August 1968 on Apple Records",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official song page: released August 1968 as the first single on Apple Records."
+      }
+    }
+  ],
+  "M052": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M052",
+        "artist": "Stevie Wonder",
+        "title": "Overjoyed",
+        "canonical_title": "Overjoyed",
+        "canonical_artist_credit": "Stevie Wonder",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "In Square Circle",
+        "release_year": "1985",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official steviewonder.net has no accessible album/track page; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M053": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M053",
+        "artist": "Stevie Wonder",
+        "title": "You Are the Sunshine of My Life",
+        "canonical_title": "You Are the Sunshine of My Life",
+        "canonical_artist_credit": "Stevie Wonder",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Talking Book",
+        "release_year": "1972",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official steviewonder.net has no accessible album/track page; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M054": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M054",
+        "artist": "Stevie Wonder",
+        "title": "I Just Called to Say I Love You",
+        "canonical_title": "I Just Called to Say I Love You",
+        "canonical_artist_credit": "Stevie Wonder",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "The Woman in Red (soundtrack)",
+        "release_year": "1984",
+        "recording_version": "soundtrack/album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official steviewonder.net has no accessible album/track page; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M055": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M055",
+        "artist": "aesthetics across the color line",
+        "title": "1",
+        "canonical_title": "1",
+        "canonical_artist_credit": "aesthetics across the color line",
+        "official_source_url": "https://aatcl.bandcamp.com/album/ep",
+        "source_owner": "aesthetics across the color line (official Bandcamp)",
+        "album_or_work": "ep",
+        "release_year": "2018",
+        "recording_version": "digital EP, track 1, released 2018-02-17",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp EP page: track 1 titled 1; released February 17, 2018."
+      }
+    }
+  ],
+  "M056": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M056",
+        "artist": "aesthetics across the color line",
+        "title": "4",
+        "canonical_title": "4",
+        "canonical_artist_credit": "aesthetics across the color line",
+        "official_source_url": "https://aatcl.bandcamp.com/album/ep",
+        "source_owner": "aesthetics across the color line (official Bandcamp)",
+        "album_or_work": "ep",
+        "release_year": "2018",
+        "recording_version": "digital EP, track 4, released 2018-02-17",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp EP page: track 4 titled 4; released February 17, 2018."
+      }
+    }
+  ],
+  "M057": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M057",
+        "artist": "Zero 7",
+        "title": "Destiny",
+        "canonical_title": "Destiny (feat. Sia & Sophie Barker)",
+        "canonical_artist_credit": "Zero 7 feat. Sia & Sophie Barker",
+        "official_source_url": "https://zero7.bandcamp.com/album/simple-things",
+        "source_owner": "Zero 7 (official Bandcamp)",
+        "album_or_work": "Simple Things",
+        "release_year": "2001",
+        "recording_version": "album version, track 3; Bandcamp digital edition released 2004-12-21",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp album page: track 3 Destiny (feat. Sia & Sophie Barker); page states digital release December 21, 2004, original album 2001."
+      }
+    }
+  ],
+  "M058": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M058",
+        "artist": "Zero 7",
+        "title": "In the Waiting Line",
+        "canonical_title": "In The Waiting Line (feat. Sophie Barker)",
+        "canonical_artist_credit": "Zero 7 feat. Sophie Barker",
+        "official_source_url": "https://zero7.bandcamp.com/album/simple-things",
+        "source_owner": "Zero 7 (official Bandcamp)",
+        "album_or_work": "Simple Things",
+        "release_year": "2001",
+        "recording_version": "album version, track 8; Bandcamp digital edition released 2004-12-21",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Bandcamp album page: track 8 In The Waiting Line (feat. Sophie Barker)."
+      }
+    }
+  ],
+  "M059": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M059",
+        "artist": "Klazz Brothers & Cuba Percussion",
+        "title": "Salsa No. V",
+        "canonical_title": "Salsa No. V",
+        "canonical_artist_credit": "Klazz Brothers & Cuba Percussion",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "",
+        "release_year": "",
+        "recording_version": "",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official klazzbrothers.com is a placeholder/new site with no album or track page; no primary confirmation."
+      }
+    }
+  ],
+  "M060": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M060",
+        "artist": "Klazz Brothers & Cuba Percussion",
+        "title": "Cuban Dance",
+        "canonical_title": "Cuban Dance",
+        "canonical_artist_credit": "Klazz Brothers & Cuba Percussion",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "",
+        "release_year": "",
+        "recording_version": "",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official klazzbrothers.com is a placeholder/new site with no album or track page; no primary confirmation."
+      }
+    }
+  ],
+  "M061": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M061",
+        "artist": "方大同",
+        "title": "Love Song",
+        "canonical_title": "Love Song",
+        "canonical_artist_credit": "方大同",
+        "official_source_url": "https://khalilfong.com/2017/?lang=zh-hant",
+        "source_owner": "Khalil Fong Official Website",
+        "album_or_work": "未來",
+        "release_year": "2007",
+        "recording_version": "studio album version; official page lists title but section association not isolated",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page lists Love Song; page also contains compilation/live track lists, so album association is not unambiguously isolated."
+      }
+    }
+  ],
+  "M062": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M062",
+        "artist": "方大同",
+        "title": "三人游",
+        "canonical_title": "三人遊",
+        "canonical_artist_credit": "方大同",
+        "official_source_url": "https://khalilfong.com/2017/?lang=zh-hant",
+        "source_owner": "Khalil Fong Official Website",
+        "album_or_work": "橙月",
+        "release_year": "2008",
+        "recording_version": "studio album version, track 7",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official discography page track list for 橙月: track 7 三人遊."
+      }
+    }
+  ],
+  "M063": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M063",
+        "artist": "万能青年旅店",
+        "title": "杀死那个石家庄人",
+        "canonical_title": "杀死那个石家庄人",
+        "canonical_artist_credit": "万能青年旅店",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "万能青年旅店",
+        "release_year": "2010",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "No accessible official album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M064": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M064",
+        "artist": "万能青年旅店",
+        "title": "秦皇岛",
+        "canonical_title": "秦皇岛",
+        "canonical_artist_credit": "万能青年旅店",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "万能青年旅店",
+        "release_year": "2010",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "No accessible official album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M065": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M065",
+        "artist": "Polyphia",
+        "title": "G.O.A.T.",
+        "canonical_title": "G.O.A.T.",
+        "canonical_artist_credit": "Polyphia",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "New Levels New Devils",
+        "release_year": "2018",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official polyphia.com accessible but no album/track page; store returns 429."
+      }
+    }
+  ],
+  "M066": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M066",
+        "artist": "Polyphia",
+        "title": "Playing God",
+        "canonical_title": "Playing God",
+        "canonical_artist_credit": "Polyphia",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Remember That You Will Die",
+        "release_year": "2022",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official polyphia.com accessible but no album/track page; store returns 429."
+      }
+    }
+  ],
+  "M067": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M067",
+        "artist": "Green Day",
+        "title": "Good Riddance (Time of Your Life)",
+        "canonical_title": "Good Riddance (Time of Your Life)",
+        "canonical_artist_credit": "Green Day",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Nimrod",
+        "release_year": "1997",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Green Day store returns 429; no accessible album/track page."
+      }
+    }
+  ],
+  "M068": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M068",
+        "artist": "Green Day",
+        "title": "Wake Me Up When September Ends",
+        "canonical_title": "Wake Me Up When September Ends",
+        "canonical_artist_credit": "Green Day",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "American Idiot",
+        "release_year": "2004",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Green Day store returns 429; no accessible album/track page."
+      }
+    }
+  ],
+  "M069": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M069",
+        "artist": "陶喆",
+        "title": "普通朋友",
+        "canonical_title": "普通朋友",
+        "canonical_artist_credit": "陶喆 (David Tao)",
+        "official_source_url": "https://www.great-great.com/index__2f764bd1e1af.html",
+        "source_owner": "Great Entertainment 偉大文化 (official)",
+        "album_or_work": "I'm OK",
+        "release_year": "1999",
+        "recording_version": "album version, track 5",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Great Entertainment page: I m OK, 1999-12-11; track 5 普通朋友."
+      }
+    }
+  ],
+  "M070": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M070",
+        "artist": "陶喆",
+        "title": "天天",
+        "canonical_title": "天天",
+        "canonical_artist_credit": "陶喆 (David Tao)",
+        "official_source_url": "https://www.great-great.com/index__2f764bd1e1af.html",
+        "source_owner": "Great Entertainment 偉大文化 (official)",
+        "album_or_work": "I'm OK",
+        "release_year": "1999",
+        "recording_version": "album version, track 11",
+        "metadata_status": "located_primary",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Great Entertainment page: I m OK, 1999-12-11; track 11 天天."
+      }
+    }
+  ],
+  "M071": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M071",
+        "artist": "唐朝乐队",
+        "title": "梦回唐朝",
+        "canonical_title": "梦回唐朝",
+        "canonical_artist_credit": "唐朝乐队",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "梦回唐朝",
+        "release_year": "1992",
+        "recording_version": "studio album version; not verified on official page",
+        "metadata_status": "not_found",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "No accessible official album/track page found; album/year not confirmed by primary source."
+      }
+    }
+  ],
+  "M072": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M072",
+        "artist": "崔健",
+        "title": "快让我在雪地上撒点野",
+        "canonical_title": "快让我在雪地上撒点野",
+        "canonical_artist_credit": "崔健",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "解决",
+        "release_year": "1991",
+        "recording_version": "album version; official site only reachable over HTTP, TLS failed",
+        "metadata_status": "unavailable",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official cuijian.com HTTPS fails TLS; HTTP works page /CHINESE/Pages/works/music/solution/05.htm shows title and lyrics. No HTTPS primary URL, so unavailable."
+      }
+    }
+  ],
+  "M073": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M073",
+        "artist": "Hannes Wader",
+        "title": "Die Internationale",
+        "canonical_title": "Die Internationale",
+        "canonical_artist_credit": "Hannes Wader",
+        "official_source_url": "https://hanneswader.de/werke.html",
+        "source_owner": "Hannes Wader Official Website",
+        "album_or_work": "Hannes Wader singt Arbeiterlieder",
+        "release_year": "1977",
+        "recording_version": "album version; track listing not shown",
+        "metadata_status": "ambiguous",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official Werke page lists Hannes Wader singt Arbeiterlieder 1977; page does not display track list, so track membership is unconfirmed."
+      }
+    }
+  ],
+  "M074": [
+    {
+      "batch": "en-classics-intake-002",
+      "record": {
+        "id": "M074",
+        "artist": "Les Misérables;performer unselected",
+        "title": "Do You Hear the People Sing?",
+        "canonical_title": "Do You Hear the People Sing?",
+        "canonical_artist_credit": "Les Misérables (performer unselected)",
+        "official_source_url": "",
+        "source_owner": "",
+        "album_or_work": "Les Misérables (musical)",
+        "release_year": "1980",
+        "recording_version": "work/song; performer and master unselected",
+        "metadata_status": "unavailable",
+        "composition_rights": "pending",
+        "master_rights": "pending",
+        "toy_card_distribution_rights": "pending",
+        "evidence_note": "Official lesmis.com returns 403; no primary page readable. Performer/master explicitly unselected."
+      }
+    }
+  ]
+}

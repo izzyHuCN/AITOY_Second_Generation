@@ -1,0 +1,27 @@
+[
+  {
+    "id": "M056",
+    "artist": "aesthetics across the color line",
+    "title": "4",
+    "source": "https://aatcl.bandcamp.com/album/ep",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file_changed": false
+  },
+  {
+    "id": "M006",
+    "composer": "Camille Saint-Saëns",
+    "recording": "Philadelphia Symphony Orchestra, Victor6505 A+B,1925 per archive item",
+    "source": "https://archive.org/details/PhiladelphiaSymphonyOrchestra-DanseMacabre",
+    "metadata_license_label": "CC0 1.0",
+    "rights_independently_accepted": false,
+    "file_changed": false
+  },
+  {
+    "id": "M055",
+    "artist": "aesthetics across the color line",
+    "title": "1",
+    "source": "https://aatcl.bandcamp.com/album/ep",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file_changed": false
+  }
+]

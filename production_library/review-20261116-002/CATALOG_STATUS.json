@@ -1,0 +1,35 @@
+{
+  "updated_at": "2026-11-16T12:25:48.879033+08:00",
+  "status": "candidate_catalog_consolidated_not_shipping",
+  "story_candidates": 61,
+  "music_candidates": 81,
+  "new_supplement_music": 7,
+  "music_metadata_reported_status_counts": {
+    "located_primary": 51,
+    "ambiguous": 12,
+    "not_found": 16,
+    "unavailable": 2
+  },
+  "all_music_rights_pending": true,
+  "all_product_approval_pending": true,
+  "current_runtime_TF_changed": false,
+  "mechanical_review": "../../transition-20261116/en-library-002/review-20261116/CODEX_PACKAGE_REVIEW.json",
+  "files": {
+    "BGM_CANDIDATES_081.csv": {
+      "bytes": 35198,
+      "sha256": "4279a766e2b5acd7b2a6ef345dfb218cd2e7828216a372e891be7a2c07001349"
+    },
+    "STORY_CANDIDATES_061.csv": {
+      "bytes": 18885,
+      "sha256": "42a57409eb57a32e4bf415f95058268568c36d5ad0f8de13274768bfd856efc4"
+    },
+    "SUPPLEMENT_ID_MAP.json": {
+      "bytes": 1075,
+      "sha256": "43260ff6d846377eb178d2164ccddd62b8ad04b308198c027a9ccb25dd1db44e"
+    },
+    "合并候选总表.md": {
+      "bytes": 5617,
+      "sha256": "45c2c907170afef5a25eb3e557c9fa486f13bdf4a4f5a573165e9abab5329833"
+    }
+  }
+}

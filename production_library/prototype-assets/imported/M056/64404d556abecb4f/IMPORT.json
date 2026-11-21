@@ -1,0 +1,27 @@
+{
+  "imported_at": "2026-11-16T15:10:02.365893+08:00",
+  "id": "M056",
+  "artist": "aesthetics across the color line",
+  "title": "4",
+  "source_path": "C:\\AITOY_NEW\\Second_Generation\\production_library\\prototype-assets\\music\\M056-artist-cc-by-sa.mp3",
+  "source_SHA256": "64404d556abecb4fd3172ec974dd22e292ebc9797e98e15123a518af8bec9dd4",
+  "source_bytes": 2364394,
+  "asset_path": "C:\\AITOY_NEW\\Second_Generation\\production_library\\prototype-assets\\imported\\M056\\64404d556abecb4f\\source.mp3",
+  "acquisition_basis": "artist_cc_license",
+  "source_note": "Artist official ep page CC BY-SA4.0;credit saved;private prototype,commercialdistributionreviewseparate",
+  "file_probe": {
+    "decoded_pcm_samples": 3545238,
+    "duration_s": 147.71825,
+    "sample_rate": 24000,
+    "channels": 1,
+    "speaker_opened": false,
+    "whole_decoded_PCM_saved": false
+  },
+  "full_duration_reference_s": 147.718,
+  "completeness": "duration_matches_supplied_reference",
+  "private_sample_technical_ready": true,
+  "commercial_distribution_rights": "pending",
+  "child_listening_approval": "pending",
+  "copyright_signoff_used_to_block_decode": false,
+  "input_changed": false
+}

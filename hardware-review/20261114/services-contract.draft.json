@@ -1,0 +1,29 @@
+{
+  "schema":"aitoy-second-hardware-services.draft.v1",
+  "status":"proposal_for_sdk_alignment_not_real_vendor_packet_definition",
+  "board_profile":"board-profile.observed.json",
+  "existing_text_tts_reference":"software_next/text_tts_v1/contract.json",
+  "product":{"age_target":"6-9","primary_language":"zh-CN","normal_operation_network_required":false,"storage_payload":"text_and_indexes","card_budget_gb":16},
+  "canonical_text":{"encoding":"UTF-8","length_unit":"bytes","source_spans":"must explicitly state Unicode-codepoint or UTF8-byte coordinates; never mix","vendor_tts_demo":{"encoding":"GB2312","protocol_buffer_limit_reference_bytes":3000,"actual_firmware_confirmed":false,"frame_overhead_must_be_reserved":true}},
+  "recognizer_events":[
+    {"name":"asr.final_text","required":["text_bytes","text_encoding","is_final"],"assigned_by_s3_if_sdk_lacks":["session_epoch","turn_id","receive_uptime_ms"],"optional_only_if_sdk_real":["voice_start_ms","voice_end_ms","confidence","alternatives"],"consumer":"validated decode then text engine final turn"},
+    {"name":"asr.interim_text","supported":null,"consumer":"diagnostic only; do not execute actions or advance game"},
+    {"name":"asr.command_id","mode_equals_full_transcript":false,"consumer":"only a declared fixed-command adapter; do not fabricate free-speech text from a table and call it transcription"},
+    {"name":"voice.ready_or_reset","supported":null,"consumer":"renegotiate firmware capabilities and retire stale messages; reset/log text is not a new user utterance"}
+  ],
+  "tts_calls":[
+    {"name":"tts.submit_text","host_fields":["session_epoch","turn_id","job_id","language_id","voice_id","canonical_text"],"returns":"accepted_or_error_only; accepting UART data is not playback completion","vendor_id_mapping":"S3 adapter may map host IDs to actual vendor fields; no claim vendor protocol natively has all these fields"},
+    {"name":"tts.cancel","host_fields":["session_epoch","job_id"],"required_effect":"retire old queued fragments and stop current job using proven SDK path; stale completion must not advance a new job"},
+    {"name":"tts.volume","actual_range":null,"requires_sdk_confirmation":true}
+  ],
+  "playback_events":{"wanted":["accepted","started","completed","cancelled","error"],"actual_vendor_events":null,"missing_fields_policy":"keep unsupported/unknown; do not invent callback states or estimate completion from text length"},
+  "storage_calls":[
+    {"name":"content.mount_and_verify","failure_policy":"no automatic formatting, no treating corrupt version as unknown question"},
+    {"name":"content.read_indexed_record","fields":["package_version","bank_id","bounded_offset","bounded_length"],"requirements":["avoid full-card scans","avoid loading whole library into RAM","declare large-file/offset width and block limits","text/index/mapping versions agree"]}
+  ],
+  "board_events":{"button_keys":"KEY1..KEY6 physical mapping known, logical actions unassigned","power_key":"SW2/GPIO15 path","power_hold":"GPIO16 controlled by boot/power manager, not a raw instruction from ordinary conversation","battery_sense":"GPIO1 raw/calibrated voltage; chemistry, thresholds and percentages unconfirmed","uptime":"monotonic time for timeout; independent from wall-clock/date"},
+  "hard_boundaries":["conversation farewell is not permission to remove hardware power","main software does not write arbitrary GPIO numbers for mute; this board mute is owned by CI PC4","device/protocol/SD failure is not a knowledge gap","do not share logs and business packets on the same undecoded UART stream","voice confidence and retrieval similarity are different quantities","no default persistent storage of private child speech/transcripts"],
+  "requires_proof":["real natural-utterance text output on chosen firmware","same firmware offline ASR/TTS/ASR sequencing without reflashing","actual TTS codec/limit/license/voice resources","real cancel/mute path and events","S3 query feature/index algorithm, RAM and timings","battery/BOM charging-current/timer and power-rail review"],
+  "board_tested":false,
+  "firmware_port_complete":false
+}

@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-15T10:40:07.992500",
+  "user_feedback": "Spoke many English sentences; perceived roughly 50% accuracy",
+  "not_a_measured_WER": true,
+  "accepted": false,
+  "real_user20_status": "not_verifiable_incomplete_logging",
+  "missing_log": "english/output/live-user-turns.jsonl not created; old logger wrote only after completed playback",
+  "trial_stopped_for_observability_fix": true,
+  "candidate_sha256": {
+    "english/demo.py": "4bbf168f649618a3e51ba8c5ea6dd488799528fb145c874f916d68323794cf13",
+    "english/router.py": "af47abbec9f0f1390f4b6a513d03b8641edd080ff168e8a5f10bfa32204d9e3f",
+    "english/audio_loop.py": "43bc79b1954d95c8483fc43e3f4a54abdc38c03fad88540704cbe5509290ca1b",
+    "english/session.py": "52cda5ff71461011e6cf3b9a12be2a3e8edf0e3a728112aa74a064544495bee2",
+    "english/build/babytalk_host.dll": "40b7fdd87e9c83ee49b511f5572f52448d72dc8d5b79ee59ec482c7480a6a57f"
+  }
+}

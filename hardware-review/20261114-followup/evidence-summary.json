@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-14",
+  "session": "e7729e13-b41c-4577-8fab-6cc5efe05655",
+  "workspace": "C:/AITOY_NEW/Second_Generation",
+  "read_only": true,
+  "raw_transcript_copied": false,
+  "new_tasks_sent": false,
+  "evidence": [
+    {
+      "seq": 649,
+      "role": "user",
+      "fact": "三节5号或7号电池串联；要求Type-C充电及全板供电",
+      "evidence_level": "explicit_user_requirement_not_measured_board_capability"
+    },
+    {
+      "seq": 15,
+      "role": "user",
+      "fact": "提供桌面BOM文件路径",
+      "evidence_level": "file_reference_independently_read"
+    },
+    {
+      "seq": 641,
+      "role": "assistant",
+      "fact": "ASR全文、同固件分时、检索资源、ISET仍需回填",
+      "evidence_level": "analysis_not_vendor_response"
+    },
+    {
+      "seq": 1183,
+      "role": "assistant",
+      "fact": "引用离线TTS独立方案文档，音色、双语仍需区分",
+      "evidence_level": "independently_checked_primary_tts_document"
+    }
+  ],
+  "not_proven": [
+    "实际电池是否NiMH及容量",
+    "全板USB供电和电池路径负载测试",
+    "CI所选SDK可输出自然句全文",
+    "CI同固件ASR/TTS分时连续运行",
+    "S3检索算法/索引/峰值RAM/时延"
+  ],
+  "bom": {
+    "source_path": "C:\\Users\\26922\\Desktop\\BOM_Board1_PCB1_2026-11-14.xlsx",
+    "sha256": "da66bfef0bb15db5704dd967aa5a59bd3e23c024a104dfedee7ff89c584244a7",
+    "sheet": "SheetJS",
+    "relevant_cells": {
+      "B49": "R46,R47",
+      "C49": "8.2Ω",
+      "B47": "R35",
+      "C47": "4.7MΩ",
+      "B50": "U8",
+      "C50": "CN3085"
+    },
+    "meaning": "BOM与工程标值相符，不能证明实装值正确或电池匹配"
+  },
+  "tts_sources": [
+    {
+      "url": "https://document.chipintelli.com/产品方案开发/离线TTS方案/离线TTS方案使用说明/",
+      "document_scope": "CI1303 CI-D03GS01J 独立TTS方案",
+      "claims": [
+        "GB2312；单次合成文本不超过4K字节",
+        "单发音人可定制；暂停/继续/停止/查询指令",
+        "不证明与本板ASR同固件共存"
+      ]
+    },
+    {
+      "url": "https://document.chipintelli.com/en/软件开发/SDK/CI130X芯片SDK/CI-SDK-ALG/CI13XX_SDK_ASR_ALG_V2.6.3/API指南/算法使用说明/语音合成TTS算法/",
+      "document_scope": "SDK TTS例程接收缓冲",
+      "claims": [
+        "此前≤3000字节是该例程的协议缓冲约束",
+        "不得与独立4K合成文本上限混用；实际SDK仍需回填"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "M001",
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "file": "common/music/M001.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M002",
+    "title": "The Christmas Song",
+    "artist": "Nat King Cole",
+    "file": "common/music/M002.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M003",
+    "title": "Have Yourself a Merry Little Christmas",
+    "artist": "Judy Garland",
+    "file": "common/music/M003.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M004",
+    "title": "Someday at Christmas",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M004.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M005",
+    "title": "Monster Mash",
+    "artist": "Bobby Boris Pickett",
+    "file": "common/music/M005.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M006",
+    "title": "Danse macabre, Op. 40",
+    "artist": "Camille Saint-Saëns",
+    "file": "common/music/M006.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M007",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "file": "common/music/M007.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M008",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "file": "common/music/M008.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M009",
+    "title": "You’re My Best Friend",
+    "artist": "Queen",
+    "file": "common/music/M009.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M010",
+    "title": "Somebody to Love",
+    "artist": "Queen",
+    "file": "common/music/M010.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M011",
+    "title": "Every Little Thing She Does Is Magic",
+    "artist": "The Police",
+    "file": "common/music/M011.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M012",
+    "title": "Message in a Bottle",
+    "artist": "The Police",
+    "file": "common/music/M012.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M013",
+    "title": "Take It Easy",
+    "artist": "Eagles",
+    "file": "common/music/M013.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M014",
+    "title": "Desperado",
+    "artist": "Eagles",
+    "file": "common/music/M014.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M015",
+    "title": "Heal the World",
+    "artist": "Michael Jackson",
+    "file": "common/music/M015.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M016",
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "file": "common/music/M016.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M017",
+    "title": "Sir Duke",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M017.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M018",
+    "title": "Isn’t She Lovely",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M018.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M019",
+    "title": "Starfish and Coffee",
+    "artist": "Prince",
+    "file": "common/music/M019.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M020",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "file": "common/music/M020.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M021",
+    "title": "Gravity",
+    "artist": "John Mayer",
+    "file": "common/music/M021.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M022",
+    "title": "Waiting on the World to Change",
+    "artist": "John Mayer",
+    "file": "common/music/M022.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M023",
+    "title": "Lady",
+    "artist": "D’Angelo",
+    "file": "common/music/M023.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M024",
+    "title": "Brown Sugar",
+    "artist": "D’Angelo",
+    "file": "common/music/M024.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M025",
+    "title": "Kirari",
+    "artist": "Fujii Kaze",
+    "file": "common/music/M025.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M026",
+    "title": "Garden",
+    "artist": "Fujii Kaze",
+    "file": "common/music/M026.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M027",
+    "title": "Marunouchi Sadistic",
+    "artist": "Sheena Ringo",
+    "file": "common/music/M027.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M028",
+    "title": "Gips",
+    "artist": "Sheena Ringo",
+    "file": "common/music/M028.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M029",
+    "title": "Beautiful Things",
+    "artist": "Kenichiro Nishihara",
+    "file": "common/music/M029.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M030",
+    "title": "Heart",
+    "artist": "Kenichiro Nishihara",
+    "file": "common/music/M030.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M031",
+    "title": "OH NO, OH YES!",
+    "artist": "Akina Nakamori",
+    "file": "common/music/M031.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "temporary_existing_live_for_sample;user_authorized_reinclude",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M032",
+    "title": "プラスティック・ラヴ",
+    "artist": "Mariya Takeuchi",
+    "file": "common/music/M032.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M033",
+    "title": "Say You Love Me feat. Tamala",
+    "artist": "Kenichiro Nishihara",
+    "file": "common/music/M033.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M034",
+    "title": "Human Nature",
+    "artist": "Michael Jackson",
+    "file": "common/music/M034.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M035",
+    "title": "Rock with You",
+    "artist": "Michael Jackson",
+    "file": "common/music/M035.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M036",
+    "title": "Black or White",
+    "artist": "Michael Jackson",
+    "file": "common/music/M036.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M037",
+    "title": "Kiss",
+    "artist": "Prince",
+    "file": "common/music/M037.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M038",
+    "title": "1999",
+    "artist": "Prince",
+    "file": "common/music/M038.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M039",
+    "title": "The Most Beautiful Girl in the World",
+    "artist": "Prince",
+    "file": "common/music/M039.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M040",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "file": "common/music/M040.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M041",
+    "title": "Walking on the Moon",
+    "artist": "The Police",
+    "file": "common/music/M041.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M042",
+    "title": "Roxanne",
+    "artist": "The Police",
+    "file": "common/music/M042.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M043",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "file": "common/music/M043.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M044",
+    "title": "Peaceful Easy Feeling",
+    "artist": "Eagles",
+    "file": "common/music/M044.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M045",
+    "title": "One of These Nights",
+    "artist": "Eagles",
+    "file": "common/music/M045.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M046",
+    "title": "Slow Dancing in a Burning Room",
+    "artist": "John Mayer",
+    "file": "common/music/M046.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M047",
+    "title": "Stop This Train",
+    "artist": "John Mayer",
+    "file": "common/music/M047.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M048",
+    "title": "New Light",
+    "artist": "John Mayer",
+    "file": "common/music/M048.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M049",
+    "title": "In My Life",
+    "artist": "The Beatles",
+    "file": "common/music/M049.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M050",
+    "title": "Blackbird",
+    "artist": "The Beatles",
+    "file": "common/music/M050.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M051",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "file": "common/music/M051.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M052",
+    "title": "Overjoyed",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M052.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M053",
+    "title": "You Are the Sunshine of My Life",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M053.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M054",
+    "title": "I Just Called to Say I Love You",
+    "artist": "Stevie Wonder",
+    "file": "common/music/M054.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M055",
+    "title": "1",
+    "artist": "aesthetics across the color line",
+    "file": "common/music/M055.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M056",
+    "title": "4",
+    "artist": "aesthetics across the color line",
+    "file": "common/music/M056.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M057",
+    "title": "Destiny",
+    "artist": "Zero 7",
+    "file": "common/music/M057.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M058",
+    "title": "In the Waiting Line",
+    "artist": "Zero 7",
+    "file": "common/music/M058.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M059",
+    "title": "Salsa No. V",
+    "artist": "Klazz Brothers & Cuba Percussion",
+    "file": "common/music/M059.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M060",
+    "title": "Cuban Dance",
+    "artist": "Klazz Brothers & Cuba Percussion",
+    "file": "common/music/M060.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M061",
+    "title": "Love Song",
+    "artist": "方大同",
+    "file": "common/music/M061.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M062",
+    "title": "三人游",
+    "artist": "方大同",
+    "file": "common/music/M062.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M063",
+    "title": "杀死那个石家庄人",
+    "artist": "万能青年旅店",
+    "file": "common/music/M063.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M064",
+    "title": "秦皇岛",
+    "artist": "万能青年旅店",
+    "file": "common/music/M064.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M065",
+    "title": "G.O.A.T.",
+    "artist": "Polyphia",
+    "file": "common/music/M065.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M066",
+    "title": "Playing God",
+    "artist": "Polyphia",
+    "file": "common/music/M066.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M067",
+    "title": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "file": "common/music/M067.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M068",
+    "title": "Wake Me Up When September Ends",
+    "artist": "Green Day",
+    "file": "common/music/M068.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M069",
+    "title": "普通朋友",
+    "artist": "陶喆",
+    "file": "common/music/M069.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M070",
+    "title": "天天",
+    "artist": "陶喆",
+    "file": "common/music/M070.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M071",
+    "title": "梦回唐朝",
+    "artist": "唐朝乐队",
+    "file": "common/music/M071.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M072",
+    "title": "快让我在雪地上撒点野",
+    "artist": "崔健",
+    "file": "common/music/M072.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M073",
+    "title": "Die Internationale",
+    "artist": "Hannes Wader",
+    "file": "common/music/M073.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M074",
+    "title": "Do You Hear the People Sing?",
+    "artist": "Les Misérables",
+    "file": "common/music/M074.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M075",
+    "title": "青花瓷",
+    "artist": "周杰伦",
+    "file": "common/music/M075.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M076",
+    "title": "夜曲",
+    "artist": "周杰伦",
+    "file": "common/music/M076.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M077",
+    "title": "枫",
+    "artist": "周杰伦",
+    "file": "common/music/M077.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M078",
+    "title": "发如雪",
+    "artist": "周杰伦",
+    "file": "common/music/M078.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M079",
+    "title": "1234567",
+    "artist": "方大同",
+    "file": "common/music/M079.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M080",
+    "title": "小小虫",
+    "artist": "方大同",
+    "file": "common/music/M080.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  },
+  {
+    "id": "M081",
+    "title": "玩乐",
+    "artist": "方大同",
+    "file": "common/music/M081.wav",
+    "source_reference": "user_provided_local_file",
+    "technical_processing": "mono24k PCM+calibratedloudness+recordedleadingcuts",
+    "version_status": "existing_user_selected_recording",
+    "commercial_distribution_review": "pending_separate"
+  }
+]

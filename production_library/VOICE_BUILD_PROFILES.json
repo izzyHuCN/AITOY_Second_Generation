@@ -1,0 +1,69 @@
+{
+  "status": "design_registry_not_actual_multivoice_firmware",
+  "selection_stage": "build_and_flash_one_prevalidated_profile",
+  "runtime_voice_switching_required": false,
+  "voice_model_data_can_live_anywhere_without_performance_proof": false,
+  "required_fields": [
+    "voice_id",
+    "engine",
+    "source_commit",
+    "model_SHA256",
+    "frontend_dictionary_identity",
+    "sample_rate",
+    "engine_ABI",
+    "memory_and_flash_budget",
+    "rights_status",
+    "host_real_synthesis_passed",
+    "S3_real_synthesis_and_longplay_passed",
+    "human_listening_approved"
+  ],
+  "profiles": [
+    {
+      "profile": "nano_reference",
+      "voice_id": "en_us_e12nano",
+      "engine": "BabyTalk+sanoTTS",
+      "sample_rate": 24000,
+      "host_verified": true,
+      "S3_verified": false,
+      "production_approved": false
+    },
+    {
+      "profile": "ito_female",
+      "voice_id": "candidate_female_verify_at_pinned_revision",
+      "engine": "Ito",
+      "sample_rate": 24000,
+      "host_verified": false,
+      "S3_verified": false,
+      "production_approved": false
+    },
+    {
+      "profile": "ito_male",
+      "voice_id": "candidate_male_verify_at_pinned_revision",
+      "engine": "Ito",
+      "sample_rate": 24000,
+      "host_verified": false,
+      "S3_verified": false,
+      "production_approved": false
+    },
+    {
+      "profile": "steer_nano_female",
+      "voice_id": "nano_01_candidate",
+      "engine": "SteerTTS Nano",
+      "sample_rate": 16000,
+      "host_verified": false,
+      "S3_verified": false,
+      "production_approved": false
+    },
+    {
+      "profile": "steer_nano_male",
+      "voice_id": "nano_02_candidate",
+      "engine": "SteerTTS Nano",
+      "sample_rate": 16000,
+      "host_verified": false,
+      "S3_verified": false,
+      "production_approved": false
+    }
+  ],
+  "current_selectable_production_firmware_profiles": [],
+  "firmware_written_or_flashed": false
+}

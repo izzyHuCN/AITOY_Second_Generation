@@ -1,0 +1,194 @@
+[
+  {
+    "answer_id": "identity.name",
+    "questions": [
+      "What is your name?",
+      "Who are you?",
+      "What should I call you?"
+    ]
+  },
+  {
+    "answer_id": "identity.human",
+    "questions": [
+      "Are you a real person?",
+      "Are you human?",
+      "Are you a person?"
+    ]
+  },
+  {
+    "answer_id": "identity.thanks",
+    "questions": [
+      "Thank you.",
+      "Thanks Buddy.",
+      "Thanks for your help."
+    ]
+  },
+  {
+    "answer_id": "identity.hello",
+    "questions": [
+      "Hello.",
+      "Hi Buddy.",
+      "Good morning."
+    ]
+  },
+  {
+    "answer_id": "everyday.help",
+    "questions": [
+      "What can you do?",
+      "How can you help me?",
+      "What can we talk about?"
+    ]
+  },
+  {
+    "answer_id": "everyday.day",
+    "questions": [
+      "How are you?",
+      "How are you doing?",
+      "Are you doing well?"
+    ]
+  },
+  {
+    "answer_id": "everyday.food",
+    "questions": [
+      "What did I eat today?",
+      "What was my dinner?",
+      "What did I have for lunch?"
+    ]
+  },
+  {
+    "answer_id": "everyday.weather",
+    "questions": [
+      "What is the weather today?",
+      "Is it raining outside?",
+      "Is it sunny outside?"
+    ]
+  },
+  {
+    "answer_id": "feelings.sad",
+    "questions": [
+      "I feel sad.",
+      "I am feeling sad.",
+      "I am unhappy."
+    ]
+  },
+  {
+    "answer_id": "feelings.angry",
+    "questions": [
+      "I feel angry.",
+      "I am mad.",
+      "I am feeling angry."
+    ]
+  },
+  {
+    "answer_id": "feelings.scared",
+    "questions": [
+      "I feel scared.",
+      "I am afraid.",
+      "I feel frightened."
+    ]
+  },
+  {
+    "answer_id": "feelings.happy",
+    "questions": [
+      "I feel happy.",
+      "I am excited.",
+      "I am feeling happy."
+    ]
+  },
+  {
+    "answer_id": "space.sun",
+    "questions": [
+      "What is the Sun?",
+      "Tell me about the Sun.",
+      "Is the Sun a star?"
+    ]
+  },
+  {
+    "answer_id": "space.moon",
+    "questions": [
+      "What is the Moon?",
+      "Tell me about the Moon.",
+      "What does the Moon go around?"
+    ]
+  },
+  {
+    "answer_id": "space.mars",
+    "questions": [
+      "Why is Mars red?",
+      "What makes Mars look red?",
+      "Why does Mars look red?"
+    ]
+  },
+  {
+    "answer_id": "space.earth",
+    "questions": [
+      "What planet do we live on?",
+      "Where do humans live?",
+      "What is our home planet?"
+    ]
+  },
+  {
+    "answer_id": "animals.penguin",
+    "questions": [
+      "Can penguins fly?",
+      "Do penguins fly?",
+      "Are penguins able to fly?"
+    ]
+  },
+  {
+    "answer_id": "animals.whale",
+    "questions": [
+      "Are whales fish?",
+      "Is a whale a fish?",
+      "What kind of animal is a whale?"
+    ]
+  },
+  {
+    "answer_id": "animals.spider",
+    "questions": [
+      "How many legs does a spider have?",
+      "How many legs do spiders have?",
+      "Tell me the number of spider legs."
+    ]
+  },
+  {
+    "answer_id": "animals.bee",
+    "questions": [
+      "Why do bees visit flowers?",
+      "What do bees collect from flowers?",
+      "Why do bees go to flowers?"
+    ]
+  },
+  {
+    "answer_id": "math.zero",
+    "questions": [
+      "What is zero?",
+      "What does zero mean?",
+      "Tell me about the number zero."
+    ]
+  },
+  {
+    "answer_id": "math.even",
+    "questions": [
+      "What is an even number?",
+      "What does even number mean?",
+      "Explain even numbers."
+    ]
+  },
+  {
+    "answer_id": "math.add",
+    "questions": [
+      "What does addition mean?",
+      "What is addition?",
+      "Explain addition."
+    ]
+  },
+  {
+    "answer_id": "math.multiply",
+    "questions": [
+      "What is multiplication?",
+      "What does multiplication mean?",
+      "Explain multiplication."
+    ]
+  }
+]

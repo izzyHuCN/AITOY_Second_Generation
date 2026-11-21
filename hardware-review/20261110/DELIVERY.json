@@ -1,0 +1,32 @@
+{
+  "status": "requirements_delivered",
+  "docx_pages": 6,
+  "visual_qa": "all_pages_passed",
+  "hardware_test_performed": false,
+  "chip_model_selected": false,
+  "architecture_user_confirmed": true,
+  "files": [
+    {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\二代玩偶硬件功能需求说明.docx",
+      "bytes": 47209,
+      "sha256": "38b149f3d5ab2cc4a3c28e595ed351a7cf6779932b3084c40a7bd690f0fdb30e"
+    },
+    {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\二代玩偶硬件功能需求说明.md",
+      "bytes": 14195,
+      "sha256": "b309c9507f0e60845eb959cd03c8eebc2c5df89bd817d58b74798652d9e8a979"
+    },
+    {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\hardware-review\\20261110\\architecture-decision.json",
+      "bytes": 923,
+      "sha256": "579bfaa078e176f376cedc3dc38f307f94edbd8d83d39e7723b02fe78fc633eb"
+    },
+    {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\ARCHITECTURE_TEXT_TTS_20261110.md",
+      "bytes": 3067,
+      "sha256": "14841fd88d82b8bfa66a8fc2635edf147818207a443f7278df94427f97e38089"
+    }
+  ],
+  "rendering_note": "Canonical LO renderer unavailable on Windows; native isolated Word PDF plus packaged render_docx.py rasterizer used; QA intermediates not final deliverables",
+  "harness_028_state": "prepared_not_sent"
+}
