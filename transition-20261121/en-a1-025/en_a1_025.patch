@@ -1,0 +1,255 @@
+diff --git a/english/holiday_dialogue.py b/english/holiday_dialogue.py
+index c33ec83..74f7857 100644
+--- a/english/holiday_dialogue.py
++++ b/english/holiday_dialogue.py
+@@ -14,6 +14,7 @@ FALLBACKS={
+ HOLIDAY_LABELS={'christmas':{'meaning':'Christmas','tree':'Christmas trees','gifts':'Christmas gifts','santa':'Santa','kindness':'being kind at Christmas','music':'Christmas music','food':'Christmas food','activities':'Christmas activities','greeting':'a Christmas greeting','plans':'Christmas plans','weather':'Christmas weather','feelings':'looking forward to Christmas'},'halloween':{'meaning':'Halloween','costume':'Halloween costumes','pumpkin':'Halloween pumpkins','treats':'trick or treating','feelings':'feeling scared at Halloween','animals':'Halloween animals','activities':'Halloween activities','music':'Halloween music','greeting':'a Halloween greeting','ghosts':'Halloween stories about ghosts','food':'Halloween food'}}
+ _HOLIDAY_PHON={'christmas':('krstms','k','ms'),'halloween':('hllwn','h','n')}
+ _HOLIDAY_NOISE={'mean','means','about','exactly','please','again','then','now','just','really'}
++_GOODNIGHT={'good night','goodnight','night night','good nite'}
+ def _squash_phon(key):
+     return re.sub(r'(.)\1+',r'\1',key)
+ def holiday_word_repair(n):
+@@ -72,9 +73,23 @@ _SOCIAL_REPLIES={
+  'what is your name':'I am Buddy. I like stories and holiday questions.',
+  'who are you':'I am Buddy. I like stories and holiday questions.',
+  'nice to meet you':'Nice to meet you too!',
+- 'it is nice to meet you':'Nice to meet you too!'}
++ 'it is nice to meet you':'Nice to meet you too!',
++ 'i love you':'I like being your toy friend. What would you like to do?',
++ 'i like you':'I like you too! What would you like to do?',
++ 'do you love me':'I am a toy friend, and I like talking with you.',
++ 'can you sing':'I cannot sing, but I can play a song. You can ask for a song.',
++ 'tell me a joke':'I do not know a joke yet. I can tell you a story instead.',
++ 'how old are you':'I am a toy friend, so I do not have an age like you.',
++ 'where are you from':'I live in this toy with you. I like stories and holiday questions.',
++ 'are you a robot':'I am a toy friend. I like to talk, read stories, and play songs.',
++ 'are you real':'I am a toy friend you can talk to. I like stories and songs.',
++ 'what is your favorite color':'I like bright colors. What is your favorite color?',
++ 'do you like music':'I like music. You can ask for a song.',
++ 'i am tired':'Maybe it is time to rest. You can ask for a quiet story.',
++ 'i am bored':'Would you like a story or a song?',
++ 'i dont know':'That is okay. We can find something fun to do.'}
+ 
+-_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo)(?: buddy)?')
++_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
+ 
+ def social_reply(n):
+     """A small, exact social turn; never invents an answer or executes a request.
+@@ -246,8 +261,15 @@ class HolidayDialogue:
+         request_text=re.sub(r'^(?:hello|hi|hey)(?: buddy)? (?=(?:(?:can|could|would) you |tell |read |play |listen ))','',n)
+         core,explicit_request=request_frame(request_text)
+         base=self.common.route(text)
++        if n in ('what can you do','what can i ask you','what do you do','how can you help','can you help me'):
++            return self._result('speak','You can ask for a story, a song, or a holiday question. Press the talk button and say what you want.',decision='social.capabilities')
++        if base.answer_id=='identity.thanks' and not explicit_request:
++            return self._result('speak',base.text,decision=base.answer_id)
+         if base.action in ('stop','sleep'):
+-            self.clear();return self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
++            self.clear()
++            result=self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
++            if base.action=='sleep' and n in _GOODNIGHT:result['goodnight']=True
++            return result
+         selection=self.media_names.lookup(n,core,allow_bare_fuzzy=input_mode=='asr_final') if self.media_names else None
+         # A whole registered name may itself contain 'no', 'or' or 'stop'.
+         # No other words are removed to override the normal boundary guards.
+@@ -265,7 +287,10 @@ class HolidayDialogue:
+         quoted_title=base.decision=='quoted_or_hypothetical' and len(named)==1 and title_body in named[0]['aliases'] and title_body!=core
+         if quoted_title and not re.search(r"\b(not|don't|wish|said|says|pretend|imagine)\b",n):return self._story(named[0],True)
+         if base.action in ('stop','sleep'):
+-            self.clear();return self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
++            self.clear()
++            result=self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
++            if base.action=='sleep' and n in _GOODNIGHT:result['goodnight']=True
++            return result
+         if self.engine_profile=='compiled_e12_v1' and base.decision not in ('quoted_or_hypothetical','negation','future_plan','recipient','support_recipient'):
+             for h,groups in self.groups.items():
+                 greeting=next((g for g in groups if g['topic']=='greeting' and n in [normalize(q) for q in g['triggers']]),None)
+@@ -278,6 +303,14 @@ class HolidayDialogue:
+             self.clear();return self._result('speak',base.text,decision=base.answer_id)
+         social=social_reply(n)
+         if social and base.decision=='unknown':return self._result('speak',social,decision='social.greeting')
++        damaged_holiday_question=re.fullmatch(r'(?:w|wat|wot|wha|what|wht) (christmas|halloween)',n)
++        if damaged_holiday_question:
++            holiday=damaged_holiday_question.group(1)
++            group=next((g for g in self.groups.get(holiday,[]) if g['topic']=='meaning'),None)
++            if group is not None:
++                result=self._holiday_start(holiday,group)
++                result.update(holiday_word_repaired=True,original_transcript=text)
++                return result
+         missing_holiday=next((h for h in ['christmas','halloween'] if h not in self.cards and re.search(r'\b'+h+r'\b',n)),None)
+         if missing_holiday:return self._result('speak','That holiday pack is not on this card.',decision='card.holiday_missing')
+         # A new explicit topic always outranks a previous clarification/follow-up.
+diff --git a/english/holiday_runtime.py b/english/holiday_runtime.py
+index 49a3841..0dc98a0 100644
+--- a/english/holiday_runtime.py
++++ b/english/holiday_runtime.py
+@@ -104,6 +104,21 @@ class HolidayRuntime:
+                 if self._valid(g):self.controller.mode='interrupted'
+         self.emit('interrupt_notice_finished' if completed else 'interrupt_notice_cancelled',generation=g,text=text)
+         return completed
++    def _goodnight_notice(self,g):
++        text='Good night! Sleep well.'
++        with self.state_lock:
++            if not self._valid(g):return False
++            self.controller.mode='closing'
++            self.emit('goodnight_notice_started',generation=g,text=text,voice='en_us_e12nano',microphone_open=False)
++            self.pipeline.start(self.dialogue._speech_segments(text),g)
++        self._wait_pipeline(g)
++        completed=self._valid(g)
++        if completed:
++            with self.state_lock:
++                if self._valid(g):
++                    self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear()
++        self.emit('goodnight_notice_finished' if completed else 'goodnight_notice_cancelled',generation=g,text=text)
++        return completed
+     def _work(self):
+         while not self.closed:
+             try:g,intent,reset_context=self.commands.get(timeout=.1)
+@@ -198,7 +213,10 @@ class HolidayRuntime:
+             if decision['action']=='music':
+                 self._catalog_music(decision['music_id'],input_source='asr_final',expected_generation=g);return
+             if decision['action'] in ('stop','goodbye'):
+-                if decision['action']=='goodbye':self.handle('Goodbye');return
++                if decision['action']=='goodbye':
++                    if decision.get('goodnight'):
++                        self._goodnight_notice(g);return
++                    self.handle('Goodbye');return
+                 self.dialogue.clear();continue
+             if not decision['segments']:continue
+             with self.state_lock:
+diff --git a/english/hotword_spot.py b/english/hotword_spot.py
+index d28c85c..0c7d91c 100644
+--- a/english/hotword_spot.py
++++ b/english/hotword_spot.py
+@@ -37,12 +37,20 @@ NUMBER_MIN_LENGTH_RATIO=.60
+ ACOUSTIC_NUMBER_MIN_PER_FRAME=-.30
+ ACOUSTIC_NUMBER_MIN_GAP=8.0
+ ACOUSTIC_NUMBER_MAX_BODY=5
++ACOUSTIC_NUMBER_MAX_CANDIDATES=256
++TITLE_CANDIDATE_LIMIT=48
++TITLE_PREFILTER_MIN_TEXT=.35
+ COVER_SLACK=8
+ 
+ def number_word(n):
++    if not 1<=n<=1000:raise ValueError('catalog number out of range')
+     if n<20:return CARDINALS[n]
+-    tens,one=divmod(n,10)
+-    return TENS[tens*10] if one==0 else TENS[tens*10]+' '+CARDINALS[one]
++    if n<100:
++        tens,one=divmod(n,10)
++        return TENS[tens*10] if one==0 else TENS[tens*10]+' '+CARDINALS[one]
++    if n==1000:return 'one thousand'
++    hundreds,rest=divmod(n,100)
++    return CARDINALS[hundreds]+' hundred'+(' '+number_word(rest) if rest else '')
+ 
+ def _phrase(text):return re.sub(r'[^a-z ]',' ',text.lower()).strip()
+ 
+@@ -144,7 +152,8 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
+         if not rows:
+             if len(body.replace(' ',''))>ACOUSTIC_NUMBER_MAX_BODY:return None
+             acoustic=[]
+-            for index,ident in enumerate(order[kind],1):
++            limit=min(len(order[kind]),ACOUSTIC_NUMBER_MAX_CANDIDATES)
++            for index,ident in enumerate(order[kind][:limit],1):
+                 phrase=_phrase(head+' '+number_word(index))
+                 scored=score_phrase(phrase)
+                 if scored:
+@@ -172,13 +181,24 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
+     if not title:return None
+     kind_hint,body=title
+     prefix=_prefix(raw)
+-    rows=[]
++    # Text plausibility is cheap; acoustic scoring is not.  Score only the
++    # bounded text-plausible candidates, so a 1000-title card stays usable on
++    # the ESP32-S3.  The threshold is below TITLE_MIN_TEXT on purpose: the
++    # acoustic ranker still has the final say, and the prefilter can only
++    # remove a title that already failed the text gate.
++    candidates=[]
+     for entry in media_names.entries:
+         if kind_hint!='any' and entry['kind']!=kind_hint:continue
++        text_score=max(score_title(body,alias,False) for alias in entry['aliases'])
++        if text_score>=TITLE_PREFILTER_MIN_TEXT:
++            candidates.append((text_score,entry))
++    candidates.sort(key=lambda pair:pair[0],reverse=True)
++    candidates=candidates[:TITLE_CANDIDATE_LIMIT]
++    rows=[]
++    for text_score,entry in candidates:
+         phrase=_phrase(prefix+entry['call_name'])
+         scored=score_phrase(phrase)
+         if scored:
+-            text_score=max(score_title(body,alias,False) for alias in entry['aliases'])
+             rows.append(dict(identity=f"{entry['kind']}:{entry['id']}",kind=entry['kind'],id=entry['id'],
+                              mode='title',phrase=phrase,score=scored[0],span=(scored[1],scored[2]),
+                              call_name=entry['call_name'],text_score=round(text_score,3)))
+diff --git a/english/media_names.py b/english/media_names.py
+index e49e22a..c25e190 100644
+--- a/english/media_names.py
++++ b/english/media_names.py
+@@ -74,15 +74,27 @@ def _number_body(core):
+     body=re.sub(r'^(?:(?:play|read|tell)(?: me)?|hear|listen to) ','',core)
+     return re.sub(r'^the ','',body)
+ 
++def _word_number(value):
++    """Cardinal words for catalog requests, bounded to 1..1000."""
++    if value in NUMBER_VALUES:return NUMBER_VALUES[value]
++    if value=='one thousand':return 1000
++    match=re.fullmatch(r'(one|two|three|four|five|six|seven|eight|nine) hundred(?: (?:and )?(.+))?',value)
++    if match:
++        rest=0 if match.group(2) is None else NUMBER_VALUES.get(match.group(2))
++        if rest is not None and 0<=rest<100:return CARDINALS.index(match.group(1))*100+rest
++    return None
++
+ def _parse_number_body(body):
+     match=re.fullmatch(r'(.+) (story|song|track|music|bgm)',body)
+     if match:
+-        value=ORDINAL_VALUES.get(match.group(1))
++        value=_word_number(match.group(1))
++        if value is None:value=ORDINAL_VALUES.get(match.group(1))
+         if value is None and re.fullmatch(r'\d+',match.group(1)):value=int(match.group(1))
+         if value is not None:return ('story' if match.group(2)=='story' else 'music',value)
+     match=re.fullmatch(r'(story|song|track|music|bgm) (?:number )?(.+)',body)
+     if match:
+-        value=NUMBER_VALUES.get(match.group(2),ORDINAL_VALUES.get(match.group(2)))
++        value=_word_number(match.group(2))
++        if value is None:value=ORDINAL_VALUES.get(match.group(2))
+         if value is None and re.fullmatch(r'\d+',match.group(2)):value=int(match.group(2))
+         if value is not None:return ('story' if match.group(1)=='story' else 'music',value)
+     return None
+diff --git a/english/router.py b/english/router.py
+index 5bf6509..aaae468 100644
+--- a/english/router.py
++++ b/english/router.py
+@@ -22,7 +22,7 @@ class Decision:
+ NUMBERS={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
+ OPERATORS={'plus':'+','added to':'+','minus':'-','times':'*','multiplied by':'*','divided by':'/'}
+ STOPS={'stop','stop talking','be quiet','cancel','please stop','please be quiet'}
+-SLEEP={'goodbye','good bye','good by','goodby','bye','by','go to sleep','sleep','please go to sleep'}
++SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
+ HELPERS=set('what is are a an the do does can could would you me tell about please how many explain number of'.split())
+ SYNONYMS={'spiders':'spider','whales':'whale','penguins':'penguin','bees':'bee','flowers':'flower','humans':'human','numbers':'number','legs':'leg','able':'can'}
+ def tokens(text):
+@@ -114,7 +114,7 @@ class Router:
+         ranked=sorted(scores.items(),key=lambda kv:kv[1],reverse=True)
+         if ranked and ranked[0][1]>=0.8 and (len(ranked)==1 or ranked[0][1]-ranked[1][1]>=0.18):
+             return self.answer(next(e for e in self.entries if e['answer_id']==ranked[0][0]),ranked[0][1])
+-        return Decision('unknown','fallback.unknown','I do not know that yet. You can ask about animals, space, or simple math.')
++        return Decision('unknown','fallback.unknown','I do not know that yet. You can ask for a story, a song, or a holiday question.')
+     @staticmethod
+     def arithmetic(n):
+         # Full match, one operator, integers 0..100 only. No substring arithmetic.
+diff --git a/english/run.ps1 b/english/run.ps1
+index 8c6c838..ce78df3 100644
+--- a/english/run.ps1
++++ b/english/run.ps1
+@@ -16,8 +16,8 @@ $demoPython = Join-Path $demoRoot '.venv\Scripts\python.exe'
+ if (-not (Test-Path -LiteralPath $demoPython)) { throw 'Missing independent Python environment. See README.md.' }
+ $env:PYTHONUTF8 = '1'
+ if ($Check) {
+-    $checkOutput = Join-Path $demoRoot ('reports\en-match-024-' + [guid]::NewGuid().ToString('N'))
+-    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261120\en-match-024\verification-tools\verify_runtime_024.py'),'--output-dir',$checkOutput)
++    $checkOutput = Join-Path $demoRoot ('reports\en-a1-025-' + [guid]::NewGuid().ToString('N'))
++    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261121\en-a1-025\verification-tools\verify_runtime_025.py'),'--output-dir',$checkOutput)
+     if ($CardRoot) { $checkArgs += @('--card-root',$CardRoot) }
+     Write-Output ('Check report: ' + $checkOutput)
+     & $demoPython @checkArgs

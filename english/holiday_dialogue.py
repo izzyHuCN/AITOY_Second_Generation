@@ -14,6 +14,7 @@ FALLBACKS={
 HOLIDAY_LABELS={'christmas':{'meaning':'Christmas','tree':'Christmas trees','gifts':'Christmas gifts','santa':'Santa','kindness':'being kind at Christmas','music':'Christmas music','food':'Christmas food','activities':'Christmas activities','greeting':'a Christmas greeting','plans':'Christmas plans','weather':'Christmas weather','feelings':'looking forward to Christmas'},'halloween':{'meaning':'Halloween','costume':'Halloween costumes','pumpkin':'Halloween pumpkins','treats':'trick or treating','feelings':'feeling scared at Halloween','animals':'Halloween animals','activities':'Halloween activities','music':'Halloween music','greeting':'a Halloween greeting','ghosts':'Halloween stories about ghosts','food':'Halloween food'}}
 _HOLIDAY_PHON={'christmas':('krstms','k','ms'),'halloween':('hllwn','h','n')}
 _HOLIDAY_NOISE={'mean','means','about','exactly','please','again','then','now','just','really'}
+_GOODNIGHT={'good night','goodnight','night night','good nite'}
 def _squash_phon(key):
     return re.sub(r'(.)\1+',r'\1',key)
 def holiday_word_repair(n):
@@ -72,9 +73,23 @@ _SOCIAL_REPLIES={
  'what is your name':'I am Buddy. I like stories and holiday questions.',
  'who are you':'I am Buddy. I like stories and holiday questions.',
  'nice to meet you':'Nice to meet you too!',
- 'it is nice to meet you':'Nice to meet you too!'}
+ 'it is nice to meet you':'Nice to meet you too!',
+ 'i love you':'I like being your toy friend. What would you like to do?',
+ 'i like you':'I like you too! What would you like to do?',
+ 'do you love me':'I am a toy friend, and I like talking with you.',
+ 'can you sing':'I cannot sing, but I can play a song. You can ask for a song.',
+ 'tell me a joke':'I do not know a joke yet. I can tell you a story instead.',
+ 'how old are you':'I am a toy friend, so I do not have an age like you.',
+ 'where are you from':'I live in this toy with you. I like stories and holiday questions.',
+ 'are you a robot':'I am a toy friend. I like to talk, read stories, and play songs.',
+ 'are you real':'I am a toy friend you can talk to. I like stories and songs.',
+ 'what is your favorite color':'I like bright colors. What is your favorite color?',
+ 'do you like music':'I like music. You can ask for a song.',
+ 'i am tired':'Maybe it is time to rest. You can ask for a quiet story.',
+ 'i am bored':'Would you like a story or a song?',
+ 'i dont know':'That is okay. We can find something fun to do.'}
 
-_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo)(?: buddy)?')
+_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
 
 def social_reply(n):
     """A small, exact social turn; never invents an answer or executes a request.
@@ -246,8 +261,15 @@ class HolidayDialogue:
         request_text=re.sub(r'^(?:hello|hi|hey)(?: buddy)? (?=(?:(?:can|could|would) you |tell |read |play |listen ))','',n)
         core,explicit_request=request_frame(request_text)
         base=self.common.route(text)
+        if n in ('what can you do','what can i ask you','what do you do','how can you help','can you help me'):
+            return self._result('speak','You can ask for a story, a song, or a holiday question. Press the talk button and say what you want.',decision='social.capabilities')
+        if base.answer_id=='identity.thanks' and not explicit_request:
+            return self._result('speak',base.text,decision=base.answer_id)
         if base.action in ('stop','sleep'):
-            self.clear();return self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
+            self.clear()
+            result=self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
+            if base.action=='sleep' and n in _GOODNIGHT:result['goodnight']=True
+            return result
         selection=self.media_names.lookup(n,core,allow_bare_fuzzy=input_mode=='asr_final') if self.media_names else None
         # A whole registered name may itself contain 'no', 'or' or 'stop'.
         # No other words are removed to override the normal boundary guards.
@@ -265,7 +287,10 @@ class HolidayDialogue:
         quoted_title=base.decision=='quoted_or_hypothetical' and len(named)==1 and title_body in named[0]['aliases'] and title_body!=core
         if quoted_title and not re.search(r"\b(not|don't|wish|said|says|pretend|imagine)\b",n):return self._story(named[0],True)
         if base.action in ('stop','sleep'):
-            self.clear();return self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
+            self.clear()
+            result=self._result('stop' if base.action=='stop' else 'goodbye',decision=base.answer_id)
+            if base.action=='sleep' and n in _GOODNIGHT:result['goodnight']=True
+            return result
         if self.engine_profile=='compiled_e12_v1' and base.decision not in ('quoted_or_hypothetical','negation','future_plan','recipient','support_recipient'):
             for h,groups in self.groups.items():
                 greeting=next((g for g in groups if g['topic']=='greeting' and n in [normalize(q) for q in g['triggers']]),None)
@@ -278,6 +303,14 @@ class HolidayDialogue:
             self.clear();return self._result('speak',base.text,decision=base.answer_id)
         social=social_reply(n)
         if social and base.decision=='unknown':return self._result('speak',social,decision='social.greeting')
+        damaged_holiday_question=re.fullmatch(r'(?:w|wat|wot|wha|what|wht) (christmas|halloween)',n)
+        if damaged_holiday_question:
+            holiday=damaged_holiday_question.group(1)
+            group=next((g for g in self.groups.get(holiday,[]) if g['topic']=='meaning'),None)
+            if group is not None:
+                result=self._holiday_start(holiday,group)
+                result.update(holiday_word_repaired=True,original_transcript=text)
+                return result
         missing_holiday=next((h for h in ['christmas','halloween'] if h not in self.cards and re.search(r'\b'+h+r'\b',n)),None)
         if missing_holiday:return self._result('speak','That holiday pack is not on this card.',decision='card.holiday_missing')
         # A new explicit topic always outranks a previous clarification/follow-up.

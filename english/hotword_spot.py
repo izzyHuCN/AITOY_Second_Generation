@@ -37,12 +37,20 @@ NUMBER_MIN_LENGTH_RATIO=.60
 ACOUSTIC_NUMBER_MIN_PER_FRAME=-.30
 ACOUSTIC_NUMBER_MIN_GAP=8.0
 ACOUSTIC_NUMBER_MAX_BODY=5
+ACOUSTIC_NUMBER_MAX_CANDIDATES=256
+TITLE_CANDIDATE_LIMIT=48
+TITLE_PREFILTER_MIN_TEXT=.35
 COVER_SLACK=8
 
 def number_word(n):
+    if not 1<=n<=1000:raise ValueError('catalog number out of range')
     if n<20:return CARDINALS[n]
-    tens,one=divmod(n,10)
-    return TENS[tens*10] if one==0 else TENS[tens*10]+' '+CARDINALS[one]
+    if n<100:
+        tens,one=divmod(n,10)
+        return TENS[tens*10] if one==0 else TENS[tens*10]+' '+CARDINALS[one]
+    if n==1000:return 'one thousand'
+    hundreds,rest=divmod(n,100)
+    return CARDINALS[hundreds]+' hundred'+(' '+number_word(rest) if rest else '')
 
 def _phrase(text):return re.sub(r'[^a-z ]',' ',text.lower()).strip()
 
@@ -144,7 +152,8 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
         if not rows:
             if len(body.replace(' ',''))>ACOUSTIC_NUMBER_MAX_BODY:return None
             acoustic=[]
-            for index,ident in enumerate(order[kind],1):
+            limit=min(len(order[kind]),ACOUSTIC_NUMBER_MAX_CANDIDATES)
+            for index,ident in enumerate(order[kind][:limit],1):
                 phrase=_phrase(head+' '+number_word(index))
                 scored=score_phrase(phrase)
                 if scored:
@@ -172,13 +181,24 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
     if not title:return None
     kind_hint,body=title
     prefix=_prefix(raw)
-    rows=[]
+    # Text plausibility is cheap; acoustic scoring is not.  Score only the
+    # bounded text-plausible candidates, so a 1000-title card stays usable on
+    # the ESP32-S3.  The threshold is below TITLE_MIN_TEXT on purpose: the
+    # acoustic ranker still has the final say, and the prefilter can only
+    # remove a title that already failed the text gate.
+    candidates=[]
     for entry in media_names.entries:
         if kind_hint!='any' and entry['kind']!=kind_hint:continue
+        text_score=max(score_title(body,alias,False) for alias in entry['aliases'])
+        if text_score>=TITLE_PREFILTER_MIN_TEXT:
+            candidates.append((text_score,entry))
+    candidates.sort(key=lambda pair:pair[0],reverse=True)
+    candidates=candidates[:TITLE_CANDIDATE_LIMIT]
+    rows=[]
+    for text_score,entry in candidates:
         phrase=_phrase(prefix+entry['call_name'])
         scored=score_phrase(phrase)
         if scored:
-            text_score=max(score_title(body,alias,False) for alias in entry['aliases'])
             rows.append(dict(identity=f"{entry['kind']}:{entry['id']}",kind=entry['kind'],id=entry['id'],
                              mode='title',phrase=phrase,score=scored[0],span=(scored[1],scored[2]),
                              call_name=entry['call_name'],text_score=round(text_score,3)))

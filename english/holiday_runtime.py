@@ -104,6 +104,21 @@ class HolidayRuntime:
                 if self._valid(g):self.controller.mode='interrupted'
         self.emit('interrupt_notice_finished' if completed else 'interrupt_notice_cancelled',generation=g,text=text)
         return completed
+    def _goodnight_notice(self,g):
+        text='Good night! Sleep well.'
+        with self.state_lock:
+            if not self._valid(g):return False
+            self.controller.mode='closing'
+            self.emit('goodnight_notice_started',generation=g,text=text,voice='en_us_e12nano',microphone_open=False)
+            self.pipeline.start(self.dialogue._speech_segments(text),g)
+        self._wait_pipeline(g)
+        completed=self._valid(g)
+        if completed:
+            with self.state_lock:
+                if self._valid(g):
+                    self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear()
+        self.emit('goodnight_notice_finished' if completed else 'goodnight_notice_cancelled',generation=g,text=text)
+        return completed
     def _work(self):
         while not self.closed:
             try:g,intent,reset_context=self.commands.get(timeout=.1)
@@ -198,7 +213,10 @@ class HolidayRuntime:
             if decision['action']=='music':
                 self._catalog_music(decision['music_id'],input_source='asr_final',expected_generation=g);return
             if decision['action'] in ('stop','goodbye'):
-                if decision['action']=='goodbye':self.handle('Goodbye');return
+                if decision['action']=='goodbye':
+                    if decision.get('goodnight'):
+                        self._goodnight_notice(g);return
+                    self.handle('Goodbye');return
                 self.dialogue.clear();continue
             if not decision['segments']:continue
             with self.state_lock:

@@ -21,7 +21,7 @@
 | 维度 | 事实 | 证据 |
 |---|---|---|
 | 软件形态 | **电脑 Tk 双按键样品**：真实 BabyTalk C ASR → 节日/故事/常识路由 → 真实 sanoTTS nano → 三槽有界 PCM。完全离线，无 LLM。**不是端侧固件** | `english/README.md`、`english/run.ps1` |
-| 现役版本 | 内容 EN-USER-TEST-011（81 BGM / 61 故事）+ 运行时 EN-MATCH-024（清理后基线）；542 项冻结自检 `passed=true`，863 条路由断言（2026-11-20） | `english/ACTIVE_CARD.json`、`english/reports/en-match-024-*/RESULT.json` |
+| 现役版本 | 内容 EN-USER-TEST-011（81 BGM / 61 故事）+ 运行时 EN-A1-025；542 项冻结自检 `passed=true`，896 条路由断言（2026-11-21） | `english/ACTIVE_CARD.json`、`english/reports/en-a1-025-*/RESULT.json` |
 | 用户已接受 | 故事/BGM 播放（2026-11-17 口头接受，范围限电脑样品） | `transition-20261117/en-review-012/USER_ACCEPTANCE.json` |
 | 用户未接受 | 真人 ASR（自报约 10 句成 1 句）、24 句对话、20 轮真人、15 分钟/1 小时实播、S3/实卡/儿童 | 同上、`transition-20261117/en-asr-013/CHECKPOINT.json` |
 | 内容 | 61 篇现役；939 篇新稿已提取（未审、未入卡）；BGM 81/240，缺 159（用户自收） | `transition-20261118/en-world-classics-review-005/`、`transition-20261117/en-library-1000/CHECKPOINT.json` |
@@ -195,6 +195,8 @@
 **2026-11-20 18:0x 更新（EN-MATCH-024 清理后基线）**：删除 `transition-20261117/` 后，023 冻结清单中的 24 个该目录文件缺失，`run.ps1 -Check` 报 `Frozen input mismatch`。024 只清理冻结清单（566→542），不改运行时/内容/阈值；`english/run.ps1:19-20` 改指 `verify_runtime_024.py`。复验 `passed=true`、route_checks=863、freeze_sha256=`1e3acdfa…fb71`、`en_match_024_cleanup_baseline=true`；023 保留为不可再验的历史基线。
 
 **2026-11-20 18:1x 更新（A2 儿童英语数据只读调研）**：公开数据中**没有**“6–9 岁 + 玩具喇叭 + 房间噪声”的现成语料。可商用的只有 LDC 三件套（MyST 473h/8–11 岁/近讲按键、CSLU 1100 人/5–16 岁/孤立词为主、CMU 76 人/6–11 岁朗读），均需付费签协议，价格与合同正文未取得；Jibo Kids（4–6 岁远场）无 LICENSE 不可商用；CHILDES 为 CC BY-NC-SA 禁商用；speechocean762 为 CC BY 4.0 但中国 L1 朗读；Common Voice 为 CC0 但年龄只有 `<19` 粗档。结论：**A2 的 100–300 句域内录音无法用公开数据替代**，公开数据只做初始化/对照。报告 `transition-20261120/asr-a-002/DATA_SOURCES.md`、`SOURCES.json`；未下载数据、未训练、未开麦克风/声卡/串口。
+
+**2026-11-21 15:4x 更新（EN-A1-025：A1 语法约束 + good night 专用关闭）**：应用 `transition-20261121/a1-grammar-001/a1_grammar.patch` 后，A1 的 44/44 离线检查通过；本次把 `holiday_runtime.py` 的 good night 路径补齐：`good night/goodnight/night night/good nite` 在 `router.SLEEP` 中命中后，对话层返回 `action='goodbye'` 且 `goodnight=true`，runtime 用 `_goodnight_notice()` 播 “Good night! Sleep well.” 后静默关 talk；普通 `goodbye/bye/see you` 仍走通用 close。新增 `transition-20261121/en-a1-025/`：`FROZEN_RUNTIME_025.json`（542 项）、`verify_runtime_025.py`、`make_freeze_025.py`、`make_verifier_025.py`；`english/run.ps1:19-20` 改指 025。复验 `passed=true`、`route_checks=896`、`freeze_sha256=a5adf0f8…e4b7`、`en_a1_025_basic_conversation=true`、`en_a1_025_grammar_bounds=true`、`en_a1_025_goodnight=true`。独立 runtime 状态测试：正常完成→`talk=false/mode=idle`，短按取消→`talk=true/mode=listening` 且不关机。未开麦克风/声卡/串口/烧录，未做儿童/S3 验收；good night 文案运行时合成，首句延迟未实测。
 
 **2026-11-21 13:4x 更新（A2 OCSC 8000 步微调与 int8 结论）**：在优云智算 RTX4090 上完成 OCSC field 子集 8000 步微调（26,099 条/19.64h，CC BY-NC-SA 4.0 仅非商用研究）。field test 119 条整段 WER：float 31.9%（4000 步 37.0%，零样本 85.8%）；同权重 int8 **46.1%**；int4 GPTQ **63.4%**；现役旧 int4 86.9%。int8 文件 9,776,704 B，现有 `partitions.csv` 的 asr_model 10,223,616 B 可放入（余 446,912 B），**无需改分区**；int4 与 int8 同尺寸且多损失 17 分，不取。报告与 hash：`transition-20261120/gpu-rental/A2_OCSC_REPORT.md`；产物在 `transition-20261120/gpu-rental/download/`。下一步最高收益是 A1 受限语法/域内词表，然后 3.1 板实测 int8 的 RTF/内存/发热，再决定替换现役模型；int8 板端速度参考上游 2s≈498ms、4s≈675ms、10s≈1187ms，未实测前不宣称端侧通过。
 

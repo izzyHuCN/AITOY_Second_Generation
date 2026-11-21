@@ -16,8 +16,8 @@ $demoPython = Join-Path $demoRoot '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $demoPython)) { throw 'Missing independent Python environment. See README.md.' }
 $env:PYTHONUTF8 = '1'
 if ($Check) {
-    $checkOutput = Join-Path $demoRoot ('reports\en-match-024-' + [guid]::NewGuid().ToString('N'))
-    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261120\en-match-024\verification-tools\verify_runtime_024.py'),'--output-dir',$checkOutput)
+    $checkOutput = Join-Path $demoRoot ('reports\en-a1-025-' + [guid]::NewGuid().ToString('N'))
+    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261121\en-a1-025\verification-tools\verify_runtime_025.py'),'--output-dir',$checkOutput)
     if ($CardRoot) { $checkArgs += @('--card-root',$CardRoot) }
     Write-Output ('Check report: ' + $checkOutput)
     & $demoPython @checkArgs

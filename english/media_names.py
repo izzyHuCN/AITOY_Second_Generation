@@ -74,15 +74,27 @@ def _number_body(core):
     body=re.sub(r'^(?:(?:play|read|tell)(?: me)?|hear|listen to) ','',core)
     return re.sub(r'^the ','',body)
 
+def _word_number(value):
+    """Cardinal words for catalog requests, bounded to 1..1000."""
+    if value in NUMBER_VALUES:return NUMBER_VALUES[value]
+    if value=='one thousand':return 1000
+    match=re.fullmatch(r'(one|two|three|four|five|six|seven|eight|nine) hundred(?: (?:and )?(.+))?',value)
+    if match:
+        rest=0 if match.group(2) is None else NUMBER_VALUES.get(match.group(2))
+        if rest is not None and 0<=rest<100:return CARDINALS.index(match.group(1))*100+rest
+    return None
+
 def _parse_number_body(body):
     match=re.fullmatch(r'(.+) (story|song|track|music|bgm)',body)
     if match:
-        value=ORDINAL_VALUES.get(match.group(1))
+        value=_word_number(match.group(1))
+        if value is None:value=ORDINAL_VALUES.get(match.group(1))
         if value is None and re.fullmatch(r'\d+',match.group(1)):value=int(match.group(1))
         if value is not None:return ('story' if match.group(2)=='story' else 'music',value)
     match=re.fullmatch(r'(story|song|track|music|bgm) (?:number )?(.+)',body)
     if match:
-        value=NUMBER_VALUES.get(match.group(2),ORDINAL_VALUES.get(match.group(2)))
+        value=_word_number(match.group(2))
+        if value is None:value=ORDINAL_VALUES.get(match.group(2))
         if value is None and re.fullmatch(r'\d+',match.group(2)):value=int(match.group(2))
         if value is not None:return ('story' if match.group(1)=='story' else 'music',value)
     return None

@@ -22,7 +22,7 @@ class Decision:
 NUMBERS={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
 OPERATORS={'plus':'+','added to':'+','minus':'-','times':'*','multiplied by':'*','divided by':'/'}
 STOPS={'stop','stop talking','be quiet','cancel','please stop','please be quiet'}
-SLEEP={'goodbye','good bye','good by','goodby','bye','by','go to sleep','sleep','please go to sleep'}
+SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
 HELPERS=set('what is are a an the do does can could would you me tell about please how many explain number of'.split())
 SYNONYMS={'spiders':'spider','whales':'whale','penguins':'penguin','bees':'bee','flowers':'flower','humans':'human','numbers':'number','legs':'leg','able':'can'}
 def tokens(text):
@@ -114,7 +114,7 @@ class Router:
         ranked=sorted(scores.items(),key=lambda kv:kv[1],reverse=True)
         if ranked and ranked[0][1]>=0.8 and (len(ranked)==1 or ranked[0][1]-ranked[1][1]>=0.18):
             return self.answer(next(e for e in self.entries if e['answer_id']==ranked[0][0]),ranked[0][1])
-        return Decision('unknown','fallback.unknown','I do not know that yet. You can ask about animals, space, or simple math.')
+        return Decision('unknown','fallback.unknown','I do not know that yet. You can ask for a story, a song, or a holiday question.')
     @staticmethod
     def arithmetic(n):
         # Full match, one operator, integers 0..100 only. No substring arithmetic.
