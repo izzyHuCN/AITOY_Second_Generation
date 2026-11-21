@@ -1,0 +1,28 @@
+diff --git a/english/holiday_dialogue.py b/english/holiday_dialogue.py
+index 74f7857..f663f50 100644
+--- a/english/holiday_dialogue.py
++++ b/english/holiday_dialogue.py
+@@ -89,7 +89,7 @@ _SOCIAL_REPLIES={
+  'i am bored':'Would you like a story or a song?',
+  'i dont know':'That is okay. We can find something fun to do.'}
+ 
+-_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
++_GREETING_VARIANTS=re.compile(r'(?:hel+o+|hallo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
+ 
+ def social_reply(n):
+     """A small, exact social turn; never invents an answer or executes a request.
+diff --git a/english/run.ps1 b/english/run.ps1
+index ce78df3..4804f56 100644
+--- a/english/run.ps1
++++ b/english/run.ps1
+@@ -16,8 +16,8 @@ $demoPython = Join-Path $demoRoot '.venv\Scripts\python.exe'
+ if (-not (Test-Path -LiteralPath $demoPython)) { throw 'Missing independent Python environment. See README.md.' }
+ $env:PYTHONUTF8 = '1'
+ if ($Check) {
+-    $checkOutput = Join-Path $demoRoot ('reports\en-a1-025-' + [guid]::NewGuid().ToString('N'))
+-    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261121\en-a1-025\verification-tools\verify_runtime_025.py'),'--output-dir',$checkOutput)
++    $checkOutput = Join-Path $demoRoot ('reports\en-a1-026-' + [guid]::NewGuid().ToString('N'))
++    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261121\en-a1-026\verification-tools\verify_runtime_026.py'),'--output-dir',$checkOutput)
+     if ($CardRoot) { $checkArgs += @('--card-root',$CardRoot) }
+     Write-Output ('Check report: ' + $checkOutput)
+     & $demoPython @checkArgs

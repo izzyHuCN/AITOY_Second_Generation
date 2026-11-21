@@ -89,7 +89,7 @@ _SOCIAL_REPLIES={
  'i am bored':'Would you like a story or a song?',
  'i dont know':'That is okay. We can find something fun to do.'}
 
-_GREETING_VARIANTS=re.compile(r'(?:hello|hallo|helo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
+_GREETING_VARIANTS=re.compile(r'(?:hel+o+|hallo|hulo|hullo|hellow|kalo|hiya|heya|ello|allo|howdy)(?: buddy)?')
 
 def social_reply(n):
     """A small, exact social turn; never invents an answer or executes a request.
