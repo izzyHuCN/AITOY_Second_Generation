@@ -1,0 +1,6 @@
+{
+  "pid": 23848,
+  "state": "resumed_after_first_trial",
+  "scope": "own migrate_legacy.py pack only",
+  "resume_required": false
+}

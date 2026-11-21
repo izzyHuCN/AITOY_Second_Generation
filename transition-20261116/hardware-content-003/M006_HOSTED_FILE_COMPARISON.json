@@ -1,0 +1,14 @@
+{
+  "hosted_item": "PhiladelphiaSymphonyOrchestra-DanseMacabre",
+  "hosted_file": "PhiladelphiaSymphonyOrchestra-DanseMacabre.mp3",
+  "remote_bytes": "13411643",
+  "actual_bytes": 13411643,
+  "remote_md5": "22d68ffd68904f6311692d08860f0373",
+  "actual_md5": "22d68ffd68904f6311692d08860f0373",
+  "remote_sha1": "613d112a688f8cc50e1e19ea8b91da4f028945a3",
+  "actual_sha1": "613d112a688f8cc50e1e19ea8b91da4f028945a3",
+  "remote_duration": "06:59",
+  "matches_complete_hosted_file": true,
+  "original_master_identity_or_child_acceptance": false,
+  "sample_card_included": false
+}

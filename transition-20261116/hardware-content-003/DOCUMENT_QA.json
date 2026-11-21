@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-16T19:04:22.060553+08:00",
+  "document_pages": 8,
+  "all_pages_visually_inspected": true,
+  "layout_passed": true,
+  "title_rule_removed": true,
+  "numeric_table_width_and_orphan_page_corrected": true,
+  "renderer": "packaged render_docx.py with task-local native hidden Word PDF export;bundled Poppler;no desktop LibreOffice",
+  "external_clickable_links": 18,
+  "story_text_and_bounded_realtime_TTS_preserved": true,
+  "battery_model_unselected": true,
+  "built_in_nonremovable_TypeC_only": true,
+  "old204_inputs_unchanged": true,
+  "new_sample": "4 short classics+1 full music;not full library",
+  "speaker_microphone_serial_flash_opened": false,
+  "DOCX_sha256": "29eb653cb0038988ba334f033b13877ca85c4d2521a42aee977a1d6b0efda6ae"
+}

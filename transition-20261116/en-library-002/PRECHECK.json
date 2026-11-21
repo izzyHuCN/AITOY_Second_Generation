@@ -1,0 +1,15 @@
+{
+  "input_freeze_sha256": "75306d0512224fd763322d05924bbc768d70ce7887decdadc5e35ce55f514992",
+  "new_stories": 31,
+  "Chinese_candidates": 8,
+  "new_music": 44,
+  "old_story_repairs": 2,
+  "old_music_repairs": 4,
+  "source_plan": 13,
+  "verified_local_sources": 10,
+  "remote_sources_to_fetch": 3,
+  "syntax_and_ID_checks": true,
+  "source_download_or_music_search_executed_by_precheck": false,
+  "current_runtime_changed": false,
+  "ratio_no_hard_batch_quota": true
+}

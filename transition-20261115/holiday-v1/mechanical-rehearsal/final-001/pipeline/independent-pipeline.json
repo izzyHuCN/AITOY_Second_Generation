@@ -1,0 +1,222 @@
+{
+  "kind": "independent_fault_injected_scheduling",
+  "checks": [
+    {
+      "name": "0_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "0_ordered_exactly_once",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "0_no_error",
+      "pass": true,
+      "actual": "None"
+    },
+    {
+      "name": "0_all_slots_returned",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "1_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "1_ordered_exactly_once",
+      "pass": true,
+      "actual": [
+        0
+      ]
+    },
+    {
+      "name": "1_no_error",
+      "pass": true,
+      "actual": "None"
+    },
+    {
+      "name": "1_all_slots_returned",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "2_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "2_ordered_exactly_once",
+      "pass": true,
+      "actual": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "2_no_error",
+      "pass": true,
+      "actual": "None"
+    },
+    {
+      "name": "2_all_slots_returned",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "3_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "3_ordered_exactly_once",
+      "pass": true,
+      "actual": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "3_no_error",
+      "pass": true,
+      "actual": "None"
+    },
+    {
+      "name": "3_all_slots_returned",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "17_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "17_ordered_exactly_once",
+      "pass": true,
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "17_no_error",
+      "pass": true,
+      "actual": "None"
+    },
+    {
+      "name": "17_all_slots_returned",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "consumer_started",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "backpressure_at_three_slots",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "allocated_pcm_fixed_768KiB",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "new_generation_rejected_while_owned",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "cancel_joins_workers",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "cancel_returns_all_slots",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "cancel_does_not_play_queued_items",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "restart_after_cancel_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "restart_only_new_audio",
+      "pass": true,
+      "actual": [
+        91,
+        92
+      ]
+    },
+    {
+      "name": "producer_fault_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "producer_fault_recorded",
+      "pass": true,
+      "actual": "injected model failure"
+    },
+    {
+      "name": "producer_fault_returns_slots",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "consumer_fault_terminates",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "consumer_fault_recorded",
+      "pass": true,
+      "actual": "injected output failure"
+    },
+    {
+      "name": "consumer_fault_returns_slots",
+      "pass": true,
+      "actual": 3
+    },
+    {
+      "name": "no_worker_leak",
+      "pass": true,
+      "actual": []
+    }
+  ],
+  "passed": 36,
+  "total": 36,
+  "real_nano_used": false,
+  "actual_audio_played": false,
+  "S3_accepted": false,
+  "human_accepted": false,
+  "reviewed_source_sha256": "db9d23ac497e01fab027904528508045cc60ab620301b6dbde7acda55568e5aa"
+}

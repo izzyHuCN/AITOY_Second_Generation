@@ -1,0 +1,44 @@
+{
+  "id": "S028",
+  "segments": 244,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 786.16,
+  "first_failures": [
+    {
+      "source_start": 5380,
+      "source_end": 5472,
+      "text": "Or perhaps you smell the scraps of that little boy you liked so much for yesterday's dinner.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 5806,
+      "source_end": 5951,
+      "text": "and after that he goes to a big chest and takes out of it a couple of bags of gold and sits down counting them till at last his head began to nod",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 153
+    },
+    {
+      "source_start": 6521,
+      "source_end": 6644,
+      "text": "but at last they came to the end of that so Jack made up his mind to try his luck once more up at the top of the beanstalk.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 129
+    },
+    {
+      "source_start": 8659,
+      "source_end": 8773,
+      "text": "and it wasn't very long before he determined to have another try at his luck up there at the top of the beanstalk.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 116
+    },
+    {
+      "source_start": 11050,
+      "source_end": 11143,
+      "text": "and when he got up to the end of the road he saw Jack underneath climbing down for dear life.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 94
+    }
+  ]
+}

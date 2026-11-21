@@ -1,0 +1,16 @@
+{
+  "id": "S039",
+  "segments": 6,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 19.608,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 103,
+      "text": "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    }
+  ]
+}

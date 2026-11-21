@@ -1,0 +1,16 @@
+{
+  "legacy_targets_absent": true,
+  "frozen_files_checked": 143,
+  "mismatches_after_cleanup": [],
+  "hardware_review_preserved": true,
+  "english_preserved": true,
+  "root_active_files": [
+    "AGENTS.md",
+    "CONTINUE_EN_HOLIDAY.md",
+    "HANDOVER.md",
+    "HARNESS_TASK_EN_HOLIDAY_VERIFY_001.md",
+    "README.md",
+    "STATUS.md"
+  ],
+  "archive_local_volumes_removed": true
+}

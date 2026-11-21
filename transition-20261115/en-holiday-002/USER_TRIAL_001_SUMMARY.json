@@ -1,0 +1,41 @@
+{
+  "source_attachment": "C:\\Users\\26922\\.codex\\attachments\\b92d9f50-b916-41ba-86ff-12b071ff6d69\\已粘贴的文本.txt",
+  "source_sha256": "597d57acc1c1fcfc6106eeb37bfc44d7fc06e675b7c80e59f42f0dc6c2fc55b5",
+  "events": 1149,
+  "session_ids": [
+    "348237e0beb54c77aeedc0a278016cc4"
+  ],
+  "event_counts": {
+    "ready": 1,
+    "button_event": 31,
+    "music_started": 8,
+    "playback_primed": 21,
+    "segment_playing": 332,
+    "segment_played": 322,
+    "cancel_requested": 28,
+    "pipeline_finished": 20,
+    "listening": 23,
+    "recording_finished": 23,
+    "actual_microphone_asr": 13,
+    "decision": 13,
+    "segment_ready": 302,
+    "output_drained": 11,
+    "recording_idle": 1
+  },
+  "actual_ASR_and_decision_count": 13,
+  "reference_transcripts_available": false,
+  "WER_or_success_rate_measured": false,
+  "long_story_log_observation": {
+    "story_id": "lantern_path",
+    "generation": 8,
+    "played_segments": 272,
+    "finished_at": "2026-11-15T17:29:44.393795+08:00",
+    "cancelled": false,
+    "failure": null,
+    "user_audible_trial_occurred": true,
+    "full_listening_signoff": "pending"
+  },
+  "requested_change": "TalkLong enable greeting before microphone;TalkLong disable farewell after cancel;1second hold unchanged",
+  "other_observed_ASR_or_choice_issues": "preserved in supplied log; not silently relabeled or broadened in this patch",
+  "raw_microphone_audio_saved_by_this_review": false
+}

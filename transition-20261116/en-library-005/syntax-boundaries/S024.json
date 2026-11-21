@@ -1,0 +1,179 @@
+{
+  "id": "S024",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 651,
+      "source_end": 738,
+      "text_sha256": "a21f97b3e395fa8186e56e93c3110a62f102d314a168db978efa15fc383ae7d4",
+      "protected_spans": [
+        [
+          11,
+          14,
+          "noun_chunk"
+        ],
+        [
+          20,
+          28,
+          "noun_chunk"
+        ],
+        [
+          40,
+          45,
+          "noun_chunk"
+        ],
+        [
+          62,
+          66,
+          "noun_chunk"
+        ],
+        [
+          71,
+          76,
+          "noun_chunk"
+        ],
+        [
+          81,
+          86,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 11,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 15,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 29,
+          "kind": "dependency_acl"
+        },
+        {
+          "offset": 40,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 50,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 62,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 71,
+          "kind": "dependency_conj"
+        }
+      ],
+      "tokens": [
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "showed"
+        ],
+        [
+          "showed",
+          "ROOT",
+          "VERB",
+          "showed"
+        ],
+        [
+          "him",
+          "dobj",
+          "PRON",
+          "showed"
+        ],
+        [
+          "into",
+          "prep",
+          "ADP",
+          "showed"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "larder"
+        ],
+        [
+          "larder",
+          "pobj",
+          "NOUN",
+          "into"
+        ],
+        [
+          "containing",
+          "acl",
+          "VERB",
+          "larder"
+        ],
+        [
+          "flour",
+          "dobj",
+          "NOUN",
+          "containing"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "flour"
+        ],
+        [
+          "oatmeal",
+          "conj",
+          "ADJ",
+          "flour"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "oatmeal"
+        ],
+        [
+          "figs",
+          "conj",
+          "NOUN",
+          "oatmeal"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "figs"
+        ],
+        [
+          "honey",
+          "conj",
+          "NOUN",
+          "figs"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "honey"
+        ],
+        [
+          "dates",
+          "conj",
+          "NOUN",
+          "honey"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "showed"
+        ]
+      ]
+    }
+  ]
+}

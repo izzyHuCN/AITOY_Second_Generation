@@ -1,0 +1,30 @@
+{
+  "id": "S012",
+  "segments": 1253,
+  "failed_clauses": 26,
+  "full_text_coverage": false,
+  "native_seconds": 4013.2146666666667,
+  "first_failures": [
+    {
+      "source_start": 305,
+      "source_end": 418,
+      "text": "for he had made a mirror with the power of causing all that was good and beautiful when it was reflected therein,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 111
+    },
+    {
+      "source_start": 442,
+      "source_end": 540,
+      "text": "but that which was good-for-nothing and looked ugly was shown magnified and increased in ugliness.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 1054,
+      "source_end": 1174,
+      "text": "All the little sprites who went to his school--for he kept a sprite school--told each other that a miracle had happened;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 116
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tag": "second-generation-zh-20261115-v1",
+  "release_url": "https://github.com/izzyHuCN/aitoy-archive/releases/tag/second-generation-zh-20261115-v1",
+  "verified": true,
+  "redownloaded_assets": 5,
+  "full_members_verified": 5341,
+  "full_bytes_verified": 4656545507,
+  "sample_only": false,
+  "source_deleted": false,
+  "package_sha256": "e7cc6e60446f7a08f1b96dff761827adface90399faa40536c78af80f20d3ef8",
+  "restore_method": "Every member fully decompressed and hashed from newly downloaded remote assets; no code executed."
+}

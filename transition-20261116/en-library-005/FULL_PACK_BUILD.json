@@ -1,0 +1,439 @@
+{
+  "stories": 61,
+  "segments": 20730,
+  "nominal_native_hours": 18.95051287037037,
+  "music_files": 3,
+  "all81_music_complete": false,
+  "prepared_utterances": 228,
+  "story_summaries": [
+    {
+      "id": "S001",
+      "title": "The Fir Tree",
+      "segments": 373,
+      "native_seconds": 1140.9513333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S002",
+      "title": "The Little Match Girl",
+      "segments": 108,
+      "native_seconds": 354.49066666666664,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S003",
+      "title": "A Christmas Carol",
+      "segments": 3485,
+      "native_seconds": 10769.058333333332,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S004",
+      "title": "The Tailor of Gloucester",
+      "segments": 302,
+      "native_seconds": 996.4113333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S005",
+      "title": "The Gift of the Magi",
+      "segments": 233,
+      "native_seconds": 748.2743333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S006",
+      "title": "The Canterville Ghost",
+      "segments": 1234,
+      "native_seconds": 4168.555,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S007",
+      "title": "The Ugly Duckling",
+      "segments": 392,
+      "native_seconds": 1309.4293333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S008",
+      "title": "The Emperor’s New Clothes",
+      "segments": 216,
+      "native_seconds": 687.218,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S009",
+      "title": "The Princess and the Pea",
+      "segments": 43,
+      "native_seconds": 140.69466666666668,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S010",
+      "title": "Momotaro",
+      "segments": 460,
+      "native_seconds": 1472.2546666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S011",
+      "title": "The Little Mermaid",
+      "segments": 893,
+      "native_seconds": 3088.113,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S012",
+      "title": "The Snow Queen",
+      "segments": 1304,
+      "native_seconds": 4177.283333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S013",
+      "title": "Cinderella",
+      "segments": 253,
+      "native_seconds": 853.876,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S014",
+      "title": "Little Red Riding Hood",
+      "segments": 149,
+      "native_seconds": 476.55333333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S015",
+      "title": "Hansel and Gretel",
+      "segments": 289,
+      "native_seconds": 992.2813333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S016",
+      "title": "The Bremen Town Musicians",
+      "segments": 131,
+      "native_seconds": 446.06,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S017",
+      "title": "The Frog Prince",
+      "segments": 110,
+      "native_seconds": 379.78933333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S018",
+      "title": "Rumpelstiltskin",
+      "segments": 120,
+      "native_seconds": 383.5733333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S019",
+      "title": "The Happy Prince",
+      "segments": 608,
+      "native_seconds": 1992.4586666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S020",
+      "title": "The Selfish Giant",
+      "segments": 172,
+      "native_seconds": 555.6106666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S021",
+      "title": "The Devoted Friend",
+      "segments": 445,
+      "native_seconds": 1470.1,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S022",
+      "title": "The Tortoise and the Hare",
+      "segments": 13,
+      "native_seconds": 47.796,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S023",
+      "title": "The Lion and the Mouse",
+      "segments": 18,
+      "native_seconds": 59.89066666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S024",
+      "title": "The Town Mouse and the Country Mouse",
+      "segments": 29,
+      "native_seconds": 90.92133333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S025",
+      "title": "Aladdin and the Wonderful Lamp",
+      "segments": 540,
+      "native_seconds": 1849.873,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S026",
+      "title": "Sleeping Beauty",
+      "segments": 391,
+      "native_seconds": 1340.1093333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S027",
+      "title": "Puss in Boots",
+      "segments": 192,
+      "native_seconds": 641.5146666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S028",
+      "title": "Jack and the Beanstalk",
+      "segments": 253,
+      "native_seconds": 820.4186666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S029",
+      "title": "The Elephant’s Child",
+      "segments": 272,
+      "native_seconds": 939.6303333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S030",
+      "title": "The Tale of Peter Rabbit",
+      "segments": 100,
+      "native_seconds": 341.3066666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S031",
+      "title": "The Nightingale",
+      "segments": 384,
+      "native_seconds": 1266.336,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S032",
+      "title": "Thumbelina",
+      "segments": 433,
+      "native_seconds": 1461.9026666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S033",
+      "title": "The Steadfast Tin Soldier",
+      "segments": 169,
+      "native_seconds": 581.924,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S034",
+      "title": "Snow White",
+      "segments": 243,
+      "native_seconds": 801.5906666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S035",
+      "title": "Rapunzel",
+      "segments": 134,
+      "native_seconds": 466.1893333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S036",
+      "title": "The Golden Goose",
+      "segments": 149,
+      "native_seconds": 512.1093333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S037",
+      "title": "The Nightingale and the Rose",
+      "segments": 230,
+      "native_seconds": 780.7813333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S038",
+      "title": "The Remarkable Rocket",
+      "segments": 515,
+      "native_seconds": 1606.8386666666668,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S039",
+      "title": "The Fox and the Grapes",
+      "segments": 8,
+      "native_seconds": 26.688,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S040",
+      "title": "The Ant and the Grasshopper",
+      "segments": 12,
+      "native_seconds": 43.216,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S041",
+      "title": "The North Wind and the Sun",
+      "segments": 17,
+      "native_seconds": 55.37466666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S042",
+      "title": "Little Thumb",
+      "segments": 389,
+      "native_seconds": 1303.33,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S043",
+      "title": "Blue Beard",
+      "segments": 206,
+      "native_seconds": 712.625,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S044",
+      "title": "The Three Little Pigs",
+      "segments": 97,
+      "native_seconds": 316.74,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S045",
+      "title": "The Story of the Three Bears",
+      "segments": 127,
+      "native_seconds": 438.6413333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S046",
+      "title": "How the Camel Got His Hump",
+      "segments": 116,
+      "native_seconds": 359.8453333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S047",
+      "title": "How the Rhinoceros Got His Skin",
+      "segments": 86,
+      "native_seconds": 301.1546666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S048",
+      "title": "The Tale of Jemima Puddle-Duck",
+      "segments": 140,
+      "native_seconds": 453.04,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S049",
+      "title": "The Tale of Squirrel Nutkin",
+      "segments": 133,
+      "native_seconds": 429.48133333333334,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S050",
+      "title": "The Tongue-Cut Sparrow",
+      "segments": 333,
+      "native_seconds": 1111.8033333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S051",
+      "title": "The Accomplished and Lucky Tea-Kettle",
+      "segments": 53,
+      "native_seconds": 186.39866666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S052",
+      "title": "Ali Baba and the Forty Thieves",
+      "segments": 101,
+      "native_seconds": 346.836,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S053",
+      "title": "The Voyages of Sindbad the Sailor",
+      "segments": 1638,
+      "native_seconds": 5565.2266666666665,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S054",
+      "title": "The Fox and the Tiger",
+      "segments": 16,
+      "native_seconds": 56.55466666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S055",
+      "title": "Why Dog and Cat Are Enemies",
+      "segments": 39,
+      "native_seconds": 141.756,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S056",
+      "title": "Notscha",
+      "segments": 274,
+      "native_seconds": 941.7823333333333,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S057",
+      "title": "The Ape Sun Wu Kung",
+      "segments": 1189,
+      "native_seconds": 4000.585666666667,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S058",
+      "title": "The Lady of the Moon",
+      "segments": 54,
+      "native_seconds": 176.32266666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S059",
+      "title": "The Herd Boy and the Weaving Maiden",
+      "segments": 106,
+      "native_seconds": 362.10266666666666,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S060",
+      "title": "The Proud Fox and the Crab",
+      "segments": 54,
+      "native_seconds": 170.75466666666668,
+      "full_text_coverage": true
+    },
+    {
+      "id": "S061",
+      "title": "The Two Mountains",
+      "segments": 157,
+      "native_seconds": 509.4173333333333,
+      "full_text_coverage": true
+    }
+  ],
+  "actual_speaker_microphone_GUI_serial_or_flash_used": false,
+  "human_listening_or_S3_accepted": false
+}

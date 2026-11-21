@@ -1,0 +1,47 @@
+{
+  "source_attachment": "C:\\Users\\26922\\.codex\\attachments\\628356b0-82ea-49e8-b1df-d306f371226e\\已粘贴的文本.txt",
+  "sha256": "9359eb0c662426d55029a57f7f2af2cb03392ec95eba0315e76fa8e9852bf11a",
+  "events": 106,
+  "counts": {
+    "ready": 1,
+    "button_event": 10,
+    "music_started": 5,
+    "playback_primed": 9,
+    "segment_playing": 19,
+    "segment_played": 14,
+    "cancel_requested": 16,
+    "pipeline_finished": 9,
+    "talk_notice_started": 3,
+    "segment_ready": 8,
+    "output_drained": 3,
+    "talk_notice_finished": 3,
+    "listening": 2,
+    "recording_finished": 2,
+    "actual_microphone_asr": 1,
+    "decision": 1
+  },
+  "completed_notices": [
+    {
+      "role": "open",
+      "generation": 2,
+      "text": "Hello! I am ready to chat."
+    },
+    {
+      "role": "close",
+      "generation": 3,
+      "text": "Goodbye! Talk to you next time."
+    },
+    {
+      "role": "open",
+      "generation": 5,
+      "text": "Hello! I am ready to chat."
+    }
+  ],
+  "user_confirmation": "非常好，这个问题解决了",
+  "accepted_scope": "002on/offvoicefeedback_as_PC_demo_feature_only",
+  "press_to_trigger_delay_measured": false,
+  "why": "Oldlogcontainslogicalbutton_eventbutnoactualpress/releasetimestamps",
+  "new_user_feedback": "Longholdfeelslongerthanexpected1second",
+  "next": "Keep1000ms threshold; remove GUI blocking paths and log actual physicalpress/threshold/dispatch timings;visibleprogress and release-now feedback",
+  "audio_or_GUI_opened_by_this_patch": false
+}

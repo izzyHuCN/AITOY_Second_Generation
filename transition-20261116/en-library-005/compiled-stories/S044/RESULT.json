@@ -1,0 +1,16 @@
+{
+  "id": "S044",
+  "segments": 95,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 310.8226666666667,
+  "first_failures": [
+    {
+      "source_start": 4109,
+      "source_end": 4206,
+      "text": "and told him how frightened he had been by a great round thing which came down the hill past him.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    }
+  ]
+}

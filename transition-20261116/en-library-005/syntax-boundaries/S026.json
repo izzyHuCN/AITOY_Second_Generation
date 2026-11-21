@@ -1,0 +1,748 @@
+{
+  "id": "S026",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 3329,
+      "source_end": 3414,
+      "text_sha256": "0789afa83ca9464cd050b9cff868ece8d623f530cf7b98f2242bd2e1e4488700",
+      "protected_spans": [
+        [
+          0,
+          18,
+          "noun_chunk"
+        ],
+        [
+          46,
+          53,
+          "noun_chunk"
+        ],
+        [
+          74,
+          84,
+          "noun_chunk"
+        ],
+        [
+          28,
+          35,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 19,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 36,
+          "kind": "dependency_advcl"
+        },
+        {
+          "offset": 46,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 54,
+          "kind": "dependency_advcl"
+        },
+        {
+          "offset": 62,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 69,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 74,
+          "kind": "dependency_pobj"
+        }
+      ],
+      "tokens": [
+        [
+          "the",
+          "det",
+          "DET",
+          "Princess"
+        ],
+        [
+          "young",
+          "amod",
+          "ADJ",
+          "Princess"
+        ],
+        [
+          "Princess",
+          "nsubj",
+          "PROPN",
+          "happened"
+        ],
+        [
+          "happened",
+          "ROOT",
+          "VERB",
+          "happened"
+        ],
+        [
+          "one",
+          "nummod",
+          "NUM",
+          "day"
+        ],
+        [
+          "day",
+          "npadvmod",
+          "NOUN",
+          "happened"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "divert"
+        ],
+        [
+          "divert",
+          "advcl",
+          "VERB",
+          "happened"
+        ],
+        [
+          "herself",
+          "dobj",
+          "PRON",
+          "divert"
+        ],
+        [
+          "running",
+          "advcl",
+          "VERB",
+          "divert"
+        ],
+        [
+          "up",
+          "prep",
+          "ADP",
+          "running"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "up"
+        ],
+        [
+          "down",
+          "conj",
+          "ADP",
+          "up"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "palace"
+        ],
+        [
+          "palace",
+          "pobj",
+          "NOUN",
+          "down"
+        ],
+        [
+          ";",
+          "punct",
+          "PUNCT",
+          "happened"
+        ]
+      ]
+    },
+    {
+      "source_start": 7491,
+      "source_end": 7500,
+      "text_sha256": "1cec0fa1fffc54374c4b78b2e63d1395db1a15a7f0472ab86a41bc09ee0f2094",
+      "protected_spans": [],
+      "boundaries": [],
+      "tokens": [
+        [
+          "*",
+          "ROOT",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ]
+      ]
+    },
+    {
+      "source_start": 19616,
+      "source_end": 19722,
+      "text_sha256": "c7c7079d8c8145142e4ea8bfd9d5ddeee062c456a19281d039416159de625e29",
+      "protected_spans": [
+        [
+          5,
+          13,
+          "noun_chunk"
+        ],
+        [
+          15,
+          18,
+          "noun_chunk"
+        ],
+        [
+          53,
+          62,
+          "noun_chunk"
+        ],
+        [
+          66,
+          76,
+          "noun_chunk"
+        ],
+        [
+          82,
+          84,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 15,
+          "kind": "dependency_relcl"
+        },
+        {
+          "offset": 53,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 63,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 85,
+          "kind": "subject_predicate"
+        }
+      ],
+      "tokens": [
+        [
+          "when",
+          "advmod",
+          "SCONJ",
+          "entered"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "King"
+        ],
+        [
+          "King",
+          "nsubj",
+          "PROPN",
+          "entered"
+        ],
+        [
+          "(",
+          "punct",
+          "PUNCT",
+          "King"
+        ],
+        [
+          "who",
+          "nsubjpass",
+          "PRON",
+          "expected"
+        ],
+        [
+          "was",
+          "auxpass",
+          "AUX",
+          "expected"
+        ],
+        [
+          "not",
+          "neg",
+          "PART",
+          "expected"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "soon"
+        ],
+        [
+          "soon",
+          "advmod",
+          "ADV",
+          "expected"
+        ],
+        [
+          "expected",
+          "relcl",
+          "VERB",
+          "King"
+        ],
+        [
+          ")",
+          "punct",
+          "PUNCT",
+          "King"
+        ],
+        [
+          "entered",
+          "advcl",
+          "VERB",
+          "came"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "court"
+        ],
+        [
+          "court",
+          "dobj",
+          "NOUN",
+          "entered"
+        ],
+        [
+          "on",
+          "prep",
+          "ADP",
+          "entered"
+        ],
+        [
+          "horse",
+          "compound",
+          "NOUN",
+          "back"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "back"
+        ],
+        [
+          "back",
+          "pobj",
+          "NOUN",
+          "on"
+        ],
+        [
+          "(",
+          "punct",
+          "PUNCT",
+          "came"
+        ],
+        [
+          "for",
+          "mark",
+          "SCONJ",
+          "came"
+        ],
+        [
+          "he",
+          "nsubj",
+          "PRON",
+          "came"
+        ],
+        [
+          "came",
+          "ROOT",
+          "VERB",
+          "came"
+        ],
+        [
+          "post",
+          "acomp",
+          "ADJ",
+          "came"
+        ],
+        [
+          ")",
+          "punct",
+          "PUNCT",
+          "came"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "came"
+        ],
+        [
+          "asked",
+          "conj",
+          "VERB",
+          "came"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "asked"
+        ]
+      ]
+    },
+    {
+      "source_start": 19925,
+      "source_end": 20022,
+      "text_sha256": "b6b3dd1da46d9524f5d0c47be0128e68190caa2124d2c5a52ba49eacc7caa097",
+      "protected_spans": [
+        [
+          30,
+          48,
+          "noun_chunk"
+        ],
+        [
+          49,
+          52,
+          "noun_chunk"
+        ],
+        [
+          83,
+          85,
+          "noun_chunk"
+        ],
+        [
+          90,
+          96,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 18,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 49,
+          "kind": "dependency_relcl"
+        },
+        {
+          "offset": 65,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 78,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 86,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "devoured"
+        ],
+        [
+          "was",
+          "auxpass",
+          "AUX",
+          "devoured"
+        ],
+        [
+          "instantly",
+          "advmod",
+          "ADV",
+          "devoured"
+        ],
+        [
+          "devoured",
+          "ROOT",
+          "VERB",
+          "devoured"
+        ],
+        [
+          "by",
+          "agent",
+          "ADP",
+          "devoured"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "creatures"
+        ],
+        [
+          "ugly",
+          "amod",
+          "ADJ",
+          "creatures"
+        ],
+        [
+          "creatures",
+          "pobj",
+          "NOUN",
+          "by"
+        ],
+        [
+          "she",
+          "nsubj",
+          "PRON",
+          "ordered"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "relcl",
+          "VERB",
+          "creatures"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "thrown"
+        ],
+        [
+          "be",
+          "auxpass",
+          "AUX",
+          "thrown"
+        ],
+        [
+          "thrown",
+          "xcomp",
+          "VERB",
+          "ordered"
+        ],
+        [
+          "into",
+          "prep",
+          "ADP",
+          "thrown"
+        ],
+        [
+          "it",
+          "pobj",
+          "PRON",
+          "into"
+        ],
+        [
+          "for",
+          "prep",
+          "ADP",
+          "thrown"
+        ],
+        [
+          "others",
+          "pobj",
+          "NOUN",
+          "for"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "devoured"
+        ]
+      ]
+    },
+    {
+      "source_start": 20481,
+      "source_end": 20559,
+      "text_sha256": "582a346c41cafc11fd0658f8cf8bc02a0612b164ad05547654b1c96a920e1585",
+      "protected_spans": [
+        [
+          8,
+          18,
+          "noun_chunk"
+        ],
+        [
+          32,
+          34,
+          "noun_chunk"
+        ],
+        [
+          40,
+          44,
+          "noun_chunk"
+        ],
+        [
+          56,
+          71,
+          "noun_chunk"
+        ],
+        [
+          13,
+          18,
+          "named_entity"
+        ],
+        [
+          56,
+          61,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 8,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 19,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 25,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 32,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 40,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 56,
+          "kind": "dependency_nsubj"
+        }
+      ],
+      "tokens": [
+        [
+          "But",
+          "cc",
+          "CCONJ",
+          "seems"
+        ],
+        [
+          "yet",
+          "advmod",
+          "ADV",
+          "seems"
+        ],
+        [
+          "this",
+          "det",
+          "DET",
+          "Fable"
+        ],
+        [
+          "Fable",
+          "nsubj",
+          "PROPN",
+          "seems"
+        ],
+        [
+          "seems",
+          "ROOT",
+          "VERB",
+          "seems"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "let"
+        ],
+        [
+          "let",
+          "xcomp",
+          "VERB",
+          "seems"
+        ],
+        [
+          "us",
+          "nsubj",
+          "PRON",
+          "know"
+        ],
+        [
+          "know",
+          "ccomp",
+          "VERB",
+          "let"
+        ],
+        [
+          "That",
+          "nsubj",
+          "PRON",
+          "sweet"
+        ],
+        [
+          "very",
+          "advmod",
+          "ADV",
+          "often"
+        ],
+        [
+          "often",
+          "advmod",
+          "ADV",
+          "sweet"
+        ],
+        [
+          "Hymen",
+          "poss",
+          "NOUN",
+          "blisses"
+        ],
+        [
+          "'s",
+          "case",
+          "PART",
+          "Hymen"
+        ],
+        [
+          "blisses",
+          "nsubj",
+          "NOUN",
+          "sweet"
+        ],
+        [
+          "sweet",
+          "ccomp",
+          "ADJ",
+          "know"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "seems"
+        ]
+      ]
+    }
+  ]
+}

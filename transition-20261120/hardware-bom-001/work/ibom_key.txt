@@ -1,0 +1,29 @@
+cols: ['Des', 'Side', 'Value', 'Footprint', 'Pins', 'LCSC', 'LC_Model', 'MfrPart', 'Mfr', 'Class', 'Desc']
+class dist: Counter({'Extended Part': 116})
+side dist: Counter({'top': 74, 'bottom': 42})
+
+U1     side=top    value=2.4GHz                 lcsc=C3013946    mfr=ESP32-S3-WROOM-1U-N16R8    pins=49  fp=WIRELM-SMD_ESP32-S3-WROOM-1U
+U2     side=top    value=ES8311                 lcsc=C962342     mfr=ES8311                     pins=21  fp=WQFN-20_L3.0-W3.0-P0.40-BL-EP1.7
+U3     side=top    value=FM8002A                lcsc=C94625      mfr=FM8002A                    pins=8   fp=SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+U4     side=bottom value=TP4056                 lcsc=C725790     mfr=TP4056                     pins=9   fp=ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP
+U5     side=top    value=TPS61023DRLR           lcsc=C919459     mfr=TPS61023DRLR               pins=6   fp=SOT-563_L1.6-W1.2-P0.50-LS1.6-BR
+U6     side=top    value=ZX-MX1.25-2PWT         lcsc=C7430468    mfr=ZX-MX1.25-2PWT             pins=4   fp=CONN-SMD_2P-P1.25_MEGASTAR_ZX-MX1.25-2PWT
+U8     side=top    value=ZX-MX1.25-2PWT         lcsc=C7430468    mfr=ZX-MX1.25-2PWT             pins=4   fp=CONN-SMD_2P-P1.25_MEGASTAR_ZX-MX1.25-2PWT
+U9     side=bottom value=ZX-MX1.25-2PWT         lcsc=C7430468    mfr=ZX-MX1.25-2PWT             pins=4   fp=CONN-SMD_2P-P1.25_MEGASTAR_ZX-MX1.25-2PWT
+U10    side=bottom value=ZX-MX1.25-2PWT         lcsc=C7430468    mfr=ZX-MX1.25-2PWT             pins=4   fp=CONN-SMD_2P-P1.25_MEGASTAR_ZX-MX1.25-2PWT
+U11    side=top    value=ZX-MX1.25-2PWT         lcsc=C7430468    mfr=ZX-MX1.25-2PWT             pins=4   fp=CONN-SMD_2P-P1.25_MEGASTAR_ZX-MX1.25-2PWT
+U12    side=top    value=XB7608AJ               lcsc=C2681921    mfr=XB7608AJ                   pins=5   fp=CPC-5_L2.6-W2.6-P0.53-LS4.0-BL
+U15    side=bottom value=ZX-MX1.25-3PWT         lcsc=C7430469    mfr=ZX-MX1.25-3PWT             pins=5   fp=CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+U16    side=top    value=SY8088AAC              lcsc=C79313      mfr=SY8088AAC                  pins=5   fp=SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR
+H2     side=top    value=LAIL-PZ2.54-6P-L       lcsc=C54950607   mfr=LAIL-PZ2.54-6P-L           pins=6   fp=CONN-TH_LAIL-PZ2.54-6P-L
+MIC1   side=top    value=MIC-4013-G-G00         lcsc=C42371093   mfr=MIC-4013-G-G00             pins=5   fp=MIC-SMD_BD4.0-4013_SMDA
+CARD1  side=bottom value=TF PUSH                lcsc=C393941     mfr=TF PUSH                    pins=13  fp=TF-SMD_TF-PUSH
+LED1   side=top    value=GL0603UG01             lcsc=C51933293   mfr=GL0603UG01                 pins=2   fp=LED0603-RD
+LED2   side=bottom value=GL0603UG01             lcsc=C51933293   mfr=GL0603UG01                 pins=2   fp=LED0603-RD
+LED3   side=bottom value=GL0603UR01             lcsc=C51933292   mfr=GL0603UR01                 pins=2   fp=LED0603-FD
+USB1   side=top    value=LCK-TCF832-L735YL-G1   lcsc=C53184832   mfr=LCK-TCF832-L735YL-G1       pins=16  fp=USB-C-SMD_LCK-TCF832-L735YL-G1
+SW1    side=top    value=TS-1187F-1516          lcsc=C596270     mfr=TS-1187F-1516              pins=4   fp=SW-SMD_4P-L3.4-W3.4-P2.15-LS4.2
+SW3    side=top    value=TS-1187F-1516          lcsc=C596270     mfr=TS-1187F-1516              pins=4   fp=SW-SMD_4P-L3.4-W3.4-P2.15-LS4.2
+Q3     side=top    value=AO3419                 lcsc=C88053      mfr=AO3419                     pins=3   fp=SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR
+D5     side=bottom value=SMF5.0A                lcsc=C19077497   mfr=SMF5.0A                    pins=2   fp=SOD-123FL_L2.7-W1.8-LS3.8-RD
+NTC1   side=bottom value=SDNT1608X103F3950FTF   lcsc=C279936     mfr=SDNT1608X103F3950FTF       pins=2   fp=R0603

@@ -1,0 +1,5 @@
+{
+  "stage": "first unshipped sample build",
+  "error": "Christmas updated before Halloween;HolidayDialogue found stale shared CREDITS SHA in Halloween manifest",
+  "fix": "Finish both manifests before loading either holiday;no validation weakened"
+}

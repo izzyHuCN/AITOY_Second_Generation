@@ -1,0 +1,1039 @@
+{
+  "task": "EN-STORY-004",
+  "expected_changes_from_previous204": [
+    "english/holiday_app.py",
+    "english/holiday_dialogue.py",
+    "english/holiday_runtime.py",
+    "english/run.ps1"
+  ],
+  "files": {
+    "english/acquire.py": {
+      "bytes": 2074,
+      "sha256": "25629d06d13252a720140569f599d38e013862b9fa13c5d8bbf83f0feda62920"
+    },
+    "english/audio_loop.py": {
+      "bytes": 5998,
+      "sha256": "7658f6e6b7ebf1fb9109018bf9f8fbb82fda57cdeb055b9ac2b5762937846978"
+    },
+    "english/bounded_tts.py": {
+      "bytes": 1941,
+      "sha256": "ff08b6902d49a954f1920bf9aff964571711c62e8e7dd1c3e01c681eb7f3e076"
+    },
+    "english/build/babytalk_host.dll": {
+      "bytes": 2042368,
+      "sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+    },
+    "english/build.py": {
+      "bytes": 2796,
+      "sha256": "1e91ff95a75c55fb7e91e17e555d49910b800b76550abcdc656542f3a1014463"
+    },
+    "english/build_holiday_content.py": {
+      "bytes": 9440,
+      "sha256": "0c9e87866e77f5dbb9822cc09b712b698fc80b2c16e4f00cd34d626b20899757"
+    },
+    "english/build_talk_prompts_002.py": {
+      "bytes": 2662,
+      "sha256": "ebe8d80a48bdea3fa3e692c232b9c591c2b183723136becd12662388177a46c8"
+    },
+    "english/button_settings.py": {
+      "bytes": 104,
+      "sha256": "b82ef844a6ee6979ad8a300302aad53d51bfdbf8c2b1ac6fc7191d109b9cda14"
+    },
+    "english/calibrate_wake.py": {
+      "bytes": 4058,
+      "sha256": "eed5aeac6eb155c389e20678f5d971409860d2871466e2ce13b2bac3f446182c"
+    },
+    "english/check_talk_notices_002.py": {
+      "bytes": 9762,
+      "sha256": "46358775136fe323f3958846a521bcb67605cabf5acc245bac635887d35c373a"
+    },
+    "english/check_ui_hold_003.py": {
+      "bytes": 7930,
+      "sha256": "2ab57aa5f829ea5b5de5ac3e4712ea457ee41fa22669eafb801121eeb38e4913"
+    },
+    "english/check_ui_hold_004.py": {
+      "bytes": 8773,
+      "sha256": "961358c04c18c9d2c38f13ba001e6a5b382945d566eec3ef6a2380462ffb998e"
+    },
+    "english/checks.py": {
+      "bytes": 21197,
+      "sha256": "34bab219927c110fae14aa235cef11a0a10bcd0ff57c39af2243c8418b80b63a"
+    },
+    "english/content_preflight.py": {
+      "bytes": 2396,
+      "sha256": "7fc567a1262b96e3c926b2a77ba3b6e3f3e3ed8d986bf6c9840369fc3a6fd7c6"
+    },
+    "english/CORE_INTERFACES.md": {
+      "bytes": 1939,
+      "sha256": "7ed3785f330c548d3ee3b937820d7d8b143f57a991debf435a9b6acd9a778be3"
+    },
+    "english/demo.py": {
+      "bytes": 7657,
+      "sha256": "c3886b9c57da0dd7c7f66cc6a4dc615ed8a75ce074a654d130440a21a6519fbf"
+    },
+    "english/ENGINEERING_REPORT.md": {
+      "bytes": 4822,
+      "sha256": "59b846f1b140ad751b30b37d1fb061512fa9a2a486f03d43d93e3cce8779bdbb"
+    },
+    "english/ENGINEERING_REPORT_002.md": {
+      "bytes": 3406,
+      "sha256": "4cb4438effa01267b694a5a0acc33e6fca13e999d11493790bdd4121dac2e813"
+    },
+    "english/ENGINEERING_REPORT_003.md": {
+      "bytes": 3320,
+      "sha256": "6ac0a5fb60d148340b4d23e346be481cbe1d73ab79a9d69f99fc41b24ef5998f"
+    },
+    "english/ENGINEERING_REPORT_004.md": {
+      "bytes": 1235,
+      "sha256": "e50e709d983cf447c98a6b7d74cab685d6b95e498fa70fb405ccff28a9614eb6"
+    },
+    "english/engines.py": {
+      "bytes": 4822,
+      "sha256": "099e6f1c29ad09f1bbfc717046372361d28d9e1c6113f0ae28e7c9c828c30734"
+    },
+    "english/event_log.py": {
+      "bytes": 1705,
+      "sha256": "822b3ed435f6cd8aa4a8d5fe54f785796fb5e66d98baff2d5dc82e901b1de1e9"
+    },
+    "english/FROZEN_MANIFEST.json": {
+      "bytes": 16678,
+      "sha256": "7f376df81728781f98301a9f26b794f824668f151a80e27829f6a4e8486625c0"
+    },
+    "english/generate_music.py": {
+      "bytes": 4541,
+      "sha256": "1372bc3590313d6f9dcca17253ced3df8f91f454d840542daf003ef043d83de8"
+    },
+    "english/HARDWARE_LINKS.md": {
+      "bytes": 11061,
+      "sha256": "cc63bb1b51d5a4cd8e6f836ae322f1ebee4c5fee51eb5c6c12a7c70e14800a16"
+    },
+    "english/holiday_app.py": {
+      "bytes": 5846,
+      "sha256": "9c01a7596563f99287926fb4bc45f6f9dfe2b999bcc6c8c209ee5c0aa7ca8a6b"
+    },
+    "english/holiday_audio.py": {
+      "bytes": 4687,
+      "sha256": "946452176dded4b6b32b442a34feaa9449cc83e8659ab1d02866d4ad09ba9c1d"
+    },
+    "english/holiday_cards.py": {
+      "bytes": 1941,
+      "sha256": "13463ce8d042072cb1fa824e3a13d3b6d7c7612f64db1521e383ab57ba72a34c"
+    },
+    "english/holiday_checks.py": {
+      "bytes": 15053,
+      "sha256": "76aa46e355554df2bb02c000cc7daa7c2e87b1f4a91f21ac86738e31ed66b7ae"
+    },
+    "english/holiday_checks_004.py": {
+      "bytes": 15289,
+      "sha256": "078cf23a06b02400dd6955d3f93d53ab93e939398b2d5ca1db82abe3e9937192"
+    },
+    "english/holiday_controls.py": {
+      "bytes": 3172,
+      "sha256": "9f8c2cac2afade3a00b5646b9a19b4530618c92167709aad21b8c9716a2163e8"
+    },
+    "english/holiday_dialogue.py": {
+      "bytes": 12817,
+      "sha256": "90d139405ec8efff09339f1b387f7fa5cfe73fc5d3fc7b67eee820eee856b0c2"
+    },
+    "english/holiday_runtime.py": {
+      "bytes": 10702,
+      "sha256": "038d73c005097be5ce6e887af5ebeed34eb75adb7365c6bfeb9d60611fed8239"
+    },
+    "english/make_library.py": {
+      "bytes": 4788,
+      "sha256": "dd699e002e27d6b61fd69f06850b3b6697c9778b151271c00bbe50fb0dcd42dd"
+    },
+    "english/models/citrinet256_int4.mmrt": {
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47"
+    },
+    "english/native/bounded_sink.c": {
+      "bytes": 2372,
+      "sha256": "b1cf780dba87caee74168a93beae8448af0b345047dd9231b541746d7ba70d01"
+    },
+    "english/native/host_engine.c": {
+      "bytes": 4092,
+      "sha256": "00b7bc0fcfe9824957c03fbfeae8fb7e710e0994c0f85617327fcf1e8616565e"
+    },
+    "english/native/sanotts-src/__init__.py": {
+      "bytes": 7537,
+      "sha256": "28c14ca7e307f326a4d1aa477091f5150b5ceba86ccec0cb8cbefa9807d14a31"
+    },
+    "english/native/sanotts-src/nano_lex_g2p.c": {
+      "bytes": 136113,
+      "sha256": "de65f16d1b0163baf89615401758353f75554a9ecc6d93e7778327a47310a0e4"
+    },
+    "english/native/sanotts-src/nano_lex_g2p.h": {
+      "bytes": 5841,
+      "sha256": "f5128459269078ad1436e9a6ea2996c5669316566091b0e22915fc70dabdfe9d"
+    },
+    "english/native/sanotts-src/nano_lex_tables.c": {
+      "bytes": 3499013,
+      "sha256": "333d1ddc97b7b75fdf1666af5c6d7e887b62cd81b67dba99eafb849f1d967b12"
+    },
+    "english/native/sanotts-src/nano_lex_tables.h": {
+      "bytes": 8668,
+      "sha256": "695c35ce15c58efeda699cb6a87ec09cf5e59c243ed547d4bde99da3f9a9c3e6"
+    },
+    "english/native/sanotts-src/nano_q8_meta.h": {
+      "bytes": 6317,
+      "sha256": "bcfd0a68ccdd6cb97d268d4a79efed4eb72ed0d669ae5f656872fe0c621b1fa6"
+    },
+    "english/native/sanotts-src/sanotts.cpp": {
+      "bytes": 31855,
+      "sha256": "3db1fcd20d956312e74de447ae556bd3abc418644015ee6632f3ca285550590d"
+    },
+    "english/native/sanotts-src/sanotts.h": {
+      "bytes": 8274,
+      "sha256": "7a6fe9c5a543530b0f1e61983fda5f36c50c10f3a38f10160f3c269f022ad757"
+    },
+    "english/native/sanotts-src/sanotts_golden.c": {
+      "bytes": 2420746,
+      "sha256": "af7904fc5be578c5351a1e089d4100f88d90f8714853dae1d62449231a3bf552"
+    },
+    "english/native/sanotts-src/sanotts_golden.h": {
+      "bytes": 2813,
+      "sha256": "3e8c5b9b1057651185c3c5a65d187ec2e60b853523ca1c43a0dba05f1b666998"
+    },
+    "english/native/sanotts-src/sanotts_model_data.c": {
+      "bytes": 1741454,
+      "sha256": "8fa8aacbc591d22c389ee0349937311afc41500724ec3a97cec8ce34bd3829b8"
+    },
+    "english/native/sanotts-src/sanotts_model_data.h": {
+      "bytes": 841,
+      "sha256": "5d5ad78a97e87472d9f938f995a3145985ba405eff502a9228aab9995a05c76a"
+    },
+    "english/native/sanotts-src/snt_arch.h": {
+      "bytes": 839,
+      "sha256": "cab84f0fc32070b6d556222be23b7b4f91dc7e2c43f399cdec1627d4ed00693a"
+    },
+    "english/native/sanotts-src/snt_kernels_esp32s3.c": {
+      "bytes": 5102,
+      "sha256": "bbe3d93cc202da1ba9941970f76eab6b6c173b37323c3c6ff5ff468fcc332fb1"
+    },
+    "english/native/sanotts-src/snt_kernels_ref.c": {
+      "bytes": 1491,
+      "sha256": "b318fcdb80c3057913eef427de7110ec49ac97d7330421dfeb4376ad5a3ef603"
+    },
+    "english/native/sanotts-src/snt_matvec_esp32s3_asm.c": {
+      "bytes": 6951,
+      "sha256": "fee80b46c660f56cbc6e4e26ada6d6ef27e083bbcdf87796a72b0df28f576701"
+    },
+    "english/native/sanotts-src/snt_nano.c": {
+      "bytes": 102177,
+      "sha256": "d3c3f2068a8e0311d57b658b7fc6db505573e7b8f048df442949f8ac16980a42"
+    },
+    "english/native/sanotts-src/snt_nano.h": {
+      "bytes": 2652,
+      "sha256": "59749fba949e52e9e6d6b66bbac818ea43813e367edbc04990d04481ae192ea6"
+    },
+    "english/native/sanotts-src/snt_port.h": {
+      "bytes": 2607,
+      "sha256": "ea50294bb811b0cbef74796300ae419e3ccbf713ec0a94a393cdec3f25ad796d"
+    },
+    "english/native/sanotts-src/snt_port_esphome.c": {
+      "bytes": 1808,
+      "sha256": "54d6bacf3cac5d17e7e6630337a2ff7eb0e0a2a3b1af104ad5086bd5cbafb7da"
+    },
+    "english/native/shims/esp_heap_caps.h": {
+      "bytes": 484,
+      "sha256": "8ede443e24bc7038e42ffd8ea5b7e0be9eac08c3d9f9131120217b015fae4e13"
+    },
+    "english/native/shims/esp_timer.h": {
+      "bytes": 232,
+      "sha256": "f892200d3d8389c3bf51ebbe873a7e19e8d41745dd263ed5072cd39f151c2270"
+    },
+    "english/native/shims/sdkconfig.h": {
+      "bytes": 82,
+      "sha256": "1375c4cc8ea0dec9e2c564a485117237c2039bcf7d55c878d8e1c53fb8acc869"
+    },
+    "english/packages/EN-HOLIDAY-001-christmas-v1.zip": {
+      "bytes": 5121599,
+      "sha256": "61c1a3ab29f87666871294c641578589553e8738e081dd87b88fd589e645495e"
+    },
+    "english/packages/EN-HOLIDAY-001-halloween-v1.zip": {
+      "bytes": 5121507,
+      "sha256": "fada7ad1d532d5af295ab17a437df993dc1eca1bd03c3212b38cb4ebede8770e"
+    },
+    "english/packages/EN-HOLIDAY-002-christmas-v1.zip": {
+      "bytes": 5122775,
+      "sha256": "9b2b78587643bc1ef2ddc2908b6b02b1f393f5fd069b3f8204b78294809eb51f"
+    },
+    "english/packages/EN-HOLIDAY-002-halloween-v1.zip": {
+      "bytes": 5122684,
+      "sha256": "5a9d73015716c087eb03eeb44d6b5849ef02c006b904daca860e566193432b77"
+    },
+    "english/packages/PACKAGES.json": {
+      "bytes": 723,
+      "sha256": "61bfb50563ca0188441d782b07a45fd2b0914e4ce6af9d21ae140cb72011243f"
+    },
+    "english/probe_audio.py": {
+      "bytes": 2254,
+      "sha256": "0161aa7ae6c5bfcfcfce53895b0f7c57eb4c4668186c7e80bf288ba428eafbf4"
+    },
+    "english/README.md": {
+      "bytes": 8756,
+      "sha256": "93b138c7ac03e7b0eaaa6ea5d7f4cdea706e5cb73de517b43c675034b5d4a2d4"
+    },
+    "english/requirements-lock.txt": {
+      "bytes": 60,
+      "sha256": "c770f9b7cbfdb7277a60ece6b096dc016ee9f1ee1f2986395449a35380df32ea"
+    },
+    "english/router.py": {
+      "bytes": 9556,
+      "sha256": "c353cdfc74f81c66321e18526c91337e5689b5a96f1cf13a126b2d79cf829172"
+    },
+    "english/run.ps1": {
+      "bytes": 1418,
+      "sha256": "f0ebd745c99634b3ad241b449fd9bea071246813a44aafab4007b1080d3d335c"
+    },
+    "english/runtime_lock.py": {
+      "bytes": 841,
+      "sha256": "8b30c5fb7b9e0822cef05087b2fd655c981e9b79bed3ea6e5d31c504cdaf6f5d"
+    },
+    "english/session.py": {
+      "bytes": 1090,
+      "sha256": "ac10bf511fa5fb46368b60ee0c5b865ebe945b28db4b60b8c874fdc1c392c5c2"
+    },
+    "english/setup.ps1": {
+      "bytes": 1634,
+      "sha256": "4b94f0ebc8067af907b1bb576cbf176147c0f1ec1617e6da1c9e605da8fa318c"
+    },
+    "english/SOURCE_HASHES.json": {
+      "bytes": 560120,
+      "sha256": "8d553926ef17a4dd7e2f258752928f34f2f4e6cf16c7b649fa2f454af09cbea9"
+    },
+    "english/speech_pipeline.py": {
+      "bytes": 8176,
+      "sha256": "db9d23ac497e01fab027904528508045cc60ab620301b6dbde7acda55568e5aa"
+    },
+    "english/tf-card/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "english/tf-card/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "english/tf-card/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "english/tf-card/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "english/tf-card/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "english/tf-card/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "english/tf-card/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "english/tf-card/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "english/tf-card/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "english/tf-card/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "english/tf-card/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "english/tf-card/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "english/tf-card/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "english/tf-card/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "english/tf-card/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "english/tf-card/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "english/tf-card/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "english/tf-card/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "english/tf-card/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "english/tf-card/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "english/tf-card/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "english/tf-card/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "english/tf-card/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "english/tf-card/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    "english/tf-card/christmas/dialogue.json": {
+      "bytes": 46908,
+      "sha256": "7bae0569cfb4af4164f4c50ca56e91b44a30328f50f3eb66eecbd57eaca74bba"
+    },
+    "english/tf-card/christmas/manifest.json": {
+      "bytes": 4734,
+      "sha256": "549e9653cc2388ea3ce93b7a1f4663043a7d95111b5b890b082a09160638e6f2"
+    },
+    "english/tf-card/common/catalog.json": {
+      "bytes": 2451,
+      "sha256": "b804dc266156ba6a03273c967018a471bc775ee374c935e9d6a8276001e3c9a7"
+    },
+    "english/tf-card/common/music/pumpkin_garden.mp3": {
+      "bytes": 2744108,
+      "sha256": "f79355e01e6f8e12013b6484f1022f2b010892ca6d0fb85bfec597683c8d0169"
+    },
+    "english/tf-card/common/music/SCORES_AND_SOURCES.json": {
+      "bytes": 44396,
+      "sha256": "87d46725d79b2b715135a743aa5b57c485684783e0856ae41cace263e3c65d5d"
+    },
+    "english/tf-card/common/music/snowlight_parade.mp3": {
+      "bytes": 3073196,
+      "sha256": "844efd81285e2b3efc071a069399bbcd64a25822e33fcf7ffa6973a25fb6b797"
+    },
+    "english/tf-card/common/qa/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "english/tf-card/common/qa/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "english/tf-card/common/qa/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "english/tf-card/common/qa/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "english/tf-card/common/qa/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "english/tf-card/common/qa/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "english/tf-card/common/qa/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "english/tf-card/common/qa/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "english/tf-card/common/qa/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "english/tf-card/common/qa/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "english/tf-card/common/qa/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "english/tf-card/common/qa/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "english/tf-card/common/qa/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "english/tf-card/common/qa/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "english/tf-card/common/qa/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "english/tf-card/common/qa/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "english/tf-card/common/qa/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "english/tf-card/common/qa/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "english/tf-card/common/qa/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "english/tf-card/common/qa/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "english/tf-card/common/qa/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "english/tf-card/common/qa/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "english/tf-card/common/qa/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "english/tf-card/common/qa/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    "english/tf-card/common/qa/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "english/tf-card/common/qa/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "english/tf-card/common/stories/blue_scarf.segments.json": {
+      "bytes": 18024,
+      "sha256": "3fab50b8285205d4ed75eeb4ef72d34b86f6c249de5e390500a6c97f67065162"
+    },
+    "english/tf-card/common/stories/blue_scarf.txt": {
+      "bytes": 1296,
+      "sha256": "d1b6199d0b93e266d0072e5781b52fd534639b427d8fc3624a491c4853a38af3"
+    },
+    "english/tf-card/common/stories/kind_pumpkin.segments.json": {
+      "bytes": 18044,
+      "sha256": "c529591726ce5355890e01cbf6247f9a3ab3d4f6329742085bffa5b7298968ce"
+    },
+    "english/tf-card/common/stories/kind_pumpkin.txt": {
+      "bytes": 1324,
+      "sha256": "3dfece77975eea6fdcb46d6f6985d487e256668f282d700fbbd4593d4df8aa33"
+    },
+    "english/tf-card/common/stories/lantern_path.segments.json": {
+      "bytes": 192354,
+      "sha256": "2fdae0d5480c9c33411ff90eb1ecfd383af722f45a786acb142bb4b49c6dad1a"
+    },
+    "english/tf-card/common/stories/lantern_path.txt": {
+      "bytes": 14355,
+      "sha256": "0848dfc3a6e5f4e10aeb5183012d85d3b39b749031bd4d6491ce61cbdefff589"
+    },
+    "english/tf-card/common/stories/owl_bridge.segments.json": {
+      "bytes": 17285,
+      "sha256": "db3d009819851ca58927cd4f70367c32a5812cfb9faa696009bf42b8eb5b3e71"
+    },
+    "english/tf-card/common/stories/owl_bridge.txt": {
+      "bytes": 1266,
+      "sha256": "e2c3f609d49dfa8e715934a6526582ed2f2d98dbe8828b045144919f22434410"
+    },
+    "english/tf-card/common/system/talk_prompts.json": {
+      "bytes": 3505,
+      "sha256": "e8abe84650ff42dbf1ae0589c79f4029ab78788c4cd694f9b08a709072f7095f"
+    },
+    "english/tf-card/halloween/dialogue.json": {
+      "bytes": 46824,
+      "sha256": "e48ed194b7459ba136b4f6376efdabd2b4e247ab857278c95ff9aeeb48a3ac6f"
+    },
+    "english/tf-card/halloween/manifest.json": {
+      "bytes": 4734,
+      "sha256": "324305b064de9425a53a452781c782cf97bcd66bb308fd1b800b28db34ae9ebb"
+    },
+    "english/tf-card/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "english/tf-card/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "english/tools/audio/ffmpeg.exe": {
+      "bytes": 105674240,
+      "sha256": "f1dd57a9afb2893250fe3ea227899eb4779cbe8c2a2d0915761f2318a09140ca"
+    },
+    "english/ui_interaction.py": {
+      "bytes": 7437,
+      "sha256": "a53dacc15cf20138e1c3c6f566d8157a4fd3120cf0341cc9edeee20787dc9aaf"
+    },
+    "english/verify_en_holiday_002.py": {
+      "bytes": 2310,
+      "sha256": "32ead9a2326805a92547524ffd5853467832efb84f13d46da5e5d9d03e9b8735"
+    },
+    "english/verify_en_holiday_003.py": {
+      "bytes": 2434,
+      "sha256": "dd3a08b959192ceb758efe2ef3a80807e4dda66522c50ac6fb529fd6580888d3"
+    },
+    "english/verify_en_holiday_004.py": {
+      "bytes": 2438,
+      "sha256": "a1f052702619c9d7bcaed54613f5f3d487aa61ee40bc119501937342e1c058b0"
+    },
+    "english/verify_holiday.py": {
+      "bytes": 2530,
+      "sha256": "4a2ef1f794d9367a1d33f4bd05a692ca9f43a1ea0eae99037bb63f9f1a8084c3"
+    },
+    "english/verify_holiday_independence.py": {
+      "bytes": 5680,
+      "sha256": "c7f8e5a3d2d494274e913b34a3f1ba1209fae5f5d578d661763c709d39042c07"
+    },
+    "english/verify_independence.py": {
+      "bytes": 1890,
+      "sha256": "8c4cfde6708cfd045247758aa41184379863a03b49c1f65da3deb86c107cfd5a"
+    },
+    "english/verify_notice_runtime_002.py": {
+      "bytes": 3705,
+      "sha256": "8eda0f85bb94e8b2e09654a85596cfedd362a280353ded03c024187508bc29b6"
+    },
+    "english/verify_ui_runtime_003.py": {
+      "bytes": 4128,
+      "sha256": "72671b96ad21423ad83288f946ccd050c5ff5f6dd563b531ae19c1e9d6cace05"
+    },
+    "english/verify_ui_runtime_004.py": {
+      "bytes": 4149,
+      "sha256": "c403dedc2b32c0d47a4c68360c2d5af3522e727bc7786c263b2179df422d863b"
+    },
+    "english/wake_gate.py": {
+      "bytes": 1180,
+      "sha256": "6d76f66ace3b405c255d6c7c7b45a464fa887272b22c9cfa06211014aa9d75d5"
+    },
+    "production_library/prototype-card-002/christmas/dialogue.json": {
+      "bytes": 46908,
+      "sha256": "7bae0569cfb4af4164f4c50ca56e91b44a30328f50f3eb66eecbd57eaca74bba"
+    },
+    "production_library/prototype-card-002/christmas/manifest.json": {
+      "bytes": 4858,
+      "sha256": "765c804d7266debeaa6728cab99e19dde692b0fdeff0889d763e26679aab3e9f"
+    },
+    "production_library/prototype-card-002/common/catalog.json": {
+      "bytes": 4664,
+      "sha256": "87e9c59e49fcf2dd1836d4dcb1893139483f4ec7a843207918de4b13c861268d"
+    },
+    "production_library/prototype-card-002/halloween/dialogue.json": {
+      "bytes": 46824,
+      "sha256": "e48ed194b7459ba136b4f6376efdabd2b4e247ab857278c95ff9aeeb48a3ac6f"
+    },
+    "production_library/prototype-card-002/halloween/manifest.json": {
+      "bytes": 4858,
+      "sha256": "5922a28d94a827abc79b399c3842cb42aae1ce8f85cde791f305061cc9a9e194"
+    },
+    "production_library/prototype-card-002/common/music/CREDITS.json": {
+      "bytes": 501,
+      "sha256": "2442bb236001b996f5b1cff43900ca0e0d69ef246a8efe3036ee4eda51a193e9"
+    },
+    "production_library/prototype-card-002/common/music/M055.mp3": {
+      "bytes": 2730108,
+      "sha256": "2d27f5fe27ec0b83bf35cf65274f1446ef3b51f9e9c1402d2a0f4b6581641a44"
+    },
+    "production_library/prototype-card-002/common/music/M056.mp3": {
+      "bytes": 2364394,
+      "sha256": "64404d556abecb4fd3172ec974dd22e292ebc9797e98e15123a518af8bec9dd4"
+    },
+    "production_library/prototype-card-002/common/music/SCORES_AND_SOURCES.json": {
+      "bytes": 1102,
+      "sha256": "5ee25674451a6ee821d43c1a1a6b6e7c478b8a0f8cad8c81695d619bad516d15"
+    },
+    "production_library/prototype-card-002/common/qa/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "production_library/prototype-card-002/common/qa/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "production_library/prototype-card-002/common/stories/S022.segments.json": {
+      "bytes": 9421,
+      "sha256": "e098459299345eb00b09073bfb2319b265e82c7c728e4e684e18704376e4412b"
+    },
+    "production_library/prototype-card-002/common/stories/S022.txt": {
+      "bytes": 525,
+      "sha256": "afeb3e532af028fd1bb2db95ca0c63dfc87d0fcbc390d3a4e0d9548828b0c894"
+    },
+    "production_library/prototype-card-002/common/stories/S023.segments.json": {
+      "bytes": 10155,
+      "sha256": "f5749e52d99f7e397bb0c92e2b05ee0822dc4b2e0173d7a1af7ec2521911bba3"
+    },
+    "production_library/prototype-card-002/common/stories/S023.txt": {
+      "bytes": 578,
+      "sha256": "1c1720a12d14af3742c9a8ef5de694fa49e662f837a7abd7b39c846af4796ff5"
+    },
+    "production_library/prototype-card-002/common/stories/S054.segments.json": {
+      "bytes": 8077,
+      "sha256": "bba81e96b36c192953fa5489f310c8a9984005434d2f9e274b240937815842e0"
+    },
+    "production_library/prototype-card-002/common/stories/S054.txt": {
+      "bytes": 492,
+      "sha256": "9cce024c318710b10ec5200a487fc79ebe4a9f55d3ae780148d9f2e3aea5994e"
+    },
+    "production_library/prototype-card-002/common/stories/S060.segments.json": {
+      "bytes": 10163,
+      "sha256": "44c8fb6148438ba6c4009ac91dd6ebc267f8982b4674d82dd82f203c45575f46"
+    },
+    "production_library/prototype-card-002/common/stories/S060.txt": {
+      "bytes": 589,
+      "sha256": "d76147aca452be90155eebf867383b3a2b513a0b6663e8f54d42fb4e5d936730"
+    },
+    "production_library/prototype-card-002/common/system/talk_prompts.json": {
+      "bytes": 3505,
+      "sha256": "e8abe84650ff42dbf1ae0589c79f4029ab78788c4cd694f9b08a709072f7095f"
+    },
+    "production_library/prototype-card-002/common/qa/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "production_library/prototype-card-002/common/qa/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "production_library/prototype-card-002/common/qa/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "production_library/prototype-card-002/common/qa/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "production_library/prototype-card-002/common/qa/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "production_library/prototype-card-002/common/qa/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "production_library/prototype-card-002/common/qa/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "production_library/prototype-card-002/common/qa/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "production_library/prototype-card-002/common/qa/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "production_library/prototype-card-002/common/qa/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "production_library/prototype-card-002/common/qa/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "production_library/prototype-card-002/common/qa/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "production_library/prototype-card-002/common/qa/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "production_library/prototype-card-002/common/qa/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "production_library/prototype-card-002/common/qa/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "production_library/prototype-card-002/common/qa/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "production_library/prototype-card-002/common/qa/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "production_library/prototype-card-002/common/qa/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "production_library/prototype-card-002/common/qa/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "production_library/prototype-card-002/common/qa/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "production_library/prototype-card-002/common/qa/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "production_library/prototype-card-002/common/qa/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "production_library/prototype-card-002/common/qa/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "production_library/prototype-card-002/common/qa/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    "production_library/verify_prototype_001.py": {
+      "bytes": 11087,
+      "sha256": "d4c9222992eb18a73527072e6f947cacfe4404f3e7142bf07793b860b35df716"
+    },
+    "production_library/import_prototype_audio.py": {
+      "bytes": 4273,
+      "sha256": "b4b8f30c0fb59cc6e5510c5d4efd899ee6b673726d4b38a1246dcd30cb51b56c"
+    },
+    "production_library/build_prototype_card_001.py": {
+      "bytes": 5613,
+      "sha256": "615730f7c2a454134f410820d2cd7d35b7e6e92c2359424be061064ce0ce9b45"
+    },
+    "production_library/prototype_stories_001.json": {
+      "bytes": 5118,
+      "sha256": "81dafe9c190f24fb1a860c560b5e9d932186a71db9ca3cc5a4256103d5a0c248"
+    },
+    "production_library/user-test-004/PACKAGE_MANIFEST.json": {
+      "bytes": 8147,
+      "sha256": "d80010dbc49e4b9ec6f167d47719de4a4b26a3f2ca07fc075d54d2f88be2d4ff"
+    },
+    "production_library/user-test-004/PRIOR_PACKAGE_MANIFEST_003.json": {
+      "bytes": 7337,
+      "sha256": "dc6f5bf211e9efa95a0dddeb8d4547facda49a69010c3700ad7c4469e16dab02"
+    },
+    "production_library/user-test-004/run_sample.ps1": {
+      "bytes": 431,
+      "sha256": "c292d7c622c410f09574ae984c87d67ef6193298641429e5cc727c8f863311cb"
+    },
+    "production_library/user-test-004/\u8bd5\u7528\u8bf4\u660e.md": {
+      "bytes": 1959,
+      "sha256": "3d732b22d3af410f5ade22b50908e371ba423265525d770b3ac56d9d3a62cadf"
+    },
+    "production_library/user-test-004/christmas/dialogue.json": {
+      "bytes": 46908,
+      "sha256": "7bae0569cfb4af4164f4c50ca56e91b44a30328f50f3eb66eecbd57eaca74bba"
+    },
+    "production_library/user-test-004/christmas/manifest.json": {
+      "bytes": 5301,
+      "sha256": "d9c6a8cb5321f19ead4252324cee5fa0732647eb1dd597e71d19743d3e6a5749"
+    },
+    "production_library/user-test-004/common/catalog.json": {
+      "bytes": 5282,
+      "sha256": "b481d7bd383debf8f0fe4b779924f50c2317e115f90ac3a1e79d886864e9461e"
+    },
+    "production_library/user-test-004/halloween/dialogue.json": {
+      "bytes": 46824,
+      "sha256": "e48ed194b7459ba136b4f6376efdabd2b4e247ab857278c95ff9aeeb48a3ac6f"
+    },
+    "production_library/user-test-004/halloween/manifest.json": {
+      "bytes": 5301,
+      "sha256": "6fb1d483004ac156a5ac2429bf5d3c8922eb8b534aee71ca13b999cb6a1d8dd0"
+    },
+    "production_library/user-test-004/common/music/CREDITS.json": {
+      "bytes": 618,
+      "sha256": "f17c3b721fb31bfeeb4705749da596150b7e8a0288dbc68396fe4faba75fcd7e"
+    },
+    "production_library/user-test-004/common/music/M006.mp3": {
+      "bytes": 13411643,
+      "sha256": "d12fed32fd11e0e056740fd0faf097e35e16ce0cbfaef0ebdade8a14373cb9c6"
+    },
+    "production_library/user-test-004/common/music/M056.mp3": {
+      "bytes": 2364394,
+      "sha256": "64404d556abecb4fd3172ec974dd22e292ebc9797e98e15123a518af8bec9dd4"
+    },
+    "production_library/user-test-004/common/music/SCORES_AND_SOURCES.json": {
+      "bytes": 1474,
+      "sha256": "7096346fac86bac634aff349a71d946b8aa05e99deefe4689c587e10e410e2e9"
+    },
+    "production_library/user-test-004/common/qa/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "production_library/user-test-004/common/qa/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "production_library/user-test-004/common/stories/S007.segments.json": {
+      "bytes": 382203,
+      "sha256": "ac2fb7f2681dbb99432aa0106f62142453df2c05c1f4dd02bf7bb3f45301386d"
+    },
+    "production_library/user-test-004/common/stories/S007.SOURCE_AND_EDITS.json": {
+      "bytes": 5049,
+      "sha256": "edbb74bf6e3c7b1d2931764ef1d010c2de3437d051cb6e977f7551d6a56c2773"
+    },
+    "production_library/user-test-004/common/stories/S007.SOURCE_LICENSE.txt": {
+      "bytes": 18925,
+      "sha256": "c8bddff1bd87f08c2d5f0956e68980edfe928539f5e541d83a046349d6c480ae"
+    },
+    "production_library/user-test-004/common/stories/S007.txt": {
+      "bytes": 19802,
+      "sha256": "bc34b6284261c0008fc93a1e4955918a3fadb0f490327d7ca10fc5647908e9ea"
+    },
+    "production_library/user-test-004/common/stories/S022.segments.json": {
+      "bytes": 9421,
+      "sha256": "e098459299345eb00b09073bfb2319b265e82c7c728e4e684e18704376e4412b"
+    },
+    "production_library/user-test-004/common/stories/S022.txt": {
+      "bytes": 525,
+      "sha256": "afeb3e532af028fd1bb2db95ca0c63dfc87d0fcbc390d3a4e0d9548828b0c894"
+    },
+    "production_library/user-test-004/common/stories/S023.segments.json": {
+      "bytes": 10155,
+      "sha256": "f5749e52d99f7e397bb0c92e2b05ee0822dc4b2e0173d7a1af7ec2521911bba3"
+    },
+    "production_library/user-test-004/common/stories/S023.txt": {
+      "bytes": 578,
+      "sha256": "1c1720a12d14af3742c9a8ef5de694fa49e662f837a7abd7b39c846af4796ff5"
+    },
+    "production_library/user-test-004/common/stories/S054.segments.json": {
+      "bytes": 8077,
+      "sha256": "bba81e96b36c192953fa5489f310c8a9984005434d2f9e274b240937815842e0"
+    },
+    "production_library/user-test-004/common/stories/S054.txt": {
+      "bytes": 492,
+      "sha256": "9cce024c318710b10ec5200a487fc79ebe4a9f55d3ae780148d9f2e3aea5994e"
+    },
+    "production_library/user-test-004/common/stories/S060.segments.json": {
+      "bytes": 10163,
+      "sha256": "44c8fb6148438ba6c4009ac91dd6ebc267f8982b4674d82dd82f203c45575f46"
+    },
+    "production_library/user-test-004/common/stories/S060.txt": {
+      "bytes": 589,
+      "sha256": "d76147aca452be90155eebf867383b3a2b513a0b6663e8f54d42fb4e5d936730"
+    },
+    "production_library/user-test-004/common/system/talk_prompts.json": {
+      "bytes": 3505,
+      "sha256": "e8abe84650ff42dbf1ae0589c79f4029ab78788c4cd694f9b08a709072f7095f"
+    },
+    "production_library/user-test-004/common/qa/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "production_library/user-test-004/common/qa/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "production_library/user-test-004/common/qa/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "production_library/user-test-004/common/qa/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "production_library/user-test-004/common/qa/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "production_library/user-test-004/common/qa/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "production_library/user-test-004/common/qa/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "production_library/user-test-004/common/qa/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "production_library/user-test-004/common/qa/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "production_library/user-test-004/common/qa/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "production_library/user-test-004/common/qa/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "production_library/user-test-004/common/qa/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "production_library/user-test-004/common/qa/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "production_library/user-test-004/common/qa/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "production_library/user-test-004/common/qa/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "production_library/user-test-004/common/qa/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "production_library/user-test-004/common/qa/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "production_library/user-test-004/common/qa/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "production_library/user-test-004/common/qa/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "production_library/user-test-004/common/qa/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "production_library/user-test-004/common/qa/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "production_library/user-test-004/common/qa/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "production_library/user-test-004/common/qa/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "production_library/user-test-004/common/qa/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    "transition-20261116/en-story-004/verify_story_004.py": {
+      "bytes": 9019,
+      "sha256": "14fe4513e505d1ebf4a1aa23568a651d0eac7c12dd4e9ea4282a7b470c285b91"
+    }
+  }
+}

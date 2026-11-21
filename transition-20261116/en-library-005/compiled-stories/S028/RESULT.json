@@ -1,0 +1,30 @@
+{
+  "id": "S028",
+  "segments": 215,
+  "failed_clauses": 19,
+  "full_text_coverage": false,
+  "native_seconds": 689.6706666666666,
+  "first_failures": [
+    {
+      "source_start": 3388,
+      "source_end": 3500,
+      "text": "so all he had to do was to open it and give a jump on to the beanstalk which was made like a big plaited ladder.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 118
+    },
+    {
+      "source_start": 3718,
+      "source_end": 3816,
+      "text": "So he walked along and he walked along and he walked along till he came to a great big tall house,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 4194,
+      "source_end": 4275,
+      "text": "My man is an ogre and there's nothing he likes better than boys broiled on toast.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 81
+    }
+  ]
+}

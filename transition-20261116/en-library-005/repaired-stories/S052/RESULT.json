@@ -1,0 +1,16 @@
+{
+  "id": "S052",
+  "segments": 99,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 340.332,
+  "first_failures": [
+    {
+      "source_start": 3756,
+      "source_end": 3852,
+      "text": "Ali Baba and Morgiana the next night buried the thirty-nine thieves at the bottom of the garden.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    }
+  ]
+}

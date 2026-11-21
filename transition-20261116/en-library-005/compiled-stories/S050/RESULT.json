@@ -1,0 +1,30 @@
+{
+  "id": "S050",
+  "segments": 237,
+  "failed_clauses": 48,
+  "full_text_coverage": false,
+  "native_seconds": 799.1453333333333,
+  "first_failures": [
+    {
+      "source_start": 570,
+      "source_end": 683,
+      "text": "When he came back at night after his hard day's work in the open air it was his only pleasure to pet the sparrow,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 115
+    },
+    {
+      "source_start": 1331,
+      "source_end": 1449,
+      "text": "and bowing her little feathered head—a trick which she had been taught by her master—the pretty bird chirped and said:",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 112
+    },
+    {
+      "source_start": 1852,
+      "source_end": 1950,
+      "text": "and had often quarreled with her husband for keeping what she called a dirty bird about the house,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    }
+  ]
+}

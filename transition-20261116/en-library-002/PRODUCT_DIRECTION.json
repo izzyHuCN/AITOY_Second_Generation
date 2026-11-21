@@ -1,0 +1,23 @@
+{
+  "task": "EN-LIBRARY-002",
+  "created_at": "2026-11-16T11:19:35.043466+08:00",
+  "latest_user_ratio": "Final completed4GBcatalog roughly10percentholiday byworkcount;not20percentandnotperbatchquota",
+  "do_not_add_filler_for_ratio": true,
+  "new_story_candidates": 31,
+  "new_Chinese_stories": 8,
+  "new_BGM_candidates": 44,
+  "combined_stories": 61,
+  "combined_story_holiday": 8,
+  "combined_BGM": 74,
+  "combined_BGM_holiday": 6,
+  "current_ratio_not_final_acceptance": true,
+  "CuiJian_user_title": "快让我在雪地上撒点野",
+  "firstbatch_frozen_inputs_unchanged": true,
+  "all_new_content_approval": "pending",
+  "no_audio_download_or_product_write": true,
+  "source_plan_count": 13,
+  "ratio_basis": "final overall workcount roughly10percent;also report bystory/music andduration;no perbatch quota",
+  "current_combined_holiday_count": 14,
+  "current_combined_work_count": 135,
+  "ratio_is_candidate_projection_not_product_acceptance": true
+}

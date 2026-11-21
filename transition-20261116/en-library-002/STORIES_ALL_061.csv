@@ -1,0 +1,62 @@
+﻿id,title,author,source_id,category,holiday_relation,review_note,product_status,language_target,chinese_reference,source_title_aliases,origin
+S001,The Fir Tree,Hans Christian Andersen,andersen1597,holiday,explicit Christmas/NewYear narrative,Christmas;loss/death ending requires child review,candidate_not_approved,en-US,,,
+S002,The Little Match Girl,Hans Christian Andersen,andersen1597,holiday,explicit Christmas/NewYear narrative,"NewYearEve;childdeath/grief high-risk,not autoapproved",candidate_not_approved,en-US,,,
+S003,A Christmas Carol,Charles Dickens,dickens46,holiday,explicit Christmas/NewYear narrative,"Christmas;ghosts/death/poverty,likely age6-9 abridgment required",candidate_not_approved,en-US,,,
+S004,The Tailor of Gloucester,Beatrix Potter,potter14868,holiday,explicit Christmas/NewYear narrative,Christmas;archaic words/names require edit,candidate_not_approved,en-US,,,
+S005,The Gift of the Magi,O. Henry,ohenry7256,holiday,explicit Christmas/NewYear narrative,Christmas;adultrelationship/irony understanding review,candidate_not_approved,en-US,,,
+S006,The Canterville Ghost,Oscar Wilde,wilde14522,holiday,Halloween thematic;not claim of calendar setting,Halloween thematic curation only;not an original Halloween event;ghost/murder/grief hold,candidate_not_approved,en-US,,,
+S007,The Ugly Duckling,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US,,,
+S008,The Emperor’s New Clothes,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US,,,
+S009,The Princess and the Pea,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US,,,
+S010,Momotaro,Japanese traditional;Yei Theodora Ozaki edition,japan4018,general,,English translator/edition and martial/violence/cultural wording require review,candidate_not_approved,en-US,,,
+S011,The Little Mermaid,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US,,,
+S012,The Snow Queen,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US,,,
+S013,Cinderella,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S014,Little Red Riding Hood,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S015,Hansel and Gretel,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S016,The Bremen Town Musicians,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S017,The Frog Prince,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S018,Rumpelstiltskin,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US,,,
+S019,The Happy Prince,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US,,,
+S020,The Selfish Giant,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US,,,
+S021,The Devoted Friend,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US,,,
+S022,The Tortoise and the Hare,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US,,,
+S023,The Lion and the Mouse,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US,,,
+S024,The Town Mouse and the Country Mouse,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US,,,
+S025,Aladdin and the Wonderful Lamp,Arabian Nights tradition;Andrew Lang edition,arabian128,general,,Version/translator/cultural stereotypes/violence review;not modern film retelling,candidate_not_approved,en-US,,,
+S026,Sleeping Beauty,Charles Perrault,perrault29021,general,,"Different authored version,not duplicate Grimm edition;record translator",candidate_not_approved,en-US,,,
+S027,Puss in Boots,Charles Perrault,perrault29021,general,,"Different authored version,not duplicate Grimm edition;record translator",candidate_not_approved,en-US,,,
+S028,Jack and the Beanstalk,Joseph Jacobs,jacobs7439,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US,,,
+S029,The Elephant’s Child,Rudyard Kipling,kipling2781,general,,Historical language/stereotypes/editorial review,candidate_not_approved,en-US,,,
+S030,The Tale of Peter Rabbit,Beatrix Potter,potter14838,general,,Danger/death reference;adaptation review,candidate_not_approved,en-US,,,
+S031,The Nightingale,Hans Christian Andersen,andersen27200,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,夜莺,The Nightingale,Denmark
+S032,Thumbelina,Hans Christian Andersen,andersen27200,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,拇指姑娘,Thumbelina;Little Tiny,Denmark
+S033,The Steadfast Tin Soldier,Hans Christian Andersen,andersen27200,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,坚定的锡兵,The Hardy Tin Soldier;The Constant Tin Soldier,Denmark
+S034,Snow White,Jacob and Wilhelm Grimm,grimm2591,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,白雪公主,Snowdrop,Germany
+S035,Rapunzel,Jacob and Wilhelm Grimm,grimm2591,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,莴苣姑娘,,Germany
+S036,The Golden Goose,Jacob and Wilhelm Grimm,grimm2591,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,金鹅,,Germany
+S037,The Nightingale and the Rose,Oscar Wilde,wilde902,general,,Death/sacrifice and irony;no automatic child approval,candidate_not_approved,en-US,夜莺与玫瑰,,Ireland
+S038,The Remarkable Rocket,Oscar Wilde,wilde902,general,,Death/sacrifice and irony;no automatic child approval,candidate_not_approved,en-US,了不起的火箭,,Ireland
+S039,The Fox and the Grapes,Aesop;V.S.VernonJones edition,aesop11339,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,狐狸与葡萄,,Greece
+S040,The Ant and the Grasshopper,Aesop;V.S.VernonJones edition,aesop11339,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,蚂蚁与蚱蜢,The Ants and the Grasshopper,Greece
+S041,The North Wind and the Sun,Aesop;V.S.VernonJones edition,aesop11339,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,北风与太阳,,Greece
+S042,Little Thumb,Charles Perrault,perrault29021,general,,Violence/abandonment/domestic violence may require exclusion;do not soften or rewrite automatically,candidate_not_approved,en-US,小拇指,Little Thumb;Hop-o-My-Thumb,France
+S043,Blue Beard,Charles Perrault,perrault29021,general,,Violence/abandonment/domestic violence may require exclusion;do not soften or rewrite automatically,candidate_not_approved,en-US,蓝胡子,Bluebeard,France
+S044,The Three Little Pigs,Joseph Jacobs,jacobs7439,general,,Keep actual oldversion;do not assume modern Goldilocks character,candidate_not_approved,en-US,三只小猪,,Britain
+S045,The Story of the Three Bears,Joseph Jacobs,jacobs7439,general,,Keep actual oldversion;do not assume modern Goldilocks character,candidate_not_approved,en-US,三只熊,,Britain
+S046,How the Camel Got His Hump,Rudyard Kipling,kipling2781,general,,Historical stereotypes and fictional naturalhistory;do not present as science,candidate_not_approved,en-US,骆驼的驼峰,,Britain/India
+S047,How the Rhinoceros Got His Skin,Rudyard Kipling,kipling2781,general,,Historical stereotypes and fictional naturalhistory;do not present as science,candidate_not_approved,en-US,犀牛的皮,,Britain/India
+S048,The Tale of Jemima Puddle-Duck,Beatrix Potter,potter14814,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,杰迈玛水鸭的故事,,Britain
+S049,The Tale of Squirrel Nutkin,Beatrix Potter,potter14872,general,,"Exact edition/translator,age6-9,pronunciation and faithful-edit review pending",candidate_not_approved,en-US,松鼠纳特金的故事,,Britain
+S050,The Tongue-Cut Sparrow,Japanese tradition;YeiTheodoraOzaki edition,japan4018,general,,Tale identity and oldtranslation;violence/punishment review,candidate_not_approved,en-US,剪舌麻雀,The Tongue-Cut Sparrow,Japan
+S051,The Accomplished and Lucky Tea-Kettle,Japanese tradition;YeiTheodoraOzaki edition,japan4018,general,,Tale identity and oldtranslation;violence/punishment review,candidate_not_approved,en-US,分福茶釜,The Accomplished and Lucky Tea-Kettle,Japan
+S052,Ali Baba and the Forty Thieves,Arabian Nights;AndrewLang edition,arabian128,general,,"Locate actual story/cycle;missing in selected source stays missing,not modern film text",candidate_not_approved,en-US,阿里巴巴与四十大盗,Ali Baba;The Forty Thieves,Arabian/Persian tradition
+S053,The Voyages of Sindbad the Sailor,Arabian Nights;AndrewLang edition,arabian128,general,,"Locate actual story/cycle;missing in selected source stays missing,not modern film text",candidate_not_approved,en-US,辛巴达航海故事,Sindbad;Sinbad,Arabian/Persian tradition
+S054,The Fox and the Tiger,Chinese tradition;Wilhelm/Martens1921,chinese29939,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,狐假虎威,,China
+S055,Why Dog and Cat Are Enemies,Chinese tradition;Wilhelm/Martens1921,chinese29939,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,猫和狗为何结仇,,China
+S056,Notscha,Chinese tradition;Wilhelm/Martens1921,chinese29939,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,哪吒故事（古译本）,,China
+S057,The Ape Sun Wu Kung,Chinese tradition;Wilhelm/Martens1921,chinese29939,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,孙悟空故事（古译片段）,,China
+S058,The Lady of the Moon,Chinese tradition;Wilhelm/Martens1921,chinese29939,holiday,"Editorial association,not claim of narrativecalendar",Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,月宫仙女／嫦娥故事待核,,China
+S059,The Herd Boy and the Weaving Maiden,Chinese tradition;Wilhelm/Martens1921,chinese29939,holiday,"Editorial association,not claim of narrativecalendar",Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,牛郎织女,,China
+S060,The Proud Fox and the Crab,Chinese fables;MaryHayesDavis/Chow-Leung1908,chinese74897,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,狐狸与螃蟹,,China
+S061,The Two Mountains,Chinese fables;MaryHayesDavis/Chow-Leung1908,chinese74897,general,,Verify Chinese tale identity and translationchain;oldspelling/stereotypes/violence/religious assumptions review;notmodernretelling,candidate_not_approved,en-US,两座山（不可先认定为愚公移山）,,China

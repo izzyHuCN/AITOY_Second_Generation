@@ -1,0 +1,30 @@
+{
+  "id": "S052",
+  "segments": 93,
+  "failed_clauses": 4,
+  "full_text_coverage": false,
+  "native_seconds": 322.3666666666667,
+  "first_failures": [
+    {
+      "source_start": 324,
+      "source_end": 407,
+      "text": "Ali Baba was in the forest preparing to load his asses with the faggots he had cut,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 2147,
+      "source_end": 2244,
+      "text": "The captain of the troop resolved to find out who possessed the secret of entrance into his cave,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 3350,
+      "source_end": 3439,
+      "text": "she went and poured into the jars sufficient of the boiling oil to kill every man within.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    }
+  ]
+}

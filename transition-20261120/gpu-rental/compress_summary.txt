@@ -1,0 +1,41 @@
+m04641–m05284 GPU 微调/导出与 int8-int4 评测（历史快照）
+【任务】用户 m04642“已在同一页面下部署，开始吧”：在优云智算 RTX4090 实例 aitoy-a2（cpod-1xyo0rgjymup，14C/64GB，50GB，镜像 cuda132_torch2130_py312，¥2.15/h）完成 A2 OCSC 微调→评测→int4 导出；完成后再决定是否替换现役模型。不要关机；完成训练/导出并下载后删除实例。OCSC 仅 CC BY-NC-SA 4.0 非商用研究，不上传可保留数据的云。
+【访问方式（重要）】
+- 普通 SSH 仍被 117.50.190.229:25861 在 kex_exchange_identification 阶段 reset；规律是偶尔一次能成功（约每 15–30 分钟），随后立刻再连必 reset。不要频繁重试。
+- 现主要用 Compshare 控制台 Web Terminal（Playwright 已开 tab）：https://console.compshare.cn/light-gpu/console/resources → 登录按钮 → ttyd tab；用 page.keyboard.type 输入命令。
+- JupyterLab tab：https://8888-cpod-1xyo0rgjymup.pod.compshare.cn/lab/tree/root/aitoy/models 。文件下载：在 Jupyter 页面 fetch('/api/contents/root/aitoy/models/<file>?content=1') 取 base64 → Blob → a.download；Chrome 下载落在 C:\\Users\\26922\\.dsh\\profiles\\desktop\\.playwright-mcp\\（文件名会把下划线变连字符），再复制到目标目录。
+- 曾用 Jupyter token curl 直连失败（403，仅返回登录页）；不要再用 curl token 方案。
+【远程已完成】
+- 训练数据已解包：/root/aitoy/data/field，2.7G，32081 个 wav；train 26,099 条/19.64h，test 119 条/0.07h。
+- 训练环境：/root/aitoy/train 已 uv sync（torch 2.11.0+cu128、triton 3.6.0）。
+- 训练命令：cd /root/aitoy/train && PYTHONUNBUFFERED=1 uv run finetune.py --device cuda --steps 4000 --batch 24 --workers 8 --weights field=1.0 --eval-every 500 --ckpt-every 500；日志 /root/aitoy/train.log。
+- 训练结果（field test 119 clips，WER%）：step 0=85.83，500=70.47，1000=70.47，1500=64.57，2000=58.27，2500=52.36，4000=37.01；loss 4.952→1.408；dev-clean 显示 nan% (0 clips) 证明无 LibriSpeech 补丁生效。
+- 最终 checkpoint：/root/aitoy/data/train/runs/20261121-043245/model.pt（38MB）。
+- 导出链：export_onnx.py --win 1600 --cle 成功，ONNX 38.7MB，worst rel diff 8.18e-07，argmax agreement 1.0；mmrt_quant.py 成功（165 tensors，int8 .espdl 9.7M）；mmrt_export.py 成功 → citrinet256_int8.mmrt（9.4M，369 ops，370 tensors，output 272 ch/257 valid）。
+- mmrt_check_model.py 对 int8 三 clips（test_00019220_6001/test_00028110_6002/test_00022720_6003）347 tensors 全 0 differ、logits BIT-EXACT；transcripts 与 PPQ 完全一致。
+- mmrt C 源已上传到 /root/aitoy/mmrt（40KB tar，来自 vendored babytalk/mmrt）。
+【关键路径陷阱】
+- citrinet.py:31：设 CITRINET_CKPT 时 MODELS = Path(CKPT).parent/"export"，所以导出产物在 /root/aitoy/data/train/runs/20261121-043245/export/mmrt/，不是 /root/aitoy/export/mmrt/。
+- mmrt_check_model.py:19-21：ROOT=/root/aitoy，LIB=/root/aitoy/mmrt/build/libmmrt.so，MODEL=MMRT/citrinet256_int8.mmrt；必须先 mkdir -p /root/aitoy/mmrt/build。默认 clips 是 me-hello-world 等，ref 不存在；必须显式传 test_00019220_6001 等。
+- field_eval.py:33 模型路径固定 /root/aitoy/models/citrinet256_{int8,int4}.mmrt；需把导出物复制到该目录。line 50 原为 r["speaker"]，已用 python3 改成 r.get("speaker","human")；line 204 仍用 r['id']，会在打印表格后 KeyError 崩溃，TSV 未生成。
+【评测结果（field test 119 clips，整段单次，WER%）】
+| 模型 | WER |
+|---|---|
+| fine-tuned float | 37.0 |
+| 新 int8 mmrt | 50.0 |
+| 新 int4 GPTQ (cb4_gptq16) | 64.2 |
+| 现役 int4（旧，零样本） | 86.9 |
+- int4 校准：165 input tensors，128 clips，198s；rel_weight_err 0.1958，bias_clipped 0；subset test-clean[::4]（30 clips）WER 77.083。
+- 结论：微调把 float 从 85.8 降到 37.0；int8 只损失 13 点（50.0），int4 损失 27 点（64.2）。int4 量化损伤过大，**int8 明显优于 int4**；但 int8 计算量约 2×，需板端 RTF 实测后再定。README 说 int8 需要 10MB model partition，int4 6MB；当前板 partition 是否可扩需确认。
+- int4 可尝试 `--keep-io`（首层 1x1 + CTC decoder 保 int8）或更多校准；尚未跑。`int4_gptq.py` 输出文件名 citrinet256_cb4_gptq16.mmrt。
+【已下载到本机（重要产物）】
+- C:\\AITOY_NEW\\Second_Generation\\transition-20261120\\gpu-rental\\download\\citrinet256_int8.mmrt，9,775,936 B，SHA256 02BB91FFD5A191CB8AF9F6E9597797D395F0F36367BB9A03A1471C7B7110A512。
+- 同目录 citrinet256_int4.mmrt，9,775,936 B，SHA256 8938ABDDBE022A1DA752227D58771668A71E15433DFEC4E555C5CAAF68D68319。
+- 两文件大小相同但 hash 不同（codebook 格式，正常）。
+【远程仍保留】实例运行中，/root/aitoy 全套（checkpoint、export、models、mmrt）。尚未删除；用户付费 ¥2.15/h。删除前要确认模型已下载、报告已写。
+【待办】
+1) 在板端（ESP32-S3）实测 int8 与 int4 的 RTF/内存/首字延迟；未获本轮启动指令不得开串口/烧录，需用户批准。
+2) 若 int8 RTF 不可接受，再试 int4 --keep-io / calib 256，或考虑 QAT；若 int8 可用则优先 int8。
+3) 把 A2 结果写入 transition-20261120 报告与 SOFTWARE_MASTER_PLAN；保留 OCSC 非商用限制。
+4) 清理实例（删除，不建快照）。
+Open objectives：①在 GPU 上完成 A2 微调/评测/int4 导出（已基本完成，剩板端验证与决策）（m04642）；②A1 受限语法/域内词表；③过后 20 轮/15 分钟真机与 S1-5；④LDC MyST/CSLU 仅作后续扩量备选。

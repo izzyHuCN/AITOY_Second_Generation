@@ -1,0 +1,203 @@
+{
+  "id": "S055",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 415,
+      "source_end": 529,
+      "text_sha256": "5e66a399714552b556deea12bfe9d2156d7a7c8549ac4439585d9132fba20206",
+      "protected_spans": [
+        [
+          5,
+          20,
+          "noun_chunk"
+        ],
+        [
+          26,
+          33,
+          "noun_chunk"
+        ],
+        [
+          53,
+          57,
+          "noun_chunk"
+        ],
+        [
+          75,
+          87,
+          "noun_chunk"
+        ],
+        [
+          88,
+          113,
+          "noun_chunk"
+        ],
+        [
+          9,
+          12,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 21,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 26,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 43,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 46,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 53,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 72,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 88,
+          "kind": "dependency_dobj"
+        }
+      ],
+      "tokens": [
+        [
+          "Then",
+          "advmod",
+          "ADV",
+          "took"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "animals"
+        ],
+        [
+          "two",
+          "nummod",
+          "NUM",
+          "animals"
+        ],
+        [
+          "animals",
+          "nsubj",
+          "NOUN",
+          "took"
+        ],
+        [
+          "took",
+          "ROOT",
+          "VERB",
+          "took"
+        ],
+        [
+          "counsel",
+          "dobj",
+          "NOUN",
+          "took"
+        ],
+        [
+          "together",
+          "advmod",
+          "ADV",
+          "took"
+        ],
+        [
+          "as",
+          "prep",
+          "ADP",
+          "took"
+        ],
+        [
+          "to",
+          "prep",
+          "ADP",
+          "as"
+        ],
+        [
+          "how",
+          "advmod",
+          "SCONJ",
+          "restore"
+        ],
+        [
+          "they",
+          "nsubj",
+          "PRON",
+          "restore"
+        ],
+        [
+          "might",
+          "aux",
+          "AUX",
+          "restore"
+        ],
+        [
+          "restore",
+          "pcomp",
+          "VERB",
+          "to"
+        ],
+        [
+          "to",
+          "prep",
+          "ADP",
+          "restore"
+        ],
+        [
+          "their",
+          "poss",
+          "PRON",
+          "owners"
+        ],
+        [
+          "owners",
+          "pobj",
+          "NOUN",
+          "to"
+        ],
+        [
+          "their",
+          "poss",
+          "PRON",
+          "fortune"
+        ],
+        [
+          "former",
+          "amod",
+          "ADJ",
+          "fortune"
+        ],
+        [
+          "good",
+          "amod",
+          "ADJ",
+          "fortune"
+        ],
+        [
+          "fortune",
+          "dobj",
+          "NOUN",
+          "restore"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "took"
+        ]
+      ]
+    }
+  ]
+}

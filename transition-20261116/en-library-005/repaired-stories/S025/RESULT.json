@@ -1,0 +1,44 @@
+{
+  "id": "S025",
+  "segments": 533,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 1821.4279999999999,
+  "first_failures": [
+    {
+      "source_start": 6299,
+      "source_end": 6382,
+      "text": "from the Sultan proclaimed that everyone was to stay at home and close his shutters",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 16969,
+      "source_end": 17059,
+      "text": "He knew that the poor tailor's son could only have accomplished this by means of the lamp,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 85
+    },
+    {
+      "source_start": 17150,
+      "source_end": 17241,
+      "text": "As he passed through the town he heard people talking everywhere about a marvellous palace.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 85
+    },
+    {
+      "source_start": 18136,
+      "source_end": 18228,
+      "text": "\"who can help laughing to see an old fool offering to exchange fine new lamps for old ones?\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 21568,
+      "source_end": 21680,
+      "text": "That morning the princess rose earlier than she had done since she had been carried into Africa by the magician,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 109
+    }
+  ]
+}

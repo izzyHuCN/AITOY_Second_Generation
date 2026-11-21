@@ -1,0 +1,51 @@
+{
+  "id": "S003",
+  "segments": 3424,
+  "failed_clauses": 34,
+  "full_text_coverage": false,
+  "native_seconds": 10556.981333333333,
+  "first_failures": [
+    {
+      "source_start": 3501,
+      "source_end": 3585,
+      "text": "no man or woman ever once in all his life inquired the way to such and such a place,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    },
+    {
+      "source_start": 5654,
+      "source_end": 5741,
+      "text": "who came upon him so quickly that this was the first intimation he had of his approach.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 11781,
+      "source_end": 11879,
+      "text": "\"Under the impression that they scarcely furnish Christian cheer of mind or body to the multitude,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 13373,
+      "source_end": 13457,
+      "text": "whose gruff old bell was always peeping slily down at Scrooge out of a Gothic window",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 14250,
+      "source_end": 14363,
+      "text": "with which it was next to impossible to believe that such dull principles as bargain and sale had anything to do.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 116
+    },
+    {
+      "source_start": 14427,
+      "source_end": 14523,
+      "text": "gave orders to his fifty cooks and butlers to keep Christmas as a Lord Mayor's household should;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    }
+  ]
+}

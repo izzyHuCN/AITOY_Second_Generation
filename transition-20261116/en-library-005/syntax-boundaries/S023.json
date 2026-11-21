@@ -1,0 +1,193 @@
+{
+  "id": "S023",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 288,
+      "source_end": 390,
+      "text_sha256": "d67255b110251d2b6b5fe17b31be6b9d0a46c0a59ce83a5a98470b89658bf985",
+      "protected_spans": [
+        [
+          0,
+          8,
+          "noun_chunk"
+        ],
+        [
+          12,
+          39,
+          "noun_chunk"
+        ],
+        [
+          62,
+          70,
+          "noun_chunk"
+        ],
+        [
+          75,
+          78,
+          "noun_chunk"
+        ],
+        [
+          86,
+          94,
+          "noun_chunk"
+        ],
+        [
+          90,
+          94,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 9,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 56,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 62,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 71,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 79,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 86,
+          "kind": "dependency_dobj"
+        }
+      ],
+      "tokens": [
+        [
+          "The",
+          "det",
+          "DET",
+          "idea"
+        ],
+        [
+          "idea",
+          "nsubj",
+          "NOUN",
+          "amused"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "idea"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "insignificant"
+        ],
+        [
+          "insignificant",
+          "amod",
+          "ADJ",
+          "creature"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "creature"
+        ],
+        [
+          "creature",
+          "nsubj",
+          "NOUN",
+          "being"
+        ],
+        [
+          "ever",
+          "advmod",
+          "ADV",
+          "being"
+        ],
+        [
+          "being",
+          "pcomp",
+          "AUX",
+          "of"
+        ],
+        [
+          "able",
+          "acomp",
+          "ADJ",
+          "being"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "do"
+        ],
+        [
+          "do",
+          "xcomp",
+          "VERB",
+          "able"
+        ],
+        [
+          "anything",
+          "dobj",
+          "PRON",
+          "do"
+        ],
+        [
+          "for",
+          "prep",
+          "ADP",
+          "do"
+        ],
+        [
+          "him",
+          "pobj",
+          "PRON",
+          "for"
+        ],
+        [
+          "amused",
+          "ROOT",
+          "VERB",
+          "amused"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "Lion"
+        ],
+        [
+          "Lion",
+          "dobj",
+          "PROPN",
+          "amused"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "much"
+        ],
+        [
+          "much",
+          "advmod",
+          "ADV",
+          "amused"
+        ]
+      ]
+    }
+  ]
+}

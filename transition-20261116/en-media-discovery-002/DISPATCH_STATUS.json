@@ -1,0 +1,16 @@
+{
+  "task": "EN-MEDIA-DISCOVERY-002",
+  "status": "prepared_waiting_user_relay",
+  "actually_dispatched": false,
+  "new_chat_created": false,
+  "workers": 4,
+  "group_sizes": {
+    "g1": 20,
+    "g2": 20,
+    "g3": 20,
+    "g4": 19
+  },
+  "input_files": 9,
+  "freeze_SHA256": "71f56f3279ab41d7f72f6e3342bb2ccd3a2b6c976688ddc6c5e0d774012d5360",
+  "output_dir": "C:/AITOY_NEW/Second_Generation/harness/en-media-discovery-002"
+}

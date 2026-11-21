@@ -1,0 +1,30 @@
+{
+  "id": "S005",
+  "segments": 182,
+  "failed_clauses": 22,
+  "full_text_coverage": false,
+  "native_seconds": 577.7093333333333,
+  "first_failures": [
+    {
+      "source_start": 87,
+      "source_end": 284,
+      "text": "Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one's cheeks burned with the silent imputation of parsimony that such close dealing implied.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 199
+    },
+    {
+      "source_start": 1009,
+      "source_end": 1094,
+      "text": "Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 1096,
+      "source_end": 1226,
+      "text": "The “Dillingham” had been flung to the breeze during a former period of prosperity when its possessor was being paid $30 per week.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 141
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "S007",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 10290,
+      "source_end": 10378,
+      "text_sha256": "44ddfa3d208d72a5b2eec16b07ae004b176d0fb20b01a71b127acb732252f341",
+      "protected_spans": [
+        [
+          5,
+          13,
+          "noun_chunk"
+        ],
+        [
+          38,
+          49,
+          "noun_chunk"
+        ],
+        [
+          60,
+          70,
+          "noun_chunk"
+        ],
+        [
+          84,
+          87,
+          "noun_chunk"
+        ],
+        [
+          53,
+          56,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 35,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 50,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 57,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 71,
+          "kind": "dependency_acl"
+        }
+      ],
+      "tokens": [
+        [
+          "that",
+          "mark",
+          "SCONJ",
+          "was"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "door"
+        ],
+        [
+          "door",
+          "nsubj",
+          "NOUN",
+          "was"
+        ],
+        [
+          "was",
+          "auxpass",
+          "AUX",
+          "closed"
+        ],
+        [
+          "not",
+          "neg",
+          "PART",
+          "closed"
+        ],
+        [
+          "quite",
+          "advmod",
+          "ADV",
+          "closed"
+        ],
+        [
+          "closed",
+          "ROOT",
+          "ADJ",
+          "closed"
+        ],
+        [
+          "in",
+          "prep",
+          "ADP",
+          "closed"
+        ],
+        [
+          "consequence",
+          "pobj",
+          "NOUN",
+          "in"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "consequence"
+        ],
+        [
+          "one",
+          "pobj",
+          "NUM",
+          "of"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "one"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "hinges"
+        ],
+        [
+          "hinges",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "having",
+          "aux",
+          "AUX",
+          "given"
+        ],
+        [
+          "given",
+          "acl",
+          "VERB",
+          "hinges"
+        ],
+        [
+          "way",
+          "dobj",
+          "NOUN",
+          "given"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "closed"
+        ]
+      ]
+    },
+    {
+      "source_start": 18631,
+      "source_end": 18720,
+      "text_sha256": "3d95d334b5bd029d25306affda5be51a9c7fa25899c637fe496fab3a93fc3475",
+      "protected_spans": [
+        [
+          8,
+          10,
+          "noun_chunk"
+        ],
+        [
+          19,
+          22,
+          "noun_chunk"
+        ],
+        [
+          47,
+          63,
+          "noun_chunk"
+        ],
+        [
+          68,
+          77,
+          "noun_chunk"
+        ],
+        [
+          85,
+          88,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 11,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 19,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 23,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 47,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 68,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 78,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "because",
+          "mark",
+          "SCONJ",
+          "enabled"
+        ],
+        [
+          "it",
+          "nsubj",
+          "PRON",
+          "enabled"
+        ],
+        [
+          "enabled",
+          "ROOT",
+          "VERB",
+          "enabled"
+        ],
+        [
+          "him",
+          "dobj",
+          "PRON",
+          "enabled"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "enjoy"
+        ],
+        [
+          "enjoy",
+          "xcomp",
+          "VERB",
+          "enabled"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "much"
+        ],
+        [
+          "much",
+          "advmod",
+          "ADV",
+          "better"
+        ],
+        [
+          "better",
+          "advmod",
+          "ADJ",
+          "enjoy"
+        ],
+        [
+          "all",
+          "predet",
+          "DET",
+          "pleasure"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "pleasure"
+        ],
+        [
+          "pleasure",
+          "dobj",
+          "NOUN",
+          "enjoy"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "pleasure"
+        ],
+        [
+          "happiness",
+          "conj",
+          "NOUN",
+          "pleasure"
+        ],
+        [
+          "around",
+          "prep",
+          "ADP",
+          "pleasure"
+        ],
+        [
+          "him",
+          "pobj",
+          "PRON",
+          "around"
+        ],
+        [
+          ";",
+          "punct",
+          "PUNCT",
+          "enabled"
+        ]
+      ]
+    }
+  ]
+}

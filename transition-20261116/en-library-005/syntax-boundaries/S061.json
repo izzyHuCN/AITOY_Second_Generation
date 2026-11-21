@@ -1,0 +1,184 @@
+{
+  "id": "S061",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 2727,
+      "source_end": 2824,
+      "text_sha256": "0a016f044aefc9f68e7157329de8480d4260108d4b0c6daaa5ec75e290db3a14",
+      "protected_spans": [
+        [
+          0,
+          3,
+          "noun_chunk"
+        ],
+        [
+          15,
+          33,
+          "noun_chunk"
+        ],
+        [
+          42,
+          54,
+          "noun_chunk"
+        ],
+        [
+          60,
+          96,
+          "noun_chunk"
+        ],
+        [
+          60,
+          82,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 10,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 15,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 34,
+          "kind": "dependency_acl"
+        },
+        {
+          "offset": 39,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 55,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "You",
+          "nsubj",
+          "PRON",
+          "have"
+        ],
+        [
+          "shall",
+          "aux",
+          "AUX",
+          "have"
+        ],
+        [
+          "have",
+          "ROOT",
+          "VERB",
+          "have"
+        ],
+        [
+          "this",
+          "det",
+          "DET",
+          "fan"
+        ],
+        [
+          "wonderful",
+          "amod",
+          "ADJ",
+          "fan"
+        ],
+        [
+          "fan",
+          "dobj",
+          "NOUN",
+          "have"
+        ],
+        [
+          "made",
+          "acl",
+          "VERB",
+          "fan"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "made"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "feathers"
+        ],
+        [
+          "feathers",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "from",
+          "prep",
+          "ADP",
+          "have"
+        ],
+        [
+          "one",
+          "compound",
+          "NUM",
+          "hundred"
+        ],
+        [
+          "hundred",
+          "nummod",
+          "NUM",
+          "birds"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "hundred"
+        ],
+        [
+          "twenty",
+          "conj",
+          "NUM",
+          "hundred"
+        ],
+        [
+          "San",
+          "compound",
+          "PROPN",
+          "Chi"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "Chi"
+        ],
+        [
+          "Chi",
+          "compound",
+          "PROPN",
+          "birds"
+        ],
+        [
+          "birds",
+          "pobj",
+          "NOUN",
+          "from"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "have"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "task": "EN-HOLIDAY-VERIFY-001",
+  "files": [
+    {
+      "path": "english/acquire.py",
+      "bytes": 2074,
+      "sha256": "25629d06d13252a720140569f599d38e013862b9fa13c5d8bbf83f0feda62920"
+    },
+    {
+      "path": "english/audio_loop.py",
+      "bytes": 5998,
+      "sha256": "7658f6e6b7ebf1fb9109018bf9f8fbb82fda57cdeb055b9ac2b5762937846978"
+    },
+    {
+      "path": "english/bounded_tts.py",
+      "bytes": 1941,
+      "sha256": "ff08b6902d49a954f1920bf9aff964571711c62e8e7dd1c3e01c681eb7f3e076"
+    },
+    {
+      "path": "english/build/babytalk_host.dll",
+      "bytes": 2042368,
+      "sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+    },
+    {
+      "path": "english/build.py",
+      "bytes": 2796,
+      "sha256": "1e91ff95a75c55fb7e91e17e555d49910b800b76550abcdc656542f3a1014463"
+    },
+    {
+      "path": "english/build_holiday_content.py",
+      "bytes": 9440,
+      "sha256": "0c9e87866e77f5dbb9822cc09b712b698fc80b2c16e4f00cd34d626b20899757"
+    },
+    {
+      "path": "english/calibrate_wake.py",
+      "bytes": 4058,
+      "sha256": "eed5aeac6eb155c389e20678f5d971409860d2871466e2ce13b2bac3f446182c"
+    },
+    {
+      "path": "english/checks.py",
+      "bytes": 21197,
+      "sha256": "34bab219927c110fae14aa235cef11a0a10bcd0ff57c39af2243c8418b80b63a"
+    },
+    {
+      "path": "english/content_preflight.py",
+      "bytes": 2396,
+      "sha256": "7fc567a1262b96e3c926b2a77ba3b6e3f3e3ed8d986bf6c9840369fc3a6fd7c6"
+    },
+    {
+      "path": "english/CORE_INTERFACES.md",
+      "bytes": 1939,
+      "sha256": "7ed3785f330c548d3ee3b937820d7d8b143f57a991debf435a9b6acd9a778be3"
+    },
+    {
+      "path": "english/demo.py",
+      "bytes": 7657,
+      "sha256": "c3886b9c57da0dd7c7f66cc6a4dc615ed8a75ce074a654d130440a21a6519fbf"
+    },
+    {
+      "path": "english/ENGINEERING_REPORT.md",
+      "bytes": 4822,
+      "sha256": "59b846f1b140ad751b30b37d1fb061512fa9a2a486f03d43d93e3cce8779bdbb"
+    },
+    {
+      "path": "english/engines.py",
+      "bytes": 4822,
+      "sha256": "099e6f1c29ad09f1bbfc717046372361d28d9e1c6113f0ae28e7c9c828c30734"
+    },
+    {
+      "path": "english/event_log.py",
+      "bytes": 1705,
+      "sha256": "822b3ed435f6cd8aa4a8d5fe54f785796fb5e66d98baff2d5dc82e901b1de1e9"
+    },
+    {
+      "path": "english/FROZEN_MANIFEST.json",
+      "bytes": 16678,
+      "sha256": "7f376df81728781f98301a9f26b794f824668f151a80e27829f6a4e8486625c0"
+    },
+    {
+      "path": "english/generate_music.py",
+      "bytes": 4541,
+      "sha256": "1372bc3590313d6f9dcca17253ced3df8f91f454d840542daf003ef043d83de8"
+    },
+    {
+      "path": "english/HARDWARE_LINKS.md",
+      "bytes": 11061,
+      "sha256": "cc63bb1b51d5a4cd8e6f836ae322f1ebee4c5fee51eb5c6c12a7c70e14800a16"
+    },
+    {
+      "path": "english/holiday_app.py",
+      "bytes": 3491,
+      "sha256": "35a69cad4cda1605ee6f317eec350161eb69bd250d60c3cf36055329cb7380e6"
+    },
+    {
+      "path": "english/holiday_audio.py",
+      "bytes": 4687,
+      "sha256": "946452176dded4b6b32b442a34feaa9449cc83e8659ab1d02866d4ad09ba9c1d"
+    },
+    {
+      "path": "english/holiday_cards.py",
+      "bytes": 1941,
+      "sha256": "13463ce8d042072cb1fa824e3a13d3b6d7c7612f64db1521e383ab57ba72a34c"
+    },
+    {
+      "path": "english/holiday_checks.py",
+      "bytes": 15053,
+      "sha256": "76aa46e355554df2bb02c000cc7daa7c2e87b1f4a91f21ac86738e31ed66b7ae"
+    },
+    {
+      "path": "english/holiday_controls.py",
+      "bytes": 2872,
+      "sha256": "21efdd550f173fba5e759f5f5e5a5c4ee3faf4838d9781fdffae53e3f5ba89a4"
+    },
+    {
+      "path": "english/holiday_dialogue.py",
+      "bytes": 10594,
+      "sha256": "fbe54a6a436fb903708c81ca919d820ee7d1a9dbbf18026a5405650f4e6cfa9c"
+    },
+    {
+      "path": "english/holiday_runtime.py",
+      "bytes": 6700,
+      "sha256": "94c4335cb5c047055a4915a9585a85d276a8e3e53dcbcc493ebf6ccc14d38f8d"
+    },
+    {
+      "path": "english/make_library.py",
+      "bytes": 4788,
+      "sha256": "dd699e002e27d6b61fd69f06850b3b6697c9778b151271c00bbe50fb0dcd42dd"
+    },
+    {
+      "path": "english/models/citrinet256_int4.mmrt",
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47"
+    },
+    {
+      "path": "english/native/bounded_sink.c",
+      "bytes": 2372,
+      "sha256": "b1cf780dba87caee74168a93beae8448af0b345047dd9231b541746d7ba70d01"
+    },
+    {
+      "path": "english/native/host_engine.c",
+      "bytes": 4092,
+      "sha256": "00b7bc0fcfe9824957c03fbfeae8fb7e710e0994c0f85617327fcf1e8616565e"
+    },
+    {
+      "path": "english/native/sanotts-src/__init__.py",
+      "bytes": 7537,
+      "sha256": "28c14ca7e307f326a4d1aa477091f5150b5ceba86ccec0cb8cbefa9807d14a31"
+    },
+    {
+      "path": "english/native/sanotts-src/nano_lex_g2p.c",
+      "bytes": 136113,
+      "sha256": "de65f16d1b0163baf89615401758353f75554a9ecc6d93e7778327a47310a0e4"
+    },
+    {
+      "path": "english/native/sanotts-src/nano_lex_g2p.h",
+      "bytes": 5841,
+      "sha256": "f5128459269078ad1436e9a6ea2996c5669316566091b0e22915fc70dabdfe9d"
+    },
+    {
+      "path": "english/native/sanotts-src/nano_lex_tables.c",
+      "bytes": 3499013,
+      "sha256": "333d1ddc97b7b75fdf1666af5c6d7e887b62cd81b67dba99eafb849f1d967b12"
+    },
+    {
+      "path": "english/native/sanotts-src/nano_lex_tables.h",
+      "bytes": 8668,
+      "sha256": "695c35ce15c58efeda699cb6a87ec09cf5e59c243ed547d4bde99da3f9a9c3e6"
+    },
+    {
+      "path": "english/native/sanotts-src/nano_q8_meta.h",
+      "bytes": 6317,
+      "sha256": "bcfd0a68ccdd6cb97d268d4a79efed4eb72ed0d669ae5f656872fe0c621b1fa6"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts.cpp",
+      "bytes": 31855,
+      "sha256": "3db1fcd20d956312e74de447ae556bd3abc418644015ee6632f3ca285550590d"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts.h",
+      "bytes": 8274,
+      "sha256": "7a6fe9c5a543530b0f1e61983fda5f36c50c10f3a38f10160f3c269f022ad757"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts_golden.c",
+      "bytes": 2420746,
+      "sha256": "af7904fc5be578c5351a1e089d4100f88d90f8714853dae1d62449231a3bf552"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts_golden.h",
+      "bytes": 2813,
+      "sha256": "3e8c5b9b1057651185c3c5a65d187ec2e60b853523ca1c43a0dba05f1b666998"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts_model_data.c",
+      "bytes": 1741454,
+      "sha256": "8fa8aacbc591d22c389ee0349937311afc41500724ec3a97cec8ce34bd3829b8"
+    },
+    {
+      "path": "english/native/sanotts-src/sanotts_model_data.h",
+      "bytes": 841,
+      "sha256": "5d5ad78a97e87472d9f938f995a3145985ba405eff502a9228aab9995a05c76a"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_arch.h",
+      "bytes": 839,
+      "sha256": "cab84f0fc32070b6d556222be23b7b4f91dc7e2c43f399cdec1627d4ed00693a"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_kernels_esp32s3.c",
+      "bytes": 5102,
+      "sha256": "bbe3d93cc202da1ba9941970f76eab6b6c173b37323c3c6ff5ff468fcc332fb1"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_kernels_ref.c",
+      "bytes": 1491,
+      "sha256": "b318fcdb80c3057913eef427de7110ec49ac97d7330421dfeb4376ad5a3ef603"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_matvec_esp32s3_asm.c",
+      "bytes": 6951,
+      "sha256": "fee80b46c660f56cbc6e4e26ada6d6ef27e083bbcdf87796a72b0df28f576701"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_nano.c",
+      "bytes": 102177,
+      "sha256": "d3c3f2068a8e0311d57b658b7fc6db505573e7b8f048df442949f8ac16980a42"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_nano.h",
+      "bytes": 2652,
+      "sha256": "59749fba949e52e9e6d6b66bbac818ea43813e367edbc04990d04481ae192ea6"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_port.h",
+      "bytes": 2607,
+      "sha256": "ea50294bb811b0cbef74796300ae419e3ccbf713ec0a94a393cdec3f25ad796d"
+    },
+    {
+      "path": "english/native/sanotts-src/snt_port_esphome.c",
+      "bytes": 1808,
+      "sha256": "54d6bacf3cac5d17e7e6630337a2ff7eb0e0a2a3b1af104ad5086bd5cbafb7da"
+    },
+    {
+      "path": "english/native/shims/esp_heap_caps.h",
+      "bytes": 484,
+      "sha256": "8ede443e24bc7038e42ffd8ea5b7e0be9eac08c3d9f9131120217b015fae4e13"
+    },
+    {
+      "path": "english/native/shims/esp_timer.h",
+      "bytes": 232,
+      "sha256": "f892200d3d8389c3bf51ebbe873a7e19e8d41745dd263ed5072cd39f151c2270"
+    },
+    {
+      "path": "english/native/shims/sdkconfig.h",
+      "bytes": 82,
+      "sha256": "1375c4cc8ea0dec9e2c564a485117237c2039bcf7d55c878d8e1c53fb8acc869"
+    },
+    {
+      "path": "english/probe_audio.py",
+      "bytes": 2254,
+      "sha256": "0161aa7ae6c5bfcfcfce53895b0f7c57eb4c4668186c7e80bf288ba428eafbf4"
+    },
+    {
+      "path": "english/README.md",
+      "bytes": 6892,
+      "sha256": "bd1a8f9d16d62cb07b3ff30d178a4b8b2c6b63035ccda812595d4e089ba32867"
+    },
+    {
+      "path": "english/requirements-lock.txt",
+      "bytes": 60,
+      "sha256": "c770f9b7cbfdb7277a60ece6b096dc016ee9f1ee1f2986395449a35380df32ea"
+    },
+    {
+      "path": "english/router.py",
+      "bytes": 9556,
+      "sha256": "c353cdfc74f81c66321e18526c91337e5689b5a96f1cf13a126b2d79cf829172"
+    },
+    {
+      "path": "english/run.ps1",
+      "bytes": 1161,
+      "sha256": "7a9dd857e562395253f9656b0e30a1cd90be9a8404e8e1907ea9c4a1d7fc7d48"
+    },
+    {
+      "path": "english/runtime_lock.py",
+      "bytes": 841,
+      "sha256": "8b30c5fb7b9e0822cef05087b2fd655c981e9b79bed3ea6e5d31c504cdaf6f5d"
+    },
+    {
+      "path": "english/session.py",
+      "bytes": 1090,
+      "sha256": "ac10bf511fa5fb46368b60ee0c5b865ebe945b28db4b60b8c874fdc1c392c5c2"
+    },
+    {
+      "path": "english/setup.ps1",
+      "bytes": 1479,
+      "sha256": "1edcd7298e26a6fa9547cc01f16d1c5c38517e04fe108e18ea84d5f8fd95e4a6"
+    },
+    {
+      "path": "english/SOURCE_HASHES.json",
+      "bytes": 560120,
+      "sha256": "8d553926ef17a4dd7e2f258752928f34f2f4e6cf16c7b649fa2f454af09cbea9"
+    },
+    {
+      "path": "english/speech_pipeline.py",
+      "bytes": 8176,
+      "sha256": "db9d23ac497e01fab027904528508045cc60ab620301b6dbde7acda55568e5aa"
+    },
+    {
+      "path": "english/tf-card/answers/animals/bee.txt",
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    {
+      "path": "english/tf-card/answers/animals/penguin.txt",
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    {
+      "path": "english/tf-card/answers/animals/spider.txt",
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    {
+      "path": "english/tf-card/answers/animals/whale.txt",
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    {
+      "path": "english/tf-card/answers/everyday/day.txt",
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    {
+      "path": "english/tf-card/answers/everyday/food.txt",
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    {
+      "path": "english/tf-card/answers/everyday/help.txt",
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    {
+      "path": "english/tf-card/answers/everyday/weather.txt",
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    {
+      "path": "english/tf-card/answers/feelings/angry.txt",
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    {
+      "path": "english/tf-card/answers/feelings/happy.txt",
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    {
+      "path": "english/tf-card/answers/feelings/sad.txt",
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    {
+      "path": "english/tf-card/answers/feelings/scared.txt",
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    {
+      "path": "english/tf-card/answers/identity/hello.txt",
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    {
+      "path": "english/tf-card/answers/identity/human.txt",
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    {
+      "path": "english/tf-card/answers/identity/name.txt",
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    {
+      "path": "english/tf-card/answers/identity/thanks.txt",
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    {
+      "path": "english/tf-card/answers/math/add.txt",
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    {
+      "path": "english/tf-card/answers/math/even.txt",
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    {
+      "path": "english/tf-card/answers/math/multiply.txt",
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    {
+      "path": "english/tf-card/answers/math/zero.txt",
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    {
+      "path": "english/tf-card/answers/space/earth.txt",
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    {
+      "path": "english/tf-card/answers/space/mars.txt",
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    {
+      "path": "english/tf-card/answers/space/moon.txt",
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    {
+      "path": "english/tf-card/answers/space/sun.txt",
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    {
+      "path": "english/tf-card/christmas/dialogue.json",
+      "bytes": 46908,
+      "sha256": "7bae0569cfb4af4164f4c50ca56e91b44a30328f50f3eb66eecbd57eaca74bba"
+    },
+    {
+      "path": "english/tf-card/christmas/manifest.json",
+      "bytes": 4626,
+      "sha256": "692f278c0ccfd3e41038df8967108af757aadc6abeb493089d77d41190c0e362"
+    },
+    {
+      "path": "english/tf-card/common/catalog.json",
+      "bytes": 2451,
+      "sha256": "b804dc266156ba6a03273c967018a471bc775ee374c935e9d6a8276001e3c9a7"
+    },
+    {
+      "path": "english/tf-card/common/music/pumpkin_garden.mp3",
+      "bytes": 2744108,
+      "sha256": "f79355e01e6f8e12013b6484f1022f2b010892ca6d0fb85bfec597683c8d0169"
+    },
+    {
+      "path": "english/tf-card/common/music/SCORES_AND_SOURCES.json",
+      "bytes": 44396,
+      "sha256": "87d46725d79b2b715135a743aa5b57c485684783e0856ae41cace263e3c65d5d"
+    },
+    {
+      "path": "english/tf-card/common/music/snowlight_parade.mp3",
+      "bytes": 3073196,
+      "sha256": "844efd81285e2b3efc071a069399bbcd64a25822e33fcf7ffa6973a25fb6b797"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/animals/bee.txt",
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/animals/penguin.txt",
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/animals/spider.txt",
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/animals/whale.txt",
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/everyday/day.txt",
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/everyday/food.txt",
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/everyday/help.txt",
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/everyday/weather.txt",
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/feelings/angry.txt",
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/feelings/happy.txt",
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/feelings/sad.txt",
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/feelings/scared.txt",
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/identity/hello.txt",
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/identity/human.txt",
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/identity/name.txt",
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/identity/thanks.txt",
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/math/add.txt",
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/math/even.txt",
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/math/multiply.txt",
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/math/zero.txt",
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/space/earth.txt",
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/space/mars.txt",
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/space/moon.txt",
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    {
+      "path": "english/tf-card/common/qa/answers/space/sun.txt",
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    },
+    {
+      "path": "english/tf-card/common/qa/index.json",
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    {
+      "path": "english/tf-card/common/qa/questions.json",
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    {
+      "path": "english/tf-card/common/stories/blue_scarf.segments.json",
+      "bytes": 18024,
+      "sha256": "3fab50b8285205d4ed75eeb4ef72d34b86f6c249de5e390500a6c97f67065162"
+    },
+    {
+      "path": "english/tf-card/common/stories/blue_scarf.txt",
+      "bytes": 1296,
+      "sha256": "d1b6199d0b93e266d0072e5781b52fd534639b427d8fc3624a491c4853a38af3"
+    },
+    {
+      "path": "english/tf-card/common/stories/kind_pumpkin.segments.json",
+      "bytes": 18044,
+      "sha256": "c529591726ce5355890e01cbf6247f9a3ab3d4f6329742085bffa5b7298968ce"
+    },
+    {
+      "path": "english/tf-card/common/stories/kind_pumpkin.txt",
+      "bytes": 1324,
+      "sha256": "3dfece77975eea6fdcb46d6f6985d487e256668f282d700fbbd4593d4df8aa33"
+    },
+    {
+      "path": "english/tf-card/common/stories/lantern_path.segments.json",
+      "bytes": 192354,
+      "sha256": "2fdae0d5480c9c33411ff90eb1ecfd383af722f45a786acb142bb4b49c6dad1a"
+    },
+    {
+      "path": "english/tf-card/common/stories/lantern_path.txt",
+      "bytes": 14355,
+      "sha256": "0848dfc3a6e5f4e10aeb5183012d85d3b39b749031bd4d6491ce61cbdefff589"
+    },
+    {
+      "path": "english/tf-card/common/stories/owl_bridge.segments.json",
+      "bytes": 17285,
+      "sha256": "db3d009819851ca58927cd4f70367c32a5812cfb9faa696009bf42b8eb5b3e71"
+    },
+    {
+      "path": "english/tf-card/common/stories/owl_bridge.txt",
+      "bytes": 1266,
+      "sha256": "e2c3f609d49dfa8e715934a6526582ed2f2d98dbe8828b045144919f22434410"
+    },
+    {
+      "path": "english/tf-card/halloween/dialogue.json",
+      "bytes": 46824,
+      "sha256": "e48ed194b7459ba136b4f6376efdabd2b4e247ab857278c95ff9aeeb48a3ac6f"
+    },
+    {
+      "path": "english/tf-card/halloween/manifest.json",
+      "bytes": 4626,
+      "sha256": "14b41a849fc94425b591b006a63242f076dbb4e106b3c6d3f046b32837aa42a2"
+    },
+    {
+      "path": "english/tf-card/index.json",
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    {
+      "path": "english/tf-card/questions.json",
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    {
+      "path": "english/tools/audio/ffmpeg.exe",
+      "bytes": 105674240,
+      "sha256": "f1dd57a9afb2893250fe3ea227899eb4779cbe8c2a2d0915761f2318a09140ca"
+    },
+    {
+      "path": "english/verify_holiday.py",
+      "bytes": 2530,
+      "sha256": "4a2ef1f794d9367a1d33f4bd05a692ca9f43a1ea0eae99037bb63f9f1a8084c3"
+    },
+    {
+      "path": "english/verify_holiday_independence.py",
+      "bytes": 5680,
+      "sha256": "c7f8e5a3d2d494274e913b34a3f1ba1209fae5f5d578d661763c709d39042c07"
+    },
+    {
+      "path": "english/verify_independence.py",
+      "bytes": 1890,
+      "sha256": "8c4cfde6708cfd045247758aa41184379863a03b49c1f65da3deb86c107cfd5a"
+    },
+    {
+      "path": "english/wake_gate.py",
+      "bytes": 1180,
+      "sha256": "6d76f66ace3b405c255d6c7c7b45a464fa887272b22c9cfa06211014aa9d75d5"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/ACCEPTANCE.md",
+      "bytes": 3386,
+      "sha256": "c734f55df5319cdb6a38497f7777766f175bc79588e075cb8540f9147fc1dfe4"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/independent_controls.py",
+      "bytes": 4415,
+      "sha256": "463af28fcc94c84bdc4097f99ace7762676c3304ef412a3650d6663f0bdc328d"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/independent_dialogue.py",
+      "bytes": 4297,
+      "sha256": "67164b13d142bb757392d93ff7001a31bb1b677055bd432e06d4ce8f6dc202ce"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/independent_native.py",
+      "bytes": 4098,
+      "sha256": "79993cf86c8c4796ac1d79847a8c130d18a7b9d6c9619dd789940f5234b5fb83"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/independent_pipeline.py",
+      "bytes": 5171,
+      "sha256": "6c6941a847157b1a69c00c8e3b79f871a6134b006cb6326ebc5198b0f07372d8"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/independent_runtime.py",
+      "bytes": 2436,
+      "sha256": "f90cefc303bec3d7c83c95214a625e7376d83994fe8e8832e152833d83532f92"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/mechanical_verify.py",
+      "bytes": 5856,
+      "sha256": "3ac3bd922b20478f8db8a9242bfaf851759fced0abf67e5a179dca69fe93180e"
+    },
+    {
+      "path": "transition-20261115/holiday-v1/review_paths.py",
+      "bytes": 671,
+      "sha256": "c2927647895a8fe7f911da9c5515cc0612b0f0c4a336a769d55941c615d24f8d"
+    },
+    {
+      "path": "transition-20261115/IMPLEMENTATION_ORDER.md",
+      "bytes": 7756,
+      "sha256": "dadb2494fdfa1d707b63fa19982456763ae497ad5c7c3928f5e85d061041cc59"
+    }
+  ],
+  "commands": [
+    [
+      "transition-20261115/holiday-v1/independent_controls.py",
+      "--out",
+      "{out}/controls"
+    ],
+    [
+      "transition-20261115/holiday-v1/independent_pipeline.py",
+      "--out",
+      "{out}/pipeline"
+    ],
+    [
+      "transition-20261115/holiday-v1/independent_native.py",
+      "--out",
+      "{out}/native"
+    ],
+    [
+      "transition-20261115/holiday-v1/independent_dialogue.py",
+      "--out",
+      "{out}/dialogue"
+    ],
+    [
+      "transition-20261115/holiday-v1/independent_runtime.py",
+      "--out",
+      "{out}/runtime"
+    ]
+  ],
+  "created_at": "2026-11-15T16:23:57.488392+08:00",
+  "content_accepted": false,
+  "S3_accepted": false
+}

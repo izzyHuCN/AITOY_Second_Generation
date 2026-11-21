@@ -1,0 +1,59 @@
+{
+  "task": "EN-STORY-004",
+  "passed": true,
+  "status": "mechanical_complete_pending_user_audible_review",
+  "first_failure": null,
+  "inputs": 257,
+  "before_mismatches": [],
+  "after_mismatches": [],
+  "frozen_sha256": "945e0013a91c46c64503a52805a9ba05138bc05483d4d089a2ccb3fae3cf2db9",
+  "runs": [
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_004.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks_004.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_004.py",
+        "--output-dir",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-story-004\\checks-001\\isolated-004"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "elapsed_s": 26.352821600004972,
+  "actual_microphone_ASR_quality_retested": false,
+  "GUI_audio_devices_serial_flash_used": false,
+  "actual_23min_audible_playback_accepted": false,
+  "S3_child_or_commercial_accepted": false
+}

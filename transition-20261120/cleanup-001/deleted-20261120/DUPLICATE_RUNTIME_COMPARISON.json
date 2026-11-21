@@ -1,0 +1,58 @@
+{
+  "summary": [
+    {
+      "label": "transition-20261117",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261117",
+      "files": 4420,
+      "bytes": 6941046746,
+      "mb": 6619.5
+    },
+    {
+      "label": "english/reports/en-holiday-freeze-check-001/independence/isolated-runtime",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\english\\reports\\en-holiday-freeze-check-001\\independence\\isolated-runtime",
+      "files": 60,
+      "bytes": 120138238,
+      "mb": 114.57
+    },
+    {
+      "label": "english/reports/en-holiday-final-check-002/independence/isolated-runtime",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\english\\reports\\en-holiday-final-check-002\\independence\\isolated-runtime",
+      "files": 60,
+      "bytes": 120138931,
+      "mb": 114.57
+    },
+    {
+      "label": "english/reports/en-holiday-frozen-check-003/independence/isolated-runtime",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\english\\reports\\en-holiday-frozen-check-003\\independence\\isolated-runtime",
+      "files": 60,
+      "bytes": 120139129,
+      "mb": 114.57
+    }
+  ],
+  "comparison": {
+    "english/reports/en-holiday-freeze-check-001/independence/isolated-runtime": {
+      "files": 60,
+      "identical_to": "english/reports/en-holiday-freeze-check-001/independence/isolated-runtime",
+      "diff": []
+    },
+    "english/reports/en-holiday-final-check-002/independence/isolated-runtime": {
+      "files": 60,
+      "identical_to": "english/reports/en-holiday-freeze-check-001/independence/isolated-runtime",
+      "diff": [
+        "PROBE_RESULT.json",
+        "holiday_dialogue.py",
+        "holiday_runtime.py"
+      ]
+    },
+    "english/reports/en-holiday-frozen-check-003/independence/isolated-runtime": {
+      "files": 60,
+      "identical_to": "english/reports/en-holiday-freeze-check-001/independence/isolated-runtime",
+      "diff": [
+        "PROBE_RESULT.json",
+        "holiday_app.py",
+        "holiday_dialogue.py",
+        "holiday_runtime.py"
+      ]
+    }
+  }
+}

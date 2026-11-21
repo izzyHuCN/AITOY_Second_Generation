@@ -1,0 +1,30 @@
+{
+  "id": "S051",
+  "segments": 47,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 167.28133333333332,
+  "first_failures": [
+    {
+      "source_start": 1110,
+      "source_end": 1204,
+      "text": "and the priest suddenly bethought him that it was a pity to throw the kettle away for nothing,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 1476,
+      "source_end": 1579,
+      "text": "and the priest was only too glad to close the bargain and be rid of his troublesome piece of furniture.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    },
+    {
+      "source_start": 2689,
+      "source_end": 2800,
+      "text": "so that no sooner had it shown its tricks in one place than it was time for them to keep some other engagement.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 113
+    }
+  ]
+}

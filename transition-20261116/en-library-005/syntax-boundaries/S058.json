@@ -1,0 +1,7 @@
+{
+  "id": "S058",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": []
+}

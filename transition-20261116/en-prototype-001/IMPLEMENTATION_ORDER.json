@@ -1,0 +1,22 @@
+{
+  "task": "EN-PROTOTYPE-001",
+  "created_at": "2026-11-16T15:09:10.812559+08:00",
+  "mode": "private_engineering_sample_not_commercial_release",
+  "commercial_licence_signoff_is_global_RnD_prerequisite": false,
+  "continue_independent_story_audio_pipeline_and_voice_work": true,
+  "commercial_rights_ledger": "retainpendingseparately;notchangedtopassedbyprototypeapproval",
+  "normal_acquisition_bases": [
+    "userprovidedfiles",
+    "normalpurchaseddownloads",
+    "artistoffereddownload",
+    "explicitpublicreuse licence"
+  ],
+  "no_payment_DRM_access_bypass_or_pirate_source": true,
+  "selected_artist_tracks_already_acquired": [
+    "M055",
+    "M056"
+  ],
+  "all81originalrecordings_downloaded": false,
+  "automatic_GUI_audio_or_flash": false,
+  "scope": "Realclassictextpreflight;full-fileimportandtechnicalqueue;normalacquisitionhandoffforothers"
+}

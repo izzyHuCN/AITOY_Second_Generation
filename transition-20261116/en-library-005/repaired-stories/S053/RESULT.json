@@ -1,0 +1,51 @@
+{
+  "id": "S053",
+  "segments": 1546,
+  "failed_clauses": 50,
+  "full_text_coverage": false,
+  "native_seconds": 5253.458666666666,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 95,
+      "text": "In the times of the Caliph Haroun-al-Raschid there lived in Bagdad a poor porter named Hindbad,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 96,
+      "source_end": 187,
+      "text": "who on a very hot day was sent to carry a heavy load from one end of the city to the other.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 1846,
+      "source_end": 1936,
+      "text": "and have hard work to get even enough bad barley bread to keep myself and my family alive,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 2428,
+      "source_end": 2517,
+      "text": "and feared that his unguarded words might have drawn upon him the displeasure of Sindbad,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 2712,
+      "source_end": 2802,
+      "text": "and urged him to obey the call so pressingly that at last the porter was obliged to yield.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 2846,
+      "source_end": 2930,
+      "text": "where a great company was seated round a table covered with all sorts of delicacies.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 87
+    }
+  ]
+}

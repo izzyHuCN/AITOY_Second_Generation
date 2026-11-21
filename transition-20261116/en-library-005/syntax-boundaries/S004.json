@@ -1,0 +1,700 @@
+{
+  "id": "S004",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 81,
+      "text_sha256": "fb7f71462aa936e491ca8b87935d4dcf6d038c9b9fbb14e439a45ba350a1c1f1",
+      "protected_spans": [
+        [
+          3,
+          11,
+          "noun_chunk"
+        ],
+        [
+          15,
+          21,
+          "noun_chunk"
+        ],
+        [
+          26,
+          34,
+          "noun_chunk"
+        ],
+        [
+          39,
+          57,
+          "noun_chunk"
+        ],
+        [
+          63,
+          81,
+          "noun_chunk"
+        ],
+        [
+          72,
+          81,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 12,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 26,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 39,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 58,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "In",
+          "ROOT",
+          "ADP",
+          "In"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "time"
+        ],
+        [
+          "time",
+          "pobj",
+          "NOUN",
+          "In"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "time"
+        ],
+        [
+          "swords",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "swords"
+        ],
+        [
+          "periwigs",
+          "conj",
+          "NOUN",
+          "swords"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "periwigs"
+        ],
+        [
+          "full",
+          "advmod",
+          "ADJ",
+          "skirted"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "skirted"
+        ],
+        [
+          "skirted",
+          "amod",
+          "VERB",
+          "coats"
+        ],
+        [
+          "coats",
+          "conj",
+          "NOUN",
+          "periwigs"
+        ],
+        [
+          "with",
+          "prep",
+          "ADP",
+          "time"
+        ],
+        [
+          "flowered",
+          "amod",
+          "VERB",
+          "lappets--"
+        ],
+        [
+          "lappets--",
+          "pobj",
+          "PROPN",
+          "with"
+        ]
+      ]
+    },
+    {
+      "source_start": 1544,
+      "source_end": 1636,
+      "text_sha256": "af880704abff1ad6a92f15c641c367931d9ebc2fca5ae62c7ddfd83e044de1dd",
+      "protected_spans": [
+        [
+          5,
+          20,
+          "noun_chunk"
+        ],
+        [
+          39,
+          68,
+          "noun_chunk"
+        ],
+        [
+          82,
+          91,
+          "noun_chunk"
+        ],
+        [
+          21,
+          30,
+          "phrasal_verb"
+        ],
+        [
+          73,
+          81,
+          "phrasal_verb"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 21,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 31,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 39,
+          "kind": "dependency_pobj"
+        },
+        {
+          "offset": 73,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 82,
+          "kind": "dependency_dobj"
+        }
+      ],
+      "tokens": [
+        [
+          "When",
+          "advmod",
+          "SCONJ",
+          "came"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "flakes"
+        ],
+        [
+          "snow",
+          "compound",
+          "NOUN",
+          "flakes"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "flakes"
+        ],
+        [
+          "flakes",
+          "nsubj",
+          "NOUN",
+          "came"
+        ],
+        [
+          "came",
+          "ROOT",
+          "VERB",
+          "came"
+        ],
+        [
+          "down",
+          "prt",
+          "ADP",
+          "came"
+        ],
+        [
+          "against",
+          "prep",
+          "ADP",
+          "came"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "panes"
+        ],
+        [
+          "small",
+          "amod",
+          "ADJ",
+          "panes"
+        ],
+        [
+          "leaded",
+          "amod",
+          "ADJ",
+          "panes"
+        ],
+        [
+          "window",
+          "compound",
+          "NOUN",
+          "panes"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "panes"
+        ],
+        [
+          "panes",
+          "pobj",
+          "NOUN",
+          "against"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "came"
+        ],
+        [
+          "shut",
+          "conj",
+          "VERB",
+          "came"
+        ],
+        [
+          "out",
+          "prt",
+          "ADP",
+          "shut"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "light"
+        ],
+        [
+          "light",
+          "dobj",
+          "NOUN",
+          "shut"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "came"
+        ]
+      ]
+    },
+    {
+      "source_start": 8128,
+      "source_end": 8210,
+      "text_sha256": "3c9fc2d68afae5a3b3f22c26d4a16e95b59c0b0c1114e9441a1d9888787803eb",
+      "protected_spans": [
+        [
+          3,
+          20,
+          "noun_chunk"
+        ],
+        [
+          24,
+          39,
+          "noun_chunk"
+        ],
+        [
+          40,
+          60,
+          "noun_chunk"
+        ],
+        [
+          65,
+          70,
+          "noun_chunk"
+        ],
+        [
+          24,
+          39,
+          "named_entity"
+        ],
+        [
+          65,
+          70,
+          "named_entity"
+        ],
+        [
+          75,
+          82,
+          "phrasal_verb"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 21,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 40,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 65,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 75,
+          "kind": "subject_predicate"
+        }
+      ],
+      "tokens": [
+        [
+          "In",
+          "prep",
+          "ADP",
+          "lay"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "tailor"
+        ],
+        [
+          "tailor",
+          "poss",
+          "NOUN",
+          "shop"
+        ],
+        [
+          "'s",
+          "case",
+          "PART",
+          "tailor"
+        ],
+        [
+          "shop",
+          "pobj",
+          "NOUN",
+          "In"
+        ],
+        [
+          "in",
+          "prep",
+          "ADP",
+          "shop"
+        ],
+        [
+          "Westgate",
+          "compound",
+          "PROPN",
+          "Street"
+        ],
+        [
+          "Street",
+          "pobj",
+          "PROPN",
+          "in"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "silk"
+        ],
+        [
+          "embroidered",
+          "amod",
+          "VERB",
+          "silk"
+        ],
+        [
+          "silk",
+          "nsubj",
+          "NOUN",
+          "lay"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "silk"
+        ],
+        [
+          "satin",
+          "conj",
+          "PROPN",
+          "silk"
+        ],
+        [
+          "lay",
+          "auxpass",
+          "AUX",
+          "cut"
+        ],
+        [
+          "cut",
+          "ROOT",
+          "VERB",
+          "cut"
+        ],
+        [
+          "out",
+          "prt",
+          "ADP",
+          "cut"
+        ]
+      ]
+    },
+    {
+      "source_start": 9501,
+      "source_end": 9630,
+      "text_sha256": "0c13198ac349d41bebe58dc0dc15625acf82cb336265f1d5602a95c35c0cad9d",
+      "protected_spans": [
+        [
+          5,
+          18,
+          "noun_chunk"
+        ],
+        [
+          23,
+          29,
+          "noun_chunk"
+        ],
+        [
+          34,
+          51,
+          "noun_chunk"
+        ],
+        [
+          55,
+          65,
+          "noun_chunk"
+        ],
+        [
+          71,
+          94,
+          "noun_chunk"
+        ],
+        [
+          103,
+          129,
+          "noun_chunk"
+        ],
+        [
+          55,
+          65,
+          "named_entity"
+        ],
+        [
+          111,
+          120,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 23,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 34,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 52,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 66,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 71,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 95,
+          "kind": "dependency_acl"
+        },
+        {
+          "offset": 103,
+          "kind": "dependency_dobj"
+        }
+      ],
+      "tokens": [
+        [
+          "From",
+          "prep",
+          "ADP",
+          "came"
+        ],
+        [
+          "all",
+          "predet",
+          "DET",
+          "roofs"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "roofs"
+        ],
+        [
+          "roofs",
+          "pobj",
+          "NOUN",
+          "From"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "roofs"
+        ],
+        [
+          "gables",
+          "conj",
+          "NOUN",
+          "roofs"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "gables"
+        ],
+        [
+          "old",
+          "amod",
+          "ADJ",
+          "houses"
+        ],
+        [
+          "wooden",
+          "amod",
+          "ADJ",
+          "houses"
+        ],
+        [
+          "houses",
+          "conj",
+          "NOUN",
+          "roofs"
+        ],
+        [
+          "in",
+          "prep",
+          "ADP",
+          "roofs"
+        ],
+        [
+          "Gloucester",
+          "pobj",
+          "PROPN",
+          "in"
+        ],
+        [
+          "came",
+          "ROOT",
+          "VERB",
+          "came"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "voices"
+        ],
+        [
+          "thousand",
+          "nummod",
+          "NUM",
+          "merry"
+        ],
+        [
+          "merry",
+          "compound",
+          "NOUN",
+          "voices"
+        ],
+        [
+          "voices",
+          "dobj",
+          "NOUN",
+          "came"
+        ],
+        [
+          "singing",
+          "acl",
+          "VERB",
+          "voices"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "rhymes--"
+        ],
+        [
+          "old",
+          "amod",
+          "ADJ",
+          "rhymes--"
+        ],
+        [
+          "Christmas",
+          "compound",
+          "PROPN",
+          "rhymes--"
+        ],
+        [
+          "rhymes--",
+          "dobj",
+          "NOUN",
+          "singing"
+        ]
+      ]
+    }
+  ]
+}

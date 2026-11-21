@@ -1,0 +1,30 @@
+{
+  "id": "S059",
+  "segments": 97,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 327.748,
+  "first_failures": [
+    {
+      "source_start": 1251,
+      "source_end": 1331,
+      "text": "Then round about him the Herd Boy saw forests of chrysophrase and trees of jade.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 4094,
+      "source_end": 4213,
+      "text": "But when he was quite near she took one of the long needles from her hair and drew a line with it right across the sky,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 119
+    },
+    {
+      "source_start": 4435,
+      "source_end": 4559,
+      "text": "then all the crows in the world of men come flying and form a bridge over which the Weaving Maiden crosses the Silver River.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 125
+    }
+  ]
+}

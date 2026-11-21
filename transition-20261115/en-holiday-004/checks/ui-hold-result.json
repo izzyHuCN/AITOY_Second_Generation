@@ -1,0 +1,19 @@
+{
+  "task": "EN-HOLIDAY-004",
+  "tests": 12,
+  "passed": false,
+  "failures": 1,
+  "errors": 0,
+  "evidence": {
+    "real_wall_headless_timer": {
+      "held_ms": 609,
+      "threshold_ms": 600,
+      "console_writer_deliberately_blocked": true,
+      "Tk_mouse_exercised": false,
+      "actual_UI_latency_accepted": false
+    }
+  },
+  "threshold_ms": 600,
+  "GUI_or_audio_opened": false,
+  "actual_mouse_hold_and_handfeel": "pending"
+}

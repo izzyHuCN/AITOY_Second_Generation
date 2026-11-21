@@ -1,0 +1,51 @@
+{
+  "id": "S011",
+  "segments": 875,
+  "failed_clauses": 10,
+  "full_text_coverage": false,
+  "native_seconds": 3027.190666666667,
+  "first_failures": [
+    {
+      "source_start": 6660,
+      "source_end": 6750,
+      "text": "In another year the second sister received permission to rise to the surface of the water,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 11400,
+      "source_end": 11517,
+      "text": "Then the old lady ordered eight great oysters to attach themselves to the tail of the princess to show her high rank.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 113
+    },
+    {
+      "source_start": 14887,
+      "source_end": 14972,
+      "text": "even she herself was obliged to be careful to avoid the beams and planks of the wreck",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 23068,
+      "source_end": 23163,
+      "text": "\"and as the foam of the sea I shall be driven about never again to hear the music of the waves,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 29110,
+      "source_end": 29201,
+      "text": "\"for after sunrise to-morrow I should not be able to help you till the end of another year.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 31692,
+      "source_end": 31796,
+      "text": "The steam that rose formed itself into such horrible shapes that no one could look at them without fear.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    }
+  ]
+}

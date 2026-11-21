@@ -1,0 +1,60 @@
+{
+  "task": "EN-HOLIDAY-003",
+  "status": "mechanical_complete_pending_user_UI_review",
+  "passed": true,
+  "new_frozen_manifest_sha256": "8f490b92ec734d5c4a586a135bbeba9a5b9677282041b5fa6582de8ee3010c4a",
+  "input_files": 150,
+  "before_mismatches": [],
+  "after_mismatches": [],
+  "elapsed_s": 7.097439799999847,
+  "runs": [
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_003.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_003.py",
+        "--output-dir",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-003\\frozen-verification\\independent-notice-runtime"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "actual_nano_prompts": true,
+  "actual_audio_played": false,
+  "microphone_opened": false,
+  "native_DLL_or_model_changed": false,
+  "on_off_voice_feature_user_confirmed": true,
+  "actual_UI_hold_handfeel": "pending"
+}

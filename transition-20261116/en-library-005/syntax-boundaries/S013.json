@@ -1,0 +1,377 @@
+{
+  "id": "S013",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 1793,
+      "source_end": 1886,
+      "text_sha256": "cf5188cb625ecdcf2ce6cb1095c12773ce6bcfe3e1ce5660210be1332503a44f",
+      "protected_spans": [
+        [
+          5,
+          7,
+          "noun_chunk"
+        ],
+        [
+          19,
+          49,
+          "noun_chunk"
+        ],
+        [
+          54,
+          60,
+          "noun_chunk"
+        ],
+        [
+          65,
+          73,
+          "noun_chunk"
+        ],
+        [
+          74,
+          78,
+          "noun_chunk"
+        ],
+        [
+          23,
+          28,
+          "named_entity"
+        ],
+        [
+          29,
+          32,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 8,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 15,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 54,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 65,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 74,
+          "kind": "dependency_relcl"
+        }
+      ],
+      "tokens": [
+        [
+          "Then",
+          "advmod",
+          "ADV",
+          "bought"
+        ],
+        [
+          "he",
+          "nsubj",
+          "PRON",
+          "bought"
+        ],
+        [
+          "bought",
+          "ROOT",
+          "VERB",
+          "bought"
+        ],
+        [
+          "for",
+          "prep",
+          "ADP",
+          "bought"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "two"
+        ],
+        [
+          "first",
+          "amod",
+          "ADJ",
+          "two"
+        ],
+        [
+          "two",
+          "nummod",
+          "NUM",
+          "clothes"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "clothes"
+        ],
+        [
+          "fine",
+          "amod",
+          "ADJ",
+          "clothes"
+        ],
+        [
+          "clothes",
+          "pobj",
+          "NOUN",
+          "for"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "clothes"
+        ],
+        [
+          "pearls",
+          "conj",
+          "NOUN",
+          "clothes"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "clothes"
+        ],
+        [
+          "diamonds",
+          "conj",
+          "NOUN",
+          "clothes"
+        ],
+        [
+          "they",
+          "nsubj",
+          "PRON",
+          "asked"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "asked"
+        ],
+        [
+          "asked",
+          "relcl",
+          "VERB",
+          "clothes"
+        ],
+        [
+          "for",
+          "prep",
+          "ADP",
+          "asked"
+        ],
+        [
+          ":",
+          "punct",
+          "PUNCT",
+          "bought"
+        ]
+      ]
+    },
+    {
+      "source_start": 7785,
+      "source_end": 7876,
+      "text_sha256": "99fa2e51d9a118dfbf3da332d21e577e30966c437bb4aa2b03e28bc3d5e0e748",
+      "protected_spans": [
+        [
+          4,
+          12,
+          "noun_chunk"
+        ],
+        [
+          30,
+          49,
+          "noun_chunk"
+        ],
+        [
+          55,
+          62,
+          "noun_chunk"
+        ],
+        [
+          63,
+          66,
+          "noun_chunk"
+        ],
+        [
+          76,
+          83,
+          "noun_chunk"
+        ],
+        [
+          76,
+          90,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 13,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 22,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 30,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 50,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 55,
+          "kind": "dependency_pobj"
+        },
+        {
+          "offset": 63,
+          "kind": "dependency_relcl"
+        },
+        {
+          "offset": 76,
+          "kind": "dependency_dobj"
+        }
+      ],
+      "tokens": [
+        [
+          "And",
+          "cc",
+          "CCONJ",
+          "came"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "bird"
+        ],
+        [
+          "bird",
+          "nsubj",
+          "NOUN",
+          "came"
+        ],
+        [
+          "came",
+          "ROOT",
+          "VERB",
+          "came"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "came"
+        ],
+        [
+          "brought",
+          "conj",
+          "VERB",
+          "came"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "dress"
+        ],
+        [
+          "still",
+          "advmod",
+          "ADV",
+          "finer"
+        ],
+        [
+          "finer",
+          "amod",
+          "ADJ",
+          "dress"
+        ],
+        [
+          "dress",
+          "dobj",
+          "NOUN",
+          "brought"
+        ],
+        [
+          "than",
+          "prep",
+          "ADP",
+          "dress"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "one"
+        ],
+        [
+          "one",
+          "pobj",
+          "NOUN",
+          "than"
+        ],
+        [
+          "she",
+          "nsubj",
+          "PRON",
+          "worn"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "worn"
+        ],
+        [
+          "worn",
+          "relcl",
+          "VERB",
+          "one"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "day"
+        ],
+        [
+          "day",
+          "dobj",
+          "NOUN",
+          "worn"
+        ],
+        [
+          "before",
+          "advmod",
+          "ADV",
+          "worn"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "came"
+        ]
+      ]
+    }
+  ]
+}

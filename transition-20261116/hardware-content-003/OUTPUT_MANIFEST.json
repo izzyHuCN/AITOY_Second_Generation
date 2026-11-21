@@ -1,0 +1,148 @@
+{
+  "files": {
+    "build_hardware_doc.py": {
+      "bytes": 6032,
+      "sha256": "edc0bde1c1b25a0a4684d102063da0f121363b42ab86970f2df974f851968e1a"
+    },
+    "CODEX_DISCOVERY_002_REVIEW.json": {
+      "bytes": 1407,
+      "sha256": "27a0261641436a354ec4a836062ada5c313e624f2c5944e40e36cd99855d9ad2"
+    },
+    "DOCUMENT_QA.json": {
+      "bytes": 781,
+      "sha256": "8db9f8ab79cdf8fcc998a7ee7c2dcadf6e2490d1165ddea7ccd26bf6546ea454"
+    },
+    "export_word_pdf.ps1": {
+      "bytes": 651,
+      "sha256": "465d4c3a9697785ced953fdc0d684ace71595201f421dd1abd931573f59776c1"
+    },
+    "finalize_shared_sample.py": {
+      "bytes": 5454,
+      "sha256": "2adcc891904898d3052238a2dea6c394c2ed3fdba56e24924d9e87cfcc2a2387"
+    },
+    "HISTORY_RECONCILIATION.json": {
+      "bytes": 1485,
+      "sha256": "66de3cf6e9cac573743780f3eae305bd855e0a46e767226e80644cf9f106510e"
+    },
+    "M006-IA-item.json": {
+      "bytes": 3624,
+      "sha256": "518e6db97803f54cdc1777ce4784aeb1aafac637040a352d963f42731809f5e1"
+    },
+    "M006-independent-decode.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "M006-REMOTE-CHECK.json": {
+      "bytes": 2009,
+      "sha256": "617b990e036032cb8a24294bad6c595bb3a6b4491d17ceb4c36bf154fa2d2cde"
+    },
+    "M006_HOSTED_FILE_COMPARISON.json": {
+      "bytes": 591,
+      "sha256": "b1eecceb4972bde25581243139a805c1124ab66c9ebfa279d284b4507580aac8"
+    },
+    "PRODUCT_REQUIREMENTS.json": {
+      "bytes": 1776,
+      "sha256": "2279a6b624027035ff613796c41b7fad9c2ca5f560eedc3c4cefd25dcc7246d6"
+    },
+    "render-word.log": {
+      "bytes": 61,
+      "sha256": "bf1cf3189a70058cee04828653839a2e6acd114fe6b02f0adfa0d872bc3ebe79"
+    },
+    "render_with_word.py": {
+      "bytes": 1781,
+      "sha256": "99d865a5814981b29ed8ea90024f9d4609d30acbdaf99d631599e4307d4f8e6e"
+    },
+    "SAMPLE_FIRST_FAILURE.json": {
+      "bytes": 256,
+      "sha256": "993274b3f30fa7306a97a247755690eb15bc5e44117f61b89b655ef37ebb7d09"
+    },
+    "USER_SAMPLE_BUILD.json": {
+      "bytes": 599,
+      "sha256": "9c4062198a040ffe9f4e7df0ebb75d58a74a76371c05ae775926281138532063"
+    },
+    "二代硬件对接说明.docx": {
+      "bytes": 49182,
+      "sha256": "29eb653cb0038988ba334f033b13877ca85c4d2521a42aee977a1d6b0efda6ae"
+    },
+    "二代硬件对接说明.md": {
+      "bytes": 16389,
+      "sha256": "42e8fb1680d597e3252e4be5678fc92830782b88cb13951ccbfaadca0ba4bb18"
+    },
+    "rendered/page-1.png": {
+      "bytes": 289561,
+      "sha256": "d1de31b2562fb299e3966d8e68fa07310be48e06c6e65b9e90f4f58ef2cdf865"
+    },
+    "rendered/page-2.png": {
+      "bytes": 265279,
+      "sha256": "0987138488163858d1ee164b9f249e0c07806505bbc0dfa67af49c4af9fbfd46"
+    },
+    "rendered/page-3.png": {
+      "bytes": 279307,
+      "sha256": "70545bab2c893ed0cff40c568beee3a3ecdf533ae3cc17f75534104484ac06c1"
+    },
+    "rendered/page-4.png": {
+      "bytes": 236029,
+      "sha256": "916e48df46695f7e3e14b78ef31e1bda53484fb4187e6b070c2bfe38de2da79a"
+    },
+    "rendered/page-5.png": {
+      "bytes": 49735,
+      "sha256": "ae804cc2a38250197d33f0df432e8ce127deb8938a25478c61eb9710cb2a85f8"
+    },
+    "rendered/page-6.png": {
+      "bytes": 243679,
+      "sha256": "b3517d8db78579f4f524fa5d896e685aff2f3bdd2dd1b57795a8ca193a2a5806"
+    },
+    "rendered/page-7.png": {
+      "bytes": 227350,
+      "sha256": "cbaced76795812082f167635baac7f310a9731eccbf0d8afe5a5b67b3ae0e3db"
+    },
+    "rendered/page-8.png": {
+      "bytes": 284576,
+      "sha256": "25c6d53ab58e5f6a6cff4d31db82b68f82986587cf1125f3a40562446cce58f5"
+    },
+    "rendered/page-9.png": {
+      "bytes": 229345,
+      "sha256": "ceaed5265033250b9ad9f9494030ad932f20f6bc18b7462f49d73fc950e51d4c"
+    },
+    "rendered/二代硬件对接说明.pdf": {
+      "bytes": 541003,
+      "sha256": "828e99ae12db2c3bd0358cb0ac7e9b3442e129a57648fd53045b09ab5b983021"
+    },
+    "rendered-final/page-1.png": {
+      "bytes": 289539,
+      "sha256": "cf61fefbb719b90e60f5eabc5187098469b8f47a97493e5db4a1f4d857758044"
+    },
+    "rendered-final/page-2.png": {
+      "bytes": 265257,
+      "sha256": "47639d82c55e80cdd40a1dc822653e561633fd65277fa43dd6565e6269941cc4"
+    },
+    "rendered-final/page-3.png": {
+      "bytes": 279232,
+      "sha256": "2e839f52bcf3ef1d4902f12784909a9d306ce2d24d7cf2e346177652f6004816"
+    },
+    "rendered-final/page-4.png": {
+      "bytes": 236058,
+      "sha256": "71200b8f56e358ee1cb0b4d9b5b16032cfc04bc1ee58296c9338e6329248a79c"
+    },
+    "rendered-final/page-5.png": {
+      "bytes": 269378,
+      "sha256": "14a51887a00cef9c0af48b04e829078542f36ff31e076cf9cc16bd8c9cde0953"
+    },
+    "rendered-final/page-6.png": {
+      "bytes": 227435,
+      "sha256": "96d3d26ef1ff4e622c633fa86e341f236aaaf4af4a21339ed0d4b3267fb3910f"
+    },
+    "rendered-final/page-7.png": {
+      "bytes": 284398,
+      "sha256": "3e1d7827b8491b8538a86050e5beb404112cfeb468a7ec22858b776458bc2c63"
+    },
+    "rendered-final/page-8.png": {
+      "bytes": 229324,
+      "sha256": "3449e774a6d13af7fd48d69b50b02117adbb15f34a784ee6d8758aa647e5647f"
+    },
+    "rendered-final/二代硬件对接说明.pdf": {
+      "bytes": 539277,
+      "sha256": "493031006a0135ac1171052d97f80b64eb9a197f1d09dce149f7c0531978e638"
+    }
+  }
+}

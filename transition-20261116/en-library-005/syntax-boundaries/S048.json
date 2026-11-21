@@ -1,0 +1,151 @@
+{
+  "id": "S048",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 3161,
+      "source_end": 3242,
+      "text_sha256": "0342c535e6286733ad335672f44df68664f4f86855c2b924066ba76e032cfebd",
+      "protected_spans": [
+        [
+          0,
+          18,
+          "noun_chunk"
+        ],
+        [
+          48,
+          68,
+          "noun_chunk"
+        ],
+        [
+          72,
+          80,
+          "noun_chunk"
+        ],
+        [
+          0,
+          18,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 19,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 40,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 48,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 69,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "Jemima",
+          "compound",
+          "PROPN",
+          "duck"
+        ],
+        [
+          "Puddle",
+          "compound",
+          "PROPN",
+          "duck"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "duck"
+        ],
+        [
+          "duck",
+          "nsubj",
+          "NOUN",
+          "was"
+        ],
+        [
+          "was",
+          "ROOT",
+          "AUX",
+          "was"
+        ],
+        [
+          "rather",
+          "advmod",
+          "ADV",
+          "surprised"
+        ],
+        [
+          "surprised",
+          "acomp",
+          "ADJ",
+          "was"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "find"
+        ],
+        [
+          "find",
+          "xcomp",
+          "VERB",
+          "surprised"
+        ],
+        [
+          "such",
+          "predet",
+          "DET",
+          "quantity"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "quantity"
+        ],
+        [
+          "vast",
+          "amod",
+          "ADJ",
+          "quantity"
+        ],
+        [
+          "quantity",
+          "dobj",
+          "NOUN",
+          "find"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "quantity"
+        ],
+        [
+          "feathers",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "was"
+        ]
+      ]
+    }
+  ]
+}

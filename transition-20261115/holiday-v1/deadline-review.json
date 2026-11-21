@@ -1,0 +1,187 @@
+{
+  "kind": "model_of_measured_host_timing_not_real_playback",
+  "model_selfchecks": {
+    "fast_no_stall": true,
+    "sustained_slow_producer_detected": true
+  },
+  "stories": [
+    {
+      "story_file": "blue_scarf.segments.json",
+      "scenarios": [
+        {
+          "segments": 25,
+          "nominal_audio_s": 84.11066666666667,
+          "prepare_s": 0.5062433999992209,
+          "rtf": 0.006018777642144724,
+          "startup_s": 0.03794299999935902,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 1,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 25,
+          "nominal_audio_s": 84.11066666666667,
+          "prepare_s": 5.0624339999922086,
+          "rtf": 0.06018777642144724,
+          "startup_s": 0.3794299999935902,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 10,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 25,
+          "nominal_audio_s": 84.11066666666667,
+          "prepare_s": 50.624339999922086,
+          "rtf": 0.6018777642144724,
+          "startup_s": 3.7942999999359017,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 100,
+          "actual_playback": false,
+          "S3_measured": false
+        }
+      ]
+    },
+    {
+      "story_file": "kind_pumpkin.segments.json",
+      "scenarios": [
+        {
+          "segments": 25,
+          "nominal_audio_s": 86.32933333333334,
+          "prepare_s": 0.5254058000027726,
+          "rtf": 0.006086063446987188,
+          "startup_s": 0.037643799998477334,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 1,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 25,
+          "nominal_audio_s": 86.32933333333334,
+          "prepare_s": 5.254058000027726,
+          "rtf": 0.060860634469871874,
+          "startup_s": 0.37643799998477334,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 10,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 25,
+          "nominal_audio_s": 86.32933333333334,
+          "prepare_s": 52.54058000027726,
+          "rtf": 0.6086063446987188,
+          "startup_s": 3.7643799998477334,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 100,
+          "actual_playback": false,
+          "S3_measured": false
+        }
+      ]
+    },
+    {
+      "story_file": "lantern_path.segments.json",
+      "scenarios": [
+        {
+          "segments": 272,
+          "nominal_audio_s": 921.7386666666666,
+          "prepare_s": 5.5938875999891025,
+          "rtf": 0.006068843374248995,
+          "startup_s": 0.03987070000221138,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 1,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 272,
+          "nominal_audio_s": 921.7386666666666,
+          "prepare_s": 55.938875999891025,
+          "rtf": 0.060688433742489944,
+          "startup_s": 0.3987070000221138,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 10,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 272,
+          "nominal_audio_s": 921.7386666666666,
+          "prepare_s": 559.3887599989102,
+          "rtf": 0.6068843374248994,
+          "startup_s": 3.987070000221138,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 100,
+          "actual_playback": false,
+          "S3_measured": false
+        }
+      ]
+    },
+    {
+      "story_file": "owl_bridge.segments.json",
+      "scenarios": [
+        {
+          "segments": 24,
+          "nominal_audio_s": 82.50666666666667,
+          "prepare_s": 0.5042023999885714,
+          "rtf": 0.006111050420029549,
+          "startup_s": 0.04124669999873731,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 1,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 24,
+          "nominal_audio_s": 82.50666666666667,
+          "prepare_s": 5.042023999885714,
+          "rtf": 0.0611105042002955,
+          "startup_s": 0.41246699998737313,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 10,
+          "actual_playback": false,
+          "S3_measured": false
+        },
+        {
+          "segments": 24,
+          "nominal_audio_s": 82.50666666666667,
+          "prepare_s": 50.42023999885714,
+          "rtf": 0.6111050420029549,
+          "startup_s": 4.124669999873731,
+          "unexpected_gap_count": 0,
+          "unexpected_gap_s": 0,
+          "largest_gap_s": 0,
+          "host_timing_scale": 100,
+          "actual_playback": false,
+          "S3_measured": false
+        }
+      ]
+    }
+  ],
+  "S3_accepted": false,
+  "audible_continuity_accepted": false
+}

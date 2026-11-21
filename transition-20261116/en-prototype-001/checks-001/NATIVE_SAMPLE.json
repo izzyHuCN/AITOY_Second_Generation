@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S022",
+    "segments": 13,
+    "samples": 840416,
+    "sha256_PCM_including_pauses": "0932e9de79f60e57cc672c8164d58cef372c7aef65260df4a6b0a286a8aa3eaa",
+    "real_native_pipeline": true
+  },
+  {
+    "id": "S023",
+    "segments": 14,
+    "samples": 887616,
+    "sha256_PCM_including_pauses": "cd50dedbbe6d00267abc917233597e3d4f03bcc8185be735da2087b860ff226e",
+    "real_native_pipeline": true
+  },
+  {
+    "id": "S054",
+    "segments": 11,
+    "samples": 776992,
+    "sha256_PCM_including_pauses": "68d815815c2f80e99bdff9ac4a20c08e096b099db9128e9249b8c2d6b8f7928c",
+    "real_native_pipeline": true
+  },
+  {
+    "id": "S060",
+    "segments": 14,
+    "samples": 967232,
+    "sha256_PCM_including_pauses": "220cd0475fc36cb4f93a26c859f3392bdf3666b67ce0d52d3cbfdd85e6d8a118",
+    "real_native_pipeline": true
+  },
+  {
+    "id": "M055",
+    "samples": 4093714,
+    "duration_s": 170.57141666666666,
+    "sha256_PCM": "bd570be82d085bb35ba2f933bfffb64c7416d9565311ad68653a48a2c27ac84d",
+    "independent_full_decode_identical": true
+  },
+  {
+    "id": "M056",
+    "samples": 3545238,
+    "duration_s": 147.71825,
+    "sha256_PCM": "f187a7304c2e3ca589e8dfc9090d08fc8969f630c0f94307e61a20309864edc6",
+    "independent_full_decode_identical": true
+  }
+]

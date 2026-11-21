@@ -1,0 +1,30 @@
+{
+  "id": "S012",
+  "segments": 1299,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 4159.116,
+  "first_failures": [
+    {
+      "source_start": 10124,
+      "source_end": 10213,
+      "text": "some of the boldest of the boys used to tie their sledges to the carts as they passed by,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 30235,
+      "source_end": 30359,
+      "text": "and therein you might read that every good-looking young man was at liberty to come to the palace and speak to the Princess;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 120
+    },
+    {
+      "source_start": 39921,
+      "source_end": 40010,
+      "text": "because she suffered from headache since she had had a fixed appointment and ate so much.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 87
+    }
+  ]
+}

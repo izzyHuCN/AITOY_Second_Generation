@@ -1,0 +1,22 @@
+{
+  "probes_unchanged": {
+    "independent_controls.py": {
+      "original_sha256": "463af28fcc94c84bdc4097f99ace7762676c3304ef412a3650d6663f0bdc328d",
+      "copy_sha256": "463af28fcc94c84bdc4097f99ace7762676c3304ef412a3650d6663f0bdc328d"
+    },
+    "independent_pipeline.py": {
+      "original_sha256": "6c6941a847157b1a69c00c8e3b79f871a6134b006cb6326ebc5198b0f07372d8",
+      "copy_sha256": "6c6941a847157b1a69c00c8e3b79f871a6134b006cb6326ebc5198b0f07372d8"
+    },
+    "independent_native.py": {
+      "original_sha256": "79993cf86c8c4796ac1d79847a8c130d18a7b9d6c9619dd789940f5234b5fb83",
+      "copy_sha256": "79993cf86c8c4796ac1d79847a8c130d18a7b9d6c9619dd789940f5234b5fb83"
+    },
+    "independent_dialogue.py": {
+      "original_sha256": "67164b13d142bb757392d93ff7001a31bb1b677055bd432e06d4ce8f6dc202ce",
+      "copy_sha256": "67164b13d142bb757392d93ff7001a31bb1b677055bd432e06d4ce8f6dc202ce"
+    }
+  },
+  "output_guard": "New batch output only;old frozen guard/source unchanged",
+  "owner_fixture_delta": "RUNTIME_FIXTURE_CHANGE.json"
+}

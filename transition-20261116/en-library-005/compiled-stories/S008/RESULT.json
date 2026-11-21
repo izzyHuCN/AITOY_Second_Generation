@@ -1,0 +1,30 @@
+{
+  "id": "S008",
+  "segments": 201,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 637.892,
+  "first_failures": [
+    {
+      "source_start": 703,
+      "source_end": 804,
+      "text": "They gave out that they knew how to weave stuffs of the most beautiful colors and elaborate patterns,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 805,
+      "source_end": 948,
+      "text": "the clothes manufactured from which should have the wonderful property of remaining invisible to everyone who was unfit for the office he held,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 143
+    },
+    {
+      "source_start": 2181,
+      "source_end": 2277,
+      "text": "All the people throughout the city had heard of the wonderful property the cloth was to possess;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    }
+  ]
+}

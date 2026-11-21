@@ -1,0 +1,41 @@
+{
+  "task": "EN-MEDIA-DISCOVERY-002",
+  "files": {
+    "transition-20261116/en-media-discovery-002/HARNESS_TASK.md": {
+      "bytes": 7381,
+      "sha256": "33c597bc49bd80602c51aa35bc0766313d5e0e8fc95c2eb56e300eb6d1413845"
+    },
+    "transition-20261116/en-media-discovery-002/CODEX_REVIEW_PREVIOUS_001.json": {
+      "bytes": 3690,
+      "sha256": "df95ac6cecd35d5119a9eb659368c49f1ed3a3229cb3f886d2a2be4253227e3a"
+    },
+    "transition-20261116/en-media-discovery-002/QUEUE_AND_ASSIGNMENTS.json": {
+      "bytes": 74281,
+      "sha256": "7ed5539d73b3e0e1f694cd7b38adce086cfd8e1b96a3a42afcf09e26179d96c7"
+    },
+    "transition-20261116/en-media-discovery-002/SOURCE_SEEDS.json": {
+      "bytes": 7306,
+      "sha256": "3c8d81cebf9cbffc9f2451348c591bb3936610f13da731c38ac1ec5c46e49b8e"
+    },
+    "production_library/review-20261116-002/BGM_CANDIDATES_081.csv": {
+      "bytes": 35198,
+      "sha256": "4279a766e2b5acd7b2a6ef345dfb218cd2e7828216a372e891be7a2c07001349"
+    },
+    "harness/en-official-media-acquire-001/DONE.json": {
+      "bytes": 3738,
+      "sha256": "29c0d4d162b8c0971908d497e4ec5131c6cd584a6243145a33b670d440b24ff1"
+    },
+    "harness/en-official-media-acquire-001/ACQUISITION_RESULTS.json": {
+      "bytes": 327111,
+      "sha256": "23348cd85a644ea3995114d7581395ae12011ca98c42d111bd69294dc42d39f0"
+    },
+    "harness/en-official-media-acquire-001/output-manifest.json": {
+      "bytes": 41878,
+      "sha256": "6555d01fba2fe49bc809895b7daec3329879563716d2e14715123bbf5e0590e4"
+    },
+    "english/tools/audio/ffmpeg.exe": {
+      "bytes": 105674240,
+      "sha256": "f1dd57a9afb2893250fe3ea227899eb4779cbe8c2a2d0915761f2318a09140ca"
+    }
+  }
+}

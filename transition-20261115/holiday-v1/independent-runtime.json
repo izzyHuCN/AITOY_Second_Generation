@@ -1,0 +1,88 @@
+{
+  "kind": "independent_owner_loop_fault_injection",
+  "checks": {
+    "input_was_exercised": true,
+    "no_unbounded_hot_retry": true,
+    "worker_released": true
+  },
+  "passed": 3,
+  "total": 3,
+  "input_calls_in_100ms": 1,
+  "state_after_error": {
+    "mode": "error",
+    "talk": true,
+    "generation": 1,
+    "track": -1,
+    "context": {}
+  },
+  "last_events": [
+    {
+      "event": "ready",
+      "contract": "EN-HOLIDAY-001",
+      "wake_required": false,
+      "selected_card": "christmas",
+      "buttons": "Music short=start/next,long=stop;Talk long=on/off,short=interrupt/submit",
+      "pcm_pool_bytes": 786432,
+      "raw_recording_saved": false
+    },
+    {
+      "event": "button_event",
+      "event_name": "TalkLong",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release",
+        "listen"
+      ],
+      "state": {
+        "mode": "listening",
+        "talk": true,
+        "generation": 1,
+        "track": -1,
+        "context": {}
+      }
+    },
+    {
+      "event": "listening",
+      "generation": 1,
+      "state": {
+        "mode": "listening",
+        "talk": true,
+        "generation": 1,
+        "track": -1,
+        "context": {}
+      }
+    },
+    {
+      "event": "error",
+      "generation": 1,
+      "message": "injected unavailable microphone",
+      "mode": "listening"
+    },
+    {
+      "event": "retry_required",
+      "generation": 1,
+      "instruction": "Short Talk press retries;long Talk press closes. No automatic device retry."
+    },
+    {
+      "event": "button_event",
+      "event_name": "MusicLong",
+      "effects": [],
+      "state": {
+        "mode": "error",
+        "talk": true,
+        "generation": 1,
+        "track": -1,
+        "context": {}
+      }
+    },
+    {
+      "event": "closed",
+      "audio_released": true
+    }
+  ],
+  "audio_devices_opened": false,
+  "ASR_engine_opened": false,
+  "S3_accepted": false
+}

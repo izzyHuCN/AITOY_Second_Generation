@@ -1,0 +1,30 @@
+{
+  "id": "S006",
+  "segments": 1025,
+  "failed_clauses": 101,
+  "full_text_coverage": false,
+  "native_seconds": 3494.692,
+  "first_failures": [
+    {
+      "source_start": 547,
+      "source_end": 630,
+      "text": "by two skeleton hands being placed on her shoulders as she was dressing for dinner,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 85
+    },
+    {
+      "source_start": 1008,
+      "source_end": 1093,
+      "text": "in consequence of the mysterious noises that came from the corridor and the library.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 1943,
+      "source_end": 2033,
+      "text": "and I guess the laws of Nature are not going to be suspended for the British aristocracy.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    }
+  ]
+}

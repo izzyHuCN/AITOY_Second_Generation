@@ -1,0 +1,16 @@
+{
+  "id": "S055",
+  "segments": 37,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 134.708,
+  "first_failures": [
+    {
+      "source_start": 415,
+      "source_end": 529,
+      "text": "Then the two animals took counsel together as to how they might restore to their owners their former good fortune.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 110
+    }
+  ]
+}

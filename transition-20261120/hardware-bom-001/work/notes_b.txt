@@ -1,0 +1,18 @@
+### FILE A sheet=SheetJS dims=A1:F49
+merged: set()
+hidden rows: [] hidden cols: []
+freeze: None autofilter: None
+### FILE B sheet=SheetJS dims=A1:G49
+merged: set()
+hidden rows: [] hidden cols: []
+freeze: None autofilter: None
+NOTE  ID=8  DES=Q2  NAME=S8050  =>  S8050-J3Y. 灿升-0.35 SOT-23   0.01725
+NOTE  ID=15  DES=U3  NAME=FM8002A  =>  8002A 富满 SOP8   0.161
+NOTE  ID=27  DES=U2  NAME=ES8311  =>  ES8311 顺芯 QFN-20  1.61
+NOTE  ID=28  DES=U16  NAME=SY8088AAC  =>  SY8088AAC-XLJ 矽力杰 SOT-23-5   0.46
+NOTE  ID=34  DES=U5  NAME=TPS61023DRLR  =>  TPS61023DRLR   0.9775
+NOTE  ID=35  DES=U12  NAME=XB7608AJ  =>  XB7608AJ 赛芯微 CPC5   0.2645
+NOTE  ID=39  DES=D5  NAME=SMF5.0A  =>  SMF5.0A. DIOS SOD-123  0.0368
+NOTE  ID=41  DES=U4  NAME=TP4056  =>  TP4056 天源 ESOP8   0.1725
+NOTE  ID=43  DES=D2  NAME=1N4007  =>  1N4007 M7 晶导-42mil SMA   0.0253
+NOTE  ID=46  DES=D1  NAME=SS34  =>  SS34-L GW-50MIL SMA  0.0575

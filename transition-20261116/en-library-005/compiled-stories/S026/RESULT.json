@@ -1,0 +1,30 @@
+{
+  "id": "S026",
+  "segments": 367,
+  "failed_clauses": 14,
+  "full_text_coverage": false,
+  "native_seconds": 1261.2866666666666,
+  "first_failures": [
+    {
+      "source_start": 347,
+      "source_end": 459,
+      "text": "and the Princess had for her godmothers all the Fairies they could find in the whole kingdom (they found seven),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 778,
+      "source_end": 868,
+      "text": "There was placed before every one of them a magnificent cover with a case of massive gold,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 3138,
+      "source_end": 3223,
+      "text": "to spin with a distaff and spindle or to have so much as any spindle in their houses.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    }
+  ]
+}

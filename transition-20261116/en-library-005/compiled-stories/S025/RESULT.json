@@ -1,0 +1,30 @@
+{
+  "id": "S025",
+  "segments": 503,
+  "failed_clauses": 19,
+  "full_text_coverage": false,
+  "native_seconds": 1728.156,
+  "first_failures": [
+    {
+      "source_start": 74,
+      "source_end": 176,
+      "text": "idle boy who would do nothing but play all day long in the streets with little idle boys like himself.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    },
+    {
+      "source_start": 1599,
+      "source_end": 1695,
+      "text": "Next day the magician led Aladdin into some beautiful gardens a long way outside the city gates.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 102
+    },
+    {
+      "source_start": 6268,
+      "source_end": 6402,
+      "text": "One day Aladdin heard an order from the Sultan proclaimed that everyone was to stay at home and close his shutters while the princess,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 134
+    }
+  ]
+}

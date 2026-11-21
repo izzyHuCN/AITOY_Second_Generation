@@ -1,0 +1,13 @@
+{
+  "task": "EN-LIBRARY-005-DIALOGUE",
+  "passed": true,
+  "route_turns_checked": 356,
+  "registered_questions": 116,
+  "holiday_topics": 23,
+  "named_classics_checked": 61,
+  "actual_native_reachable_phrases": 224,
+  "microphone_ASR_accuracy_retested": false,
+  "raw_transcripts_preserved": true,
+  "GUI_microphone_or_speaker_opened": false,
+  "human_listening_or_child_accepted": false
+}

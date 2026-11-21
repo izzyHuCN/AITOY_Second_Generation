@@ -1,0 +1,23 @@
+{
+  "id": "S051",
+  "segments": 49,
+  "failed_clauses": 2,
+  "full_text_coverage": false,
+  "native_seconds": 172.87866666666667,
+  "first_failures": [
+    {
+      "source_start": 1476,
+      "source_end": 1579,
+      "text": "and the priest was only too glad to close the bargain and be rid of his troublesome piece of furniture.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    },
+    {
+      "source_start": 2689,
+      "source_end": 2800,
+      "text": "so that no sooner had it shown its tricks in one place than it was time for them to keep some other engagement.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 113
+    }
+  ]
+}

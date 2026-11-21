@@ -1,0 +1,216 @@
+{
+  "id": "S031",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 9732,
+      "source_end": 9837,
+      "text_sha256": "dad5ca83299925052b5aee5cc714c13828f8e131c8b732b4147b185bd2d63680",
+      "protected_spans": [
+        [
+          4,
+          6,
+          "noun_chunk"
+        ],
+        [
+          7,
+          10,
+          "noun_chunk"
+        ],
+        [
+          23,
+          42,
+          "noun_chunk"
+        ],
+        [
+          52,
+          61,
+          "noun_chunk"
+        ],
+        [
+          66,
+          94,
+          "noun_chunk"
+        ],
+        [
+          98,
+          103,
+          "noun_chunk"
+        ],
+        [
+          66,
+          74,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 7,
+          "kind": "dependency_relcl"
+        },
+        {
+          "offset": 23,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 43,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 52,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 62,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 66,
+          "kind": "dependency_pobj"
+        }
+      ],
+      "tokens": [
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "received"
+        ],
+        [
+          "he",
+          "nsubj",
+          "PRON",
+          "received"
+        ],
+        [
+          "who",
+          "nsubj",
+          "PRON",
+          "brought"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "brought"
+        ],
+        [
+          "brought",
+          "relcl",
+          "VERB",
+          "he"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "bird"
+        ],
+        [
+          "artificial",
+          "amod",
+          "ADJ",
+          "bird"
+        ],
+        [
+          "bird",
+          "dobj",
+          "NOUN",
+          "brought"
+        ],
+        [
+          "received",
+          "ROOT",
+          "VERB",
+          "received"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "title"
+        ],
+        [
+          "title",
+          "dobj",
+          "NOUN",
+          "received"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "title"
+        ],
+        [
+          "\"",
+          "punct",
+          "PUNCT",
+          "of"
+        ],
+        [
+          "Imperial",
+          "amod",
+          "ADJ",
+          "bringer"
+        ],
+        [
+          "nightingale",
+          "compound",
+          "NOUN",
+          "bringer"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "bringer"
+        ],
+        [
+          "bringer",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "bringer"
+        ],
+        [
+          "in",
+          "prep",
+          "ADP",
+          "bringer"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "in"
+        ],
+        [
+          "chief",
+          "pobj",
+          "NOUN",
+          "in"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "received"
+        ],
+        [
+          "\"",
+          "punct",
+          "PUNCT",
+          "received"
+        ]
+      ]
+    }
+  ]
+}

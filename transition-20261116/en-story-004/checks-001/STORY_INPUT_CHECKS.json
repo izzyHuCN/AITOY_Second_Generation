@@ -1,0 +1,973 @@
+{
+  "raw_ASR_examples": [
+    {
+      "raw": "hello tell me gristmas storiog",
+      "offer": {
+        "action": "speak",
+        "text": "Would you like a story? Please say yes or no.",
+        "segments": [
+          {
+            "text": "Would you like a story?",
+            "source_start": 0,
+            "source_end": 23,
+            "sha256": "53657dc7a2d15886448ffbe16057e9f2e926cb03faccb23e0932f90d191d39eb",
+            "pause_ms": 100
+          },
+          {
+            "text": "Please say yes or no.",
+            "source_start": 24,
+            "source_end": 45,
+            "sha256": "6a5e2c3001f0cb486c9fe80434d6d250aa3ccf9326a8665feecbc121a75c1d7a",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": "story_confirm",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "stories.asr_confirmation",
+        "original_transcript": "hello tell me gristmas storiog",
+        "requires_confirmation": true
+      },
+      "confirmed_story": "S060"
+    },
+    {
+      "raw": "tam me a stary",
+      "offer": {
+        "action": "speak",
+        "text": "Would you like a story? Please say yes or no.",
+        "segments": [
+          {
+            "text": "Would you like a story?",
+            "source_start": 0,
+            "source_end": 23,
+            "sha256": "53657dc7a2d15886448ffbe16057e9f2e926cb03faccb23e0932f90d191d39eb",
+            "pause_ms": 100
+          },
+          {
+            "text": "Please say yes or no.",
+            "source_start": 24,
+            "source_end": 45,
+            "sha256": "6a5e2c3001f0cb486c9fe80434d6d250aa3ccf9326a8665feecbc121a75c1d7a",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": "story_confirm",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "stories.asr_confirmation",
+        "original_transcript": "tam me a stary",
+        "requires_confirmation": true
+      },
+      "confirmed_story": "S007"
+    },
+    {
+      "raw": "tell me a stori",
+      "offer": {
+        "action": "speak",
+        "text": "Would you like a story? Please say yes or no.",
+        "segments": [
+          {
+            "text": "Would you like a story?",
+            "source_start": 0,
+            "source_end": 23,
+            "sha256": "53657dc7a2d15886448ffbe16057e9f2e926cb03faccb23e0932f90d191d39eb",
+            "pause_ms": 100
+          },
+          {
+            "text": "Please say yes or no.",
+            "source_start": 24,
+            "source_end": 45,
+            "sha256": "6a5e2c3001f0cb486c9fe80434d6d250aa3ccf9326a8665feecbc121a75c1d7a",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": "story_confirm",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "stories.asr_confirmation",
+        "original_transcript": "tell me a stori",
+        "requires_confirmation": true
+      },
+      "confirmed_story": "S054"
+    },
+    {
+      "raw": "could you tell me a stary",
+      "offer": {
+        "action": "speak",
+        "text": "Would you like a story? Please say yes or no.",
+        "segments": [
+          {
+            "text": "Would you like a story?",
+            "source_start": 0,
+            "source_end": 23,
+            "sha256": "53657dc7a2d15886448ffbe16057e9f2e926cb03faccb23e0932f90d191d39eb",
+            "pause_ms": 100
+          },
+          {
+            "text": "Please say yes or no.",
+            "source_start": 24,
+            "source_end": 45,
+            "sha256": "6a5e2c3001f0cb486c9fe80434d6d250aa3ccf9326a8665feecbc121a75c1d7a",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": "story_confirm",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "stories.asr_confirmation",
+        "original_transcript": "could you tell me a stary",
+        "requires_confirmation": true
+      },
+      "confirmed_story": "S007"
+    }
+  ],
+  "negative_cases": [
+    "Do not tell me a stary",
+    "I wish you would tell me a stary",
+    "My mother said tell me a stary",
+    "Pretend to tell me a stary",
+    "Tell my mom a stary",
+    "Can you tell me about a star?",
+    "I will tell you a story",
+    "Read \"tam me a stary\""
+  ],
+  "clarifications_native_preflight": true,
+  "catalog_owner_used_real_native": true,
+  "catalog_events": [
+    {
+      "event": "ready",
+      "contract": "EN-HOLIDAY-002",
+      "wake_required": false,
+      "selected_card": "christmas",
+      "card_root": "C:\\AITOY_NEW\\Second_Generation\\production_library\\user-test-004",
+      "card_usage": "private_engineering_sample",
+      "buttons": "Music short=start/next,long=stop;Talk long=on/off with voice notices,short=interrupt/submit",
+      "pcm_pool_bytes": 786432,
+      "raw_recording_saved": false
+    },
+    {
+      "event": "catalog_story_requested",
+      "story_id": "S023",
+      "generation": 1,
+      "input_source": "catalog_button",
+      "ASR_tested": false
+    },
+    {
+      "event": "talk_notice_started",
+      "generation": 1,
+      "role": "open",
+      "text": "Hello! I am ready to chat.",
+      "voice": "en_us_e12nano",
+      "microphone_open": false
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 0,
+      "ready_slots": 1,
+      "ready_s": 1.2733333333333334,
+      "read_and_prepare_ms": 9.03180000022985,
+      "samples": 28160,
+      "duration_s": 1.1733333333333333,
+      "g2p_ms": 0.015,
+      "synth_ms": 8.911,
+      "prepare_ms": 8.975499993539415,
+      "peak": 2732,
+      "clipped_samples": 0,
+      "arena_peak": 70576,
+      "callbacks": 109,
+      "phonemes": 8,
+      "rtf": 0.007649573858130184,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 1,
+      "ready_slots": 2,
+      "ready_s": 3.144,
+      "read_and_prepare_ms": 13.459800000418909,
+      "samples": 42496,
+      "duration_s": 1.7706666666666666,
+      "g2p_ms": 0.017,
+      "synth_ms": 13.356,
+      "prepare_ms": 13.413499997113831,
+      "peak": 2802,
+      "clipped_samples": 0,
+      "arena_peak": 81328,
+      "callbacks": 165,
+      "phonemes": 22,
+      "rtf": 0.007575395329695311,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "playback_primed",
+      "generation": 1,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 30.999999995401595
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 0,
+      "samples": 30560,
+      "deadline": 38132.21033333333,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.2733333333333334
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 1,
+      "samples": 44896,
+      "deadline": 38132.80766666667,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.8706666666666667
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 1,
+      "played_segments": 2,
+      "cancelled": false,
+      "failure": null
+    },
+    {
+      "event": "talk_notice_finished",
+      "generation": 1,
+      "role": "open",
+      "text": "Hello! I am ready to chat."
+    },
+    {
+      "event": "catalog_story_started",
+      "story_id": "S023",
+      "title": "The Lion and the Mouse",
+      "generation": 1,
+      "input_source": "catalog_button",
+      "ASR_tested": false
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 0,
+      "ready_slots": 1,
+      "ready_s": 2.756,
+      "read_and_prepare_ms": 21.29129999957513,
+      "samples": 63744,
+      "duration_s": 2.656,
+      "g2p_ms": 0.03,
+      "synth_ms": 21.137,
+      "prepare_ms": 21.22139999846695,
+      "peak": 2465,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 248,
+      "phonemes": 43,
+      "rtf": 0.007989984939181833,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 1,
+      "ready_slots": 2,
+      "ready_s": 5.213333333333333,
+      "read_and_prepare_ms": 17.528899996250402,
+      "samples": 56576,
+      "duration_s": 2.3573333333333335,
+      "g2p_ms": 0.026,
+      "synth_ms": 17.399,
+      "prepare_ms": 17.4710999999661,
+      "peak": 3185,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 220,
+      "phonemes": 37,
+      "rtf": 0.007411382918537655,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "playback_primed",
+      "generation": 1,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 46.999999998661224
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 0,
+      "samples": 66144,
+      "deadline": 38133.771,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.756
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 1,
+      "samples": 58976,
+      "deadline": 38133.47233333333,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.457333333333333
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 2,
+      "ready_slots": 1,
+      "ready_s": 2.7346666666666666,
+      "read_and_prepare_ms": 20.710099997813813,
+      "samples": 63232,
+      "duration_s": 2.6346666666666665,
+      "g2p_ms": 0.03,
+      "synth_ms": 20.568,
+      "prepare_ms": 20.648799996706657,
+      "peak": 3102,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 246,
+      "phonemes": 42,
+      "rtf": 0.00783734817688765,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 2,
+      "samples": 65632,
+      "deadline": 38133.765666666666,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 2,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.7346666666666666
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 3,
+      "ready_slots": 1,
+      "ready_s": 2.7773333333333334,
+      "read_and_prepare_ms": 20.389900004374795,
+      "samples": 64256,
+      "duration_s": 2.6773333333333333,
+      "g2p_ms": 0.03,
+      "synth_ms": 20.242,
+      "prepare_ms": 20.32370000233641,
+      "peak": 2634,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 250,
+      "phonemes": 42,
+      "rtf": 0.0075910234072471645,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 3,
+      "samples": 66656,
+      "deadline": 38133.823333333334,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 3,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.7773333333333334
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 4,
+      "ready_slots": 1,
+      "ready_s": 2.2226666666666666,
+      "read_and_prepare_ms": 16.731800002162345,
+      "samples": 50944,
+      "duration_s": 2.1226666666666665,
+      "g2p_ms": 0.026,
+      "synth_ms": 16.579,
+      "prepare_ms": 16.656500003591646,
+      "peak": 3219,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 198,
+      "phonemes": 28,
+      "rtf": 0.007846969222797573,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 4,
+      "samples": 53344,
+      "deadline": 38133.28466666667,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 4,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.2226666666666666
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 5,
+      "ready_slots": 1,
+      "ready_s": 2.3933333333333335,
+      "read_and_prepare_ms": 18.37130000058096,
+      "samples": 55040,
+      "duration_s": 2.2933333333333334,
+      "g2p_ms": 0.033,
+      "synth_ms": 18.198,
+      "prepare_ms": 18.288399995071813,
+      "peak": 3805,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 214,
+      "phonemes": 40,
+      "rtf": 0.007974593021106894,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 5,
+      "samples": 57440,
+      "deadline": 38133.471333333335,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 5,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.3933333333333335
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 6,
+      "ready_slots": 1,
+      "ready_s": 2.958666666666667,
+      "read_and_prepare_ms": 27.770499997131992,
+      "samples": 68608,
+      "duration_s": 2.8586666666666667,
+      "g2p_ms": 0.05,
+      "synth_ms": 27.571,
+      "prepare_ms": 27.68839999771444,
+      "peak": 3252,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 267,
+      "phonemes": 46,
+      "rtf": 0.009685774252931824,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 6,
+      "samples": 71008,
+      "deadline": 38134.06766666666,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 6,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.958666666666667
+    },
+    {
+      "event": "underflow",
+      "generation": 1,
+      "next_segment": 7,
+      "wait_since_deadline_ms": 0
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 7,
+      "ready_slots": 1,
+      "ready_s": 2.990666666666667,
+      "read_and_prepare_ms": 36.03270000166958,
+      "samples": 69376,
+      "duration_s": 2.8906666666666667,
+      "g2p_ms": 0.041,
+      "synth_ms": 35.68,
+      "prepare_ms": 35.908999998355284,
+      "peak": 2524,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 270,
+      "phonemes": 46,
+      "rtf": 0.01242239391087014,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 7,
+      "samples": 71776,
+      "deadline": 38134.130666666664,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 7,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.990666666666667
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 8,
+      "ready_slots": 1,
+      "ready_s": 2.7133333333333334,
+      "read_and_prepare_ms": 32.55619999981718,
+      "samples": 62720,
+      "duration_s": 2.6133333333333333,
+      "g2p_ms": 0.086,
+      "synth_ms": 32.236,
+      "prepare_ms": 32.422299998870585,
+      "peak": 3146,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 244,
+      "phonemes": 39,
+      "rtf": 0.012406492346506601,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 8,
+      "samples": 65120,
+      "deadline": 38133.90033333333,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 8,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.7133333333333334
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 9,
+      "ready_slots": 1,
+      "ready_s": 2.3506666666666667,
+      "read_and_prepare_ms": 27.6300000041374,
+      "samples": 54016,
+      "duration_s": 2.2506666666666666,
+      "g2p_ms": 0.037,
+      "synth_ms": 27.399,
+      "prepare_ms": 27.520600000570994,
+      "peak": 3211,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 210,
+      "phonemes": 39,
+      "rtf": 0.012227754739590193,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 9,
+      "samples": 56416,
+      "deadline": 38133.55366666667,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 9,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.3506666666666667
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 10,
+      "ready_slots": 1,
+      "ready_s": 2.7133333333333334,
+      "read_and_prepare_ms": 31.7704999979469,
+      "samples": 62720,
+      "duration_s": 2.6133333333333333,
+      "g2p_ms": 0.054,
+      "synth_ms": 31.545,
+      "prepare_ms": 31.677099999797065,
+      "peak": 3727,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 244,
+      "phonemes": 43,
+      "rtf": 0.012121339285636632,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 10,
+      "samples": 65120,
+      "deadline": 38133.94733333333,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 10,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.7133333333333334
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 11,
+      "ready_slots": 1,
+      "ready_s": 2.628,
+      "read_and_prepare_ms": 33.254599999054335,
+      "samples": 60672,
+      "duration_s": 2.528,
+      "g2p_ms": 0.043,
+      "synth_ms": 33.063,
+      "prepare_ms": 33.16569999878993,
+      "peak": 2650,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 236,
+      "phonemes": 40,
+      "rtf": 0.013119343353951714,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 11,
+      "samples": 63072,
+      "deadline": 38133.893,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 11,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.628
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 12,
+      "ready_slots": 1,
+      "ready_s": 2.425333333333333,
+      "read_and_prepare_ms": 28.40190000279108,
+      "samples": 55808,
+      "duration_s": 2.3253333333333335,
+      "g2p_ms": 0.033,
+      "synth_ms": 28.204,
+      "prepare_ms": 28.309100001933984,
+      "peak": 2505,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 217,
+      "phonemes": 39,
+      "rtf": 0.01217421158340051,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 12,
+      "samples": 58208,
+      "deadline": 38133.721333333335,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 12,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.425333333333333
+    },
+    {
+      "event": "underflow",
+      "generation": 1,
+      "next_segment": 13,
+      "wait_since_deadline_ms": 0
+    },
+    {
+      "event": "segment_ready",
+      "generation": 1,
+      "segment": 13,
+      "ready_slots": 1,
+      "ready_s": 2.8626666666666667,
+      "read_and_prepare_ms": 31.110899995837826,
+      "samples": 66304,
+      "duration_s": 2.7626666666666666,
+      "g2p_ms": 0.045,
+      "synth_ms": 30.914,
+      "prepare_ms": 31.028999997943174,
+      "peak": 3079,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 258,
+      "phonemes": 44,
+      "rtf": 0.011231539574545068,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 13,
+      "samples": 68704,
+      "deadline": 38134.19066666667,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 13,
+      "play_wall_s": 0.0,
+      "nominal_s": 2.8626666666666667
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 1,
+      "played_segments": 14,
+      "cancelled": false,
+      "failure": null
+    },
+    {
+      "event": "catalog_story_finished",
+      "story_id": "S023",
+      "generation": 1
+    },
+    {
+      "event": "listening",
+      "generation": 1,
+      "state": {
+        "mode": "listening",
+        "talk": true,
+        "generation": 1,
+        "track": -1,
+        "context": {
+          "holiday": null,
+          "topic": "story",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": "S023"
+        }
+      }
+    },
+    {
+      "event": "button_event",
+      "event_name": "TalkLong",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release"
+      ],
+      "state": {
+        "mode": "closing",
+        "talk": false,
+        "generation": 2,
+        "track": -1,
+        "context": {}
+      }
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.0225000039790757
+    },
+    {
+      "event": "recording_finished",
+      "generation": 1,
+      "reason": "cancelled",
+      "samples": 0
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.012600001355167478
+    },
+    {
+      "event": "talk_notice_started",
+      "generation": 2,
+      "role": "close",
+      "text": "Goodbye! Talk to you next time.",
+      "voice": "en_us_e12nano",
+      "microphone_open": false
+    },
+    {
+      "event": "segment_ready",
+      "generation": 2,
+      "segment": 0,
+      "ready_slots": 1,
+      "ready_s": 1.3693333333333333,
+      "read_and_prepare_ms": 15.134499997657258,
+      "samples": 30464,
+      "duration_s": 1.2693333333333334,
+      "g2p_ms": 0.017,
+      "synth_ms": 14.959,
+      "prepare_ms": 15.040500002214685,
+      "peak": 3159,
+      "clipped_samples": 0,
+      "arena_peak": 72304,
+      "callbacks": 118,
+      "phonemes": 10,
+      "rtf": 0.011849133405106106,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_ready",
+      "generation": 2,
+      "segment": 1,
+      "ready_slots": 2,
+      "ready_s": 3.293333333333333,
+      "read_and_prepare_ms": 21.999700002197642,
+      "samples": 43776,
+      "duration_s": 1.824,
+      "g2p_ms": 0.035,
+      "synth_ms": 21.788,
+      "prepare_ms": 21.90580000024056,
+      "peak": 2625,
+      "clipped_samples": 0,
+      "arena_peak": 82288,
+      "callbacks": 170,
+      "phonemes": 25,
+      "rtf": 0.01200975877206171,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "playback_primed",
+      "generation": 2,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 47.00000000593718
+    },
+    {
+      "event": "segment_playing",
+      "generation": 2,
+      "segment": 0,
+      "samples": 32864,
+      "deadline": 38132.77533333334,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 2,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.3693333333333333
+    },
+    {
+      "event": "segment_playing",
+      "generation": 2,
+      "segment": 1,
+      "samples": 46176,
+      "deadline": 38133.33,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 2,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.924
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 2,
+      "played_segments": 2,
+      "cancelled": false,
+      "failure": null
+    },
+    {
+      "event": "talk_notice_finished",
+      "generation": 2,
+      "role": "close",
+      "text": "Goodbye! Talk to you next time."
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 2,
+      "flush_call_ms": 0.03239999932702631
+    },
+    {
+      "event": "closed",
+      "audio_released": true
+    }
+  ],
+  "user_original_microphone_error_rate_improvement_proven": false,
+  "speakers_microphone_GUI_opened": false
+}

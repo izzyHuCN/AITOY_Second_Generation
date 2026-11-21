@@ -1,0 +1,81 @@
+{
+  "task": "EN-HOLIDAY-001",
+  "reviewed_at": "2026-11-15T16:25:03.849483+08:00",
+  "status": "pc_engineering_review_passed_with_holds",
+  "independent_groups": [
+    {
+      "group": "controls",
+      "passed": 62,
+      "total": 62
+    },
+    {
+      "group": "pipeline",
+      "passed": 36,
+      "total": 36
+    },
+    {
+      "group": "native",
+      "passed": 18,
+      "total": 18
+    },
+    {
+      "group": "dialogue",
+      "passed": 20,
+      "total": 20
+    },
+    {
+      "group": "runtime",
+      "passed": 3,
+      "total": 3
+    }
+  ],
+  "independent_passed": 139,
+  "independent_total": 139,
+  "frozen_input_files": 143,
+  "freeze_sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e",
+  "input_changes_before": [],
+  "input_changes_after": [],
+  "whole_story_native_generation": {
+    "passed": 7,
+    "total": 7,
+    "segments": 272,
+    "audio_equivalent_s": 921.7386666666666,
+    "pcm_sha256": "951c931be0671684ce72ff079fdb1d620ec1560b6cc443890aab7685614d820b",
+    "source_sha256": "0848dfc3a6e5f4e10aeb5183012d85d3b39b749031bd4d6491ce61cbdefff589",
+    "actual_audio_played": false
+  },
+  "new_runtime_independent": true,
+  "archive_remote_fully_verified": true,
+  "reviewed_story_texts": [
+    "lantern_path",
+    "blue_scarf",
+    "kind_pumpkin",
+    "owl_bridge"
+  ],
+  "content_acceptance": "draft_suitable_for_engineering_fixture_not_final_child_product_acceptance",
+  "harness_task": "C:/AITOY_NEW/Second_Generation/HARNESS_TASK_EN_HOLIDAY_VERIFY_001.md",
+  "harness_dispatched": false,
+  "pending": [
+    "real_15minute_audible_playback",
+    "one_hour_stress",
+    "UI_actual_mouse_press_and_release",
+    "human_listening_at_segment_boundaries",
+    "human_20_turns_at_least18_success_control_zero_errors",
+    "child_parent_teacher_review",
+    "ASR_child_accent_noise_quality",
+    "S3_actual_RTF_memory_PCM_TF",
+    "battery_power_and_charging"
+  ],
+  "legacy_cleanup": "complete",
+  "failures_preserved": [
+    "first-independent-native-failure.json",
+    "segmentation-first-review.json",
+    "dialogue-first-review.json",
+    "independent-dialogue-first-15of20.json",
+    "event-log-first-review.json",
+    "cleanup-first-hold.json"
+  ],
+  "legacy_cleanup_receipt": "legacy-cleanup-receipt.json",
+  "post_delete_runtime_independence_passed": true,
+  "isolated_runtime_result": "runtime-independent-result.json"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "S017",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 5651,
+      "source_end": 5750,
+      "text_sha256": "20bd1698ef0fc7c7838bb500271b88309b3c5c25a4bf011c82920f6a8e457815",
+      "protected_spans": [
+        [
+          0,
+          3,
+          "noun_chunk"
+        ],
+        [
+          17,
+          32,
+          "noun_chunk"
+        ],
+        [
+          36,
+          51,
+          "noun_chunk"
+        ],
+        [
+          59,
+          74,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 8,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 17,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 33,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 52,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 59,
+          "kind": "dependency_pobj"
+        },
+        {
+          "offset": 87,
+          "kind": "dependency_conj"
+        }
+      ],
+      "tokens": [
+        [
+          "who",
+          "nsubj",
+          "PRON",
+          "bewailed"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "bewailed"
+        ],
+        [
+          "bewailed",
+          "ROOT",
+          "VERB",
+          "bewailed"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "misfortunes"
+        ],
+        [
+          "misfortunes",
+          "dobj",
+          "NOUN",
+          "bewailed"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "misfortunes"
+        ],
+        [
+          "his",
+          "poss",
+          "PRON",
+          "master"
+        ],
+        [
+          "dear",
+          "amod",
+          "ADJ",
+          "master"
+        ],
+        [
+          "master",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "during",
+          "prep",
+          "ADP",
+          "bewailed"
+        ],
+        [
+          "his",
+          "poss",
+          "PRON",
+          "enchantment"
+        ],
+        [
+          "enchantment",
+          "pobj",
+          "NOUN",
+          "during"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "long"
+        ],
+        [
+          "long",
+          "advmod",
+          "ADV",
+          "bewailed"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "long"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "bitterly"
+        ],
+        [
+          "bitterly",
+          "conj",
+          "ADV",
+          "long"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "bewailed"
+        ]
+      ]
+    }
+  ]
+}

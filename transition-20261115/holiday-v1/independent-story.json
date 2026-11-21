@@ -1,0 +1,25 @@
+{
+  "kind": "actual_nano_whole_story_fast_hash_sink_not_real_time_playback",
+  "checks": {
+    "workers_joined": true,
+    "no_pipeline_error": true,
+    "all_segments_exact_order": true,
+    "exact_preflight_sample_total": true,
+    "at_least_900_seconds_generated": true,
+    "all_three_slots_returned": true,
+    "allocated_pcm_exact_768KiB": true
+  },
+  "passed": 7,
+  "total": 7,
+  "segments": 272,
+  "audio_equivalent_s": 921.7386666666666,
+  "pcm_sha256": "951c931be0671684ce72ff079fdb1d620ec1560b6cc443890aab7685614d820b",
+  "source_sha256": "0848dfc3a6e5f4e10aeb5183012d85d3b39b749031bd4d6491ce61cbdefff589",
+  "segment_document_sha256": "d7a509d1c1e11f462a2724730faa3b6640dd6115cc62e0fa2b3dbc062134d871",
+  "prepare_s": 6.348304300016025,
+  "microphone_opened": false,
+  "actual_audio_played": false,
+  "real15minute_playback_accepted": false,
+  "S3_accepted": false,
+  "error": null
+}

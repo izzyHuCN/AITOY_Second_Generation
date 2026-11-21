@@ -1,0 +1,1629 @@
+{
+  "done": 61,
+  "requested": 61,
+  "results": [
+    {
+      "id": "S002",
+      "segments": 104,
+      "failed_clauses": 2,
+      "full_text_coverage": false,
+      "native_seconds": 342.88,
+      "first_failures": [
+        {
+          "source_start": 2307,
+          "source_end": 2398,
+          "text": "It seemed really to the little maiden as though she were sitting before a large iron stove,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        },
+        {
+          "source_start": 2978,
+          "source_end": 3063,
+          "text": "and the roast goose was steaming famously with its stuffing of apple and dried plums.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 83
+        }
+      ]
+    },
+    {
+      "id": "S001",
+      "segments": 357,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 1090.3666666666666,
+      "first_failures": [
+        {
+          "source_start": 3205,
+          "source_end": 3282,
+          "text": "trees which often were not even as large or of the same age as this Fir Tree,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 78
+        },
+        {
+          "source_start": 3917,
+          "source_end": 4014,
+          "text": "and saw them planted in the middle of the warm room and ornamented with the most splendid things,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 99
+        },
+        {
+          "source_start": 5604,
+          "source_end": 5692,
+          "text": "The Tree only came to himself when he was unloaded in a court-yard with the other trees,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "segments": 252,
+      "failed_clauses": 23,
+      "full_text_coverage": false,
+      "native_seconds": 829.712,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 109,
+          "text": "In the time of swords and periwigs and full-skirted coats with flowered lappets--when gentlemen wore ruffles,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 109
+        },
+        {
+          "source_start": 110,
+          "source_end": 196,
+          "text": "and gold-laced waistcoats of paduasoy and taffeta--there lived a tailor in Gloucester.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 84
+        },
+        {
+          "source_start": 773,
+          "source_end": 903,
+          "text": "they were very small ends and snippets that lay about upon the table--\"Too narrow breadths for nought--except waistcoats for mice,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 125
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "segments": 182,
+      "failed_clauses": 22,
+      "full_text_coverage": false,
+      "native_seconds": 577.7093333333333,
+      "first_failures": [
+        {
+          "source_start": 87,
+          "source_end": 284,
+          "text": "Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one's cheeks burned with the silent imputation of parsimony that such close dealing implied.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 199
+        },
+        {
+          "source_start": 1009,
+          "source_end": 1094,
+          "text": "Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 89
+        },
+        {
+          "source_start": 1096,
+          "source_end": 1226,
+          "text": "The “Dillingham” had been flung to the breeze during a former period of prosperity when its possessor was being paid $30 per week.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 141
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "segments": 1025,
+      "failed_clauses": 101,
+      "full_text_coverage": false,
+      "native_seconds": 3494.692,
+      "first_failures": [
+        {
+          "source_start": 547,
+          "source_end": 630,
+          "text": "by two skeleton hands being placed on her shoulders as she was dressing for dinner,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 85
+        },
+        {
+          "source_start": 1008,
+          "source_end": 1093,
+          "text": "in consequence of the mysterious noises that came from the corridor and the library.\"",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 86
+        },
+        {
+          "source_start": 1943,
+          "source_end": 2033,
+          "text": "and I guess the laws of Nature are not going to be suspended for the British aristocracy.\"",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "segments": 376,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 1259.1786666666667,
+      "first_failures": [
+        {
+          "source_start": 912,
+          "source_end": 1006,
+          "text": "The other ducks liked much better to swim about in the river than to climb the slippery banks,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        },
+        {
+          "source_start": 3565,
+          "source_end": 3653,
+          "text": "and swam about quite prettily with their legs paddling under them as easily as possible,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 10290,
+          "source_end": 10378,
+          "text": "that the door was not quite closed in consequence of one of the hinges having given way.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 91
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "segments": 201,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 637.892,
+      "first_failures": [
+        {
+          "source_start": 703,
+          "source_end": 804,
+          "text": "They gave out that they knew how to weave stuffs of the most beautiful colors and elaborate patterns,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 99
+        },
+        {
+          "source_start": 805,
+          "source_end": 948,
+          "text": "the clothes manufactured from which should have the wonderful property of remaining invisible to everyone who was unfit for the office he held,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 143
+        },
+        {
+          "source_start": 2181,
+          "source_end": 2277,
+          "text": "All the people throughout the city had heard of the wonderful property the cloth was to possess;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 92
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "segments": 41,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 134.436,
+      "first_failures": [
+        {
+          "source_start": 1734,
+          "source_end": 1842,
+          "text": "since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 103
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "segments": 380,
+      "failed_clauses": 39,
+      "full_text_coverage": false,
+      "native_seconds": 1215.408,
+      "first_failures": [
+        {
+          "source_start": 302,
+          "source_end": 419,
+          "text": "One day the old man went to the hills as usual to cut grass and the old woman took some clothes to the river to wash.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 125
+        },
+        {
+          "source_start": 443,
+          "source_end": 556,
+          "text": "and the country was very beautiful to see in its fresh greenness as the two old people went on their way to work.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 115
+        },
+        {
+          "source_start": 913,
+          "source_end": 995,
+          "text": "The old woman at last found a nice spot by the river bank and put her basket down.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "segments": 3262,
+      "failed_clauses": 110,
+      "full_text_coverage": false,
+      "native_seconds": 10044.376,
+      "first_failures": [
+        {
+          "source_start": 1456,
+          "source_end": 1539,
+          "text": "If we were not perfectly convinced that Hamlet's Father died before the play began,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        },
+        {
+          "source_start": 1656,
+          "source_end": 1844,
+          "text": "than there would be in any other middle-aged gentleman rashly turning out after dark in a breezy spot--say Saint Paul's Churchyard for instance-- literally to astonish his son's weak mind.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 185
+        },
+        {
+          "source_start": 3501,
+          "source_end": 3585,
+          "text": "no man or woman ever once in all his life inquired the way to such and such a place,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 91
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "segments": 834,
+      "failed_clauses": 30,
+      "full_text_coverage": false,
+      "native_seconds": 2896.84,
+      "first_failures": [
+        {
+          "source_start": 338,
+          "source_end": 426,
+          "text": "We must not imagine that there is nothing at the bottom of the sea but bare yellow sand.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 88
+        },
+        {
+          "source_start": 3044,
+          "source_end": 3158,
+          "text": "and while her sisters would be delighted with the wonderful things which they obtained from the wrecks of vessels,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 105
+        },
+        {
+          "source_start": 3908,
+          "source_end": 4013,
+          "text": "To her it seemed most wonderful and beautiful to hear that the flowers of the land should have fragrance,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 103
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "segments": 249,
+      "failed_clauses": 2,
+      "full_text_coverage": false,
+      "native_seconds": 841.9773333333334,
+      "first_failures": [
+        {
+          "source_start": 1793,
+          "source_end": 1886,
+          "text": "Then he bought for the first two the fine clothes and pearls and diamonds they had asked for:",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 7785,
+          "source_end": 7876,
+          "text": "And the bird came and brought a still finer dress than the one she had worn the day before.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 91
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "segments": 1253,
+      "failed_clauses": 26,
+      "full_text_coverage": false,
+      "native_seconds": 4013.2146666666667,
+      "first_failures": [
+        {
+          "source_start": 305,
+          "source_end": 418,
+          "text": "for he had made a mirror with the power of causing all that was good and beautiful when it was reflected therein,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 111
+        },
+        {
+          "source_start": 442,
+          "source_end": 540,
+          "text": "but that which was good-for-nothing and looked ugly was shown magnified and increased in ugliness.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        },
+        {
+          "source_start": 1054,
+          "source_end": 1174,
+          "text": "All the little sprites who went to his school--for he kept a sprite school--told each other that a miracle had happened;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 116
+        }
+      ]
+    },
+    {
+      "id": "S014",
+      "segments": 143,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 458.14,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 90,
+          "text": "Once upon a time there was a dear little girl who was loved by everyone who looked at her,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        },
+        {
+          "source_start": 5829,
+          "source_end": 5914,
+          "text": "It also related that once when Red-Cap was again taking cakes to the old grandmother,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        },
+        {
+          "source_start": 7113,
+          "source_end": 7214,
+          "text": "and at last stretched out his neck so far that he could no longer keep his footing and began to slip,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 104
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "segments": 125,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 427.2733333333333,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 92,
+          "text": "An honest farmer had once an ass that had been a faithful servant to him a great many years,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 96
+        },
+        {
+          "source_start": 161,
+          "source_end": 251,
+          "text": "His master therefore was tired of keeping him and began to think of putting an end to him;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 96
+        },
+        {
+          "source_start": 992,
+          "source_end": 1100,
+          "text": "They had not gone far before they saw a cat sitting in the middle of the road and making a most rueful face.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 107
+        }
+      ]
+    },
+    {
+      "id": "S017",
+      "segments": 108,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 373.296,
+      "first_failures": [
+        {
+          "source_start": 5651,
+          "source_end": 5750,
+          "text": "who had bewailed the misfortunes of his dear master during his enchantment so long and so bitterly,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 103
+        }
+      ]
+    },
+    {
+      "id": "S015",
+      "segments": 277,
+      "failed_clauses": 6,
+      "full_text_coverage": false,
+      "native_seconds": 955.444,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 83,
+          "text": "Hard by a great forest dwelt a poor wood-cutter with his wife and his two children.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 86
+        },
+        {
+          "source_start": 542,
+          "source_end": 640,
+          "text": "'early tomorrow morning we will take the children out into the forest to where it is the thickest;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 895,
+          "source_end": 1011,
+          "text": "how can I bear to leave my children alone in the forest?--the wild animals would soon come and tear them to pieces.'",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 112
+        }
+      ]
+    },
+    {
+      "id": "S018",
+      "segments": 120,
+      "failed_clauses": 0,
+      "full_text_coverage": true,
+      "native_seconds": 383.5733333333333,
+      "first_failures": []
+    },
+    {
+      "id": "S020",
+      "segments": 158,
+      "failed_clauses": 7,
+      "full_text_coverage": false,
+      "native_seconds": 507.75733333333335,
+      "first_failures": [
+        {
+          "source_start": 226,
+          "source_end": 335,
+          "text": "and there were twelve peach-trees that in the spring-time broke out into delicate blossoms of pink and pearl,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 105
+        },
+        {
+          "source_start": 371,
+          "source_end": 488,
+          "text": "The birds sat on the trees and sang so sweetly that the children used to stop their games in order to listen to them.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 120
+        },
+        {
+          "source_start": 1846,
+          "source_end": 1955,
+          "text": "but when it saw the notice-board it was so sorry for the children that it slipped back into the ground again,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 108
+        }
+      ]
+    },
+    {
+      "id": "S019",
+      "segments": 576,
+      "failed_clauses": 16,
+      "full_text_coverage": false,
+      "native_seconds": 1891.296,
+      "first_failures": [
+        {
+          "source_start": 287,
+          "source_end": 385,
+          "text": "” remarked one of the Town Councillors who wished to gain a reputation for having artistic tastes;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 101
+        },
+        {
+          "source_start": 856,
+          "source_end": 953,
+          "text": "as they came out of the cathedral in their bright scarlet cloaks and their clean white pinafores.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 92
+        },
+        {
+          "source_start": 1376,
+          "source_end": 1467,
+          "text": "He had met her early in the spring as he was flying down the river after a big yellow moth,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "segments": 13,
+      "failed_clauses": 0,
+      "full_text_coverage": true,
+      "native_seconds": 47.796,
+      "first_failures": []
+    },
+    {
+      "id": "S023",
+      "segments": 13,
+      "failed_clauses": 2,
+      "full_text_coverage": false,
+      "native_seconds": 45.172,
+      "first_failures": [
+        {
+          "source_start": 288,
+          "source_end": 413,
+          "text": "The idea of so insignificant a creature ever being able to do anything for him amused the Lion so much that he laughed aloud,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 132
+        },
+        {
+          "source_start": 485,
+          "source_end": 572,
+          "text": "One day the Lion got entangled in a net which had been spread for game by some hunters,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 91
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "segments": 23,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 72.13466666666667,
+      "first_failures": [
+        {
+          "source_start": 53,
+          "source_end": 148,
+          "text": "and the Country Mouse one day invited his friend to come and see him at his home in the fields.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        },
+        {
+          "source_start": 651,
+          "source_end": 738,
+          "text": "and showed him into a larder containing flour and oatmeal and figs and honey and dates.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 91
+        },
+        {
+          "source_start": 930,
+          "source_end": 1023,
+          "text": "The two Mice scampered off and hid themselves in a narrow and exceedingly uncomfortable hole.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "segments": 420,
+      "failed_clauses": 12,
+      "full_text_coverage": false,
+      "native_seconds": 1391.2693333333334,
+      "first_failures": [
+        {
+          "source_start": 1116,
+          "source_end": 1205,
+          "text": "I know of nothing in the world that is either nobler or rarer than a devoted friendship.”",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 2831,
+          "source_end": 2928,
+          "text": "the Daffodil and the Clove-Pink bloomed or blossomed in their proper order as the months went by,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        },
+        {
+          "source_start": 3211,
+          "source_end": 3307,
+          "text": "that he would never go by his garden without leaning over the wall and plucking a large nosegay,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "segments": 367,
+      "failed_clauses": 14,
+      "full_text_coverage": false,
+      "native_seconds": 1261.2866666666666,
+      "first_failures": [
+        {
+          "source_start": 347,
+          "source_end": 459,
+          "text": "and the Princess had for her godmothers all the Fairies they could find in the whole kingdom (they found seven),",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 106
+        },
+        {
+          "source_start": 778,
+          "source_end": 868,
+          "text": "There was placed before every one of them a magnificent cover with a case of massive gold,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 3138,
+          "source_end": 3223,
+          "text": "to spin with a distaff and spindle or to have so much as any spindle in their houses.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 89
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "segments": 503,
+      "failed_clauses": 19,
+      "full_text_coverage": false,
+      "native_seconds": 1728.156,
+      "first_failures": [
+        {
+          "source_start": 74,
+          "source_end": 176,
+          "text": "idle boy who would do nothing but play all day long in the streets with little idle boys like himself.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 104
+        },
+        {
+          "source_start": 1599,
+          "source_end": 1695,
+          "text": "Next day the magician led Aladdin into some beautiful gardens a long way outside the city gates.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 102
+        },
+        {
+          "source_start": 6268,
+          "source_end": 6402,
+          "text": "One day Aladdin heard an order from the Sultan proclaimed that everyone was to stay at home and close his shutters while the princess,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 134
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "segments": 171,
+      "failed_clauses": 9,
+      "full_text_coverage": false,
+      "native_seconds": 575.3613333333333,
+      "first_failures": [
+        {
+          "source_start": 1006,
+          "source_end": 1092,
+          "text": "he had however often seen him play a great many cunning tricks to catch rats and mice;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 89
+        },
+        {
+          "source_start": 1189,
+          "source_end": 1285,
+          "text": "so that he did not altogether despair of his affording him some help in his miserable condition.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 103
+        },
+        {
+          "source_start": 2151,
+          "source_end": 2340,
+          "text": "a rabbit of the warren which my noble lord the Marquis of Carabas\" (for that was the title which Puss was pleased to give his master) \"has commanded me to present to your Majesty from him.\"",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 191
+        }
+      ]
+    },
+    {
+      "id": "S028",
+      "segments": 215,
+      "failed_clauses": 19,
+      "full_text_coverage": false,
+      "native_seconds": 689.6706666666666,
+      "first_failures": [
+        {
+          "source_start": 3388,
+          "source_end": 3500,
+          "text": "so all he had to do was to open it and give a jump on to the beanstalk which was made like a big plaited ladder.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 118
+        },
+        {
+          "source_start": 3718,
+          "source_end": 3816,
+          "text": "So he walked along and he walked along and he walked along till he came to a great big tall house,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 98
+        },
+        {
+          "source_start": 4194,
+          "source_end": 4275,
+          "text": "My man is an ogre and there's nothing he likes better than boys broiled on toast.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 81
+        }
+      ]
+    },
+    {
+      "id": "S030",
+      "segments": 92,
+      "failed_clauses": 4,
+      "full_text_coverage": false,
+      "native_seconds": 315.6426666666667,
+      "first_failures": [
+        {
+          "source_start": 1481,
+          "source_end": 1585,
+          "text": "so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 110
+        },
+        {
+          "source_start": 4400,
+          "source_end": 4497,
+          "text": "Mr. McGregor hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 99
+        },
+        {
+          "source_start": 4603,
+          "source_end": 4698,
+          "text": "that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "segments": 240,
+      "failed_clauses": 16,
+      "full_text_coverage": false,
+      "native_seconds": 830.4533333333334,
+      "first_failures": [
+        {
+          "source_start": 215,
+          "source_end": 317,
+          "text": "But there was one Elephant--a new Elephant--an Elephant's Child--who was full of 'satiable curtiosity,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 99
+        },
+        {
+          "source_start": 1288,
+          "source_end": 1411,
+          "text": "One fine morning in the middle of the Precession of the Equinoxes this 'satiable Elephant's Child asked a new fine question",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 122
+        },
+        {
+          "source_start": 2238,
+          "source_end": 2331,
+          "text": "this 'satiable Elephant's Child took a hundred pounds of bananas (the little short red kind),",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        }
+      ]
+    },
+    {
+      "id": "S031",
+      "segments": 366,
+      "failed_clauses": 9,
+      "full_text_coverage": false,
+      "native_seconds": 1206.392,
+      "first_failures": [
+        {
+          "source_start": 4403,
+          "source_end": 4497,
+          "text": "Every evening I have permission to take home to my poor sick mother the scraps from the table;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 95
+        },
+        {
+          "source_start": 7604,
+          "source_end": 7718,
+          "text": "The emperor was so delighted that he declared the nightingale should have his gold slipper to wear round her neck,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 110
+        },
+        {
+          "source_start": 8095,
+          "source_end": 8221,
+          "text": "and then they took water in their mouths to make them utter the gurgling sounds of the nightingale when they spoke to any one,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 121
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "segments": 157,
+      "failed_clauses": 6,
+      "full_text_coverage": false,
+      "native_seconds": 545.1826666666667,
+      "first_failures": [
+        {
+          "source_start": 1920,
+          "source_end": 2007,
+          "text": "Then he laid himself at full length on the table behind a snuff-box that stood upon it,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        },
+        {
+          "source_start": 6415,
+          "source_end": 6511,
+          "text": "and the soldier sank into the water and immediately afterwards was swallowed up by a great fish.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 98
+        },
+        {
+          "source_start": 7193,
+          "source_end": 7283,
+          "text": "They were all anxious to see this wonderful soldier who had travelled about inside a fish;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 88
+        }
+      ]
+    },
+    {
+      "id": "S032",
+      "segments": 425,
+      "failed_clauses": 4,
+      "full_text_coverage": false,
+      "native_seconds": 1438.2546666666667,
+      "first_failures": [
+        {
+          "source_start": 5824,
+          "source_end": 5922,
+          "text": "But especially was she sorry for the beautiful white butterfly which she had fastened to the leaf,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 15429,
+          "source_end": 15536,
+          "text": "The corn which had been sown in the field over the house of the field-mouse had grown up high into the air,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 102
+        },
+        {
+          "source_start": 17427,
+          "source_end": 17514,
+          "text": "The poor child was very unhappy at the thought of saying farewell to the beautiful sun,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 85
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "segments": 128,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 447.3066666666667,
+      "first_failures": [
+        {
+          "source_start": 141,
+          "source_end": 244,
+          "text": "These people had a little window at the back of their house from which a splendid garden could be seen,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 99
+        },
+        {
+          "source_start": 3161,
+          "source_end": 3245,
+          "text": "it came to pass that the king's son rode through the forest and passed by the tower.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 78
+        },
+        {
+          "source_start": 5140,
+          "source_end": 5256,
+          "text": "how it happens that you are so much heavier for me to draw up than the young king's son--he is with me in a moment.'",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 112
+        }
+      ]
+    },
+    {
+      "id": "S034",
+      "segments": 237,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 782.0786666666667,
+      "first_failures": [
+        {
+          "source_start": 802,
+          "source_end": 891,
+          "text": "but so vain that she could not bear to think that anyone could be handsomer than she was.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 88
+        },
+        {
+          "source_start": 1931,
+          "source_end": 2059,
+          "text": "he felt as if a great weight were taken off his heart when he had made up his mind not to kill her but to leave her to her fate,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 132
+        },
+        {
+          "source_start": 6191,
+          "source_end": 6293,
+          "text": "and I need not say how grieved they were to see their faithful Snowdrop stretched out upon the ground,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 98
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "segments": 138,
+      "failed_clauses": 6,
+      "full_text_coverage": false,
+      "native_seconds": 476.584,
+      "first_failures": [
+        {
+          "source_start": 227,
+          "source_end": 318,
+          "text": "and before he went his mother gave him a beautiful sweet cake and a bottle of wine in order",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 96
+        },
+        {
+          "source_start": 4999,
+          "source_end": 5089,
+          "text": "where a king ruled who had a daughter who was so serious that no one could make her laugh.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 88
+        },
+        {
+          "source_start": 5090,
+          "source_end": 5184,
+          "text": "So he had put forth a decree that whosoever should be able to make her laugh should marry her.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 96
+        }
+      ]
+    },
+    {
+      "id": "S037",
+      "segments": 224,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 763.0186666666666,
+      "first_failures": [
+        {
+          "source_start": 3686,
+          "source_end": 3782,
+          "text": "and yellower than the daffodil that blooms in the meadow before the mower comes with his scythe.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 3890,
+          "source_end": 3982,
+          "text": "So the Nightingale flew over to the Rose-tree that was growing beneath the Student's window.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        },
+        {
+          "source_start": 11490,
+          "source_end": 11586,
+          "text": "I don't believe you have even got silver buckles to your shoes as the Chamberlain's nephew has”;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        }
+      ]
+    },
+    {
+      "id": "S039",
+      "segments": 6,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 19.608,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 103,
+          "text": "A hungry Fox saw some fine bunches of Grapes hanging from a vine that was trained along a high trellis,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 104
+        }
+      ]
+    },
+    {
+      "id": "S040",
+      "segments": 12,
+      "failed_clauses": 0,
+      "full_text_coverage": true,
+      "native_seconds": 43.216,
+      "first_failures": []
+    },
+    {
+      "id": "S041",
+      "segments": 15,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 49.64933333333333,
+      "first_failures": [
+        {
+          "source_start": 575,
+          "source_end": 662,
+          "text": "who soon unclasped his cloak and walked on with it hanging loosely about his shoulders:",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 86
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "segments": 491,
+      "failed_clauses": 12,
+      "full_text_coverage": false,
+      "native_seconds": 1530.028,
+      "first_failures": [
+        {
+          "source_start": 1560,
+          "source_end": 1672,
+          "text": "and the bride and bridegroom walked hand in hand under a canopy of purple velvet embroidered with little pearls.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 116
+        },
+        {
+          "source_start": 1734,
+          "source_end": 1831,
+          "text": "The Prince and Princess sat at the top of the Great Hall and drank out of a cup of clear crystal.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 101
+        },
+        {
+          "source_start": 2698,
+          "source_end": 2806,
+          "text": "so the King had given orders that the Royal Pyrotechnist should be in attendance on the day of her marriage.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 106
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "segments": 372,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 1250.6506666666667,
+      "first_failures": [
+        {
+          "source_start": 170,
+          "source_end": 261,
+          "text": "One might wonder how that the faggot-maker could have so many children in so little a time;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 92
+        },
+        {
+          "source_start": 262,
+          "source_end": 365,
+          "text": "but it was because his wife went nimbly about her business and never brought fewer than two at a birth.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 106
+        },
+        {
+          "source_start": 933,
+          "source_end": 1019,
+          "text": "more cunning and had a far greater share of wisdom than all his brothers put together,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 88
+        }
+      ]
+    },
+    {
+      "id": "S044",
+      "segments": 95,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 310.8226666666667,
+      "first_failures": [
+        {
+          "source_start": 4109,
+          "source_end": 4206,
+          "text": "and told him how frightened he had been by a great round thing which came down the hill past him.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 96
+        }
+      ]
+    },
+    {
+      "id": "S043",
+      "segments": 195,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 675.1053333333333,
+      "first_failures": [
+        {
+          "source_start": 1255,
+          "source_end": 1354,
+          "text": "that the youngest daughter began to think the master of the house not to have a beard so very blue,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 98
+        },
+        {
+          "source_start": 1457,
+          "source_end": 1576,
+          "text": "About a month afterwards Blue Beard told his wife that he was obliged to take a country journey for six weeks at least,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 123
+        },
+        {
+          "source_start": 3446,
+          "source_end": 3529,
+          "text": "who in the mean time no way diverted herself in looking upon all these rich things,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 84
+        }
+      ]
+    },
+    {
+      "id": "S045",
+      "segments": 121,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 420.3453333333333,
+      "first_failures": [
+        {
+          "source_start": 2881,
+          "source_end": 2973,
+          "text": "Then the little old Woman went upstairs into the bed-chamber in which the three Bears slept.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 95
+        },
+        {
+          "source_start": 4387,
+          "source_end": 4492,
+          "text": "Now the little old Woman had not put the hard cushion straight when she rose from the chair of the Great,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 103
+        },
+        {
+          "source_start": 6776,
+          "source_end": 6871,
+          "text": "and was taken up by the constable and sent to the House of Correction for a vagrant as she was,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        }
+      ]
+    },
+    {
+      "id": "S046",
+      "segments": 110,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 340.6426666666667,
+      "first_failures": [
+        {
+          "source_start": 2108,
+          "source_end": 2221,
+          "text": "'there's a thing in the middle of your Howling Desert (and he's a Howler himself) with a long neck and long legs,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 108
+        },
+        {
+          "source_start": 4885,
+          "source_end": 4970,
+          "text": "We shiver and scowl and we grunt and we growl At our bath and our boots and our toys;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        },
+        {
+          "source_start": 5467,
+          "source_end": 5563,
+          "text": "If I haven't enough to do-oo-oo-- We all get hump-- Cameelious hump-- Kiddies and grown-ups too!",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 92
+        }
+      ]
+    },
+    {
+      "id": "S047",
+      "segments": 65,
+      "failed_clauses": 10,
+      "full_text_coverage": false,
+      "native_seconds": 232.47333333333333,
+      "first_failures": [
+        {
+          "source_start": 73,
+          "source_end": 176,
+          "text": "there lived a Parsee from whose hat the rays of the sun were reflected in more-than-oriental splendour.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 102
+        },
+        {
+          "source_start": 177,
+          "source_end": 283,
+          "text": "And the Parsee lived by the Red Sea with nothing but his hat and his knife and a cooking-stove of the kind",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 106
+        },
+        {
+          "source_start": 324,
+          "source_end": 404,
+          "text": "And one day he took flour and water and currants and plums and sugar and things,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        }
+      ]
+    },
+    {
+      "id": "S048",
+      "segments": 124,
+      "failed_clauses": 8,
+      "full_text_coverage": false,
+      "native_seconds": 402.66133333333335,
+      "first_failures": [
+        {
+          "source_start": 238,
+          "source_end": 364,
+          "text": "was perfectly willing to leave the hatching to some one else--\"I have not the patience to sit on a nest for twenty-eight days;",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 123
+        },
+        {
+          "source_start": 1156,
+          "source_end": 1247,
+          "text": "She skimmed along over the tree-tops until she saw an open place in the middle of the wood,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 92
+        },
+        {
+          "source_start": 1709,
+          "source_end": 1791,
+          "text": "The gentleman raised his eyes above his newspaper and looked curiously at Jemima--",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 82
+        }
+      ]
+    },
+    {
+      "id": "S049",
+      "segments": 127,
+      "failed_clauses": 4,
+      "full_text_coverage": false,
+      "native_seconds": 408.61466666666666,
+      "first_failures": [
+        {
+          "source_start": 432,
+          "source_end": 570,
+          "text": "and the leaves on the hazel bushes were golden and green--Nutkin and Twinkleberry and all the other little squirrels came out of the wood,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 137
+        },
+        {
+          "source_start": 2538,
+          "source_end": 2633,
+          "text": "But Nutkin gathered oak-apples--yellow and scarlet--and sat upon a beech-stump playing marbles,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 4811,
+          "source_end": 4905,
+          "text": "they brought a new-laid _egg_ in a little rush basket as a last parting present for Old Brown.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 93
+        }
+      ]
+    },
+    {
+      "id": "S051",
+      "segments": 47,
+      "failed_clauses": 3,
+      "full_text_coverage": false,
+      "native_seconds": 167.28133333333332,
+      "first_failures": [
+        {
+          "source_start": 1110,
+          "source_end": 1204,
+          "text": "and the priest suddenly bethought him that it was a pity to throw the kettle away for nothing,",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 1476,
+          "source_end": 1579,
+          "text": "and the priest was only too glad to close the bargain and be rid of his troublesome piece of furniture.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 104
+        },
+        {
+          "source_start": 2689,
+          "source_end": 2800,
+          "text": "so that no sooner had it shown its tricks in one place than it was time for them to keep some other engagement.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 113
+        }
+      ]
+    },
+    {
+      "id": "S052",
+      "segments": 93,
+      "failed_clauses": 4,
+      "full_text_coverage": false,
+      "native_seconds": 322.3666666666667,
+      "first_failures": [
+        {
+          "source_start": 324,
+          "source_end": 407,
+          "text": "Ali Baba was in the forest preparing to load his asses with the faggots he had cut,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        },
+        {
+          "source_start": 2147,
+          "source_end": 2244,
+          "text": "The captain of the troop resolved to find out who possessed the secret of entrance into his cave,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        },
+        {
+          "source_start": 3350,
+          "source_end": 3439,
+          "text": "she went and poured into the jars sufficient of the boiling oil to kill every man within.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        }
+      ]
+    },
+    {
+      "id": "S050",
+      "segments": 237,
+      "failed_clauses": 48,
+      "full_text_coverage": false,
+      "native_seconds": 799.1453333333333,
+      "first_failures": [
+        {
+          "source_start": 570,
+          "source_end": 683,
+          "text": "When he came back at night after his hard day's work in the open air it was his only pleasure to pet the sparrow,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 115
+        },
+        {
+          "source_start": 1331,
+          "source_end": 1449,
+          "text": "and bowing her little feathered head—a trick which she had been taught by her master—the pretty bird chirped and said:",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 112
+        },
+        {
+          "source_start": 1852,
+          "source_end": 1950,
+          "text": "and had often quarreled with her husband for keeping what she called a dirty bird about the house,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 96
+        }
+      ]
+    },
+    {
+      "id": "S054",
+      "segments": 16,
+      "failed_clauses": 0,
+      "full_text_coverage": true,
+      "native_seconds": 56.55466666666666,
+      "first_failures": []
+    },
+    {
+      "id": "S055",
+      "segments": 37,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 134.708,
+      "first_failures": [
+        {
+          "source_start": 415,
+          "source_end": 529,
+          "text": "Then the two animals took counsel together as to how they might restore to their owners their former good fortune.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 110
+        }
+      ]
+    },
+    {
+      "id": "S056",
+      "segments": 245,
+      "failed_clauses": 15,
+      "full_text_coverage": false,
+      "native_seconds": 846.9,
+      "first_failures": [
+        {
+          "source_start": 813,
+          "source_end": 914,
+          "text": "About his right arm he wore a golden armlet and around his thighs was wound a length of crimson silk,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 104
+        },
+        {
+          "source_start": 4184,
+          "source_end": 4275,
+          "text": "had hastened to Notscha's father Li Dsing and demanded that Notscha be delivered up to him.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        },
+        {
+          "source_start": 4321,
+          "source_end": 4399,
+          "text": "for my boy is only seven years old and incapable of committing such misdeeds.\"",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 83
+        }
+      ]
+    },
+    {
+      "id": "S057",
+      "segments": 1076,
+      "failed_clauses": 58,
+      "full_text_coverage": false,
+      "native_seconds": 3641.306666666667,
+      "first_failures": [
+        {
+          "source_start": 27,
+          "source_end": 118,
+          "text": "in the midst of the Great Sea there is an island called the Mountain of Flowers and Fruits.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 87
+        },
+        {
+          "source_start": 557,
+          "source_end": 666,
+          "text": "and two streams of golden radiance broke from his eyes which shot up to the highest of the castles of heaven,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 108
+        },
+        {
+          "source_start": 843,
+          "source_end": 952,
+          "text": "\"The rays shine from the eyes of the stone ape who was hatched out of the egg which came from the magic rock.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 102
+        }
+      ]
+    },
+    {
+      "id": "S058",
+      "segments": 44,
+      "failed_clauses": 5,
+      "full_text_coverage": false,
+      "native_seconds": 144.29333333333332,
+      "first_failures": [
+        {
+          "source_start": 149,
+          "source_end": 241,
+          "text": "and shone so brightly and burned so fiercely that the people on earth could not endure them.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        },
+        {
+          "source_start": 353,
+          "source_end": 443,
+          "text": "Hou I also had a horse which ran so swiftly that even the wind could not catch up with it.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 1290,
+          "source_end": 1383,
+          "text": "Beside it stood a cassia tree which blossomed and gave forth a fragrance filling all the air.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 90
+        }
+      ]
+    },
+    {
+      "id": "S059",
+      "segments": 97,
+      "failed_clauses": 5,
+      "full_text_coverage": false,
+      "native_seconds": 327.748,
+      "first_failures": [
+        {
+          "source_start": 1251,
+          "source_end": 1331,
+          "text": "Then round about him the Herd Boy saw forests of chrysophrase and trees of jade.",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 83
+        },
+        {
+          "source_start": 4094,
+          "source_end": 4213,
+          "text": "But when he was quite near she took one of the long needles from her hair and drew a line with it right across the sky,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 119
+        },
+        {
+          "source_start": 4435,
+          "source_end": 4559,
+          "text": "then all the crows in the world of men come flying and form a bridge over which the Weaving Maiden crosses the Silver River.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 125
+        }
+      ]
+    },
+    {
+      "id": "S060",
+      "segments": 52,
+      "failed_clauses": 1,
+      "full_text_coverage": false,
+      "native_seconds": 164.24,
+      "first_failures": [
+        {
+          "source_start": 2293,
+          "source_end": 2398,
+          "text": "“I thought you were to run ten times faster than I. You are not even ahead of me with all your boasting.”",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 105
+        }
+      ]
+    },
+    {
+      "id": "S053",
+      "segments": 1254,
+      "failed_clauses": 188,
+      "full_text_coverage": false,
+      "native_seconds": 4311.021333333333,
+      "first_failures": [
+        {
+          "source_start": 0,
+          "source_end": 95,
+          "text": "In the times of the Caliph Haroun-al-Raschid there lived in Bagdad a poor porter named Hindbad,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 97
+        },
+        {
+          "source_start": 96,
+          "source_end": 187,
+          "text": "who on a very hot day was sent to carry a heavy load from one end of the city to the other.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 98
+        },
+        {
+          "source_start": 528,
+          "source_end": 687,
+          "text": "a delicious perfume of aloes wood and pastilles came from the open windows and mingled with the scent of the rose water which steamed up from the hot pavement.",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 159
+        }
+      ]
+    },
+    {
+      "id": "S061",
+      "segments": 143,
+      "failed_clauses": 7,
+      "full_text_coverage": false,
+      "native_seconds": 466.876,
+      "first_failures": [
+        {
+          "source_start": 969,
+          "source_end": 1059,
+          "text": "a teacher and his scholars came here and I heard him tell them this story about Confucius:",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 94
+        },
+        {
+          "source_start": 1595,
+          "source_end": 1680,
+          "text": "“If I can persuade you to do one thing that I desire greatly I will give you the fan,",
+          "reason": "duration_with_pause_over5s",
+          "phoneme_ids_count": 89
+        },
+        {
+          "source_start": 2727,
+          "source_end": 2824,
+          "text": "You shall have this wonderful fan made of the feathers from one hundred and twenty San-Chi birds,",
+          "reason": "native_PCM_over5s",
+          "phoneme_ids_count": 100
+        }
+      ]
+    }
+  ]
+}

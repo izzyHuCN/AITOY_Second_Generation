@@ -1,0 +1,624 @@
+{
+  "kind": "independent_text_body_and_state_review",
+  "cases": [
+    {
+      "name": "christmas_polite_date",
+      "pass": false,
+      "turns": [
+        {
+          "input": "Can you tell me when Christmas is?",
+          "action": "speak",
+          "text": "That is outside my small library. You can choose a story instead.",
+          "state": {
+            "holiday": null,
+            "topic": "unknown",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        }
+      ]
+    },
+    {
+      "name": "halloween_date_paraphrase",
+      "pass": false,
+      "turns": [
+        {
+          "input": "When do people celebrate Halloween?",
+          "action": "speak",
+          "text": "That is outside my small library. You can choose a story instead.",
+          "state": {
+            "holiday": null,
+            "topic": "unknown",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        }
+      ]
+    },
+    {
+      "name": "date_pronoun_after_topic",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Tell me about Halloween",
+          "action": "speak",
+          "text": "Halloween is on October 31. People mark the day in different ways.",
+          "state": {
+            "holiday": "halloween",
+            "topic": "meaning",
+            "facet": 1,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "halloween.meaning.1"
+        },
+        {
+          "input": "What date is it on?",
+          "action": "speak",
+          "text": "It is on October 31. Families can have different plans for the day.",
+          "state": {
+            "holiday": "halloween",
+            "topic": "meaning",
+            "facet": 2,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "halloween.date"
+        }
+      ]
+    },
+    {
+      "name": "four_turn_body_fit",
+      "pass": true,
+      "turns": [
+        {
+          "input": "What is Christmas?",
+          "action": "speak",
+          "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 1,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.meaning.1"
+        },
+        {
+          "input": "When is it?",
+          "action": "speak",
+          "text": "It is on December 25. Families can have different plans for the day.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 2,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.date"
+        },
+        {
+          "input": "What do people usually do?",
+          "action": "speak",
+          "text": "Some people share music or food or gifts.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 3,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.activities"
+        },
+        {
+          "input": "Does everyone celebrate it?",
+          "action": "speak",
+          "text": "No, not everyone celebrates it. Different families have different traditions.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 4,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.inclusion"
+        }
+      ]
+    },
+    {
+      "name": "explicit_topic_switch",
+      "pass": true,
+      "turns": [
+        {
+          "input": "What is Halloween?",
+          "action": "speak",
+          "text": "Halloween is on October 31. People mark the day in different ways.",
+          "state": {
+            "holiday": "halloween",
+            "topic": "meaning",
+            "facet": 1,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "halloween.meaning.1"
+        },
+        {
+          "input": "What about Christmas?",
+          "action": "speak",
+          "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 1,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.meaning.1"
+        },
+        {
+          "input": "When is it?",
+          "action": "speak",
+          "text": "It is on December 25. Families can have different plans for the day.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 2,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.date"
+        }
+      ]
+    },
+    {
+      "name": "polite_generic_story",
+      "pass": false,
+      "turns": [
+        {
+          "input": "Please tell me a story.",
+          "action": "speak",
+          "text": "I am not sure about that title. Which of these stories would you like? The Lantern Path or The Kind Pumpkin?",
+          "state": {
+            "holiday": null,
+            "topic": "story_choice",
+            "facet": 0,
+            "pending_choice": [
+              "lantern_path",
+              "kind_pumpkin"
+            ],
+            "last_story": null
+          },
+          "decision": "stories.choose_two"
+        }
+      ]
+    },
+    {
+      "name": "could_read_generic_story",
+      "pass": false,
+      "turns": [
+        {
+          "input": "Could you read me a story?",
+          "action": "speak",
+          "text": "I am not sure about that title. Which of these stories would you like? The Owl Bridge or The Blue Scarf?",
+          "state": {
+            "holiday": null,
+            "topic": "story_choice",
+            "facet": 0,
+            "pending_choice": [
+              "owl_bridge",
+              "blue_scarf"
+            ],
+            "last_story": null
+          },
+          "decision": "stories.choose_two"
+        }
+      ]
+    },
+    {
+      "name": "hear_named_story",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Can I hear The Blue Scarf?",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        }
+      ]
+    },
+    {
+      "name": "would_like_named_story",
+      "pass": false,
+      "turns": [
+        {
+          "input": "I would like to hear The Blue Scarf.",
+          "action": "speak",
+          "text": "That is something you would like. Would you like to tell me more?",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "boundary.wish"
+        }
+      ]
+    },
+    {
+      "name": "standalone_title",
+      "pass": true,
+      "turns": [
+        {
+          "input": "The Blue Scarf",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        }
+      ]
+    },
+    {
+      "name": "quoted_title_request",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Please read \"The Blue Scarf\".",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        }
+      ]
+    },
+    {
+      "name": "thank_you_retains_story",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Tell me The Blue Scarf story",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        },
+        {
+          "input": "Thank you",
+          "action": "speak",
+          "text": "You are welcome. I am glad to help.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "decision": "identity.thanks"
+        },
+        {
+          "input": "Another one, please.",
+          "action": "story",
+          "text": "The Lantern Path",
+          "story_id": "lantern_path",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "lantern_path"
+          },
+          "source": "common/stories/lantern_path.txt",
+          "explicit_title": false
+        }
+      ]
+    },
+    {
+      "name": "compliment_retains_story",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Tell me The Blue Scarf story",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        },
+        {
+          "input": "You are amazing",
+          "action": "speak",
+          "text": "Thank you! That is kind of you to say.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "decision": "sharing.compliment"
+        },
+        {
+          "input": "Another story please",
+          "action": "story",
+          "text": "The Lantern Path",
+          "story_id": "lantern_path",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "lantern_path"
+          },
+          "source": "common/stories/lantern_path.txt",
+          "explicit_title": false
+        }
+      ]
+    },
+    {
+      "name": "negated_story_not_executed",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Do not read The Blue Scarf.",
+          "action": "speak",
+          "text": "Thanks for telling me. What would you like to ask?",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "boundary.negation"
+        }
+      ]
+    },
+    {
+      "name": "reported_stop_not_executed",
+      "pass": true,
+      "turns": [
+        {
+          "input": "My teacher said stop.",
+          "action": "speak",
+          "text": "Are you asking about those words, or asking me a question?",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "boundary.quoted"
+        }
+      ]
+    },
+    {
+      "name": "explicit_goodbye",
+      "pass": true,
+      "turns": [
+        {
+          "input": "What is Christmas?",
+          "action": "speak",
+          "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "meaning",
+            "facet": 1,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "christmas.meaning.1"
+        },
+        {
+          "input": "Goodbye",
+          "action": "goodbye",
+          "text": "",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "control.sleep"
+        }
+      ]
+    },
+    {
+      "name": "unknown_title_not_forced",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Please read The Glass Elephant story",
+          "action": "speak",
+          "text": "I am not sure about that title. Which of these stories would you like? The Lantern Path or The Kind Pumpkin?",
+          "state": {
+            "holiday": null,
+            "topic": "story_choice",
+            "facet": 0,
+            "pending_choice": [
+              "lantern_path",
+              "kind_pumpkin"
+            ],
+            "last_story": null
+          },
+          "decision": "stories.choose_two"
+        }
+      ]
+    },
+    {
+      "name": "unknown_choice_second",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Please read The Glass Elephant story",
+          "action": "speak",
+          "text": "I am not sure about that title. Which of these stories would you like? The Lantern Path or The Kind Pumpkin?",
+          "state": {
+            "holiday": null,
+            "topic": "story_choice",
+            "facet": 0,
+            "pending_choice": [
+              "lantern_path",
+              "kind_pumpkin"
+            ],
+            "last_story": null
+          },
+          "decision": "stories.choose_two"
+        },
+        {
+          "input": "The second one",
+          "action": "story",
+          "text": "The Kind Pumpkin",
+          "story_id": "kind_pumpkin",
+          "state": {
+            "holiday": "halloween",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "kind_pumpkin"
+          },
+          "source": "common/stories/kind_pumpkin.txt",
+          "explicit_title": true
+        }
+      ]
+    },
+    {
+      "name": "new_math_outranks_story",
+      "pass": true,
+      "turns": [
+        {
+          "input": "Tell me The Blue Scarf story",
+          "action": "story",
+          "text": "The Blue Scarf",
+          "story_id": "blue_scarf",
+          "state": {
+            "holiday": "christmas",
+            "topic": "story",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": "blue_scarf"
+          },
+          "source": "common/stories/blue_scarf.txt",
+          "explicit_title": true
+        },
+        {
+          "input": "What is two times sixteen?",
+          "action": "speak",
+          "text": "2 times 16 equals 32.",
+          "state": {
+            "holiday": "christmas",
+            "topic": "common",
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "math.calculated"
+        }
+      ]
+    },
+    {
+      "name": "fallback_varies_without_state_action_change",
+      "pass": true,
+      "turns": [
+        {
+          "action": "speak",
+          "text": "I do not have that answer. We can talk about a holiday.",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        },
+        {
+          "action": "speak",
+          "text": "I do not know that yet. We can try a holiday question.",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        },
+        {
+          "action": "speak",
+          "text": "That is outside my small library. You can choose a story instead.",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        },
+        {
+          "action": "speak",
+          "text": "I do not have that answer. We can talk about a holiday.",
+          "state": {
+            "holiday": null,
+            "topic": null,
+            "facet": 0,
+            "pending_choice": null,
+            "last_story": null
+          },
+          "decision": "fallback.knowledge"
+        }
+      ]
+    }
+  ],
+  "passed": 15,
+  "total": 20,
+  "ASR_tested": false,
+  "audio_played": false,
+  "child_experience_accepted": false
+}

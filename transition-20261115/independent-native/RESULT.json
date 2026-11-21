@@ -1,0 +1,34 @@
+{
+  "real_wav_asr": {
+    "reference": "go forward ten meters",
+    "actual": "go forward ten meters",
+    "exact_reference": true,
+    "stats": {
+      "features_ms": 1.364899999462068,
+      "model_ms": 332.39260000083596,
+      "ctc_ms": 0.009099999442696571,
+      "asr_ms": 333.83670000057464
+    }
+  },
+  "new_text_tts": {
+    "text": "Hello. I am ready to chat.",
+    "file": "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\independent-native\\nano_new_text.wav",
+    "stats": {
+      "g2p_ms": 0.007000000216066837,
+      "synth_ms": 24.011999130249023,
+      "tts_ms": 27.277199999844015,
+      "samples": 61184,
+      "sample_rate": 24000,
+      "phonemes": 29,
+      "oov_words": 0,
+      "voice": "en_us_e12nano"
+    },
+    "nonzero_pcm": true,
+    "peak": 21298,
+    "reference_audio_replayed": false
+  },
+  "scope": "Independent execution of copied actual C DLL and int4 model, no audio playback or user microphone",
+  "board_tested": false,
+  "real_user_rounds": 0,
+  "dll_sha256": "40b7fdd87e9c83ee49b511f5572f52448d72dc8d5b79ee59ec482c7480a6a57f"
+}

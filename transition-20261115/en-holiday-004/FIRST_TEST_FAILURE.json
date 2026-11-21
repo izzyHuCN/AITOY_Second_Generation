@@ -1,0 +1,6 @@
+{
+  "reason": "Versioned test conversion incorrectly replaced1000ms delayed release expectation with600",
+  "actual_product_event": "held1000,lateness400 for600threshold;correct",
+  "resolution": "Keep1000ms release expectation in delayed-release fixture;599/600/601 contract unchanged",
+  "old003_test_not_modified": true
+}

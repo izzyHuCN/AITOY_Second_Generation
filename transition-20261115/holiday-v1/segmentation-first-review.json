@@ -1,0 +1,31 @@
+{
+  "status": "issues_found",
+  "cases": [
+    {
+      "input": "Dr. Fox has a little lamp.",
+      "segments": [
+        "Dr.",
+        "Fox has a little lamp."
+      ]
+    },
+    {
+      "input": "The road is 1.5 miles long.",
+      "segments": [
+        "The road is 1.",
+        "5 miles long."
+      ]
+    },
+    {
+      "input": "...",
+      "segments": []
+    },
+    {
+      "input": "The bear is home. The moon is bright.",
+      "segments": [
+        "The bear is home.",
+        "The moon is bright."
+      ]
+    }
+  ],
+  "note": "Incomplete implementation snapshot; decimal/name splitting must be rejected or handled, never silently accepted as safe."
+}

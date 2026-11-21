@@ -1,0 +1,11 @@
+{
+  "file": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\native\\babytalk_host_silver.dll",
+  "bytes": 3591680,
+  "sha256": "dac73cc986642d8f0d37b1b1aa594f00798204661c6078dbf6041b9e68a5b073",
+  "base_DLL_unchanged_sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c",
+  "only_compiler_define_changed": "NANO_LEX_WITH_SILVER=1",
+  "gold_data_size_B": 1496299,
+  "silver_additional_data_size_B": 1547851,
+  "new_model_trained": false,
+  "S3_or_Flash_link_accepted": false
+}

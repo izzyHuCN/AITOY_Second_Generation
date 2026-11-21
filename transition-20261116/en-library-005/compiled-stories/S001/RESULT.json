@@ -1,0 +1,30 @@
+{
+  "id": "S001",
+  "segments": 357,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 1090.3666666666666,
+  "first_failures": [
+    {
+      "source_start": 3205,
+      "source_end": 3282,
+      "text": "trees which often were not even as large or of the same age as this Fir Tree,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 78
+    },
+    {
+      "source_start": 3917,
+      "source_end": 4014,
+      "text": "and saw them planted in the middle of the warm room and ornamented with the most splendid things,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 5604,
+      "source_end": 5692,
+      "text": "The Tree only came to himself when he was unloaded in a court-yard with the other trees,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    }
+  ]
+}

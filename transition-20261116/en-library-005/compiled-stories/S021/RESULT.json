@@ -1,0 +1,30 @@
+{
+  "id": "S021",
+  "segments": 420,
+  "failed_clauses": 12,
+  "full_text_coverage": false,
+  "native_seconds": 1391.2693333333334,
+  "first_failures": [
+    {
+      "source_start": 1116,
+      "source_end": 1205,
+      "text": "I know of nothing in the world that is either nobler or rarer than a devoted friendship.”",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 2831,
+      "source_end": 2928,
+      "text": "the Daffodil and the Clove-Pink bloomed or blossomed in their proper order as the months went by,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 3211,
+      "source_end": 3307,
+      "text": "that he would never go by his garden without leaning over the wall and plucking a large nosegay,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    }
+  ]
+}

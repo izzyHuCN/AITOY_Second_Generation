@@ -1,0 +1,30 @@
+{
+  "id": "S045",
+  "segments": 121,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 420.3453333333333,
+  "first_failures": [
+    {
+      "source_start": 2881,
+      "source_end": 2973,
+      "text": "Then the little old Woman went upstairs into the bed-chamber in which the three Bears slept.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 4387,
+      "source_end": 4492,
+      "text": "Now the little old Woman had not put the hard cushion straight when she rose from the chair of the Great,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 103
+    },
+    {
+      "source_start": 6776,
+      "source_end": 6871,
+      "text": "and was taken up by the constable and sent to the House of Correction for a vagrant as she was,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    }
+  ]
+}

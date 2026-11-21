@@ -1,0 +1,1035 @@
+{
+  "source_url": "https://github.com/cmusphinx/cmudict",
+  "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "licence_sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+  "exact_additional_dictionary_words": {
+    "bagdad": [
+      "B",
+      "AE1",
+      "G",
+      "D",
+      "AE0",
+      "D"
+    ],
+    "beautifullest": [
+      "B",
+      "Y",
+      "UW1",
+      "T",
+      "AH0",
+      "F",
+      "AH0",
+      "L",
+      "AH0",
+      "S",
+      "T"
+    ],
+    "belinda": [
+      "B",
+      "AH0",
+      "L",
+      "IH1",
+      "N",
+      "D",
+      "AH0"
+    ],
+    "bernhardt": [
+      "B",
+      "ER1",
+      "N",
+      "HH",
+      "AA0",
+      "R",
+      "T"
+    ],
+    "bexley": [
+      "B",
+      "EH1",
+      "K",
+      "S",
+      "L",
+      "IY0"
+    ],
+    "bilton": [
+      "B",
+      "IH1",
+      "L",
+      "T",
+      "AH0",
+      "N"
+    ],
+    "brockley": [
+      "B",
+      "R",
+      "AA1",
+      "K",
+      "L",
+      "IY0"
+    ],
+    "bulkeley": [
+      "B",
+      "UH1",
+      "L",
+      "K",
+      "AH0",
+      "L",
+      "IY0"
+    ],
+    "camomile": [
+      "K",
+      "AE2",
+      "M",
+      "AH0",
+      "M",
+      "AY1",
+      "L"
+    ],
+    "cassel": [
+      "K",
+      "AE1",
+      "S",
+      "AH0",
+      "L"
+    ],
+    "catherine": [
+      "K",
+      "AE1",
+      "TH",
+      "ER0",
+      "AH0",
+      "N"
+    ],
+    "cecil": [
+      "S",
+      "IY1",
+      "S",
+      "AH0",
+      "L"
+    ],
+    "christmastime": [
+      "K",
+      "R",
+      "IH1",
+      "S",
+      "T",
+      "M",
+      "AH0",
+      "S",
+      "T",
+      "AY2",
+      "M"
+    ],
+    "cocoanuts": [
+      "K",
+      "OW1",
+      "K",
+      "OW0",
+      "N",
+      "AH2",
+      "T",
+      "S"
+    ],
+    "copied": [
+      "K",
+      "AA1",
+      "P",
+      "IY0",
+      "D"
+    ],
+    "countrymen": [
+      "K",
+      "AH1",
+      "N",
+      "T",
+      "R",
+      "IY0",
+      "M",
+      "IH0",
+      "N"
+    ],
+    "crusoe": [
+      "K",
+      "R",
+      "UW1",
+      "S",
+      "OW0"
+    ],
+    "dampier": [
+      "D",
+      "AE1",
+      "M",
+      "P",
+      "IY0",
+      "ER0"
+    ],
+    "de": [
+      "D",
+      "IY1"
+    ],
+    "denied": [
+      "D",
+      "IH0",
+      "N",
+      "AY1",
+      "D"
+    ],
+    "der": [
+      "D",
+      "ER1"
+    ],
+    "dillingham": [
+      "D",
+      "IH1",
+      "L",
+      "IH0",
+      "NG",
+      "HH",
+      "AE2",
+      "M"
+    ],
+    "dunstan": [
+      "D",
+      "AH1",
+      "N",
+      "S",
+      "T",
+      "AH0",
+      "N"
+    ],
+    "eau": [
+      "OW1"
+    ],
+    "ebenezer": [
+      "EH2",
+      "B",
+      "IH0",
+      "N",
+      "IY1",
+      "Z",
+      "ER0"
+    ],
+    "eleanore": [
+      "EH1",
+      "L",
+      "AH0",
+      "N",
+      "AO0",
+      "R"
+    ],
+    "etna": [
+      "EH1",
+      "T",
+      "N",
+      "AH0"
+    ],
+    "fancied": [
+      "F",
+      "AE1",
+      "N",
+      "S",
+      "IY0",
+      "D"
+    ],
+    "fattest": [
+      "F",
+      "AE1",
+      "T",
+      "AH0",
+      "S",
+      "T"
+    ],
+    "felix": [
+      "F",
+      "IY1",
+      "L",
+      "IH0",
+      "K",
+      "S"
+    ],
+    "fi": [
+      "F",
+      "AY1"
+    ],
+    "geometrical": [
+      "JH",
+      "IY2",
+      "AH0",
+      "M",
+      "EH1",
+      "T",
+      "R",
+      "IH0",
+      "K",
+      "AH0",
+      "L"
+    ],
+    "gerda": [
+      "G",
+      "ER1",
+      "D",
+      "AH0"
+    ],
+    "gretel": [
+      "G",
+      "R",
+      "EH1",
+      "T",
+      "AH0",
+      "L"
+    ],
+    "gretna": [
+      "G",
+      "R",
+      "EH1",
+      "T",
+      "N",
+      "AH0"
+    ],
+    "hain": [
+      "HH",
+      "EY1",
+      "N"
+    ],
+    "hassan": [
+      "HH",
+      "AH0",
+      "S",
+      "AA1",
+      "N"
+    ],
+    "heinrich": [
+      "HH",
+      "AY1",
+      "N",
+      "R",
+      "IH0",
+      "K"
+    ],
+    "hiram": [
+      "HH",
+      "AY1",
+      "R",
+      "AH0",
+      "M"
+    ],
+    "hitty": [
+      "HH",
+      "IH1",
+      "T",
+      "IY0"
+    ],
+    "horton": [
+      "HH",
+      "AO1",
+      "R",
+      "T",
+      "AH0",
+      "N"
+    ],
+    "hou": [
+      "HH",
+      "UW1"
+    ],
+    "hugh": [
+      "HH",
+      "Y",
+      "UW1"
+    ],
+    "hurtig": [
+      "HH",
+      "ER1",
+      "T",
+      "IH0",
+      "G"
+    ],
+    "indaba": [
+      "IH2",
+      "N",
+      "D",
+      "AA1",
+      "B",
+      "AH0"
+    ],
+    "jemima": [
+      "JH",
+      "EH0",
+      "M",
+      "IY1",
+      "M",
+      "AH0"
+    ],
+    "jonas": [
+      "JH",
+      "OW1",
+      "N",
+      "AH0",
+      "S"
+    ],
+    "kenilworth": [
+      "K",
+      "EH1",
+      "N",
+      "AH0",
+      "L",
+      "W",
+      "ER2",
+      "TH"
+    ],
+    "lai": [
+      "L",
+      "AY1"
+    ],
+    "le": [
+      "L",
+      "AH0"
+    ],
+    "lightest": [
+      "L",
+      "AY1",
+      "T",
+      "AH0",
+      "S",
+      "T"
+    ],
+    "loth": [
+      "L",
+      "AA1",
+      "TH"
+    ],
+    "lun": [
+      "L",
+      "AH1",
+      "N"
+    ],
+    "magnified": [
+      "M",
+      "AE1",
+      "G",
+      "N",
+      "AH0",
+      "F",
+      "AY2",
+      "D"
+    ],
+    "marley": [
+      "M",
+      "AA1",
+      "R",
+      "L",
+      "IY0"
+    ],
+    "martha": [
+      "M",
+      "AA1",
+      "R",
+      "TH",
+      "AH0"
+    ],
+    "mcgregor": [
+      "M",
+      "AH0",
+      "G",
+      "R",
+      "EH1",
+      "G",
+      "ER0"
+    ],
+    "medi": [
+      "M",
+      "EH1",
+      "D",
+      "IY0"
+    ],
+    "memnon": [
+      "M",
+      "EH1",
+      "M",
+      "N",
+      "AA2",
+      "N"
+    ],
+    "messrs": [
+      "M",
+      "EH1",
+      "S",
+      "ER0",
+      "Z"
+    ],
+    "mme": [
+      "EH1",
+      "M",
+      "EH1",
+      "M",
+      "IY1"
+    ],
+    "monsieur": [
+      "M",
+      "AH0",
+      "S",
+      "Y",
+      "ER1"
+    ],
+    "myers": [
+      "M",
+      "AY1",
+      "ER0",
+      "Z"
+    ],
+    "otis": [
+      "OW1",
+      "T",
+      "IH0",
+      "S"
+    ],
+    "overtook": [
+      "OW2",
+      "V",
+      "ER0",
+      "T",
+      "UH1",
+      "K"
+    ],
+    "paul's": [
+      "P",
+      "AO1",
+      "L",
+      "Z"
+    ],
+    "pitied": [
+      "P",
+      "IH1",
+      "T",
+      "IY2",
+      "D"
+    ],
+    "poorer": [
+      "P",
+      "UW1",
+      "R",
+      "ER0"
+    ],
+    "popkin": [
+      "P",
+      "AA1",
+      "P",
+      "K",
+      "IH0",
+      "N"
+    ],
+    "prima": [
+      "P",
+      "R",
+      "IY1",
+      "M",
+      "AH0"
+    ],
+    "pu": [
+      "P",
+      "UW1"
+    ],
+    "purest": [
+      "P",
+      "Y",
+      "UH1",
+      "R",
+      "AH0",
+      "S",
+      "T"
+    ],
+    "qui": [
+      "K",
+      "IY1"
+    ],
+    "rallied": [
+      "R",
+      "AE1",
+      "L",
+      "IY0",
+      "D"
+    ],
+    "rapunzel": [
+      "R",
+      "AA2",
+      "P",
+      "UH1",
+      "Z",
+      "AH0",
+      "L"
+    ],
+    "ree": [
+      "R",
+      "IY1"
+    ],
+    "ritch": [
+      "R",
+      "IH1",
+      "CH"
+    ],
+    "robinson": [
+      "R",
+      "AA1",
+      "B",
+      "AH0",
+      "N",
+      "S",
+      "AH0",
+      "N"
+    ],
+    "rufford": [
+      "R",
+      "AH1",
+      "F",
+      "ER0",
+      "D"
+    ],
+    "rupert": [
+      "R",
+      "UW1",
+      "P",
+      "ER0",
+      "T"
+    ],
+    "scarred": [
+      "S",
+      "K",
+      "AA1",
+      "R",
+      "D"
+    ],
+    "schnapp": [
+      "SH",
+      "N",
+      "AE1",
+      "P"
+    ],
+    "shanklin": [
+      "SH",
+      "AE1",
+      "NG",
+      "K",
+      "L",
+      "IH0",
+      "N"
+    ],
+    "shiu": [
+      "SH",
+      "UW1"
+    ],
+    "simon": [
+      "S",
+      "AY1",
+      "M",
+      "AH0",
+      "N"
+    ],
+    "simon's": [
+      "S",
+      "AY1",
+      "M",
+      "AH0",
+      "N",
+      "Z"
+    ],
+    "spilt": [
+      "S",
+      "P",
+      "IH1",
+      "L",
+      "T"
+    ],
+    "st": [
+      "S",
+      "T",
+      "R",
+      "IY1",
+      "T"
+    ],
+    "surer": [
+      "SH",
+      "UH1",
+      "R",
+      "ER0"
+    ],
+    "tappan": [
+      "T",
+      "AE1",
+      "P",
+      "AH0",
+      "N"
+    ],
+    "th": [
+      "T",
+      "IY1",
+      "EY1",
+      "CH"
+    ],
+    "tighter": [
+      "T",
+      "AY1",
+      "T",
+      "ER0"
+    ],
+    "un": [
+      "AH1",
+      "N"
+    ],
+    "undergone": [
+      "AH2",
+      "N",
+      "D",
+      "ER0",
+      "G",
+      "AO1",
+      "N"
+    ],
+    "ve": [
+      "V",
+      "IY1"
+    ],
+    "vi": [
+      "V",
+      "AY1"
+    ],
+    "wearied": [
+      "W",
+      "IH1",
+      "R",
+      "IY0",
+      "D"
+    ],
+    "westgate": [
+      "W",
+      "EH1",
+      "S",
+      "T",
+      "G",
+      "EY2",
+      "T"
+    ],
+    "whiter": [
+      "W",
+      "AY1",
+      "T",
+      "ER0"
+    ],
+    "whitest": [
+      "W",
+      "AY1",
+      "T",
+      "IH0",
+      "S",
+      "T"
+    ],
+    "wilfully": [
+      "W",
+      "IH1",
+      "L",
+      "F",
+      "AH0",
+      "L",
+      "IY0"
+    ],
+    "withdrew": [
+      "W",
+      "IH0",
+      "TH",
+      "D",
+      "R",
+      "UW1"
+    ],
+    "witted": [
+      "W",
+      "IH1",
+      "T",
+      "IH0",
+      "D"
+    ],
+    "yau": [
+      "Y",
+      "OW1"
+    ],
+    "yu": [
+      "Y",
+      "UW1"
+    ],
+    "zi": [
+      "Z",
+      "IY1"
+    ]
+  },
+  "remaining_words": [
+    "aether",
+    "ain",
+    "airshaft",
+    "altho",
+    "amitofu",
+    "an't",
+    "ananada",
+    "anantarivo",
+    "appleblossom",
+    "arquebuse",
+    "ashputtel",
+    "aulai",
+    "avedy",
+    "baalbec",
+    "bac",
+    "bai",
+    "balsora",
+    "basselurre",
+    "blackfell",
+    "breakfast'll",
+    "brilliancy",
+    "buz",
+    "caldron",
+    "caldrons",
+    "cameelious",
+    "cantalabutte",
+    "canterville",
+    "canterville's",
+    "cantervilles",
+    "carabas",
+    "carbury",
+    "carrotty",
+    "cassim",
+    "cassim's",
+    "castletown",
+    "causest",
+    "cellarful",
+    "ch",
+    "chertsey",
+    "chickie",
+    "chinamen",
+    "chiny",
+    "chorton",
+    "chrysophrase",
+    "cloaths",
+    "cocoanut",
+    "cogia",
+    "comari",
+    "cornhill",
+    "couldn",
+    "counterfeite",
+    "coverley",
+    "cratchit",
+    "cratchit's",
+    "cratchits",
+    "crockford's",
+    "cufa",
+    "curs'd",
+    "curtiosities",
+    "curtiosity",
+    "curtsied",
+    "daimios",
+    "ddsa",
+    "deggial",
+    "despis'd",
+    "devonport",
+    "dilber",
+    "dinketty",
+    "dobell's",
+    "dretful",
+    "dschou",
+    "dschu",
+    "dsing",
+    "dsing's",
+    "dumbleton",
+    "dummling",
+    "everyhow",
+    "eyries",
+    "fezziwig",
+    "fezziwig's",
+    "fezziwigs",
+    "fii",
+    "flailsome",
+    "flopsy",
+    "fo",
+    "fourpence",
+    "frousy",
+    "frouzly",
+    "ful",
+    "fulness",
+    "furore",
+    "gardafui",
+    "gayety",
+    "gerda's",
+    "ghoste",
+    "gibeon",
+    "gintscha",
+    "gipsies",
+    "gothel",
+    "grizeld",
+    "guant",
+    "haberdine",
+    "halloa",
+    "haroun",
+    "hasn",
+    "hautboys",
+    "hearest",
+    "hickamore",
+    "hijjus",
+    "hilli",
+    "hindbad",
+    "hogley",
+    "houling",
+    "humouredly",
+    "huzza",
+    "ichabod",
+    "ii",
+    "iii",
+    "inchantment",
+    "inraged",
+    "intirely",
+    "isn",
+    "iv",
+    "ivedy",
+    "jeh",
+    "join'd",
+    "kashiapa",
+    "kep",
+    "kertyschoo",
+    "khama",
+    "knowest",
+    "kolokolo",
+    "kunlun",
+    "kwat",
+    "kwung",
+    "kyloe",
+    "ladysmock",
+    "laoco",
+    "laotzse",
+    "leggins",
+    "lippity",
+    "ll",
+    "marley's",
+    "matakin",
+    "mazanderan",
+    "mcgregor's",
+    "mermaiden",
+    "mermen",
+    "miaw",
+    "mihrage",
+    "momotaro",
+    "morgiana",
+    "morinji",
+    "moveth",
+    "munifi",
+    "musqueteer",
+    "mustapha",
+    "mutscha",
+    "nacked",
+    "newmarried",
+    "nightin",
+    "noces",
+    "notscha",
+    "notscha's",
+    "nutkin",
+    "nutkin's",
+    "o'bower",
+    "odori",
+    "oerlang",
+    "oerlang's",
+    "oge",
+    "onlie",
+    "oo",
+    "open'd",
+    "originale",
+    "orotavo",
+    "otis's",
+    "otises",
+    "ovenful",
+    "pass'd",
+    "pastrycook's",
+    "pe",
+    "phantasmata",
+    "pitty",
+    "plaister",
+    "pleasanter",
+    "pleasantest",
+    "podmore",
+    "poppetty",
+    "pylotechnic",
+    "quirre",
+    "raschid",
+    "rebeccah",
+    "remark'd",
+    "rischt",
+    "rohat",
+    "rosetrees",
+    "rumpelstiltskin",
+    "rumplestiltskin",
+    "salahat",
+    "sallied",
+    "sanguineous",
+    "saroni",
+    "sayest",
+    "scalesome",
+    "schloopy",
+    "schnipp",
+    "schnurre",
+    "scr",
+    "scro",
+    "scruciating",
+    "scruciatingly",
+    "scufflement",
+    "serendib",
+    "sha'n",
+    "shakiamuni",
+    "shouldn",
+    "shung",
+    "sieur",
+    "simpkin",
+    "sindbad",
+    "sindbad's",
+    "skreeks",
+    "sleepest",
+    "slily",
+    "slipkin",
+    "slopkin",
+    "snappeting",
+    "socotra",
+    "sofronie",
+    "sonaput",
+    "souci",
+    "spitzbergen",
+    "squshy",
+    "stablemaster",
+    "steelsmiths",
+    "stutfield",
+    "sufficeth",
+    "suzume",
+    "t'enjoy",
+    "tarried",
+    "teized",
+    "thank'ee",
+    "thousandmile",
+    "thro",
+    "thumbelina",
+    "tidied",
+    "tippitty",
+    "tremouillac",
+    "tschang",
+    "tsing",
+    "tunbridge",
+    "turfmoor",
+    "twere",
+    "twinkleberry",
+    "umney",
+    "uncurtained",
+    "valism",
+    "vii",
+    "vit",
+    "viz",
+    "vizir",
+    "vizir's",
+    "waggonette",
+    "wandsworth",
+    "warn't",
+    "whitechapel",
+    "whittington's",
+    "whizz",
+    "windowframe",
+    "wouldn",
+    "wui",
+    "yarly"
+  ]
+}

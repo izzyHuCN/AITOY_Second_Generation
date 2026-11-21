@@ -1,0 +1,16 @@
+{
+  "id": "S001",
+  "segments": 372,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 1135.952,
+  "first_failures": [
+    {
+      "source_start": 5904,
+      "source_end": 5979,
+      "text": "and near the white porcelain stove stood two large Chinese vases with lions",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 76
+    }
+  ]
+}

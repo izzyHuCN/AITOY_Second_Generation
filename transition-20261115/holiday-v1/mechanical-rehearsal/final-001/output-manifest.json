@@ -1,0 +1,67 @@
+[
+  {
+    "path": "command-1.log",
+    "bytes": 194,
+    "sha256": "2e7d839677e0f3326ebeaec5e578026e3c38474f6db26c1b24abfbe1596d82dc"
+  },
+  {
+    "path": "command-2.log",
+    "bytes": 274,
+    "sha256": "7a6fafb466875dbee93240c241b0fed47f89e1b2f492e23a666f194a2eca7b0e"
+  },
+  {
+    "path": "command-3.log",
+    "bytes": 358,
+    "sha256": "de3d2ad4b051f0ec0bb92db069aee49fad7d27f01768e8cd6ed063e5d8876a89"
+  },
+  {
+    "path": "command-4.log",
+    "bytes": 43,
+    "sha256": "7e8547cb4dc5b85641394f434e5a41d289a002949fbc5095490e7f717276aa99"
+  },
+  {
+    "path": "command-5.log",
+    "bytes": 283,
+    "sha256": "e4801a409bd9c9f3d3d2139488bcfd57e84a596773c3e7a08d4d945d3876381e"
+  },
+  {
+    "path": "controls/independent-controls.json",
+    "bytes": 6984,
+    "sha256": "55163563079b65fe08204c7d54089c56b36bdcf1a10c5578c687fe842fb42382"
+  },
+  {
+    "path": "dialogue/independent-dialogue.json",
+    "bytes": 18033,
+    "sha256": "0d70a499cce15d49a2f47bc7d4c539e5f7f129798e0cbf9b8e58133d872620d2"
+  },
+  {
+    "path": "native/build/babytalk_host.dll",
+    "bytes": 2042368,
+    "sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+  },
+  {
+    "path": "native/models/citrinet256_int4.mmrt",
+    "bytes": 5991232,
+    "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47"
+  },
+  {
+    "path": "native/new_bounded_nano.wav",
+    "bytes": 94252,
+    "sha256": "d3715ac4439691c9c15f4fc557502318ac729a0634688790fde93de7c23256d4"
+  },
+  {
+    "path": "native/RESULT.json",
+    "bytes": 5133,
+    "sha256": "3c71f1388f2ce540e9fa22d2644bd93b9d1928c36032cd23181b73c1f653fe40"
+  },
+  {
+    "path": "pipeline/independent-pipeline.json",
+    "bytes": 4169,
+    "sha256": "ee350e556638e44678dc514fcf3273133dcc6e3ea7d5dee361fa8121138a924c"
+  },
+  {
+    "path": "runtime/independent-runtime.json",
+    "bytes": 2043,
+    "sha256": "53fff048af2c2913f255402286e4a068646d1ac6a5ba2c2d52902e4a280a13fd"
+  }
+]

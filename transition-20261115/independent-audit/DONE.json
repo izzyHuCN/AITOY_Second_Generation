@@ -1,0 +1,81 @@
+{
+  "task": "EN-MIGRATION-001",
+  "status": "mechanical_complete",
+  "checks": [
+    {
+      "name": "direction_english_babytalk",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "destination_private_approved",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "remote_archive_fully_read_back",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "archive_source_count_exact",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "archive_source_bytes_exact",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "package_receipt_binding",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "archive_volume_limits",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "no_legacy_runtime_references",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "library_24_topics_72_questions",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "external_answer_identity",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "independent_real_wav_asr",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "independent_real_new_text_tts",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "pc_and_board_evidence_separate",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "human_trial_not_inferred_from_engineering",
+      "pass": true,
+      "details": null
+    }
+  ],
+  "failures": [],
+  "source_edited": false,
+  "source_deleted": false,
+  "child_experience_accepted": false,
+  "board_accepted": false
+}

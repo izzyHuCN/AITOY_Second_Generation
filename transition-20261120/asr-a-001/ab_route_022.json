@@ -1,0 +1,555 @@
+[
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0001_generation_1.wav",
+    "label": "stary w",
+    "snr_db": 73.4,
+    "clean": {
+      "text": "stary w",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "starewan",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0002_generation_1.wav",
+    "label": "story w",
+    "snr_db": 71.9,
+    "clean": {
+      "text": "story w",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "stary w",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0003_generation_1.wav",
+    "label": "story one",
+    "snr_db": 73.0,
+    "clean": {
+      "text": "story one",
+      "action": "play",
+      "id": "S001",
+      "decision": "media.catalog_number",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "stary one",
+      "action": "confirm",
+      "id": "S001",
+      "decision": "media.number_confirmation",
+      "repaired": true,
+      "proposed": [
+        "S001"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0004_generation_3.wav",
+    "label": "track one",
+    "snr_db": 71.4,
+    "clean": {
+      "text": "track one",
+      "action": "play",
+      "id": "M001",
+      "decision": "media.catalog_number",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "track one",
+      "action": "play",
+      "id": "M001",
+      "decision": "media.catalog_number",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0005_generation_6.wav",
+    "label": "track aeion",
+    "snr_db": 70.9,
+    "clean": {
+      "text": "track aeion",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "track a d one",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0006_generation_6.wav",
+    "label": "track a tin",
+    "snr_db": 74.6,
+    "clean": {
+      "text": "track a tin",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "track a i ten",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0007_generation_6.wav",
+    "label": "track eighty one",
+    "snr_db": 74.8,
+    "clean": {
+      "text": "track eighty one",
+      "action": "play",
+      "id": "M081",
+      "decision": "media.catalog_number",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "track eighty one",
+      "action": "play",
+      "id": "M081",
+      "decision": "media.catalog_number",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0008_generation_8.wav",
+    "label": "play hone califonnia",
+    "snr_db": 67.9,
+    "clean": {
+      "text": "play hone califonnia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    },
+    "noisy": {
+      "text": "tlay hun tae california",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0009_generation_8.wav",
+    "label": "blay home tow california",
+    "snr_db": 67.3,
+    "clean": {
+      "text": "blay home tow california",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    },
+    "noisy": {
+      "text": "blay hm tow califvonnia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0010_generation_8.wav",
+    "label": "play hunaeu califonnia",
+    "snr_db": 66.6,
+    "clean": {
+      "text": "play hunaeu califonnia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    },
+    "noisy": {
+      "text": "play home ta catafornia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0011_generation_8.wav",
+    "label": "play honta canifuia",
+    "snr_db": 64.9,
+    "clean": {
+      "text": "play honta canifuia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    },
+    "noisy": {
+      "text": "play hometa tanfonia",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0012_generation_8.wav",
+    "label": "play hotel califonnia",
+    "snr_db": 67.1,
+    "clean": {
+      "text": "play hotel califonnia",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    },
+    "noisy": {
+      "text": "play hot tel california",
+      "action": "confirm",
+      "id": "M043",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "M043"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0013_generation_8.wav",
+    "label": "yes",
+    "snr_db": 71.0,
+    "clean": {
+      "text": "yes",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "yas",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0014_generation_10.wav",
+    "label": "play a fair tree",
+    "snr_db": 69.9,
+    "clean": {
+      "text": "play a fair tree",
+      "action": "confirm",
+      "id": "S001",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "S001"
+      ]
+    },
+    "noisy": {
+      "text": "lay a faire tree",
+      "action": "confirm",
+      "id": "S001",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "S001"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0015_generation_10.wav",
+    "label": "play de lito match grow",
+    "snr_db": 68.6,
+    "clean": {
+      "text": "play de lito match grow",
+      "action": "confirm",
+      "id": "S002",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "S002"
+      ]
+    },
+    "noisy": {
+      "text": "play the leto match grow",
+      "action": "confirm",
+      "id": "S002",
+      "decision": "media.name_confirmation",
+      "repaired": false,
+      "proposed": [
+        "S002"
+      ]
+    }
+  },
+  {
+    "key": "89373eaf03bc4c03b85b675aa6999177/utterance_0016_generation_10.wav",
+    "label": "play the peach boy",
+    "snr_db": 70.1,
+    "clean": {
+      "text": "play the peach boy",
+      "action": "play",
+      "id": "S010",
+      "decision": "media.exact",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "play the peach boy",
+      "action": "play",
+      "id": "S010",
+      "decision": "media.exact",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0001_generation_1.wav",
+    "label": "what is cremas",
+    "snr_db": 65.7,
+    "clean": {
+      "text": "what is cremas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "what is creymass",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0002_generation_1.wav",
+    "label": "wadees cresmas",
+    "snr_db": 70.1,
+    "clean": {
+      "text": "wadees cresmas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "w is creesmas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0003_generation_1.wav",
+    "label": "wat is crez mass",
+    "snr_db": 71.2,
+    "clean": {
+      "text": "wat is crez mass",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "what is craz s mass",
+      "action": "reject",
+      "id": "fallback.knowledge",
+      "decision": "fallback.knowledge",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0004_generation_1.wav",
+    "label": "w is craz mass",
+    "snr_db": 72.0,
+    "clean": {
+      "text": "w is craz mass",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "what is craz mass",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0005_generation_1.wav",
+    "label": "wad is craz mass",
+    "snr_db": 66.7,
+    "clean": {
+      "text": "wad is craz mass",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "what is craz s mass",
+      "action": "reject",
+      "id": "fallback.knowledge",
+      "decision": "fallback.knowledge",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0006_generation_1.wav",
+    "label": "what is christmas",
+    "snr_db": 77.3,
+    "clean": {
+      "text": "what is christmas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "wat a s creismas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0007_generation_1.wav",
+    "label": "one is eight",
+    "snr_db": 77.3,
+    "clean": {
+      "text": "one is eight",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "one a eight",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0008_generation_1.wav",
+    "label": "w christmas",
+    "snr_db": 69.4,
+    "clean": {
+      "text": "w christmas",
+      "action": "reject",
+      "id": "fallback.unclear",
+      "decision": "fallback.unclear",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "w is creesmas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  },
+  {
+    "key": "a6d3498015fc4992b072389ac40fd09b/utterance_0009_generation_1.wav",
+    "label": "wot cras mas",
+    "snr_db": 75.8,
+    "clean": {
+      "text": "wot cras mas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    },
+    "noisy": {
+      "text": "w a creymas",
+      "action": "reject",
+      "id": "christmas.meaning.1",
+      "decision": "christmas.meaning.1",
+      "repaired": false,
+      "proposed": []
+    }
+  }
+]

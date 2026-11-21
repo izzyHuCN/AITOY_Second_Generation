@@ -1,0 +1,51 @@
+{
+  "id": "S029",
+  "segments": 261,
+  "failed_clauses": 6,
+  "full_text_coverage": false,
+  "native_seconds": 898.4093333333333,
+  "first_failures": [
+    {
+      "source_start": 1288,
+      "source_end": 1411,
+      "text": "One fine morning in the middle of the Precession of the Equinoxes this 'satiable Elephant's Child asked a new fine question",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 122
+    },
+    {
+      "source_start": 2238,
+      "source_end": 2331,
+      "text": "this 'satiable Elephant's Child took a hundred pounds of bananas (the little short red kind),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 3399,
+      "source_end": 3485,
+      "text": "The first thing that he found was a Bi-Coloured-Python-Rock-Snake curled round a rock.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 6800,
+      "source_end": 6949,
+      "text": "in the large-pattern leather ulster' (and by this he meant the Crocodile) 'will jerk you into yonder limpid stream before you can say Jack Robinson.'",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 147
+    },
+    {
+      "source_start": 11659,
+      "source_end": 11751,
+      "text": "He went especially out of his way to find a broad Hippopotamus (she was no relation of his),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 11782,
+      "source_end": 11875,
+      "text": "to make sure that the Bi-Coloured-Python-Rock-Snake had spoken the truth about his new trunk.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

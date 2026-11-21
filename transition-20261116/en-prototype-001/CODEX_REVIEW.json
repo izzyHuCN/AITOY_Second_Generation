@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-11-16T15:26:24.435111+08:00",
+  "status": "mechanical_evidence_reviewed_adult_listening_pending",
+  "new_frozen_inputs": 204,
+  "input_differences": [],
+  "old_004_manifest_exact_bytes_preserved": true,
+  "expected_source_deltas": {
+    "changed_files": [
+      "holiday_app.py",
+      "holiday_dialogue.py",
+      "holiday_runtime.py",
+      "run.ps1"
+    ],
+    "other_152_files_unchanged": true,
+    "old_manifest_unchanged": true,
+    "native_DLL_ASR_TTS_models_unchanged": true
+  },
+  "stories": 4,
+  "native_story_segments": 52,
+  "full_music": 2,
+  "music_pipeline_matches_independent_complete_decode": true,
+  "regression_group_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "sample_actual_owner_released": true,
+  "M055_age_hold": "known_explicit_lyrics_adult_engineering_only",
+  "actual_devices_opened": false,
+  "ASR_child_commercial_S3_accepted": false,
+  "remaining_music": 79,
+  "Harness_dispatch": "not_dispatched_user_relay_needed"
+}

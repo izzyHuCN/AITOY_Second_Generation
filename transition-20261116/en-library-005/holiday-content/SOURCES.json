@@ -1,0 +1,12 @@
+{
+  "facts_reused_from_previous_approved_candidate": true,
+  "new_dialogue_wording": "Codex-authored bounded replies;not copied source prose",
+  "fact_sources": [
+    "https://www.loc.gov/item/today-in-history/december-25/",
+    "https://www.loc.gov/item/today-in-history/october-31/",
+    "https://americanenglish.state.gov/content-spotlight-halloween"
+  ],
+  "personal_experiences_or_family_plans_invented": false,
+  "removed_stale_own_story_reference": "owl bridge",
+  "removed_hardcoded_music_track_count": true
+}

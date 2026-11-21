@@ -1,0 +1,97 @@
+{
+  "operation": "independent native novel phrase",
+  "error": "rc=-101 G2P/OOV on unregistered probe phrase",
+  "diagnostic_word_preflight": [
+    {
+      "word": "Hello",
+      "n": 7,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "little",
+      "n": 8,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "friend",
+      "n": 8,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "The",
+      "n": 4,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "bear",
+      "n": 6,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "went",
+      "n": -8,
+      "oov": 1,
+      "drop": 0
+    },
+    {
+      "word": "home",
+      "n": 6,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "moon",
+      "n": 6,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "is",
+      "n": 4,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "bright",
+      "n": 7,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "I",
+      "n": 4,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "am",
+      "n": 4,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "ready",
+      "n": 7,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "to",
+      "n": 4,
+      "oov": 0,
+      "drop": 0
+    },
+    {
+      "word": "chat",
+      "n": 6,
+      "oov": 0,
+      "drop": 0
+    }
+  ],
+  "claim": "Probe content failed dictionary preflight; not a successful audio test. Original failure retained."
+}

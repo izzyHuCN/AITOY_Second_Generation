@@ -1,0 +1,7 @@
+{
+  "stage": "publish initial repository metadata request",
+  "error": "TLS unexpected EOF, before asset upload",
+  "tls_verification_disabled": false,
+  "source_deleted": false,
+  "resolution": "bounded retry on same approved GitHub API; no endpoint or trust changes"
+}

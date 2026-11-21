@@ -1,0 +1,16 @@
+{
+  "id": "S031",
+  "segments": 382,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 1259.9173333333333,
+  "first_failures": [
+    {
+      "source_start": 9732,
+      "source_end": 9837,
+      "text": "and he who had brought the artificial bird received the title of \"Imperial nightingale-bringer-in-chief.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 101
+    }
+  ]
+}

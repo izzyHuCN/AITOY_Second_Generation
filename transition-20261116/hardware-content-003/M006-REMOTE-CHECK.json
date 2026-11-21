@@ -1,0 +1,47 @@
+{
+  "url": "https://archive.org/metadata/PhiladelphiaSymphonyOrchestra-DanseMacabre",
+  "fetched_at": "2026-11-16T18:48:22.023096+08:00",
+  "http_status": 200,
+  "bytes": 3624,
+  "sha256": "518e6db97803f54cdc1777ce4784aeb1aafac637040a352d963f42731809f5e1",
+  "metadata": {
+    "mediatype": "audio",
+    "collection": [
+      "78rpm",
+      "audio_music"
+    ],
+    "title": "Philadelphia Symphony Orchestra - Danse Macabre",
+    "description": "Record date is 4/29/1925, with master numbers CVE-27929 and CVE-27930.  Also, the subtle \"VE\" stamp reveals this to be an early electrical recording.  It doesn't have quite the brilliance of the 1927 and -28 Victor productions, but still captures the violins nicely.  Victor 6505-A and B, concatenated from the original 2 sides.",
+    "subject": "Danse Macabre; Stokowski; 1925; Victor 6505",
+    "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "identifier": "PhiladelphiaSymphonyOrchestra-DanseMacabre",
+    "uploader": "sabinelr@yahoo.com",
+    "addeddate": "2012-03-09 22:38:55",
+    "publicdate": "2012-03-09 22:39:38",
+    "boxid": "OL100020612",
+    "backup_location": "ia903800_0",
+    "source": "78",
+    "external_metadata_update": "2019-04-14T07:24:13Z"
+  },
+  "file_entry": [
+    {
+      "name": "PhiladelphiaSymphonyOrchestra-DanseMacabre.mp3",
+      "source": "original",
+      "format": "VBR MP3",
+      "length": "06:59",
+      "title": "Danse Macabre",
+      "creator": "Philadelphia Symphony Orchestra",
+      "bitrate": "256",
+      "mtime": "1331332388",
+      "size": "13411643",
+      "md5": "22d68ffd68904f6311692d08860f0373",
+      "crc32": "877627da",
+      "sha1": "613d112a688f8cc50e1e19ea8b91da4f028945a3",
+      "height": "0",
+      "width": "0",
+      "artist": "Philadelphia Symphony Orchestra",
+      "external-identifier-match-date": "acoustid:2019-04-14T07:24:13Z",
+      "external-identifier": "urn:acoustid:d64871b2-2009-4c36-ab06-7db0685c3aab"
+    }
+  ]
+}

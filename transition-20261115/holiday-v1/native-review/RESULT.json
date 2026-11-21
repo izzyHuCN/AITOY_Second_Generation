@@ -1,0 +1,195 @@
+{
+  "kind": "independent_actual_native_fixed_slot",
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    {
+      "name": "0_real_nonzero_pcm",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "0_at_most_five_seconds",
+      "pass": true,
+      "actual": 47104
+    },
+    {
+      "name": "0_no_write_outside_actual_audio",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "0_actual_native_callback",
+      "pass": true,
+      "actual": {
+        "samples": 47104,
+        "duration_s": 1.9626666666666666,
+        "g2p_ms": 0.118,
+        "synth_ms": 11.998,
+        "prepare_ms": 12.180700003227685,
+        "peak": 2621,
+        "clipped_samples": 0,
+        "arena_peak": 84208,
+        "callbacks": 183,
+        "phonemes": 23,
+        "rtf": 0.006206199050557584,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      }
+    },
+    {
+      "name": "1_real_nonzero_pcm",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "1_at_most_five_seconds",
+      "pass": true,
+      "actual": 41728
+    },
+    {
+      "name": "1_no_write_outside_actual_audio",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "1_actual_native_callback",
+      "pass": true,
+      "actual": {
+        "samples": 41728,
+        "duration_s": 1.7386666666666666,
+        "g2p_ms": 0.066,
+        "synth_ms": 11.902,
+        "prepare_ms": 12.025899999571266,
+        "peak": 2879,
+        "clipped_samples": 0,
+        "arena_peak": 80752,
+        "callbacks": 162,
+        "phonemes": 25,
+        "rtf": 0.006916736962943596,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      }
+    },
+    {
+      "name": "2_real_nonzero_pcm",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "2_at_most_five_seconds",
+      "pass": true,
+      "actual": 39168
+    },
+    {
+      "name": "2_no_write_outside_actual_audio",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "2_actual_native_callback",
+      "pass": true,
+      "actual": {
+        "samples": 39168,
+        "duration_s": 1.632,
+        "g2p_ms": 0.048,
+        "synth_ms": 9.317,
+        "prepare_ms": 9.40900000205147,
+        "peak": 3193,
+        "clipped_samples": 0,
+        "arena_peak": 78832,
+        "callbacks": 152,
+        "phonemes": 19,
+        "rtf": 0.0057653186287080094,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      }
+    },
+    {
+      "name": "pre_cancel_is_honored",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "pre_cancel_did_not_touch_buffer",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "unknown_word_is_explicit_failure",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "tiny_capacity_explicit_failure",
+      "pass": true,
+      "actual": -104
+    },
+    {
+      "name": "tiny_capacity_preserves_guard",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "recovery_after_overflow",
+      "pass": true,
+      "actual": null
+    }
+  ],
+  "syntheses": [
+    {
+      "text": "Hello, little friend.",
+      "samples": 47104,
+      "duration_s": 1.9626666666666666,
+      "g2p_ms": 0.118,
+      "synth_ms": 11.998,
+      "prepare_ms": 12.180700003227685,
+      "peak": 2621,
+      "clipped_samples": 0,
+      "arena_peak": 84208,
+      "callbacks": 183,
+      "phonemes": 23,
+      "rtf": 0.006206199050557584,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "text": "The little bear is home.",
+      "samples": 41728,
+      "duration_s": 1.7386666666666666,
+      "g2p_ms": 0.066,
+      "synth_ms": 11.902,
+      "prepare_ms": 12.025899999571266,
+      "peak": 2879,
+      "clipped_samples": 0,
+      "arena_peak": 80752,
+      "callbacks": 162,
+      "phonemes": 25,
+      "rtf": 0.006916736962943596,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "text": "The moon is bright.",
+      "samples": 39168,
+      "duration_s": 1.632,
+      "g2p_ms": 0.048,
+      "synth_ms": 9.317,
+      "prepare_ms": 9.40900000205147,
+      "peak": 3193,
+      "clipped_samples": 0,
+      "arena_peak": 78832,
+      "callbacks": 152,
+      "phonemes": 19,
+      "rtf": 0.0057653186287080094,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    }
+  ],
+  "dll_sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c",
+  "model_sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+  "audio_device_opened": false,
+  "microphone_opened": false,
+  "S3_accepted": false,
+  "human_listening_accepted": false
+}

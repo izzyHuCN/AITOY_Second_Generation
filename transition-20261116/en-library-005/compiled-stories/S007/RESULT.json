@@ -1,0 +1,30 @@
+{
+  "id": "S007",
+  "segments": 376,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 1259.1786666666667,
+  "first_failures": [
+    {
+      "source_start": 912,
+      "source_end": 1006,
+      "text": "The other ducks liked much better to swim about in the river than to climb the slippery banks,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 3565,
+      "source_end": 3653,
+      "text": "and swam about quite prettily with their legs paddling under them as easily as possible,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 10290,
+      "source_end": 10378,
+      "text": "that the door was not quite closed in consequence of one of the hinges having given way.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

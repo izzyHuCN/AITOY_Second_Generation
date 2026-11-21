@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\independent_controls.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression\\controls"
+    ],
+    "exit_code": 1
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "id": "S027",
+  "segments": 178,
+  "failed_clauses": 7,
+  "full_text_coverage": false,
+  "native_seconds": 595.9973333333334,
+  "first_failures": [
+    {
+      "source_start": 1006,
+      "source_end": 1092,
+      "text": "he had however often seen him play a great many cunning tricks to catch rats and mice;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 2242,
+      "source_end": 2340,
+      "text": "which Puss was pleased to give his master) \"has commanded me to present to your Majesty from him.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 102
+    },
+    {
+      "source_start": 3706,
+      "source_end": 3806,
+      "text": "he commanded his guards to run immediately to the assistance of his lordship the Marquis of Carabas.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 100
+    },
+    {
+      "source_start": 4140,
+      "source_end": 4238,
+      "text": "The King immediately commanded the officers of his wardrobe to run and fetch one of his best suits",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 100
+    },
+    {
+      "source_start": 4316,
+      "source_end": 4411,
+      "text": "and as the fine clothes he had given him extremely set off his good mien (for he was well made,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 4500,
+      "source_end": 4598,
+      "text": "and the Marquis of Carabas had no sooner cast two or three respectful and somewhat tender glances,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    }
+  ]
+}

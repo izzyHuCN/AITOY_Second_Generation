@@ -1,0 +1,14 @@
+{
+  "task": "EN-LIBRARY-005-FULL-NATIVE-RESUME",
+  "passed": true,
+  "reused_valid_previous": 48,
+  "newly_verified": 13,
+  "story_count": 61,
+  "segments": 20730,
+  "nominal_hours": 18.95051287037037,
+  "elapsed_s": 210.42655209999998,
+  "first_failure": null,
+  "input_changes": [],
+  "old_receipts_modified": false,
+  "actual_speaker_microphone_GUI_or_S3_tested": false
+}

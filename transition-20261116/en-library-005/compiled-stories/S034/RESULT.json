@@ -1,0 +1,30 @@
+{
+  "id": "S034",
+  "segments": 237,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 782.0786666666667,
+  "first_failures": [
+    {
+      "source_start": 802,
+      "source_end": 891,
+      "text": "but so vain that she could not bear to think that anyone could be handsomer than she was.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 1931,
+      "source_end": 2059,
+      "text": "he felt as if a great weight were taken off his heart when he had made up his mind not to kill her but to leave her to her fate,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 132
+    },
+    {
+      "source_start": 6191,
+      "source_end": 6293,
+      "text": "and I need not say how grieved they were to see their faithful Snowdrop stretched out upon the ground,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    }
+  ]
+}

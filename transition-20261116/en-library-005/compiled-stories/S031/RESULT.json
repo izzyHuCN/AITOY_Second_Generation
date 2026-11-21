@@ -1,0 +1,30 @@
+{
+  "id": "S031",
+  "segments": 366,
+  "failed_clauses": 9,
+  "full_text_coverage": false,
+  "native_seconds": 1206.392,
+  "first_failures": [
+    {
+      "source_start": 4403,
+      "source_end": 4497,
+      "text": "Every evening I have permission to take home to my poor sick mother the scraps from the table;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    },
+    {
+      "source_start": 7604,
+      "source_end": 7718,
+      "text": "The emperor was so delighted that he declared the nightingale should have his gold slipper to wear round her neck,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 110
+    },
+    {
+      "source_start": 8095,
+      "source_end": 8221,
+      "text": "and then they took water in their mouths to make them utter the gurgling sounds of the nightingale when they spoke to any one,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 121
+    }
+  ]
+}

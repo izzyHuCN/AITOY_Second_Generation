@@ -1,0 +1,19 @@
+{
+  "reviewed_at": "2026-11-16T23:36:58.736185+08:00",
+  "task": "EN-CLASSICS-COMPLETION-003",
+  "output_files_checked": 273,
+  "output_bytes": 17366123,
+  "output_hash_mismatches": [],
+  "input_files_checked": 88,
+  "input_hash_mismatches": [],
+  "story_files_verified": 61,
+  "body_hash_mismatches": [],
+  "music_files_new": 0,
+  "music_files_existing": 3,
+  "total_music_requested": 81,
+  "story_editorial_and_runtime_accepted": false,
+  "current_user_has_local_music_directory": false,
+  "user_does_not_want_to_supply_files": true,
+  "model_weights_change_planned": false,
+  "candidate_pronunciation_dictionary": "same pinned upstream gold+silver,isolated native build only"
+}

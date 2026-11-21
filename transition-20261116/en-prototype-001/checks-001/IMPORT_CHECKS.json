@@ -1,0 +1,9 @@
+{
+  "unknown_id_rejected": true,
+  "wrong_duration_rejected": true,
+  "corrupt_file_rejected": true,
+  "negative_checks_wrote_no_assets": true,
+  "commercial_pending_did_not_block": true,
+  "input_and_copied_SHA_identical": true,
+  "fixture": "synthetic tone, never an artist recording"
+}

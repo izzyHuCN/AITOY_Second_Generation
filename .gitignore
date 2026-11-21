@@ -51,6 +51,9 @@ transition-20261116/en-library-005/content-tools-venv/
 transition-20261116/**/site-packages/
 transition-20261116/**/baseline-*/
 
+# GPU rental SSH material (private key must never be committed)
+transition-20261120/gpu-rental/ssh/
+
 # Local caches / logs / secrets
 *.log
 *.tmp

@@ -1,0 +1,357 @@
+{
+  "task": "EN-CLASSICS-COMPLETION-003",
+  "files": {
+    "transition-20261116/en-story-004/HARNESS_TASK_COMPLETION_003.md": {
+      "bytes": 6771,
+      "sha256": "e446f5e9945b2f6d4b639e947b3104bd041d6edbec0ac084c8697279550cde28"
+    },
+    "transition-20261116/en-story-004/COMPLETION_QUEUE.json": {
+      "bytes": 208954,
+      "sha256": "e67ecaed9eaf498307a13edf2b571c38ce3f6a142d8a0c7e2e70f124e9445e03"
+    },
+    "transition-20261116/en-story-004/ALL61_SOURCE_PLAN.json": {
+      "bytes": 59126,
+      "sha256": "7dffc3518c952380fadaee187953974aaccf3bb11123ad806a83954dd3ae8276"
+    },
+    "harness/en-media-discovery-002/RESULTS.json": {
+      "bytes": 518819,
+      "sha256": "b605cff82839ffff6e0780461b728295e2d2d634eba06324d0e03512bda36697"
+    },
+    "production_library/review-20261116-002/BGM_CANDIDATES_081.csv": {
+      "bytes": 35198,
+      "sha256": "4279a766e2b5acd7b2a6ef345dfb218cd2e7828216a372e891be7a2c07001349"
+    },
+    "english/tools/audio/ffmpeg.exe": {
+      "bytes": 105674240,
+      "sha256": "f1dd57a9afb2893250fe3ea227899eb4779cbe8c2a2d0915761f2318a09140ca"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S001.txt": {
+      "bytes": 17859,
+      "sha256": "15f1761e026e1abad3a13fb0b57d143a8e5d0ea8c9560853af5abdac449ea880"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S002.txt": {
+      "bytes": 5593,
+      "sha256": "3341d9f59ab76228d341c9a1621ad872330a70ae556038dbe1f38913ecf80cda"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S003.txt": {
+      "bytes": 162258,
+      "sha256": "55fb830b7e44eba9b093ff21fd93cedb33e4503939d651989c15ddc1be8730d5"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S004.txt": {
+      "bytes": 17663,
+      "sha256": "06e4816daec4104b22bb697204d0115019c3ba50d65b2dbdc295ea75dcc8a600"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S005.txt": {
+      "bytes": 11627,
+      "sha256": "1a07b3ca3f7427842d1dc21f4ce898ae3ea7e8e2b15175c86585dd8a7c255540"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S006.txt": {
+      "bytes": 66902,
+      "sha256": "8eb1af7fd4b247e74cb5cae770faadae3dcb590eaaa899438b0b6b9dac843c4a"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S007.txt": {
+      "bytes": 20217,
+      "sha256": "1ab6e6014e534adabeff8fd74169c4bfec5babec7921012c276315cb2ced6e14"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S008.txt": {
+      "bytes": 10814,
+      "sha256": "494fff54043e903daf7d4348662bb586295bab220515e9354017cce199bfb25e"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S009.txt": {
+      "bytes": 2234,
+      "sha256": "b246b37bca48f134c86ecd2c4ae6eb85f4a9369132203954f6aa6cf256388467"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S010.txt": {
+      "bytes": 23462,
+      "sha256": "1fcdb004c5d761cdad64a9747bc8567a2eb5bdb97a759f18614f9e1a43e16578"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S011.txt": {
+      "bytes": 49685,
+      "sha256": "07bb9311eec6cef04cd06881ec97c78a59e4379ee77bed999a59901dc5a74512"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S012.txt": {
+      "bytes": 65742,
+      "sha256": "41a04f9c068aa96a3c5a918b14c2d6d7e73ce11178df00b90a30067103922133"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S013.txt": {
+      "bytes": 13680,
+      "sha256": "c404e991056a23af125d52562339dd5d0853f333f0679de996551e7df4aaa1fb"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S014.txt": {
+      "bytes": 7707,
+      "sha256": "72295a1cb256a21a2d515112051c43976188776af69e334d4aea0a7f311723ee"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S015.txt": {
+      "bytes": 15933,
+      "sha256": "a17d027bb2b346b00c9acfe2f210bc4929897f238e612c60c5323d203001ffbd"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S016.txt": {
+      "bytes": 7160,
+      "sha256": "b65bc281758c1f63733cf1273b294146361b90709d9721882df31b708980335b"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S017.txt": {
+      "bytes": 6242,
+      "sha256": "1c76810790c06018373c601d767ab32a62f24910f2fef5aeba6ae97e0fb8fcf4"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S018.txt": {
+      "bytes": 6093,
+      "sha256": "05b3cd1c3e959c74ef06087f5e37add34cd18ed8f1e691c4650ba32333c56752"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S019.txt": {
+      "bytes": 33705,
+      "sha256": "85a516387143385685feddff1e914c81dab40d043e28745207b907d15924cbbf"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S020.txt": {
+      "bytes": 1299,
+      "sha256": "c0120e8f378771a978f81dd216e4f7bb1dd0f442fc9d1777e1616831716e1472"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S021.txt": {
+      "bytes": 49565,
+      "sha256": "b27ed04284a29ca52cadcc3fa965f99147de3bac8c870ccc611e3bba5def6735"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S022.txt": {
+      "bytes": 747,
+      "sha256": "7310a22f3865e74df0fffe516588ab271ce50c112372cdd0cb3b58ba74e83f19"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S023.txt": {
+      "bytes": 907,
+      "sha256": "5904f14008105c8625c51ccd9e0b2d7ff597b7f6c070de8419f6214252823fcb"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S024.txt": {
+      "bytes": 1374,
+      "sha256": "edb7c45473af1436af19da9284f363498a7c2113488dddccee5fae530e3f89d0"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S025.txt": {
+      "bytes": 192483,
+      "sha256": "cb74061a7d7f3cb7c60c39bf5302f772f9af95dec59e2f98ed7a918497ca1f97"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S026.txt": {
+      "bytes": 117514,
+      "sha256": "d867f2932138faff7f50ed1d95682ecf1a0b9378b4757481f5ef5df77aa9680b"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S027.txt": {
+      "bytes": 95875,
+      "sha256": "0dd96fbfc81c8561b1609aabbcbb99bc407776884d77d19c7819675c69233fa5"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S028.txt": {
+      "bytes": 754,
+      "sha256": "946d0c2e2db6f2b86c537b01c69f63282fe5c2b044139b1c7ff6da8a04472cac"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S029.txt": {
+      "bytes": 15314,
+      "sha256": "aa16fe9030e94ca9d221fe4eb7e6a08e2c5555f94015d6a3c2e2f69a565512ec"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S030.txt": {
+      "bytes": 6085,
+      "sha256": "8779e2412c6bb32c0cce72fa11cfd518ba5599f5ae1486abdacf9016ea5ee10f"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S031.txt": {
+      "bytes": 19886,
+      "sha256": "e8c6c4650ca98e5340a316cda1678bc247ba6224232e7fb6e21d9a37ae8dd4dd"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S032.txt": {
+      "bytes": 23150,
+      "sha256": "cb19fbd99a2681e5a1aa252973f6d5301a2540c4fe9d6aaf087490e4057cf735"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S033.txt": {
+      "bytes": 9188,
+      "sha256": "b7ac22882e37a83ee93dcfa94842648f0bf194ddfad67ff03577b65a31a08f29"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S034.txt": {
+      "bytes": 12728,
+      "sha256": "ecd1ed074051cf9845170b16ee04edc8a4e3c0d70bda36d4208f341105dbf256"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S035.txt": {
+      "bytes": 7495,
+      "sha256": "ee6f6e4802c87e9bab4c000c6c5b7f0c42bfd9f3bab09220004bef0e571dce19"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S036.txt": {
+      "bytes": 8351,
+      "sha256": "f4f6bb29e087f5ab17a39594bceb7d01a398eaaaf9a277d333a89f36f21fbbe6"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S037.txt": {
+      "bytes": 14193,
+      "sha256": "74c202eb12d2445eb54f056156be1719f7126e639613f525d66f7c9f61765850"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S038.txt": {
+      "bytes": 25314,
+      "sha256": "0deeb37d3502b7e925240be9f4bf2f75392c83b7feca365dc9a647ddbc40170c"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S039.txt": {
+      "bytes": 401,
+      "sha256": "ef85e59b0a9be6f0f00f852b4323618c500ca2a9689853225ea993901af6e6b5"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S040.txt": {
+      "bytes": 704,
+      "sha256": "410c1c0c755ff47526ac16b8521feebf68345d7c2702eaa0a7d8eaf80027e654"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S041.txt": {
+      "bytes": 883,
+      "sha256": "36eda15851ce9daea09b4512e72cb6b5ca2b64f5cc2f4b5f5ee3d1bbd1523485"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S042.txt": {
+      "bytes": 54264,
+      "sha256": "695e9ab4c56b6448369f8be2a335269e5be7381e5d9383cc5c1b87f01b228e6c"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S043.txt": {
+      "bytes": 129010,
+      "sha256": "532f401938cfb61e2fd95096b0b548154e9fc778cf8f80e42f9e5ec0e7291c84"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S044.txt": {
+      "bytes": 5090,
+      "sha256": "f56da5659a58c802725e0dd76bea28775ccf5b4b4e27aedb3af087fad7dfce0e"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S045.txt": {
+      "bytes": 7116,
+      "sha256": "90ddb99da2de2b6098925a37a449ef0652475f7aff74249966561998bb460711"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S046.txt": {
+      "bytes": 6123,
+      "sha256": "2a764a9c0d95d76a8b2080cee9a6012434193aa72ac2046860864b4d62018feb"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S047.txt": {
+      "bytes": 4792,
+      "sha256": "3475e1ee5a849793c905f7b45be4bdefca492648ce869f868d62f4fce92f218a"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S048.txt": {
+      "bytes": 8212,
+      "sha256": "bdc46742c1e5113b0ea839f97d2273fc3b5800a5b14f04355821e38baf6cf69c"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S049.txt": {
+      "bytes": 8031,
+      "sha256": "cadbf8de621c493d918206fe8259e39b724fc0db99155e1f50c28248870635d9"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S050.txt": {
+      "bytes": 17896,
+      "sha256": "3511139d1478878178b903f52ffabbb4740cf18f7111f61c25ab30797d20db75"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S051.txt": {
+      "bytes": 3115,
+      "sha256": "e777bb64f74859bb80247ea9e9c21fc81583da6154788e6d45cfe53274ed9a1e"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S052.txt": {
+      "bytes": 8366,
+      "sha256": "8f271ff05a0ce3ca339c20dbeb7e4518abdf6ae1f5b2ee762b1b00b1ed76e9c2"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S053.txt": {
+      "bytes": 405742,
+      "sha256": "c9bec722dbaa67a41a4d3512f34a66b6257a7ed44d00bf36b5189bd1de27fac4"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S054.txt": {
+      "bytes": 997,
+      "sha256": "a130f285c1de359793d4fb4b5b0d255e431a72ed25f91359b8ab3ef1cec93554"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S055.txt": {
+      "bytes": 2473,
+      "sha256": "4c403d2f447d471acb7bbb222f2af29e1660d54c94edc696833e9fb75a1a9a7e"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S056.txt": {
+      "bytes": 16344,
+      "sha256": "adeec555a6eb1c1fc90de1bd5160afea6d9988149a5b8c821859355ebff2f2d8"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S057.txt": {
+      "bytes": 65654,
+      "sha256": "2c99cc8e1ac8ea75e74f15b2272fd5e373d32392aa28d104f70f5dfdfcaa50a7"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S058.txt": {
+      "bytes": 3790,
+      "sha256": "73c5d54d8032443b7915d0d8545602254079f47ddd2368e82887bd509eb30035"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S059.txt": {
+      "bytes": 6800,
+      "sha256": "89051b47642a1448d5516b374900d968528fdd5730745abdfe43e1fa3ad2ad79"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S060.txt": {
+      "bytes": 2773,
+      "sha256": "d806bddbbcc2a4ab505117b72ffc03dc656630827298a63e7d5180b03b283cea"
+    },
+    "transition-20261116/en-story-004/all61-source-final-candidates/S061.txt": {
+      "bytes": 8419,
+      "sha256": "41b90895e4256e04e540ebf834584b84a91977342d144ccae57cfe22fd4ece97"
+    },
+    "harness/en-classics-intake-001/sources/andersen1597.txt": {
+      "bytes": 329056,
+      "sha256": "f886b6c92c0c7884cb64059d84363f10977cfb12d0bc0b120c2207ce2f57b2f2"
+    },
+    "harness/en-classics-intake-001/sources/dickens46.txt": {
+      "bytes": 182250,
+      "sha256": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8"
+    },
+    "harness/en-classics-intake-001/sources/potter14868.txt": {
+      "bytes": 37586,
+      "sha256": "6a6276fe53dcdb762813502059f1bd3e22f2b4836650cdbc69725baf25fb846f"
+    },
+    "harness/en-classics-intake-001/sources/ohenry7256.txt": {
+      "bytes": 31469,
+      "sha256": "cdf8ad2aad68e48c58d6745a8a1ec418871176a6521fb458a8abc88f9a0649a3"
+    },
+    "harness/en-classics-intake-001/sources/wilde14522.txt": {
+      "bytes": 86902,
+      "sha256": "e5e1e64fce9bb1c3b089314900d5e51753462154d23c268ce52b670190b07175"
+    },
+    "harness/en-classics-intake-002/sources/andersen27200.txt": {
+      "bytes": 2053628,
+      "sha256": "a99067e7affc2e406e335bbed3dc6a2fb5ca5a8592dad1cfadd41d11afe0c63d"
+    },
+    "harness/en-classics-intake-002/sources/japan4018.txt": {
+      "bytes": 403282,
+      "sha256": "881d87f7b494e06d60c7bf5205870481afa470d008b24d1a919ba60d59c0c66b"
+    },
+    "harness/en-classics-intake-002/sources/grimm2591.txt": {
+      "bytes": 560164,
+      "sha256": "377ebb8ca06cd8bc0b1015ddb54766c44f50dece731c53bb030f1cc00f54092a"
+    },
+    "harness/en-classics-intake-002/sources/wilde902.txt": {
+      "bytes": 112604,
+      "sha256": "77ae1b3c7be77aea82b1f935e531e53f4df43db572cbc14af39d6cd0d5ba50da"
+    },
+    "harness/en-classics-intake-002/sources/aesop11339.txt": {
+      "bytes": 241779,
+      "sha256": "0a2e7b971b00b76164071563e7e4bfa9cf962118ef67db9259020fc7c3b83602"
+    },
+    "harness/en-classics-intake-002/sources/arabian128.txt": {
+      "bytes": 629143,
+      "sha256": "9b3f88ffdb36b112f8b3f23899efd71dbb7572cc765f33e9ad5a1a0f44f57eea"
+    },
+    "harness/en-classics-intake-002/sources/perrault29021.txt": {
+      "bytes": 180383,
+      "sha256": "10328ff810e01bc67c8f6c474aab81d78ba123e84f69e376de57053a4de07880"
+    },
+    "harness/en-classics-intake-002/sources/jacobs7439.txt": {
+      "bytes": 355601,
+      "sha256": "8b83b419cc1296ab58195624068ef60b2822501c4a78676ee9faceb2b3d8510b"
+    },
+    "harness/en-classics-intake-002/sources/kipling2781.txt": {
+      "bytes": 186062,
+      "sha256": "92de2f58f18955871b7be4c162e17bf7724aeb42f3e995af1fdb0d19333a8744"
+    },
+    "harness/en-classics-intake-001/sources/potter14838.txt": {
+      "bytes": 25952,
+      "sha256": "2bf0e04297038fd97697dfac2b8a2db14f2b80c2012727f7ac0f28cf0b146544"
+    },
+    "harness/en-classics-intake-002/sources/potter14814.txt": {
+      "bytes": 28127,
+      "sha256": "2c606a3717616c5b0e1b00c2f79d7b70bfc75e0dfff7aebfb8359fa77552f7e1"
+    },
+    "harness/en-classics-intake-002/sources/potter14872.txt": {
+      "bytes": 27928,
+      "sha256": "1dad6fbf1dcee5c8cd59c5b9a34605d0b151fd6c99e7be3b92188d628800f60c"
+    },
+    "transition-20261116/en-library-002/review-20261116/source-repair-candidates/pg13015.txt": {
+      "bytes": 787887,
+      "sha256": "ed5ccecb92539f68711e7152298130f72cd61866ac629a3cb19e8bedff4162ff"
+    },
+    "transition-20261116/en-library-002/review-20261116/source-repair-candidates/pg37679.txt": {
+      "bytes": 28327,
+      "sha256": "19169e930f92490455caf21521ca3ddd2228b3b9deb9e547f3641692bf102c31"
+    },
+    "harness/en-classics-intake-002/sources/chinese29939.txt": {
+      "bytes": 560603,
+      "sha256": "4a9de7b9026435fff34d48367b909388242f8a3c903efd100df66d270738e1ef"
+    },
+    "harness/en-classics-intake-002/sources/chinese74897.txt": {
+      "bytes": 235199,
+      "sha256": "3a68b198cd8278b1abeb61c717125f4b1b7a20437021a646c68b48be21dc96cf"
+    }
+  }
+}

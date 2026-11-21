@@ -1,0 +1,30 @@
+{
+  "id": "S020",
+  "segments": 158,
+  "failed_clauses": 7,
+  "full_text_coverage": false,
+  "native_seconds": 507.75733333333335,
+  "first_failures": [
+    {
+      "source_start": 226,
+      "source_end": 335,
+      "text": "and there were twelve peach-trees that in the spring-time broke out into delicate blossoms of pink and pearl,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 105
+    },
+    {
+      "source_start": 371,
+      "source_end": 488,
+      "text": "The birds sat on the trees and sang so sweetly that the children used to stop their games in order to listen to them.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 120
+    },
+    {
+      "source_start": 1846,
+      "source_end": 1955,
+      "text": "but when it saw the notice-board it was so sorry for the children that it slipped back into the ground again,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 108
+    }
+  ]
+}

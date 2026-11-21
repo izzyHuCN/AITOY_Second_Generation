@@ -1,0 +1,23 @@
+{
+  "id": "S013",
+  "segments": 249,
+  "failed_clauses": 2,
+  "full_text_coverage": false,
+  "native_seconds": 841.9773333333334,
+  "first_failures": [
+    {
+      "source_start": 1793,
+      "source_end": 1886,
+      "text": "Then he bought for the first two the fine clothes and pearls and diamonds they had asked for:",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 7785,
+      "source_end": 7876,
+      "text": "And the bird came and brought a still finer dress than the one she had worn the day before.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

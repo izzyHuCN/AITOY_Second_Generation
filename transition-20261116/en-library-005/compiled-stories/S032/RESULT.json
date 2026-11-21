@@ -1,0 +1,30 @@
+{
+  "id": "S032",
+  "segments": 425,
+  "failed_clauses": 4,
+  "full_text_coverage": false,
+  "native_seconds": 1438.2546666666667,
+  "first_failures": [
+    {
+      "source_start": 5824,
+      "source_end": 5922,
+      "text": "But especially was she sorry for the beautiful white butterfly which she had fastened to the leaf,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 15429,
+      "source_end": 15536,
+      "text": "The corn which had been sown in the field over the house of the field-mouse had grown up high into the air,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 102
+    },
+    {
+      "source_start": 17427,
+      "source_end": 17514,
+      "text": "The poor child was very unhappy at the thought of saying farewell to the beautiful sun,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 85
+    }
+  ]
+}

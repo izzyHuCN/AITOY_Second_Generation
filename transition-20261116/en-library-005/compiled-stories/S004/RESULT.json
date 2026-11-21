@@ -1,0 +1,30 @@
+{
+  "id": "S004",
+  "segments": 252,
+  "failed_clauses": 23,
+  "full_text_coverage": false,
+  "native_seconds": 829.712,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 109,
+      "text": "In the time of swords and periwigs and full-skirted coats with flowered lappets--when gentlemen wore ruffles,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 109
+    },
+    {
+      "source_start": 110,
+      "source_end": 196,
+      "text": "and gold-laced waistcoats of paduasoy and taffeta--there lived a tailor in Gloucester.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 84
+    },
+    {
+      "source_start": 773,
+      "source_end": 903,
+      "text": "they were very small ends and snippets that lay about upon the table--\"Too narrow breadths for nought--except waistcoats for mice,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 125
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "S052",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 3756,
+      "source_end": 3852,
+      "text_sha256": "e1855d6d2d0441014ba160aca45ef6c8931ee3de74433b3c690c1ff7f3be614a",
+      "protected_spans": [
+        [
+          0,
+          8,
+          "noun_chunk"
+        ],
+        [
+          13,
+          21,
+          "noun_chunk"
+        ],
+        [
+          44,
+          67,
+          "noun_chunk"
+        ],
+        [
+          71,
+          81,
+          "noun_chunk"
+        ],
+        [
+          85,
+          95,
+          "noun_chunk"
+        ],
+        [
+          0,
+          8,
+          "named_entity"
+        ],
+        [
+          22,
+          36,
+          "named_entity"
+        ],
+        [
+          48,
+          59,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 13,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 37,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 44,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 68,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 82,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "Ali",
+          "compound",
+          "PROPN",
+          "Baba"
+        ],
+        [
+          "Baba",
+          "nsubj",
+          "PROPN",
+          "buried"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "Baba"
+        ],
+        [
+          "Morgiana",
+          "conj",
+          "PROPN",
+          "Baba"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "night"
+        ],
+        [
+          "next",
+          "amod",
+          "ADJ",
+          "night"
+        ],
+        [
+          "night",
+          "npadvmod",
+          "NOUN",
+          "buried"
+        ],
+        [
+          "buried",
+          "ROOT",
+          "VERB",
+          "buried"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "thieves"
+        ],
+        [
+          "thirty",
+          "compound",
+          "NUM",
+          "nine"
+        ],
+        [
+          "-",
+          "punct",
+          "PUNCT",
+          "nine"
+        ],
+        [
+          "nine",
+          "nummod",
+          "NUM",
+          "thieves"
+        ],
+        [
+          "thieves",
+          "dobj",
+          "NOUN",
+          "buried"
+        ],
+        [
+          "at",
+          "prep",
+          "ADP",
+          "buried"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "bottom"
+        ],
+        [
+          "bottom",
+          "pobj",
+          "NOUN",
+          "at"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "bottom"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "garden"
+        ],
+        [
+          "garden",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "buried"
+        ]
+      ]
+    }
+  ]
+}

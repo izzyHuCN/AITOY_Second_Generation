@@ -1,0 +1,30 @@
+{
+  "id": "S048",
+  "segments": 124,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 402.66133333333335,
+  "first_failures": [
+    {
+      "source_start": 238,
+      "source_end": 364,
+      "text": "was perfectly willing to leave the hatching to some one else--\"I have not the patience to sit on a nest for twenty-eight days;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 123
+    },
+    {
+      "source_start": 1156,
+      "source_end": 1247,
+      "text": "She skimmed along over the tree-tops until she saw an open place in the middle of the wood,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 1709,
+      "source_end": 1791,
+      "text": "The gentleman raised his eyes above his newspaper and looked curiously at Jemima--",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 82
+    }
+  ]
+}

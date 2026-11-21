@@ -1,0 +1,51 @@
+{
+  "id": "S005",
+  "segments": 214,
+  "failed_clauses": 10,
+  "full_text_coverage": false,
+  "native_seconds": 686.1893333333334,
+  "first_failures": [
+    {
+      "source_start": 1009,
+      "source_end": 1094,
+      "text": "Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 1399,
+      "source_end": 1496,
+      "text": "and reached his flat above he was called “Jim” and greatly hugged by Mrs. James Dillingham Young,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 3039,
+      "source_end": 3155,
+      "text": "Della would have let her hair hang out the window some day to dry just to depreciate Her Majesty's jewels and gifts.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 120
+    },
+    {
+      "source_start": 4674,
+      "source_end": 4762,
+      "text": "properly proclaiming its value by substance alone and not by meretricious ornamentation—",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 5035,
+      "source_end": 5124,
+      "text": "With that chain on his watch Jim might be properly anxious about the time in any company.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    },
+    {
+      "source_start": 5257,
+      "source_end": 5339,
+      "text": "When Della reached home her intoxication gave way a little to prudence and reason.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 84
+    }
+  ]
+}

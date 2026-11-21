@@ -1,0 +1,37 @@
+{
+  "id": "S004",
+  "segments": 295,
+  "failed_clauses": 4,
+  "full_text_coverage": false,
+  "native_seconds": 971.3026666666667,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 81,
+      "text": "In the time of swords and periwigs and full-skirted coats with flowered lappets--",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 80
+    },
+    {
+      "source_start": 1544,
+      "source_end": 1636,
+      "text": "When the snow-flakes came down against the small leaded window-panes and shut out the light,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 8128,
+      "source_end": 8210,
+      "text": "In the tailor's shop in Westgate Street the embroidered silk and satin lay cut out",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 9501,
+      "source_end": 9630,
+      "text": "From all the roofs and gables and old wooden houses in Gloucester came a thousand merry voices singing the old Christmas rhymes--",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 125
+    }
+  ]
+}

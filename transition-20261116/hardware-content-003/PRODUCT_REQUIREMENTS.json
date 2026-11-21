@@ -1,0 +1,35 @@
+{
+  "updated_at": "2026-11-16T19:02:35.374679+08:00",
+  "scope": "latest hardware and content requirements;does not rewrite old frozen implementation contracts",
+  "story_storage": "UTF-8 text + audited natural sentence segments/index",
+  "story_runtime": "on-device real TTS;prefetch/synthesize next local segment while current PCM plays;bounded three-slot pipeline",
+  "BGM_storage": "complete compressed audio files",
+  "shared_assets": "common stories/music/system/QA and engine shared by Christmas and Halloween;separate holiday dialogue overlays",
+  "product_scope": "offline English holiday/story/music companion,limited daily chat;not general LLM",
+  "storage_target_bytes": 4000000000,
+  "other_card_capacities_to_test_GB": [
+    8,
+    16
+  ],
+  "holiday_final_ratio_approx": 0.1,
+  "voice_selection": "build/flash one validated voice profile;not pre-render all story recordings",
+  "buttons_long_press_ms": 600,
+  "power": {
+    "user_removable_battery": false,
+    "battery_replacement_as_normal_user_operation": false,
+    "battery_built_in": true,
+    "charging_methods": [
+      "USB Type-C"
+    ],
+    "battery_model": null,
+    "battery_chemistry": null,
+    "battery_capacity": null,
+    "battery_cell_count": null,
+    "battery_selection": "pending user and hardware department discussion",
+    "old_three_AA_AAA_constraint_superseded": true,
+    "old_CN3085_charge_circuit_not_automatically_inherited": true,
+    "charge_controller_and_protection": "must match actual selected battery;not frozen",
+    "charge_while_use": "hardware to state capability and verification;not presumed passed"
+  },
+  "evidence": "user current-turn corrections + reviewed02 natural-segmentation contract;no existing implementation changed"
+}

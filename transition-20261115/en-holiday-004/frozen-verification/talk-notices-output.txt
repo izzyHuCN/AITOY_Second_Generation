@@ -1,0 +1,16 @@
+test_01_open_waits_for_real_output_boundary_before_listening (__main__.NoticeChecks.test_01_open_waits_for_real_output_boundary_before_listening) ... ok
+test_02_close_says_goodbye_then_stays_off (__main__.NoticeChecks.test_02_close_says_goodbye_then_stays_off) ... ok
+test_03_close_interrupts_greeting_and_never_opens_microphone (__main__.NoticeChecks.test_03_close_interrupts_greeting_and_never_opens_microphone) ... ok
+test_04_rapid_open_close_open_keeps_only_latest_queued_operation (__main__.NoticeChecks.test_04_rapid_open_close_open_keeps_only_latest_queued_operation) ... ok
+test_05_short_press_can_interrupt_prompt_without_repeating_it (__main__.NoticeChecks.test_05_short_press_can_interrupt_prompt_without_repeating_it) ... ok
+test_06_music_supersedes_greeting_without_unsolicited_farewell (__main__.NoticeChecks.test_06_music_supersedes_greeting_without_unsolicited_farewell) ... ok
+test_07_long_release_does_not_repeat_notice (__main__.NoticeChecks.test_07_long_release_does_not_repeat_notice) ... ok
+test_08_recognized_goodbye_also_announces_and_closes (__main__.NoticeChecks.test_08_recognized_goodbye_also_announces_and_closes) ... ok
+test_09_open_notice_failure_requires_retry_without_opening_input (__main__.NoticeChecks.test_09_open_notice_failure_requires_retry_without_opening_input) ... ok
+test_10_close_notice_failure_does_not_reopen_or_hot_retry (__main__.NoticeChecks.test_10_close_notice_failure_does_not_reopen_or_hot_retry) ... ok
+test_11_actual_native_greeting_and_farewell_use_fixed_pool (__main__.NoticeChecks.test_11_actual_native_greeting_and_farewell_use_fixed_pool) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.290s
+
+OK

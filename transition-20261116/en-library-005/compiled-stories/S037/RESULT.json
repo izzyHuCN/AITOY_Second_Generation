@@ -1,0 +1,30 @@
+{
+  "id": "S037",
+  "segments": 224,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 763.0186666666666,
+  "first_failures": [
+    {
+      "source_start": 3686,
+      "source_end": 3782,
+      "text": "and yellower than the daffodil that blooms in the meadow before the mower comes with his scythe.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 3890,
+      "source_end": 3982,
+      "text": "So the Nightingale flew over to the Rose-tree that was growing beneath the Student's window.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 11490,
+      "source_end": 11586,
+      "text": "I don't believe you have even got silver buckles to your shoes as the Chamberlain's nephew has”;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    }
+  ]
+}

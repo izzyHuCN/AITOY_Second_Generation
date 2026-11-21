@@ -1,0 +1,836 @@
+{
+  "previous_receipts": [
+    {
+      "id": "S001",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S001.json",
+      "sha256": "10cd6ff51ecbd482c28f47be7fb4ca395a2b935b859904b15349453943c51b7f",
+      "receipt": {
+        "id": "S001",
+        "segments": 373,
+        "samples": 27382832,
+        "nominal_s": 1140.9513333333334,
+        "PCM_stream_SHA256": "daa90c308670f52d26b530a2725c6b60a05dadfcd6cbf0ba9af2a53bf6202edd",
+        "wall_s": 9.57383960000152,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S002",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S002.json",
+      "sha256": "c53d3e00b92365a9009f440d1d55393d0a82a23452973d9b20142942a12ff580",
+      "receipt": {
+        "id": "S002",
+        "segments": 108,
+        "samples": 8507776,
+        "nominal_s": 354.49066666666664,
+        "PCM_stream_SHA256": "fffbe9594779099066be5d63c440acadb8172983773e2eefbad8f6c165aaad42",
+        "wall_s": 3.4304315999979735,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S003",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S003.json",
+      "sha256": "db204d81b31161a1aaa73740cdfab5c4f82b702d3807e81a1ea743e20dda428a",
+      "receipt": {
+        "id": "S003",
+        "segments": 3485,
+        "samples": 258457400,
+        "nominal_s": 10769.058333333332,
+        "PCM_stream_SHA256": "674e55c26e610c86a00c2303103262f6312f00e24a3a7b5dac86683d39d40fda",
+        "wall_s": 111.55945419999625,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S004",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S004.json",
+      "sha256": "7685aeb37e6cf6e6dfa3bd00d319e682c4ff6c7b279e9aae6060d9a110175ac7",
+      "receipt": {
+        "id": "S004",
+        "segments": 302,
+        "samples": 23913872,
+        "nominal_s": 996.4113333333333,
+        "PCM_stream_SHA256": "bd80ca61749d8f141675325961f65a3d2529f69a26de1fe1b5ea7c3fa4eae27b",
+        "wall_s": 9.73541639999894,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S005",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S005.json",
+      "sha256": "813b98870b0946e79b3dd3871d009f15c04d89fadd66c192d11ace444045e1b4",
+      "receipt": {
+        "id": "S005",
+        "segments": 233,
+        "samples": 17958584,
+        "nominal_s": 748.2743333333333,
+        "PCM_stream_SHA256": "4afb2983f8c5bcf7f338a4d4a7a2ee42089b270e6fc03ed65e935e42d4e02352",
+        "wall_s": 7.35818680000375,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S006",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S006.json",
+      "sha256": "e819a49cf52341781d95d7f390b5a274bbcbae132ed3a7015b22c32896d8d3a5",
+      "receipt": {
+        "id": "S006",
+        "segments": 1234,
+        "samples": 100045320,
+        "nominal_s": 4168.555,
+        "PCM_stream_SHA256": "4a05972492f6bed228355b3d6a76be48414ad18ca0d6f82492102cb245675e2e",
+        "wall_s": 46.29055040000094,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S007",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S007.json",
+      "sha256": "4318c45db57ea64476f16af1d15f66e428f40931999c863d98b4610a40e0be48",
+      "receipt": {
+        "id": "S007",
+        "segments": 392,
+        "samples": 31426304,
+        "nominal_s": 1309.4293333333333,
+        "PCM_stream_SHA256": "93929d61ae1b843290bcbe9a1a8d53ad14815db8abf7cf94b0dca4068a88afa2",
+        "wall_s": 12.899734000005992,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S008",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S008.json",
+      "sha256": "a0449809ab603058ab14d7152c949f9166efb20d03069f8f7b91a16d3c92931d",
+      "receipt": {
+        "id": "S008",
+        "segments": 216,
+        "samples": 16493232,
+        "nominal_s": 687.218,
+        "PCM_stream_SHA256": "b1b0d246ec5d3408e2b91a02e383ddf04fbfc5a18e176e5063d0691f738c310c",
+        "wall_s": 7.498342599996249,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S009",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S009.json",
+      "sha256": "230f80d0046d6c43d74a863874abe47fb85015598d49dff44102df330c1c82f7",
+      "receipt": {
+        "id": "S009",
+        "segments": 43,
+        "samples": 3376672,
+        "nominal_s": 140.69466666666668,
+        "PCM_stream_SHA256": "8c35aa17432184e41fbd7a7efe96eac0cef2c27d95df03c9c6afc806a2e9af22",
+        "wall_s": 1.3977358999982243,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S010",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S010.json",
+      "sha256": "32da125b9acd0099636671b2f8fa49466ec1afaf03d4020b5271ee58eba60572",
+      "receipt": {
+        "id": "S010",
+        "segments": 460,
+        "samples": 35334112,
+        "nominal_s": 1472.2546666666667,
+        "PCM_stream_SHA256": "355660f79ec9c02d74119b8647ae0d4dbb38360585a08540d1bb67eacb74725f",
+        "wall_s": 21.78211089999968,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S011",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S011.json",
+      "sha256": "fbb1195438a64c66e3a9d7b282f94d6c586c47ac687855406ca111b0dc7384b6",
+      "receipt": {
+        "id": "S011",
+        "segments": 893,
+        "samples": 74114712,
+        "nominal_s": 3088.113,
+        "PCM_stream_SHA256": "7482dc8b45b5a4416a76871dbb581d3f1373776026f20b3535118fa7fa301f99",
+        "wall_s": 32.151913100002275,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S012",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S012.json",
+      "sha256": "65c6427af2ead164be2b5a0e7baab0293b1236067e71e4ad7fa7d1ee92af79d7",
+      "receipt": {
+        "id": "S012",
+        "segments": 1304,
+        "samples": 100254800,
+        "nominal_s": 4177.283333333334,
+        "PCM_stream_SHA256": "2c6421d413adf498be6638053ebe243b171216e6e024bde2c539f2ee61eab4d9",
+        "wall_s": 47.40190160000202,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S013",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S013.json",
+      "sha256": "09e0ad83b55c389a0191f376b451e9e43894e0f0082cc567cb7b852467fe0a93",
+      "receipt": {
+        "id": "S013",
+        "segments": 253,
+        "samples": 20493024,
+        "nominal_s": 853.876,
+        "PCM_stream_SHA256": "d534b5d79345a8349f4287fcba45dfdca255c608498d91f79b31e8a867d7d76e",
+        "wall_s": 8.444426100002602,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S014",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S014.json",
+      "sha256": "52599f868d229f89b1bccf63025e9d86122638d45bc35f886bac26f6458f420a",
+      "receipt": {
+        "id": "S014",
+        "segments": 149,
+        "samples": 11437280,
+        "nominal_s": 476.55333333333334,
+        "PCM_stream_SHA256": "a0521a35a5e30ce928158c4227d986700567bdde3ccc323f6aff0c810456b34c",
+        "wall_s": 4.71169799999916,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S015",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S015.json",
+      "sha256": "3f78e0923622c9363a88681255e32d15ac87f55c3ee4988b509e3827145464f8",
+      "receipt": {
+        "id": "S015",
+        "segments": 289,
+        "samples": 23814752,
+        "nominal_s": 992.2813333333334,
+        "PCM_stream_SHA256": "340927fa704f6946e804567fa558cc1067004eae7140628d5cec70136a11b718",
+        "wall_s": 13.095293700003822,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S016",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S016.json",
+      "sha256": "f273a6924f155e66188d7f67f997d995a14912616224f1fd500c4534b2d0baad",
+      "receipt": {
+        "id": "S016",
+        "segments": 131,
+        "samples": 10705440,
+        "nominal_s": 446.06,
+        "PCM_stream_SHA256": "c0fc55f9c50259e61c1ec71f9227d313a82482d452ac6ccf318db1afb6e2c60f",
+        "wall_s": 7.346434799997951,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S017",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S017.json",
+      "sha256": "adb96c5372a67d9b01185d33cce273d7dac25a7aa864fd49229416bda90a6ada",
+      "receipt": {
+        "id": "S017",
+        "segments": 110,
+        "samples": 9114944,
+        "nominal_s": 379.78933333333333,
+        "PCM_stream_SHA256": "912d3329b10c28c770006843fd5668c2a8e801a2d2be6315cea75e3498d7e974",
+        "wall_s": 3.793225400004303,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S018",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S018.json",
+      "sha256": "0528e92ed440fea0ec0ea6f953158c1d7a05f19d7d1e71c04f14fabeb2f33f1d",
+      "receipt": {
+        "id": "S018",
+        "segments": 120,
+        "samples": 9205760,
+        "nominal_s": 383.5733333333333,
+        "PCM_stream_SHA256": "2d04ec973804133fda831e2880b25b8f07566391fde6e47a18e32c2fc78a7310",
+        "wall_s": 3.8195018000042182,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S019",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S019.json",
+      "sha256": "d88a1566250fad008c4242afe444e31497b0992456dfec1143e977c3f72e211f",
+      "receipt": {
+        "id": "S019",
+        "segments": 608,
+        "samples": 47819008,
+        "nominal_s": 1992.4586666666667,
+        "PCM_stream_SHA256": "e1e7feb0798fbd9a0d398ad9e1b8edc2b495a28ad92fb79a4231ea4dcdbbb08b",
+        "wall_s": 20.317344800001592,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S020",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S020.json",
+      "sha256": "2eb35736cbc7aa976bbf2b2b0f28eae6197b7792c8a855c3f86edd97747f33b4",
+      "receipt": {
+        "id": "S020",
+        "segments": 172,
+        "samples": 13334656,
+        "nominal_s": 555.6106666666667,
+        "PCM_stream_SHA256": "ae08a2c46378399d6ed1d3622ba82b8c8cd7369a1a7f5b3dfb90fe7eef911576",
+        "wall_s": 5.6046299999943585,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S021",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S021.json",
+      "sha256": "03de1cf8b22a9dcded7b878ab9991dec84f6fe3ccf4d98174535e63ccf9db5d2",
+      "receipt": {
+        "id": "S021",
+        "segments": 445,
+        "samples": 35282400,
+        "nominal_s": 1470.1,
+        "PCM_stream_SHA256": "659d0bdbec265255e09bc60a0d4f5d69aaeb616983f1437e0e17958c3c30cc3e",
+        "wall_s": 17.643368900004134,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S022",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S022.json",
+      "sha256": "4a3773247365bc88c37533562f16e8c62a29bc6b936f8dee876beb2a07f65cc6",
+      "receipt": {
+        "id": "S022",
+        "segments": 13,
+        "samples": 1147104,
+        "nominal_s": 47.796,
+        "PCM_stream_SHA256": "bdda08f56ac42da8f120c34b87a271124f08dfdbaa840ee6f2fdaf4f0c388f63",
+        "wall_s": 0.7710518999956548,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 13,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S023",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S023.json",
+      "sha256": "e8acbb7d81dc85efb56029e70f650e2db41ca6d786117e83d9bff70467c9e3d9",
+      "receipt": {
+        "id": "S023",
+        "segments": 18,
+        "samples": 1437376,
+        "nominal_s": 59.89066666666667,
+        "PCM_stream_SHA256": "d36c5e182324454cd3a587bbcafdd4e47226601f2701c6472bdaedef52ca30be",
+        "wall_s": 1.035700899999938,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S024",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S024.json",
+      "sha256": "1b27ebfecd1e2599de99c410ac6fee36c349910949decb6f32404bd7e33a742f",
+      "receipt": {
+        "id": "S024",
+        "segments": 29,
+        "samples": 2182112,
+        "nominal_s": 90.92133333333334,
+        "PCM_stream_SHA256": "2f02d3c0bfaa99096a5439f27e4973f7d183e0cd44fb10b8aa7cb51a8f6094b3",
+        "wall_s": 1.6319629999998142,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S025",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S025.json",
+      "sha256": "95b43c6f650626ef9f48f558589ab8cc7ce2c8fc9f24a5fea8d91ec37a0e7280",
+      "receipt": {
+        "id": "S025",
+        "segments": 540,
+        "samples": 44396952,
+        "nominal_s": 1849.873,
+        "PCM_stream_SHA256": "9994debc2222a49091b8298979ae6550779fb80ec78fd9fa60c874c20c639b05",
+        "wall_s": 21.216659500001697,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S026",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S026.json",
+      "sha256": "881ecea6fef99daeb6833088aea1b652e1a4f3cf94b85234e96b48c36ed2045a",
+      "receipt": {
+        "id": "S026",
+        "segments": 391,
+        "samples": 32162624,
+        "nominal_s": 1340.1093333333333,
+        "PCM_stream_SHA256": "73c0e4783fe64a8b915c70e1ad4714871e53f2b2a56cf9c9b9965b25f08594e6",
+        "wall_s": 14.452972799997951,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S027",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S027.json",
+      "sha256": "a0684dcf9590149aa72f86139adfaf2dfae4ac9b1980d7418a05ac85cbcec66a",
+      "receipt": {
+        "id": "S027",
+        "segments": 192,
+        "samples": 15396352,
+        "nominal_s": 641.5146666666667,
+        "PCM_stream_SHA256": "085558f6da3dd3d5fae459275bdcb603da1571c405b88e9ad9f87851f9bef41b",
+        "wall_s": 6.71708629999921,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S028",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S028.json",
+      "sha256": "0ee72876a802780edd1af965e2138b20dac5818d84cf705f62bb6f952d53ee8e",
+      "receipt": {
+        "id": "S028",
+        "segments": 253,
+        "samples": 19690048,
+        "nominal_s": 820.4186666666667,
+        "PCM_stream_SHA256": "b7b0f24e1405ba05328b9113d140925a7a1a2b3879c810b207af1e58f5fd1a37",
+        "wall_s": 8.778194200000144,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S029",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S029.json",
+      "sha256": "d1ac56a4b3ce5a1711636b3503f05c95d60a370b7287e145cb278a9d5a975d65",
+      "receipt": {
+        "id": "S029",
+        "segments": 272,
+        "samples": 22551128,
+        "nominal_s": 939.6303333333333,
+        "PCM_stream_SHA256": "cb98b06215b9376adeb80d207f5fc19dc2c12d9a8bb056766501e23c99da4821",
+        "wall_s": 16.583489600001485,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S030",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S030.json",
+      "sha256": "e7444704e419696688e8f639ad70ce727a7726e5c1dffc36886c267081740d6f",
+      "receipt": {
+        "id": "S030",
+        "segments": 100,
+        "samples": 8191360,
+        "nominal_s": 341.3066666666667,
+        "PCM_stream_SHA256": "c8bfd608631adfb57ac2b99529bcb4b048f11b2801edd73f8646926bb8292942",
+        "wall_s": 3.549861999999848,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S031",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S031.json",
+      "sha256": "f21f334378fcd084421025e60dbcf35747c150eaba0dfbde7835e472fd68578f",
+      "receipt": {
+        "id": "S031",
+        "segments": 384,
+        "samples": 30392064,
+        "nominal_s": 1266.336,
+        "PCM_stream_SHA256": "d9939e0fd54ab5d3caa3454d92da8614ea16d480ac1694c1e2d1acc7d152b76b",
+        "wall_s": 13.466797699999006,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S032",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S032.json",
+      "sha256": "3c99b8679bd9657772122e198cb2bd9b8846f4beb34c45b530ed3ca0c1258c41",
+      "receipt": {
+        "id": "S032",
+        "segments": 433,
+        "samples": 35085664,
+        "nominal_s": 1461.9026666666666,
+        "PCM_stream_SHA256": "d896ae5ad6c466edc12a71315a541eaad4ff2257ecd3fd83ffc7f421755e515d",
+        "wall_s": 15.414143199996033,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S033",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S033.json",
+      "sha256": "7e30589489142d2f80963aea1a1fa9ea597b7531159486662bb9729a34c6582b",
+      "receipt": {
+        "id": "S033",
+        "segments": 169,
+        "samples": 13966176,
+        "nominal_s": 581.924,
+        "PCM_stream_SHA256": "0a36a20298f6999c2d0392ccbc6d8f5c2b44c7b30c3846b0ca539a9d7d8d8d7f",
+        "wall_s": 6.102669899999455,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S034",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S034.json",
+      "sha256": "b4b4a7ef61233e6a2fe353044e0cc5c264b21ee5828f1ce642b06335816bfc68",
+      "receipt": {
+        "id": "S034",
+        "segments": 243,
+        "samples": 19238176,
+        "nominal_s": 801.5906666666667,
+        "PCM_stream_SHA256": "1e73cfce676bec26358279f28fcfe76633e6c49b1a8078bf8acb9da6015412bd",
+        "wall_s": 9.85060589999921,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S035",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S035.json",
+      "sha256": "f47062317436e0dc4a9fd9e618efd508c0ac41ce69fed64b71368ce0a700f578",
+      "receipt": {
+        "id": "S035",
+        "segments": 134,
+        "samples": 11188544,
+        "nominal_s": 466.1893333333333,
+        "PCM_stream_SHA256": "ece36c2fd03a2e8efe92e275d71dad96e7df7d2ce7be1792e04b6c2390e3ba04",
+        "wall_s": 4.433648600002925,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S036",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S036.json",
+      "sha256": "40d1d05550a9fd365dbb393e0b0becd8d9ad6968964ad9e58295850c8e098146",
+      "receipt": {
+        "id": "S036",
+        "segments": 149,
+        "samples": 12290624,
+        "nominal_s": 512.1093333333333,
+        "PCM_stream_SHA256": "39654d3ead941a2c5778847306f6cc8a6b113f41c11ae225422902f91e401cde",
+        "wall_s": 4.438759500000742,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S037",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S037.json",
+      "sha256": "21f6521d2978ec239c3ab791223c5037ba8e78e5d74ec6d2b00fc43ed5788ab1",
+      "receipt": {
+        "id": "S037",
+        "segments": 230,
+        "samples": 18738752,
+        "nominal_s": 780.7813333333334,
+        "PCM_stream_SHA256": "fcbd4ce2d02ed0998273f8fdfc69a28414cf97d1cdb24324d9c95807271aa357",
+        "wall_s": 6.378637000001618,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S038",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S038.json",
+      "sha256": "71b20ab846e49827c1689dc1e3bde479336cdef39f30cdce58ffbba90a4309fc",
+      "receipt": {
+        "id": "S038",
+        "segments": 515,
+        "samples": 38564128,
+        "nominal_s": 1606.8386666666668,
+        "PCM_stream_SHA256": "21500ec15b4e5f8c4d94cd4e6bf0dbf130fa6c1f683bbdf2c0f2ab18d5437174",
+        "wall_s": 17.64488639999763,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S039",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S039.json",
+      "sha256": "c3a6f88b16e83edf76e791b432ad098a658918f66df914bf83cfb0332ada2a84",
+      "receipt": {
+        "id": "S039",
+        "segments": 8,
+        "samples": 640512,
+        "nominal_s": 26.688,
+        "PCM_stream_SHA256": "b9e35732d7bba30342cf35d650a56410297ae72a78c0fb4e4b31eaf607eb302a",
+        "wall_s": 0.2959262000003946,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 8,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S040",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S040.json",
+      "sha256": "e037d764cf7cb030829d19700bbdb0332b3082652cb3c9ff299ffd7465415b7b",
+      "receipt": {
+        "id": "S040",
+        "segments": 12,
+        "samples": 1037184,
+        "nominal_s": 43.216,
+        "PCM_stream_SHA256": "8f9ba58e2829d0e06ae244b9678d416764789e34b63ea8e07884d9a99742aa35",
+        "wall_s": 0.4482334999993327,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 12,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S041",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S041.json",
+      "sha256": "dfee12a1dc30c8089de4c92b9a778f75bd02512755ae6db0c13056b4a772f893",
+      "receipt": {
+        "id": "S041",
+        "segments": 17,
+        "samples": 1328992,
+        "nominal_s": 55.37466666666667,
+        "PCM_stream_SHA256": "c9e4ece406caeb8707055d2c3c4df693269b808928d37c56739181c8af190059",
+        "wall_s": 0.48067789999913657,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S042",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S042.json",
+      "sha256": "5a8d6d3ad393ebdfe1ec2cf36d6f372b29ad6c6ebf91077aa27de96477e895f4",
+      "receipt": {
+        "id": "S042",
+        "segments": 389,
+        "samples": 31279920,
+        "nominal_s": 1303.33,
+        "PCM_stream_SHA256": "d58409d3d99b7b94b7e41867b4c5ce8ab24c4163120c633e4022a752f830a224",
+        "wall_s": 14.442630099998496,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S043",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S043.json",
+      "sha256": "906db5fcc26dfc519fb32fb885e2bff53d69a214203e345f9e482ae2e1d6e1c2",
+      "receipt": {
+        "id": "S043",
+        "segments": 206,
+        "samples": 17103000,
+        "nominal_s": 712.625,
+        "PCM_stream_SHA256": "b7d5ca259f34e748eec332a21d782e8bfcbb387880c47ba7adcc411a49cb606c",
+        "wall_s": 7.030017500001122,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S044",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S044.json",
+      "sha256": "c3499a1ae27189e58b3978759d93851d1df5cef20def718392e1a559196b9758",
+      "receipt": {
+        "id": "S044",
+        "segments": 97,
+        "samples": 7601760,
+        "nominal_s": 316.74,
+        "PCM_stream_SHA256": "6b3d1b5d27ae793d1d0ee925c60fa4242ded92c81ad9c5df88a8eaf817099494",
+        "wall_s": 3.8048024000017904,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S045",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S045.json",
+      "sha256": "f922645702679c3afb17bebfbe3684e9c4bb8d7022cedfcfcb9491b480435728",
+      "receipt": {
+        "id": "S045",
+        "segments": 127,
+        "samples": 10527392,
+        "nominal_s": 438.6413333333333,
+        "PCM_stream_SHA256": "bb8cbc544d3b36ffc71bcbeac39bafb387f885011e03b6ad0a7fe2faa0311db6",
+        "wall_s": 4.1744914000009885,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S046",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S046.json",
+      "sha256": "215169379b12cdc13cf57637d6be0dec2283dce33d896906bcd877add119ff00",
+      "receipt": {
+        "id": "S046",
+        "segments": 116,
+        "samples": 8636288,
+        "nominal_s": 359.8453333333333,
+        "PCM_stream_SHA256": "f9ee65c75f25d5c82495c8f8460e025b1450e6ff6093f84283a67ad600df5557",
+        "wall_s": 3.6093575000049896,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S047",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S047.json",
+      "sha256": "6c144ce00979eaf8e0dadd7eab6e438b1c52618f86176778acce08a81349ba2e",
+      "receipt": {
+        "id": "S047",
+        "segments": 86,
+        "samples": 7227712,
+        "nominal_s": 301.1546666666667,
+        "PCM_stream_SHA256": "01c56e0e78d28773f22eb4aa0d1357186fa3cbd8ee4e9cfe5e8b9e1f324f4866",
+        "wall_s": 2.8065530999956536,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    },
+    {
+      "id": "S048",
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\full-native-check\\S048.json",
+      "sha256": "200c8c1f5825a989bb0ecbcd0cb8624f12f8dd4638033c3d0da2e5990de64fbb",
+      "receipt": {
+        "id": "S048",
+        "segments": 140,
+        "samples": 10872960,
+        "nominal_s": 453.04,
+        "PCM_stream_SHA256": "26f14496507286644c2cadbf4f277588846f4ee5c3362bd6c508098e54ebeec3",
+        "wall_s": 3.61333200000081,
+        "every_segment_PCM_identical_to_preflight": true,
+        "streamed_source": true,
+        "bounded_recent_record_count": 16,
+        "all_slots_returned": true
+      }
+    }
+  ],
+  "remaining_ids": [
+    "S049",
+    "S050",
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061"
+  ],
+  "old_input_file_sha256": "b9a911d842d663ef7b6bd457540c3913927258889d2adfd3f06b474405d58d1e"
+}

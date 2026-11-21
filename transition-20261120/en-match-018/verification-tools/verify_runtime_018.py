@@ -1,0 +1,288 @@
+"""Read-only frozen full-card checks; no physical audio devices are opened."""
+from pathlib import Path
+import argparse, hashlib, json, sys, time, wave
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parent
+ROOT = HERE.parents[2]
+DEFAULT_CARD = ROOT / 'production_library/user-test-011'
+sys.path.insert(0, str(ROOT / 'english'))
+from holiday_dialogue import HolidayDialogue
+from engines import Engines, read_wav
+from bounded_tts import BoundedTTS, SLOT_BYTES
+from audio_levels import OutputLevels
+
+
+def sha(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as source:
+        for block in iter(lambda: source.read(1048576), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def require(condition, message):
+    if not condition:
+        raise AssertionError(message)
+
+
+def inspect_wave(path):
+    digest = hashlib.sha256()
+    frames = rails = 0
+    with wave.open(str(path), 'rb') as audio:
+        require((audio.getnchannels(), audio.getsampwidth(), audio.getframerate(), audio.getcomptype()) ==
+                (1, 2, 24000, 'NONE'), 'Music is not24k mono s16 PCM WAV')
+        expected_frames = audio.getnframes()
+        for raw in iter(lambda: audio.readframes(65536), b''):
+            require(len(raw) % 2 == 0, 'Odd music PCM byte length')
+            digest.update(raw)
+            pcm = np.frombuffer(raw, dtype='<i2')
+            rails += int(np.count_nonzero((pcm == -32768) | (pcm == 32767)))
+            frames += len(pcm)
+    require(frames == expected_frames and frames > 0, 'WAV frame count differs from data')
+    return frames, digest.hexdigest(), rails
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--output-dir', type=Path, required=True)
+    parser.add_argument('--card-root', type=Path, default=DEFAULT_CARD)
+    args = parser.parse_args()
+    output, card = args.output_dir.resolve(), args.card_root.resolve()
+    if not output.is_relative_to(ROOT):
+        raise SystemExit('Output must remain inside Second_Generation')
+    if card != DEFAULT_CARD.resolve():
+        raise SystemExit('This freeze checks user-test-011 only; no silent card substitution')
+    freeze_path = BASE / 'FROZEN_RUNTIME_018.json'
+    if not freeze_path.is_file():
+        raise SystemExit('EN-MATCH-018 尚未冻结。')
+    output.mkdir(parents=True, exist_ok=False)
+    start = time.monotonic()
+    report = {'passed': False, 'release': 'EN-MATCH-018', 'content_version': 'EN-USER-TEST-011', 'devices_opened': False,
+              'new_human_microphone_ASR_quality_tested': False,
+              'human_listening_child_or_S3_accepted': False}
+    engine = None
+    try:
+        frozen = json.loads(freeze_path.read_text(encoding='utf8'))
+        report['freeze_sha256'] = sha(freeze_path)
+        require(frozen.get('release') == 'EN-MATCH-018', 'Wrong freeze release identity')
+        require(isinstance(frozen.get('files'), list) and frozen['files'], 'Empty freeze')
+        seen, bad = set(), []
+        for item in frozen['files']:
+            relative = item['path']
+            require(isinstance(relative, str) and relative not in seen and '\\' not in relative and
+                    ':' not in relative and not relative.startswith('/') and
+                    not any(p in ('', '.', '..') for p in relative.split('/')), 'Invalid or duplicate frozen path')
+            seen.add(relative)
+            path = (ROOT / relative).resolve()
+            if not path.is_relative_to(ROOT) or not path.is_file() or path.stat().st_size != item['bytes'] or sha(path) != item['sha256']:
+                bad.append(relative)
+        require(not bad, 'Frozen input mismatch: ' + repr(bad))
+        routes = 0
+        for holiday in ('christmas', 'halloween'):
+            dialogue = HolidayDialogue(card, holiday=holiday)
+            require(dialogue.cards[holiday]['content_version'] == 'EN-USER-TEST-011', 'Wrong content version')
+            require(dialogue.engine_profile == 'compiled_e12_v1', 'Wrong native engine profile')
+            require(len(dialogue.catalog) == 61 and dialogue.media_names is not None and
+                    len(dialogue.media_names.entries) == 142, 'Incomplete media catalog')
+            require(len(dialogue.prepared_speech) == 329, 'Compiled response set differs from329 utterances')
+            for item in dialogue.media_names.entries:
+                for mode in ('typed', 'asr_final'):
+                    dialogue.clear()
+                    text = ('Play the song ' if item['kind'] == 'music' else 'Read the story ') + item['call_name']
+                    decision = dialogue.route(text, input_mode=mode)
+                    key = 'music_id' if item['kind'] == 'music' else 'story_id'
+                    require(decision['action'] == item['kind'] and decision[key] == item['id'], 'Named media route differs: ' + text)
+                    routes += 1
+            for groups in dialogue.groups.values():
+                for group in groups:
+                    for question in group['triggers']:
+                        dialogue.clear()
+                        decision = dialogue.route(question)
+                        require(decision['action'] == 'speak' and decision['decision'].startswith(('christmas.', 'halloween.')),
+                                'Registered holiday question differs: ' + question)
+                        routes += 1
+        baseline = ROOT / 'production_library/user-test-005/common/stories'
+        story_files = [p for p in (card / 'common/stories').rglob('*') if p.is_file()]
+        require(len(story_files) == 183, 'Story payload file count differs')
+        require(all(sha(p) == sha(baseline / p.relative_to(card / 'common/stories')) for p in story_files),
+                'Story payloads changed from full61 native verified005')
+        examples, story_segments = [], 0
+        for story in dialogue.catalog:
+            stream = dialogue._story(story, True)['segments']
+            first = last = None
+            for row in stream:
+                text_sha = hashlib.sha256(row['text'].encode('utf8')).hexdigest()
+                require(text_sha == row['sha256'] == row['phoneme_text_sha256'], 'Story text hash differs')
+                require(row['phoneme_profile'] == 'pinned_nano_g2p_numpy_build_v1', 'Story phoneme profile differs')
+                require(row['samples'] + int(row.get('pause_ms', 0) * 24) <= 120000, 'Story record exceeds bounded5seconds')
+                if first is None:
+                    first = row
+                last = row
+                story_segments += 1
+            require(first is not None and last is not None, 'Empty story stream')
+            examples.extend([first, last])
+        require(story_segments == 20730, 'Story segment count differs from20730')
+        tracks = json.loads((card / 'common/music/SCORES_AND_SOURCES.json').read_text(encoding='utf8'))
+        require(len(tracks) == 81 and {t['music_id'] for t in tracks} == {f'M{i:03}' for i in range(1, 82)}, 'Music IDs incomplete')
+        music_records = []
+        for track in tracks:
+            require(abs(track['normalization']['actual_LUFS'] + 14) <= 1 and
+                    track['normalization']['actual_true_peak_dBTP'] <= -1, 'Music loudness/peak metadata fails')
+            relative = track['file']
+            require(relative in dialogue.cards['christmas']['files'] and relative in dialogue.cards['halloween']['files'], 'Music is not listed by both cards')
+            path = (card / relative).resolve()
+            require(path.is_relative_to(card), 'Music reference escapes card')
+            frames, pcm_sha, rails = inspect_wave(path)
+            require(frames == track['decoded_PCM_samples'] and pcm_sha == track['decoded_PCM_sha256'] and rails == 0,
+                    'Music PCM/count/rail mismatch: ' + track['music_id'])
+            if 'digital_rail_samples' in track:
+                require(track['digital_rail_samples'] == rails, 'Music rail metadata differs')
+            music_records.append({'id': track['music_id'], 'samples': frames, 'PCM_sha256': pcm_sha, 'rail_samples': rails})
+        # Explicit ordinal controls must resolve against the actual displayed catalog.
+        for phrase,kind,ident in [('first story','story','S001'),('the first story','story','S001'),('story one','story','S001'),('first song','music','M001'),('track one','music','M001')]:
+            dialogue.clear();decision=dialogue.route(phrase,input_mode='asr_final')
+            require(decision['action']==kind and decision['story_id' if kind=='story' else 'music_id']==ident,'Ordinal media request failed: '+phrase)
+            routes+=1
+        # M031 is explicitly re-included by the user as an existing sample.
+        # Route/PCM validity does not promote it to the requested studio master.
+        m031 = next(t for t in tracks if t['music_id'] == 'M031')
+        require(m031.get('version_status') == 'temporary_existing_live_for_sample;user_authorized_reinclude',
+                'M031 temporary sample status must remain explicit')
+        # EN-MATCH-018: a damaged title may only ASK, never play, and the asked
+        # row must be the registered one. Deferrals and damaged numbers stay
+        # unresolved instead of becoming a confirmation.
+        for raw, ident in [('play hone califonnia', 'M043'), ('play a fair tree', 'S001'),
+                           ('read the nightale', 'S031'), ('play de lito match grow', 'S002')]:
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require(decision['decision'] == 'media.name_confirmation' and decision.get('requires_confirmation') is True,
+                    'Damaged title did not ask for confirmation: ' + raw)
+            require([row['id'] for row in decision.get('proposed_media', [])][:1] == [ident],
+                    'Damaged title proposed the wrong media: ' + raw)
+            routes += 1
+        for raw in ('play a game with me', 'play the litt match girl later', 'track a tin'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require(decision['decision'] not in ('media.exact', 'media.confirmed', 'media.catalog_number', 'media.name_confirmation'),
+                    'Guard let a non-request through: ' + raw)
+            routes += 1
+        # EN-MATCH-018: a damaged holiday name inside a question must reach that
+        # holiday's meaning answer, flagged as repaired; unrelated near-words
+        # ('cross', 'crema', 'crime', 'mass', 'hen', 'hollow') must not.
+        for raw, prefix in [('what is craz mas', 'christmas.meaning'), ('wadees cresmas', 'christmas.meaning'),
+                            ('what does craz mas mean', 'christmas.meaning'), ('what is hallowen', 'halloween.meaning')]:
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require((decision.get('decision') or '').startswith(prefix),
+                    'Damaged holiday question not repaired: ' + raw)
+            require(decision.get('holiday_word_repaired') is True, 'Repair flag missing: ' + raw)
+            routes += 1
+        for raw in ('what is a cross', 'what is a crema', 'what is a crime', 'what is a mask',
+                    'what is a hen', 'what is hollow', 'what is music'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require('christmas.meaning' not in (decision.get('decision') or '') and
+                    'halloween.meaning' not in (decision.get('decision') or ''),
+                    'Near-word was repaired into a holiday answer: ' + raw)
+            routes += 1
+        # EN-MATCH-018: the acoustic second opinion may only ask about a catalog
+        # number request whose evidence is unambiguous. An optimistic scorer
+        # (every phrase scores perfectly) must still be refused, and a damaged
+        # title whose winner is not text-plausible must stay unresolved.
+        import hotword_spot as spot
+        from holiday_dialogue import request_frame
+        require(spot.number_frame('stary w') == ('story', 'story'), 'Number frame must use the canonical head')
+        require(spot.number_frame('story w') == ('story', 'story'), 'Exact number head was not recognised')
+        require(spot.number_frame('play hotel california') is None, 'Title request must not enter the number path')
+        optimistic = lambda phrase: (0.0, 0, 20)
+        fake = {'action': 'speak', 'decision': 'fallback.unclear', 'text': 'x', 'segments': [], 'state': dict(dialogue.state)}
+        for raw in ('play a game with me', 'play the litt match girl later', 'track a tin',
+                    'track aeion', 'play honta canifuia', 'what is christmas', 'yes'):
+            dialogue.clear()
+            out = spot.rescue(dialogue, dict(fake), raw, request_frame(raw)[0], optimistic)
+            require(out.get('acoustic_rescue') is not True, 'Optimistic score passed the rescue guards: ' + raw)
+            routes += 1
+        require(hasattr(Engines, 'score_phrase'), 'Engine phrase-score binding missing')
+        require('hotword_spot.rescue' in (ROOT / 'english/holiday_runtime.py').read_text(encoding='utf8'),
+                'Runtime acoustic-rescue hook missing')
+        # EN-MATCH-018: the damaged holiday-name probe must also accept a lost
+        # final -n (hollow wing / hllowing), and must still refuse near-words.
+        for raw in ('what is hollow wing', 'wot is hllowing', 'w is hllowing', 'wat is hollow wing'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require(decision.get('decision') == 'halloween.meaning.1', 'Halloween damaged question not repaired: ' + raw)
+            require(decision.get('holiday_word_repaired') is True, 'Halloween repair flag missing: ' + raw)
+            routes += 1
+        for raw in ('what is hollow', 'what is a cross', 'what is a crema', 'what is the mass'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require('halloween.meaning' not in (decision.get('decision') or ''), 'Halloween near-word was repaired: ' + raw)
+            routes += 1
+        # A holiday music request is a playable request, not a button lesson.
+        for raw in ('play christmas music', 'play some christmas music'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require(decision.get('action') == 'music' and decision.get('decision') == 'music.holiday_request'
+                    and decision.get('music_id') == 'M001', 'Christmas music request did not start M001: ' + raw)
+            routes += 1
+        # ASR collapses "goodbye" to "by"/"good by"; the spoken farewell path must still run.
+        for raw in ('by', 'good by', 'goodbye', 'bye'):
+            dialogue.clear(); decision = dialogue.route(raw, input_mode='asr_final')
+            require(decision.get('action') == 'goodbye', 'Farewell alias not routed: ' + raw)
+            routes += 1
+        # A damaged catalog-number head may now use the guarded fuzzy path.
+        for raw in ('stary tuo', 'starry to', 'starey t too', 'starry tu'):
+            require(spot.number_frame(raw) == ('story', 'story'), 'Number head fuzzy guard failed: ' + raw)
+        require(spot.number_frame('sorry to') is None, 'Unrelated sorry must not enter the number path')
+        require(spot.number_frame('track a tin') is None, 'Non-number body must stay unresolved')
+        # Two-stage short-press interrupt: stop and say "I am listening." first,
+        # open the microphone only on the next short press.
+        from holiday_controls import Controller
+        ctl = Controller(); ctl.mode = 'music'; ctl.talk = False
+        first = ctl.handle('TalkShort')
+        require(ctl.mode == 'interrupted' and ctl.talk is False and 'listen' not in first,
+                'First short press must only stop playback')
+        second = ctl.handle('TalkShort')
+        require(ctl.mode == 'opening' and ctl.talk is True and second[-1] == 'listen',
+                'Second short press must open talk')
+        ctl = Controller(); ctl.mode = 'listening'; ctl.talk = True
+        require(ctl.handle('TalkShort') == ['submit_recording'], 'Listening short press must still submit')
+        runtime_source = (ROOT / 'english/holiday_runtime.py').read_text(encoding='utf8')
+        require('_interrupt_notice' in runtime_source and 'I am listening.' in runtime_source,
+                'Runtime interrupt notice missing')
+        report['en_match_018_interrupt'] = True
+        report['en_match_018_holiday_repair'] = True
+        report['en_match_018_number_rescue'] = True
+        report['en_match_018_farewell_and_music'] = True
+        report['en_match_017_acoustic_rescue'] = True
+        report['en_match_016_holiday_repair'] = True
+        report['en_match_016_confirmation_tier'] = True
+        profile = json.loads((card / 'common/system/output_levels.json').read_text(encoding='utf8'))
+        levels = OutputLevels(profile)
+        engine = Engines(profile='compiled_e12_v1')
+        tts, slot, native = BoundedTTS(engine), np.empty(SLOT_BYTES // 2, np.int16), 0
+        for row in examples:
+            count, stats = tts.synthesize_segment_into(row, slot, tts.token())
+            require(count == row['samples'] and hashlib.sha256(slot[:count].tobytes()).hexdigest() == row['PCM_sha256'] and
+                    not stats['clipped_samples'], 'Real native boundary PCM differs')
+            require(levels.apply_speech(slot, count) and np.max(np.abs(slot[:count].astype(np.int32))) < 32767,
+                    'Speech output level overflow')
+            native += 1
+        actual, _ = engine.asr(read_wav(ROOT / 'english/samples/goforward.wav'))
+        require(actual == 'go forward ten meters', 'Prerecorded ASR golden differs')
+        require('sanotts.nano_g2p' not in sys.modules and 'spacy' not in sys.modules, 'Build frontend imported during runtime')
+        report.update(passed=True, frozen_inputs=len(seen), stories=61, story_records_verified=story_segments,
+                      story_payload_files_identical_to_full_native_verified005=183,
+                      named_media=142, route_checks=routes, normalized_music=81,
+                      real_native_story_boundary_segments=native, actual_prerecorded_ASR=actual,
+                      M031_status='temporary_existing_live_for_sample;user_authorized_reinclude',
+                      M031_requested_studio_version_accepted=False)
+        (output / 'MUSIC_PCM_CHECKS.json').write_text(json.dumps(music_records, indent=2) + '\n', encoding='utf8')
+    except Exception as exc:
+        report['failure'] = repr(exc)
+    finally:
+        if engine is not None:
+            engine.close()
+    report['elapsed_s'] = time.monotonic() - start
+    (output / 'RESULT.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    raise SystemExit(0 if report['passed'] else 1)
+
+
+if __name__ == '__main__':
+    main()

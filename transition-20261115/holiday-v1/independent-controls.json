@@ -1,0 +1,357 @@
+{
+  "kind": "independent_static_contract_execution",
+  "checks": [
+    {
+      "name": "Music_0_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_0_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Music_10_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_10_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Music_29_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_29_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Music_30_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_30_release",
+      "pass": true,
+      "actual": [
+        "MusicShort"
+      ]
+    },
+    {
+      "name": "Music_80_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_80_release",
+      "pass": true,
+      "actual": [
+        "MusicShort"
+      ]
+    },
+    {
+      "name": "Music_999_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_999_release",
+      "pass": true,
+      "actual": [
+        "MusicShort"
+      ]
+    },
+    {
+      "name": "Music_1000_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_1000_release",
+      "pass": true,
+      "actual": [
+        "MusicLong"
+      ]
+    },
+    {
+      "name": "Music_1001_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_1001_release",
+      "pass": true,
+      "actual": [
+        "MusicLong"
+      ]
+    },
+    {
+      "name": "Music_5000_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_5000_release",
+      "pass": true,
+      "actual": [
+        "MusicLong"
+      ]
+    },
+    {
+      "name": "Music_long_threshold_not_early",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_long_threshold",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_no_repeat_poll",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_release_after_long_no_short",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Music_repeated_keydown_does_not_delay_long",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_0_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_0_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Talk_10_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_10_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Talk_29_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_29_release",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "Talk_30_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_30_release",
+      "pass": true,
+      "actual": [
+        "TalkShort"
+      ]
+    },
+    {
+      "name": "Talk_80_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_80_release",
+      "pass": true,
+      "actual": [
+        "TalkShort"
+      ]
+    },
+    {
+      "name": "Talk_999_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_999_release",
+      "pass": true,
+      "actual": [
+        "TalkShort"
+      ]
+    },
+    {
+      "name": "Talk_1000_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_1000_release",
+      "pass": true,
+      "actual": [
+        "TalkLong"
+      ]
+    },
+    {
+      "name": "Talk_1001_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_1001_release",
+      "pass": true,
+      "actual": [
+        "TalkLong"
+      ]
+    },
+    {
+      "name": "Talk_5000_press_no_action",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_5000_release",
+      "pass": true,
+      "actual": [
+        "TalkLong"
+      ]
+    },
+    {
+      "name": "Talk_long_threshold_not_early",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_long_threshold",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_no_repeat_poll",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_release_after_long_no_short",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "Talk_repeated_keydown_does_not_delay_long",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "talk_short_disabled_is_noop",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "music_owns_audio",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "talk_cancels_music",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "silence_keeps_talk_enabled",
+      "pass": true,
+      "actual": {
+        "mode": "listening",
+        "talk": true,
+        "generation": 2,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "name": "silence_clears_choice",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "silence_does_not_cancel_generation",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "music_long_during_talk_is_noop",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "short_submits_recording",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "short_during_speech_cancels",
+      "pass": true,
+      "actual": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release",
+        "listen"
+      ]
+    },
+    {
+      "name": "stale_generation_rejected",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "new_generation_accepted",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "latest_music_request_exits_talk",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "music_long_stops",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "talk_off_does_not_resume_music",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "stop_keeps_talk",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "goodbye_turns_talk_off",
+      "pass": true,
+      "actual": null
+    }
+  ],
+  "passed": 62,
+  "total": 62,
+  "microphone_opened": false,
+  "actual_audio_played": false,
+  "child_experience_accepted": false,
+  "S3_accepted": false
+}

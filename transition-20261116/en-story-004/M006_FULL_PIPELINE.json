@@ -1,0 +1,9 @@
+{
+  "id": "M006",
+  "full_decode_samples": 10056996,
+  "three_slot_samples": 10056996,
+  "duration_s": 419.0415,
+  "all_slots_returned": true,
+  "source_file_sha256": "d12fed32fd11e0e056740fd0faf097e35e16ce0cbfaef0ebdade8a14373cb9c6",
+  "speaker_played": false
+}

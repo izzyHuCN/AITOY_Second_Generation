@@ -1,0 +1,12 @@
+{
+  "frozen004_files_checked": 156,
+  "before_mismatches": [],
+  "changed_files_exact_bytes_saved": [
+    "holiday_dialogue.py",
+    "holiday_runtime.py",
+    "holiday_app.py",
+    "run.ps1"
+  ],
+  "native_DLL_models_not_to_change": true,
+  "existing_user_window_not_manipulated": true
+}

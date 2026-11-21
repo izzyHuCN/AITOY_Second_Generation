@@ -1,0 +1,9 @@
+{
+  "id": "S040",
+  "segments": 12,
+  "failed_clauses": 0,
+  "full_text_coverage": true,
+  "native_seconds": 43.216,
+  "layout_only_omissions": 0,
+  "first_failures": []
+}

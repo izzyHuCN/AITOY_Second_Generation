@@ -1,0 +1,102 @@
+[
+  {
+    "pg_id": 13015,
+    "url": "https://www.gutenberg.org/cache/epub/13015/pg13015.txt",
+    "title": "Tales of Old Japan",
+    "bytes": 787887,
+    "sha256": "ed5ccecb92539f68711e7152298130f72cd61866ac629a3cb19e8bedff4162ff",
+    "headers": [
+      {
+        "line": 150,
+        "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+      },
+      {
+        "line": 211,
+        "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+      },
+      {
+        "line": 212,
+        "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE (2)"
+      },
+      {
+        "line": 6685,
+        "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+      },
+      {
+        "line": 6723,
+        "text": "[Illustration: THE ACCOMPLISHED AND LUCKY TEA-KETTLE.]"
+      },
+      {
+        "line": 6736,
+        "text": "[Illustration: THE ACCOMPLISHED AND LUCKY TEA-KETTLE. (2)]"
+      }
+    ],
+    "source_captured": true,
+    "proposed_for": "S051",
+    "original_sourcebook_assignment_was_missing": true,
+    "specific_translation_or_retelling_changed": true,
+    "product_or_child_approved": false
+  },
+  {
+    "pg_id": 37679,
+    "url": "https://www.gutenberg.org/cache/epub/37679/pg37679.txt",
+    "title": "Ali Baba, or the Forty Thieves",
+    "bytes": 28327,
+    "sha256": "19169e930f92490455caf21521ca3ddd2228b3b9deb9e547f3641692bf102c31",
+    "headers": [
+      {
+        "line": 1,
+        "text": "The Project Gutenberg eBook of Ali Baba, or the Forty Thieves"
+      },
+      {
+        "line": 11,
+        "text": "Title: Ali Baba, or the Forty Thieves"
+      },
+      {
+        "line": 29,
+        "text": "*** START OF THE PROJECT GUTENBERG EBOOK ALI BABA, OR THE FORTY THIEVES ***"
+      },
+      {
+        "line": 52,
+        "text": "ALI BABA,"
+      },
+      {
+        "line": 54,
+        "text": "FORTY THIEVES."
+      },
+      {
+        "line": 62,
+        "text": "HISTORY OF THE FORTY THIEVES."
+      },
+      {
+        "line": 68,
+        "text": "Cassim, the other Ali Baba. Cassim, the elder, married a wife with a"
+      },
+      {
+        "line": 69,
+        "text": "considerable fortune, and lived at his ease; but the wife of Ali Baba"
+      },
+      {
+        "line": 71,
+        "text": "and he maintained his family by cutting wood. Ali Baba was in the"
+      },
+      {
+        "line": 74,
+        "text": "thick tree, and hid himself among the branches. Ali Baba counted forty"
+      },
+      {
+        "line": 79,
+        "text": "door instantly closed. Ali Baba ventured down, and approaching the"
+      },
+      {
+        "line": 85,
+        "text": "Ali Baba told his brother the secret of the cave. Cassim rose early"
+      }
+    ],
+    "source_captured": true,
+    "proposed_for": "S052",
+    "original_sourcebook_assignment_was_missing": true,
+    "specific_translation_or_retelling_changed": true,
+    "product_or_child_approved": false
+  }
+]

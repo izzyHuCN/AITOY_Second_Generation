@@ -1,0 +1,30 @@
+{
+  "id": "S036",
+  "segments": 138,
+  "failed_clauses": 6,
+  "full_text_coverage": false,
+  "native_seconds": 476.584,
+  "first_failures": [
+    {
+      "source_start": 227,
+      "source_end": 318,
+      "text": "and before he went his mother gave him a beautiful sweet cake and a bottle of wine in order",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 4999,
+      "source_end": 5089,
+      "text": "where a king ruled who had a daughter who was so serious that no one could make her laugh.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 5090,
+      "source_end": 5184,
+      "text": "So he had put forth a decree that whosoever should be able to make her laugh should marry her.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 96
+    }
+  ]
+}

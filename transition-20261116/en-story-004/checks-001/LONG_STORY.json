@@ -1,0 +1,12 @@
+{
+  "real_native_nano": true,
+  "segments": 554,
+  "samples": 33247936,
+  "audio_nominal_s": 1385.3306666666667,
+  "PCM_checksum": "4beead2204c98c33c6962399e069aafb9b4af1ef0561c514b1f1b84945348a38",
+  "source_full_coverage_verified": true,
+  "pool_bytes": 786432,
+  "all_slots_returned": true,
+  "audible_playback_tested": false,
+  "child_or_S3_accepted": false
+}

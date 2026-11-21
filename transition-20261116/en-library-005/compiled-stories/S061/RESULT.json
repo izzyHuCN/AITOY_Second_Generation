@@ -1,0 +1,30 @@
+{
+  "id": "S061",
+  "segments": 143,
+  "failed_clauses": 7,
+  "full_text_coverage": false,
+  "native_seconds": 466.876,
+  "first_failures": [
+    {
+      "source_start": 969,
+      "source_end": 1059,
+      "text": "a teacher and his scholars came here and I heard him tell them this story about Confucius:",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 1595,
+      "source_end": 1680,
+      "text": "“If I can persuade you to do one thing that I desire greatly I will give you the fan,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 2727,
+      "source_end": 2824,
+      "text": "You shall have this wonderful fan made of the feathers from one hundred and twenty San-Chi birds,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 100
+    }
+  ]
+}

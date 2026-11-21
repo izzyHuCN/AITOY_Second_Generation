@@ -1,0 +1,3 @@
+﻿child_age,corpus,speaker,clip,transcript,audio,duration_s
+8;04.12,Eng-NA,F01,c001,hello there,a/c001.wav,1.2
+7;11.03,Eng-NA,F02,c002,play a story,a/c002.wav,2.0

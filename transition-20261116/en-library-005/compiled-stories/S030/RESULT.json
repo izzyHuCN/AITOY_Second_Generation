@@ -1,0 +1,30 @@
+{
+  "id": "S030",
+  "segments": 92,
+  "failed_clauses": 4,
+  "full_text_coverage": false,
+  "native_seconds": 315.6426666666667,
+  "first_failures": [
+    {
+      "source_start": 1481,
+      "source_end": 1585,
+      "text": "so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 110
+    },
+    {
+      "source_start": 4400,
+      "source_end": 4497,
+      "text": "Mr. McGregor hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 4603,
+      "source_end": 4698,
+      "text": "that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+@echo off
+type "C:\AITOY_NEW\Second_Generation\transition-20261120\gpu-rental\upload\mmrt.tar.gz" | ssh -T -i "C:\AITOY_NEW\Second_Generation\transition-20261120\gpu-rental\ssh\aitoy_gpu_key" -p 25861 -o StrictHostKeyChecking=no -o UserKnownHostsFile=NUL -o ConnectTimeout=40 root@cpod-1xyo0rgjymup.podtcp.compshare.cn "cat > /root/aitoy/mmrt.tar.gz && mkdir -p /root/aitoy/mmrt && cd /root/aitoy && tar -xzf mmrt.tar.gz && ls mmrt | head"

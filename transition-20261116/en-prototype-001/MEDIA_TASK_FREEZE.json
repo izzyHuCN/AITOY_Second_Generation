@@ -1,0 +1,25 @@
+{
+  "task": "EN-OFFICIAL-MEDIA-ACQUIRE-001",
+  "files": {
+    "production_library/review-20261116-002/BGM_CANDIDATES_081.csv": {
+      "bytes": 35198,
+      "sha256": "4279a766e2b5acd7b2a6ef345dfb218cd2e7828216a372e891be7a2c07001349"
+    },
+    "transition-20261116/en-prototype-001/ACTUAL_AUDIO_ACQUISITION.json": {
+      "bytes": 2096,
+      "sha256": "861ddf5d44368ed73999ab9e4f1f25504eff605c14c6c8871b1312b40444ce80"
+    },
+    "transition-20261116/en-prototype-001/MEDIA_ACQUISITION_QUEUE_079.json": {
+      "bytes": 46464,
+      "sha256": "41b4adcd5224cc4a83dcafc2355e0ad9e87718941c4231042580a773cc1d9a03"
+    },
+    "transition-20261116/en-prototype-001/HARNESS_TASK_EN_OFFICIAL_MEDIA_ACQUIRE_001.md": {
+      "bytes": 5263,
+      "sha256": "a1452a4668a61ff2e9e1c7a79fd3ebdc58bc59a8fe61d3de76b2c0975cb4d576"
+    },
+    "english/tools/audio/ffmpeg.exe": {
+      "bytes": 105674240,
+      "sha256": "f1dd57a9afb2893250fe3ea227899eb4779cbe8c2a2d0915761f2318a09140ca"
+    }
+  }
+}

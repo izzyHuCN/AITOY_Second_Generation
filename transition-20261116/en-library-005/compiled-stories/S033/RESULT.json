@@ -1,0 +1,30 @@
+{
+  "id": "S033",
+  "segments": 157,
+  "failed_clauses": 6,
+  "full_text_coverage": false,
+  "native_seconds": 545.1826666666667,
+  "first_failures": [
+    {
+      "source_start": 1920,
+      "source_end": 2007,
+      "text": "Then he laid himself at full length on the table behind a snuff-box that stood upon it,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 6415,
+      "source_end": 6511,
+      "text": "and the soldier sank into the water and immediately afterwards was swallowed up by a great fish.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 7193,
+      "source_end": 7283,
+      "text": "They were all anxious to see this wonderful soldier who had travelled about inside a fish;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    }
+  ]
+}

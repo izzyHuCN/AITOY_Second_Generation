@@ -1,0 +1,266 @@
+[
+  {
+    "file": "utterance_0001_generation_1.json",
+    "asr": "stary w",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0002_generation_1.json",
+    "asr": "story w",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0003_generation_1.json",
+    "asr": "story one",
+    "action": "story",
+    "decision": "media.catalog_number",
+    "requires": false,
+    "id": "S001",
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0004_generation_3.json",
+    "asr": "track one",
+    "action": "music",
+    "decision": "media.catalog_number",
+    "requires": false,
+    "id": "M001",
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0005_generation_6.json",
+    "asr": "track aeion",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0006_generation_6.json",
+    "asr": "track a tin",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0007_generation_6.json",
+    "asr": "track eighty one",
+    "action": "music",
+    "decision": "media.catalog_number",
+    "requires": false,
+    "id": "M081",
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0008_generation_8.json",
+    "asr": "play hone califonnia",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "M043"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0009_generation_8.json",
+    "asr": "blay home tow california",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "M043"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0010_generation_8.json",
+    "asr": "play hunaeu califonnia",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "M043"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0011_generation_8.json",
+    "asr": "play honta canifuia",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "M043"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0012_generation_8.json",
+    "asr": "play hotel califonnia",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "M043"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0013_generation_8.json",
+    "asr": "yes",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0014_generation_10.json",
+    "asr": "play a fair tree",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "S001"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0015_generation_10.json",
+    "asr": "play de lito match grow",
+    "action": "speak",
+    "decision": "media.name_confirmation",
+    "requires": true,
+    "id": null,
+    "proposed": [
+      "S002"
+    ],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0016_generation_10.json",
+    "asr": "play the peach boy",
+    "action": "story",
+    "decision": "media.exact",
+    "requires": false,
+    "id": "S010",
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0001_generation_1.json",
+    "asr": "what is cremas",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0002_generation_1.json",
+    "asr": "wadees cresmas",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0003_generation_1.json",
+    "asr": "wat is crez mass",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0004_generation_1.json",
+    "asr": "w is craz mass",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0005_generation_1.json",
+    "asr": "wad is craz mass",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0006_generation_1.json",
+    "asr": "what is christmas",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0007_generation_1.json",
+    "asr": "one is eight",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0008_generation_1.json",
+    "asr": "w christmas",
+    "action": "speak",
+    "decision": "fallback.unclear",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  },
+  {
+    "file": "utterance_0009_generation_1.json",
+    "asr": "wot cras mas",
+    "action": "speak",
+    "decision": "christmas.meaning.1",
+    "requires": false,
+    "id": null,
+    "proposed": [],
+    "repaired": false
+  }
+]

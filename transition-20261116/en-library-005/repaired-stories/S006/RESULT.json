@@ -1,0 +1,51 @@
+{
+  "id": "S006",
+  "segments": 1162,
+  "failed_clauses": 41,
+  "full_text_coverage": false,
+  "native_seconds": 3928.018666666667,
+  "first_failures": [
+    {
+      "source_start": 2593,
+      "source_end": 2685,
+      "text": "Many American ladies on leaving their native land adopt an appearance of chronic ill-health,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 3228,
+      "source_end": 3320,
+      "text": "who had qualified himself for American diplomacy by leading the German at the Newport Casino",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 6724,
+      "source_end": 6810,
+      "text": "\"Pinkerton's Champion Stain Remover and Paragon Detergent will clean it up in no time,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 7152,
+      "source_end": 7248,
+      "text": "but no sooner had he said these words than a terrible flash of lightning lit up the sombre room,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 9390,
+      "source_end": 9479,
+      "text": "That night all doubts about the objective existence of phantasmata were removed for ever.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 9905,
+      "source_end": 9998,
+      "text": "were merely such as form the ordinary conversation of cultured Americans of the better class,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    }
+  ]
+}

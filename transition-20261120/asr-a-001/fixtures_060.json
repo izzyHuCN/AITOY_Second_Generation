@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "historical_user": {
+      "n": 16,
+      "ok": 12,
+      "play": 4,
+      "confirm": 7,
+      "reject": 4,
+      "wrong": 0
+    },
+    "holdout_request": {
+      "n": 7,
+      "ok": 6,
+      "play": 5,
+      "confirm": 1,
+      "reject": 1,
+      "wrong": 0
+    },
+    "holdout_negative": {
+      "n": 20,
+      "ok": 20,
+      "play": 0,
+      "confirm": 0,
+      "reject": 20,
+      "wrong": 0
+    },
+    "non_speech": {
+      "n": 2,
+      "ok": 2,
+      "play": 0,
+      "confirm": 0,
+      "reject": 2,
+      "wrong": 0
+    }
+  },
+  "rows": [
+    {
+      "kind": "historical_user",
+      "raw": "stary w",
+      "expected": "S001",
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": false
+    },
+    {
+      "kind": "historical_user",
+      "raw": "story w",
+      "expected": "S001",
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": false
+    },
+    {
+      "kind": "historical_user",
+      "raw": "story one",
+      "expected": "S001",
+      "action": "play",
+      "decision": "media.catalog_number",
+      "got": "S001",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "track one",
+      "expected": "M001",
+      "action": "play",
+      "decision": "media.catalog_number",
+      "got": "M001",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "track aeion",
+      "expected": "M081",
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": false
+    },
+    {
+      "kind": "historical_user",
+      "raw": "track a tin",
+      "expected": "M081",
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": false
+    },
+    {
+      "kind": "historical_user",
+      "raw": "track eighty one",
+      "expected": "M081",
+      "action": "play",
+      "decision": "media.catalog_number",
+      "got": "M081",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play hone califonnia",
+      "expected": "M043",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "blay home tow california",
+      "expected": "M043",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play hunaeu califonnia",
+      "expected": "M043",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play honta canifuia",
+      "expected": "M043",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play hotel califonnia",
+      "expected": "M043",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "yes",
+      "expected": "yes",
+      "action": "not_applicable",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play a fair tree",
+      "expected": "S001",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "S001",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play de lito match grow",
+      "expected": "S002",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "S002",
+      "ok": true
+    },
+    {
+      "kind": "historical_user",
+      "raw": "play the peach boy",
+      "expected": "S010",
+      "action": "play",
+      "decision": "media.exact",
+      "got": "S010",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "play the little match girl",
+      "expected": "S002",
+      "action": "play",
+      "decision": "media.exact",
+      "got": "S002",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "read the nightale",
+      "expected": "S031",
+      "action": "confirm",
+      "decision": "media.name_confirmation",
+      "got": "S031",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "play hotel california",
+      "expected": "M043",
+      "action": "play",
+      "decision": "media.exact",
+      "got": "M043",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "play purple rain",
+      "expected": "M020",
+      "action": "play",
+      "decision": "media.exact",
+      "got": "M020",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "track eeen",
+      "expected": "M018",
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": false
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "track eighty one",
+      "expected": "M081",
+      "action": "play",
+      "decision": "media.catalog_number",
+      "got": "M081",
+      "ok": true
+    },
+    {
+      "kind": "holdout_request",
+      "raw": "story eleven",
+      "expected": "S011",
+      "action": "play",
+      "decision": "media.catalog_number",
+      "got": "S011",
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play a game with me",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play the radio in the kitchen",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "read the sign on the door",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "read the weather report",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play no music to day",
+      "expected": null,
+      "action": "reject",
+      "decision": "boundary.negation",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "do not play the piano",
+      "expected": null,
+      "action": "reject",
+      "decision": "boundary.negation",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "i like purple rain",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "my brother se saidt play perpo rain",
+      "expected": null,
+      "action": "reject",
+      "decision": "boundary.recipient",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "the litt match girl made me sad",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "the first story was too long",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "what is the name of that story",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "tell my sister about the story",
+      "expected": null,
+      "action": "reject",
+      "decision": "boundary.recipient",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "i want a glass of milk",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "we make work",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play the music from the movie",
+      "expected": null,
+      "action": "reject",
+      "decision": "music.name_unknown",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "please play sacker with me",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play the litt match girl later",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.clarify",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play purple reeed and then stop",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.clarify",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "play the purple train song",
+      "expected": null,
+      "action": "reject",
+      "decision": "music.button_help",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "holdout_negative",
+      "raw": "read the story about my dog",
+      "expected": null,
+      "action": "reject",
+      "decision": "boundary.recipient",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "non_speech",
+      "raw": "",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    },
+    {
+      "kind": "non_speech",
+      "raw": "",
+      "expected": null,
+      "action": "reject",
+      "decision": "fallback.unclear",
+      "got": null,
+      "ok": true
+    }
+  ]
+}

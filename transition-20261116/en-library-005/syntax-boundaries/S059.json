@@ -1,0 +1,177 @@
+{
+  "id": "S059",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 1251,
+      "source_end": 1331,
+      "text_sha256": "1b277adb55b4ab6d531f4dcac81f50e817d37aa11d561618f9406cff6778d1d6",
+      "protected_spans": [
+        [
+          17,
+          20,
+          "noun_chunk"
+        ],
+        [
+          21,
+          33,
+          "noun_chunk"
+        ],
+        [
+          38,
+          45,
+          "noun_chunk"
+        ],
+        [
+          49,
+          61,
+          "noun_chunk"
+        ],
+        [
+          66,
+          71,
+          "noun_chunk"
+        ],
+        [
+          75,
+          79,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 11,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 17,
+          "kind": "dependency_pobj"
+        },
+        {
+          "offset": 21,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 34,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 38,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 46,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 66,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 72,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "Then",
+          "advmod",
+          "ADV",
+          "round"
+        ],
+        [
+          "round",
+          "advcl",
+          "VERB",
+          "saw"
+        ],
+        [
+          "about",
+          "prep",
+          "ADP",
+          "round"
+        ],
+        [
+          "him",
+          "pobj",
+          "PRON",
+          "about"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "Boy"
+        ],
+        [
+          "Herd",
+          "compound",
+          "PROPN",
+          "Boy"
+        ],
+        [
+          "Boy",
+          "nsubj",
+          "PROPN",
+          "saw"
+        ],
+        [
+          "saw",
+          "ROOT",
+          "VERB",
+          "saw"
+        ],
+        [
+          "forests",
+          "dobj",
+          "NOUN",
+          "saw"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "forests"
+        ],
+        [
+          "chrysophrase",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "chrysophrase"
+        ],
+        [
+          "trees",
+          "conj",
+          "NOUN",
+          "chrysophrase"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "chrysophrase"
+        ],
+        [
+          "jade",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "saw"
+        ]
+      ]
+    }
+  ]
+}

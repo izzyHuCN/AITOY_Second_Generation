@@ -1,0 +1,30 @@
+{
+  "id": "S035",
+  "segments": 128,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 447.3066666666667,
+  "first_failures": [
+    {
+      "source_start": 141,
+      "source_end": 244,
+      "text": "These people had a little window at the back of their house from which a splendid garden could be seen,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 3161,
+      "source_end": 3245,
+      "text": "it came to pass that the king's son rode through the forest and passed by the tower.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 78
+    },
+    {
+      "source_start": 5140,
+      "source_end": 5256,
+      "text": "how it happens that you are so much heavier for me to draw up than the young king's son--he is with me in a moment.'",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 112
+    }
+  ]
+}

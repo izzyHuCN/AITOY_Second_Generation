@@ -1,0 +1,162 @@
+{
+  "reviewed_at": "2026-11-16T17:56:41.224224+08:00",
+  "task_reviewed": "EN-OFFICIAL-MEDIA-ACQUIRE-001",
+  "review_status": "mechanical_integrity_pass_download_goal_failed_search_coverage_insufficient",
+  "outputs_checked": 252,
+  "output_bytes": 22546381,
+  "output_hash_differences": [],
+  "DONE_SHA256": "29c0d4d162b8c0971908d497e4ec5131c6cd584a6243145a33b670d440b24ff1",
+  "manifest_SHA256": "6555d01fba2fe49bc809895b7daec3329879563716d2e14715123bbf5e0590e4",
+  "input_files_checked": 5,
+  "input_differences": [],
+  "actual_music_files": 0,
+  "actual_audio_bytes": 0,
+  "fragment_duplicate_items": [
+    {
+      "id": "M001",
+      "recorded_visits": 4,
+      "unique_without_fragment": 1
+    },
+    {
+      "id": "M003",
+      "recorded_visits": 4,
+      "unique_without_fragment": 2
+    },
+    {
+      "id": "M007",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M008",
+      "recorded_visits": 3,
+      "unique_without_fragment": 2
+    },
+    {
+      "id": "M013",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M015",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M016",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M023",
+      "recorded_visits": 3,
+      "unique_without_fragment": 2
+    },
+    {
+      "id": "M024",
+      "recorded_visits": 3,
+      "unique_without_fragment": 2
+    },
+    {
+      "id": "M034",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M035",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M036",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M041",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M044",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M049",
+      "recorded_visits": 3,
+      "unique_without_fragment": 2
+    },
+    {
+      "id": "M050",
+      "recorded_visits": 4,
+      "unique_without_fragment": 3
+    },
+    {
+      "id": "M051",
+      "recorded_visits": 3,
+      "unique_without_fragment": 2
+    }
+  ],
+  "purchase_entries_not_accessed": [
+    "M001",
+    "M002",
+    "M007",
+    "M008",
+    "M010",
+    "M013",
+    "M014",
+    "M015",
+    "M016",
+    "M019",
+    "M020",
+    "M023",
+    "M024",
+    "M025",
+    "M026",
+    "M027",
+    "M028",
+    "M029",
+    "M030",
+    "M031",
+    "M032",
+    "M033",
+    "M034",
+    "M035",
+    "M036",
+    "M037",
+    "M038",
+    "M039",
+    "M040",
+    "M041",
+    "M042",
+    "M043",
+    "M044",
+    "M045",
+    "M046",
+    "M047",
+    "M048",
+    "M049",
+    "M050",
+    "M051",
+    "M057",
+    "M058",
+    "M061",
+    "M062",
+    "M063",
+    "M064",
+    "M065",
+    "M066",
+    "M079",
+    "M080",
+    "M081"
+  ],
+  "findings": [
+    "17 items reuse fragment variants of same page;this is not independent search coverage",
+    "Default purchase map includes generic stores and unvisited entries;50 rows are not proof of exact downloadable recording availability",
+    "M075-078 official album pages include YouTube/Apple/Spotify/playlist leads;streaming-source discovery was discarded by download-only status",
+    "Public player MP3 links alone do not prove full length or reuse permission;do not infer complete master or missing file from link alone"
+  ],
+  "accepted_as_proof_of_network_wide_absence": false,
+  "old_outputs_modified": false
+}

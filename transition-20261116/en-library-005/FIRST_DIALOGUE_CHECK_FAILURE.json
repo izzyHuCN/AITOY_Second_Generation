@@ -1,0 +1,5 @@
+{
+  "failure": "Confirmed request did not start story",
+  "cause": "Test reused one history after selecting all61 named stories;clear() intentionally clears context but not the novelty history. Generic selection correctly exhausted. Independent test cases need fresh novelty history. No production logic or expectations weakened.",
+  "test_source_sha256": "2fb5859306c7536a9c6c8ee2607f1bacb1d07b8e4fbdb7d5cd6fd62c8c9c44a1"
+}

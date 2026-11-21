@@ -1,0 +1,2 @@
+@echo off
+ssh -T -i "C:\AITOY_NEW\Second_Generation\transition-20261120\gpu-rental\ssh\aitoy_gpu_key" -p 25861 -o StrictHostKeyChecking=no -o UserKnownHostsFile=NUL -o ConnectTimeout=40 root@cpod-1xyo0rgjymup.podtcp.compshare.cn "tar czf - -C /root/aitoy models/citrinet256_int8.mmrt models/citrinet256_int4.mmrt data/train/runs/20261121-043245/model.pt" | tar -xzf - -C "C:\AITOY_NEW\Second_Generation\transition-20261120\gpu-rental\download"

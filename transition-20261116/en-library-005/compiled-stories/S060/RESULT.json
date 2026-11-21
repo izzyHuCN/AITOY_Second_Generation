@@ -1,0 +1,16 @@
+{
+  "id": "S060",
+  "segments": 52,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 164.24,
+  "first_failures": [
+    {
+      "source_start": 2293,
+      "source_end": 2398,
+      "text": "“I thought you were to run ten times faster than I. You are not even ahead of me with all your boasting.”",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 105
+    }
+  ]
+}

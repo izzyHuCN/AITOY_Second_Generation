@@ -1,0 +1,30 @@
+{
+  "id": "S053",
+  "segments": 1254,
+  "failed_clauses": 188,
+  "full_text_coverage": false,
+  "native_seconds": 4311.021333333333,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 95,
+      "text": "In the times of the Caliph Haroun-al-Raschid there lived in Bagdad a poor porter named Hindbad,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 96,
+      "source_end": 187,
+      "text": "who on a very hot day was sent to carry a heavy load from one end of the city to the other.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 528,
+      "source_end": 687,
+      "text": "a delicious perfume of aloes wood and pastilles came from the open windows and mingled with the scent of the rose water which steamed up from the hot pavement.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 159
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+m05285–m05507 8000 步训练、最终量化与下载（历史快照）
+【本轮目的】在 4000 步（field test 37.0%）之后继续加训到 8000 步，重新导出 int8/int4，判断能否以 int8 替换现役 int4（86.9%），并确认 3.1 板分区能否容纳。
+【8000 步训练】run 目录 /root/aitoy/data/train/runs/20261121-053639；命令 cd /root/aitoy/train && PYTHONUNBUFFERED=1 uv run finetune.py --device cuda --steps 8000 --batch 24 --workers 8 --weights field=1.0 --eval-every 1000 --ckpt-every 1000；8.67 steps/s，约 15.4 分钟；loss 1.081。
+eval（119 clips，WER%）：0=85.83，1000=71.65，2000=59.84，3000=55.12，4000=45.67，5000=39.76，6000=36.22，7000=33.07，8000=31.89。
+4000 步旧 run：0=85.83，500=70.47，1000=70.47，1500=64.57，2000=58.27，2500=52.36，4000=37.01。
+【8000 导出】CITRINET_CKPT=/root/aitoy/data/train/runs/20261121-053639/model.pt；export_onnx.py --win 1600 --cle 成功，ONNX 38.7MB，worst rel diff 4.44e-07，argmax 1.0；mmrt_quant.py 162 tensors，input (0.0625,-4.0)；mmrt_export.py → citrinet256_int8.mmrt，9,776,704 B，369 ops/370 tensors，output 272 ch (257 valid)。mmrt_check_model.py 三 clips（test_00019220_6001/test_00028110_6002/test_00022720_6003）347 tensors 全 0 differ、logits BIT-EXACT。
+int4_gptq.py --calib 128 --every 4 成功：variant gptq16，rel_weight_err 0.1949，bias_clipped 0，subset test-clean 72.917（30 clips），290s；输出 citrinet256_cb4_gptq16.mmrt，9,776,704 B。
+【最终 WER 对比（119 clips）】float 31.9；新 int8 46.1；新 int4 63.4；旧 int4（现役）86.9；旧 int8（4000 步）50.0；旧 int4（4000 步）64.2。结论：8000 步比 4000 步好 5.1 分（float 37.0→31.9，int8 50.0→46.1）；int4 量化损失约 17 分，int8 只损失约 14 分，int8 明显优选。
+【分区核对】C:\AITOY_NEW\Second_Generation\transition-20261119\software-program\firmware\partitions.csv：asr_model data 0x40 offset 0x210000 size 0x9C0000 = 10,223,616 B；int8 9,776,704 B 可放入，余 446,912 B；tts_model 0x60000，g2p_lex 0x360000，factory app 0x200000，storage 0x70000。现有草案本来就是 int8 10MB 布局，不需重新分区。
+【板端估算（上游 mmrt README，Waveshare ESP32-S3-CAM）】int8 无 cache：1s 374ms、2s 498ms、4s 675ms、10s 1187ms；int4 无 cache：2s 363ms；int8 2s 仅比 int4 慢约 0.14s，按键说话可接受，但必须实机测 RTF/内存/热。
+【下载/本机产物】目录 C:\AITOY_NEW\Second_Generation\transition-20261120\gpu-rental\download\：
+- citrinet256_int8_8000.mmrt 9,776,704 B SHA256 9816D267C54434674275472D6AFF7DD243FBC07D90B7E1D68F13D658FD23DE98（远端同名 hash 一致）。
+- citrinet256_int4_8000.mmrt 9,776,704 B SHA256 DF39A642BF655454E23A7C023D7917AEAB1BFE6EDCA4D0B9CBEF4981B881E087（远端一致）。
+- model_8000.pt 39,562,823 B SHA256 7CF0869CAFE0016DCAFB7287B4E45A71B7A8D5A7958EADE348AC3001C5B07296（远端一致）。
+- 旧 4000 步 int8 保留为 citrinet256_int8_4000.mmrt（原 citrinet256_int8.mmrt 副本），hash 02BB91FFD5A191CB8AF9F6E9597797D395F0F36367BB9A03A1471C7B7110A512。
+【远端状态】实例仍运行；/root/aitoy/models 现有 int8/int4 新版；运行日志 /root/aitoy/train8000.log、/root/aitoy/export8000.log、/root/aitoy/fe8000_int8.log、/root/aitoy/fe8000_int4.log、/root/aitoy/int4_8000.log。尚未删除实例。
+【Jupyter 下载方式】Jupyter tab 2（https://8888-cpod-1xyo0rgjymup.pod.compshare.cn/lab/tree/root/aitoy/models）；fetch('/api/contents/root/aitoy/<path>?content=1') → j.content base64 → atob → Uint8Array → Blob → a.download；Chrome 保存到 C:\Users\26922\.dsh\profiles\desktop\.playwright-mcp\（下划线变连字符），再复制。偶发返回 doctype 登录页，重试或确认 tab 2 即可。
+【关键结论】当前建议：优先 int8（46.1%，分区已够），不要用 int4（63.4%）；先做板端 RTF/内存实测，再决定替换现役模型；A1 受限语法仍是下一步最大收益点。
+Open objectives：①GPU 上 A2 微调/评测/导出已完成，待写报告+板端验证+删除实例（m04642）；②A1 受限语法/域内词表；③20 轮/15 分钟真机与 S1-5；④LDC MyST/CSLU 仅作后续扩量备选。

@@ -1,0 +1,4 @@
+{
+  "error": "S060.txt sentence13: 'The fox lowered his head and went away in shame.': Bounded native nano failed rc=-101; -101=G2P/OOV, -104=>5second PCM capacity",
+  "commercial_signoff_was_not_gate": true
+}

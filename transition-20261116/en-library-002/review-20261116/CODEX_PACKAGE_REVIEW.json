@@ -1,0 +1,223 @@
+{
+  "reviewed_at": "2026-11-16T12:23:53.485881+08:00",
+  "status": "mechanical_packages_verified_editorial_recording_and_rights_holds_remain",
+  "packages": {
+    "en-classics-intake-002": {
+      "DONE_sha256": "2f0b6fab233fd297b0a00497f53037390622f6015a0c6c159c7a7f468dd52f89",
+      "output_manifest_sha256": "1356afea8e5a80730a730a38ac60c9391bf23785bceea25a5efb6c2f06ee6b44",
+      "manifest_files": 18,
+      "manifest_bytes": 5627552,
+      "mismatches": [],
+      "metadata_rows": 48,
+      "metadata_reported_status": {
+        "located_primary": 18,
+        "ambiguous": 12,
+        "not_found": 16,
+        "unavailable": 2
+      },
+      "all_rights_pending": true,
+      "audio_files_found": []
+    },
+    "en-classics-jay-supplement-001": {
+      "DONE_sha256": "01e0a7884bdfe3eb007128a6769ccdba71dc2e12364b2b6a8318d85da2793939",
+      "output_manifest_sha256": "d80ddf6faf2fc8dac0332877668982e94de59d83745f1b64b0626619150d93c9",
+      "manifest_files": 6,
+      "manifest_bytes": 9030,
+      "mismatches": [],
+      "metadata_rows": 4,
+      "metadata_reported_status": {
+        "located_primary": 4
+      },
+      "all_rights_pending": true,
+      "audio_files_found": []
+    },
+    "en-classics-fang-supplement-001": {
+      "DONE_sha256": "8a720873e9cf79b0e10d0ba2b112ad39d02dd3bdc0a08cb5df31bfd5f8a3685b",
+      "output_manifest_sha256": "41a066127849d2bd26242cdd50d126f0c437b71804f0400c9e7f44e55a0b2755",
+      "manifest_files": 6,
+      "manifest_bytes": 5457,
+      "mismatches": [],
+      "metadata_rows": 3,
+      "metadata_reported_status": {
+        "located_primary": 3
+      },
+      "all_rights_pending": true,
+      "audio_files_found": []
+    }
+  },
+  "frozen_input_checks": {
+    "en-library-001": {
+      "files": 7,
+      "mismatches": []
+    },
+    "en-library-002": {
+      "files": 11,
+      "mismatches": []
+    }
+  },
+  "source_files_hash_checked": 13,
+  "source_origin_counts": {
+    "verified_local_copy_no_redownload": 10,
+    "new_remote_source": 3
+  },
+  "old_story_missing_repaired": [
+    {
+      "id": "S007",
+      "source": "andersen27200",
+      "body_heading_line": 34588
+    },
+    {
+      "id": "S011",
+      "source": "andersen27200",
+      "body_heading_line": 13649
+    }
+  ],
+  "new_aliases_reviewed": [
+    {
+      "id": "S033",
+      "requested": "The Steadfast Tin Soldier",
+      "source_title": "The Brave Tin Soldier",
+      "source": "andersen27200",
+      "body_heading_line": 32862,
+      "decision": "same oneleg tinsoldier story identified;no automatic narrative rewriting"
+    },
+    {
+      "id": "S040",
+      "requested": "The Ant and the Grasshopper",
+      "source_title": "The Grasshopper and the Ants",
+      "source": "aesop11339",
+      "body_heading_line": 3608,
+      "decision": "same fable identified;sourceversion retains harsh refusal ending pending editorial review"
+    }
+  ],
+  "original002_source_assignments_missing": [
+    "S051",
+    "S052"
+  ],
+  "Codex_new_source_candidates": [
+    {
+      "pg_id": 13015,
+      "url": "https://www.gutenberg.org/cache/epub/13015/pg13015.txt",
+      "title": "Tales of Old Japan",
+      "bytes": 787887,
+      "sha256": "ed5ccecb92539f68711e7152298130f72cd61866ac629a3cb19e8bedff4162ff",
+      "headers": [
+        {
+          "line": 150,
+          "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+        },
+        {
+          "line": 211,
+          "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+        },
+        {
+          "line": 212,
+          "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE (2)"
+        },
+        {
+          "line": 6685,
+          "text": "THE ACCOMPLISHED AND LUCKY TEA-KETTLE"
+        },
+        {
+          "line": 6723,
+          "text": "[Illustration: THE ACCOMPLISHED AND LUCKY TEA-KETTLE.]"
+        },
+        {
+          "line": 6736,
+          "text": "[Illustration: THE ACCOMPLISHED AND LUCKY TEA-KETTLE. (2)]"
+        }
+      ],
+      "source_captured": true,
+      "proposed_for": "S051",
+      "original_sourcebook_assignment_was_missing": true,
+      "specific_translation_or_retelling_changed": true,
+      "product_or_child_approved": false
+    },
+    {
+      "pg_id": 37679,
+      "url": "https://www.gutenberg.org/cache/epub/37679/pg37679.txt",
+      "title": "Ali Baba, or the Forty Thieves",
+      "bytes": 28327,
+      "sha256": "19169e930f92490455caf21521ca3ddd2228b3b9deb9e547f3641692bf102c31",
+      "headers": [
+        {
+          "line": 1,
+          "text": "The Project Gutenberg eBook of Ali Baba, or the Forty Thieves"
+        },
+        {
+          "line": 11,
+          "text": "Title: Ali Baba, or the Forty Thieves"
+        },
+        {
+          "line": 29,
+          "text": "*** START OF THE PROJECT GUTENBERG EBOOK ALI BABA, OR THE FORTY THIEVES ***"
+        },
+        {
+          "line": 52,
+          "text": "ALI BABA,"
+        },
+        {
+          "line": 54,
+          "text": "FORTY THIEVES."
+        },
+        {
+          "line": 62,
+          "text": "HISTORY OF THE FORTY THIEVES."
+        },
+        {
+          "line": 68,
+          "text": "Cassim, the other Ali Baba. Cassim, the elder, married a wife with a"
+        },
+        {
+          "line": 69,
+          "text": "considerable fortune, and lived at his ease; but the wife of Ali Baba"
+        },
+        {
+          "line": 71,
+          "text": "and he maintained his family by cutting wood. Ali Baba was in the"
+        },
+        {
+          "line": 74,
+          "text": "thick tree, and hid himself among the branches. Ali Baba counted forty"
+        },
+        {
+          "line": 79,
+          "text": "door instantly closed. Ali Baba ventured down, and approaching the"
+        },
+        {
+          "line": 85,
+          "text": "Ali Baba told his brother the secret of the cave. Cassim rose early"
+        }
+      ],
+      "source_captured": true,
+      "proposed_for": "S052",
+      "original_sourcebook_assignment_was_missing": true,
+      "specific_translation_or_retelling_changed": true,
+      "product_or_child_approved": false
+    }
+  ],
+  "metadata_corrections": [
+    {
+      "id": "JAY_001..004",
+      "decision": "4requested works use2albums:2007我很忙and2005十一月的蕭邦;2006依然范特西pageisextra context,notmapped tothese songs",
+      "source": "PRIMARY_METADATA_READS.json"
+    },
+    {
+      "id": "FANG_003",
+      "decision": "Official SOULBOY Collection CD2track18 listing confirmed;originalsingle/master stillnotselected",
+      "source": "FANG_TRACK_CONTEXTS.json"
+    },
+    {
+      "id": "M035",
+      "decision": "OfftheWall officialweb-list ordinal8 isnot certified physicalalbum-track8;keep album membership,hold ordinal/master until concrete releasecatalogue",
+      "source": "https://www.michaeljackson.com/albums/off-the-wall/",
+      "additional_publisher_source": "https://www.sonymusic.co.jp/artist/MichaelJackson/page/bscd2_2016"
+    }
+  ],
+  "unconfirmed_online_metadata_values_policy": "Ifnot_found/unavailable/ambiguous,claimed album/year/version remain hints,notverifiedfacts",
+  "metadata_is_not_license": true,
+  "no_product_pack_updated": true,
+  "no_GUI_audio_serial_flash": true,
+  "old_harness_outputs_modified": false,
+  "next": "Use merged81candidate table;repair source versions and metadata evidence;start small editorial/nano batch only after source/age/rights checks"
+}

@@ -1,0 +1,6180 @@
+{
+  "comparisons": {
+    "gold": {
+      "dll_sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c",
+      "unique_tokens": 10481,
+      "bad_token_types": 496,
+      "bad_token_occurrences": 2661,
+      "elapsed_s": 0.029791400003887247,
+      "bad_words": {
+        "aether": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "afterward": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ain": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "airshaft": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "aldermen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "altho": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "amitofu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "an't": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ananada": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "anantarivo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "appleblossom": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "arquebuse": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ashputtel": {
+          "occurrences": 16,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "aulai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "avedy": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "baalbec": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bac": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bagdad": {
+          "occurrences": 15,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "balsora": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "barbara": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "barer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "basselurre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "beautifullest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "belinda": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bernhardt": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bexley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "biffins": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bilton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bitterer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "blacker": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "blackfell": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "blindman's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "blithest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bolder": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "boldest": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bravest": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "breakfast'll": {
+          "occurrences": 1,
+          "code": 5,
+          "oov": 1,
+          "dropped": 0
+        },
+        "brilliancy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "broadwise": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "brockley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bulkeley": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "buz": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "caldron": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "caldrons": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cameelious": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "camomile": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cantalabutte": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "canterville": {
+          "occurrences": 35,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "canterville's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cantervilles": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carabas": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carbury": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carrotty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassel": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassim": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassim's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "castletown": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "catherine": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "causest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cecil": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cellarful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ch": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chertsey": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chickie": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chimneypiece": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chinamen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chiny": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "choicest": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chorton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "christmastime": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chrysophrase": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "clapped": {
+          "occurrences": 11,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "clearest": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cloaths": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cocoanut": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cocoanuts": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cogia": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "colder": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "coldest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "comari": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "copied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cornhill": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "couldn": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "counterfeite": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "countrymen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "coverley": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchit": {
+          "occurrences": 31,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchit's": {
+          "occurrences": 6,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchits": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "crockford's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "crosser": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "crusoe": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cufa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curs'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtiosities": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtiosity": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtsey": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtseys": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtsied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "daimios": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dampier": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "darkest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ddsa": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "de": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "deadest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dearer": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "deepest": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "deggial": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "della": {
+          "occurrences": 20,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "denied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "der": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "despatched": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "despis'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "devonport": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "didn": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dilber": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dillingham": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dinketty": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "djinn": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "djinns": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dobell's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "doesn": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dowerless": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dragged": {
+          "occurrences": 12,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dretful": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dschou": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dschu": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dsing": {
+          "occurrences": 34,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dsing's": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "duller": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dumbleton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dummling": {
+          "occurrences": 22,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dumpty": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dunstan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eau": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ebenezer": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eleanore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "emptied": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "espied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "etna": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "everyhow": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eyries": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fainter": {
+          "occurrences": 6,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fairer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fairest": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fancied": {
+          "occurrences": 12,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fattest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "felix": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fellowmen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwig": {
+          "occurrences": 18,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwig's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwigs": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fi": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "finer": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fishermen": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flailsome": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flopsy": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flowerbeds": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flutterment": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fo": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fondest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "footmen": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fourpence": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fred": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "freezingly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "freshest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "frousy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "frouzly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fullest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fulness": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fum": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "furore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gardafui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gayety": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "geometrical": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ger": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gerda": {
+          "occurrences": 114,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gerda's": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ghoste": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gibeon": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gilly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gintscha": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gipsies": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gothel": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "grander": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "graveless": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gretel": {
+          "occurrences": 35,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gretna": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "grizeld": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "guant": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "haberdine": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hah": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hain": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hallo": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "halloa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hardest": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "haroun": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hasn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hassan": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hautboys": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hearest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "heinrich": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "henceforward": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hickamore": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hijjus": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hilli": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hindbad": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hiram": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hitty": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hogley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "horsemen": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "horton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hou": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "houling": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hugh": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "humouredly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "humpty": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "huntsmen": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hurtig": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "huzza": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ichabod": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "iii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "imbedded": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "inchanted": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "inchantment": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "indaba": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "inraged": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "intirely": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "isn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "iv": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ivedy": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jeh": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jemima": {
+          "occurrences": 28,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "join'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jonas": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kashiapa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kenilworth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kep": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kertyschoo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "khama": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kinder": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "knowest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kolokolo": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kunlun": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kwat": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kwung": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kyloe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ladysmock": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "laoco": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "laotzse": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "le": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "leaner": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "leggins": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lightest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lippity": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ll": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "loth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "louder": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "loudest": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lun": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "magnified": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "marley": {
+          "occurrences": 20,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "marley's": {
+          "occurrences": 16,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "martha": {
+          "occurrences": 10,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "matakin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mazanderan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mcgregor": {
+          "occurrences": 11,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mcgregor's": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mear": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "medi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "memnon": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "merchantmen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mermaiden": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mermen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "messrs": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "miaw": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mihrage": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mme": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "momotaro": {
+          "occurrences": 59,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "monsieur": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mopsey": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mopsy": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "morgiana": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "morinji": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "moveth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "munifi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "musqueteer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mustapha": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mutscha": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "myers": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nacked": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "needn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "newmarried": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nicer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nightin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "noces": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "notscha": {
+          "occurrences": 60,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "notscha's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nutkin": {
+          "occurrences": 23,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nutkin's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "o'bower": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "odori": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oerlang": {
+          "occurrences": 25,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oerlang's": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oge": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "onlie": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oo": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "open'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "originale": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "orotavo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otis": {
+          "occurrences": 56,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otis's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otises": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ovenful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "overtaken": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "overtook": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "overtopped": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "paler": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pass'd": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pastrycook's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "paul's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pelters": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "phantasmata": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pinkerton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pinkerton's": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pitied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pitty": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "plaister": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pleasanter": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pleasantest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "podmore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "poorer": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "popkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "poppetty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "postboy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "prima": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "prouder": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "punchayet": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "purest": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pylotechnic": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "qui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "quirre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rallied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rapunzel": {
+          "occurrences": 24,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "raschid": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rebeccah": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ree": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "remark'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "replied": {
+          "occurrences": 98,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "richest": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rischt": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ritch": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "robinson": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rohat": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rosetrees": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rudest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rufford": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rumpelstiltskin": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rumplestiltskin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rupert": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rustlings": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "salahat": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sallied": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sanguineous": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "saroni": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sayest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scalesome": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scarred": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schloop": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schlooped": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schloopy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnapp": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnipp": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnurre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scr": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scritch": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scro": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scrooge": {
+          "occurrences": 314,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scrooge's": {
+          "occurrences": 48,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scruciating": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scruciatingly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scufflement": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "serendib": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sha'n": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shakiamuni": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shanklin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sharpest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shiu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shouldn": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shung": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sieur": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simon": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simon's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simpkin": {
+          "occurrences": 36,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sindbad": {
+          "occurrences": 39,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sindbad's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "skreeks": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slapped": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sleepest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slily": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slipkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slopkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "snappeting": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "socotra": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sofronie": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sonaput": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sooner": {
+          "occurrences": 18,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "soonest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "souci": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "spied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "spilt": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "spitzbergen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sportsmen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "squshy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "st": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "stablemaster": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "startup": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "steelsmiths": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "steepest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "strangest": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "stupefied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "stutfield": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "suez": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sufficeth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "surer": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "suzume": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "swop": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "t'enjoy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "taller": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tallest": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tappan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tarried": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "teized": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "th": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thank'ee": {
+          "occurrences": 3,
+          "code": 4,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thicker": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thickest": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thousandmile": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thro": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thumbelina": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tidied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tighter": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tippitty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tremouillac": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "trickly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tschang": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tsing": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tunbridge": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "turfmoor": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "twere": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "twinkleberry": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "umney": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "un": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "uncurtained": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "undergone": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "valism": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ve": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vii": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vit": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "viz": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vizir": {
+          "occurrences": 12,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vizir's": {
+          "occurrences": 6,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "waggonette": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wandsworth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "warn't": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wearied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "went": {
+          "occurrences": 424,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "westgate": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whitechapel": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whiter": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whitest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whittington's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whizz": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wildest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wilfully": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wilkins": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "windowframe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "withdrew": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "withstood": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "witted": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "workmen": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wouldn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yarly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yau": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yellower": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "zi": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        }
+      }
+    },
+    "gold_silver": {
+      "dll_sha256": "dac73cc986642d8f0d37b1b1aa594f00798204661c6078dbf6041b9e68a5b073",
+      "unique_tokens": 10481,
+      "bad_token_types": 379,
+      "bad_token_occurrences": 1478,
+      "elapsed_s": 0.037243700004182756,
+      "bad_words": {
+        "aether": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ain": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "airshaft": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "altho": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "amitofu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "an't": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ananada": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "anantarivo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "appleblossom": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "arquebuse": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ashputtel": {
+          "occurrences": 16,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "aulai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "avedy": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "baalbec": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bac": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bagdad": {
+          "occurrences": 15,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "balsora": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "basselurre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "beautifullest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "belinda": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bernhardt": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bexley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bilton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "blackfell": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "breakfast'll": {
+          "occurrences": 1,
+          "code": 5,
+          "oov": 1,
+          "dropped": 0
+        },
+        "brilliancy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "brockley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "bulkeley": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "buz": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "caldron": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "caldrons": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cameelious": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "camomile": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cantalabutte": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "canterville": {
+          "occurrences": 35,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "canterville's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cantervilles": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carabas": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carbury": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "carrotty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassel": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassim": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cassim's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "castletown": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "catherine": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "causest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cecil": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cellarful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ch": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chertsey": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chickie": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chinamen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chiny": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chorton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "christmastime": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "chrysophrase": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cloaths": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cocoanut": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cocoanuts": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cogia": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "comari": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "copied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cornhill": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "couldn": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "counterfeite": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "countrymen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "coverley": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchit": {
+          "occurrences": 31,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchit's": {
+          "occurrences": 6,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cratchits": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "crockford's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "crusoe": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "cufa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curs'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtiosities": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtiosity": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "curtsied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "daimios": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dampier": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ddsa": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "de": {
+          "occurrences": 9,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "deggial": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "denied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "der": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "despis'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "devonport": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dilber": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dillingham": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dinketty": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dobell's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dretful": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dschou": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dschu": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dsing": {
+          "occurrences": 34,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dsing's": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dumbleton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dummling": {
+          "occurrences": 22,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "dunstan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eau": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ebenezer": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eleanore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "etna": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "everyhow": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "eyries": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fancied": {
+          "occurrences": 12,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fattest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "felix": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwig": {
+          "occurrences": 18,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwig's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fezziwigs": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fi": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flailsome": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "flopsy": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fo": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fourpence": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "frousy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "frouzly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "fulness": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "furore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gardafui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gayety": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "geometrical": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gerda": {
+          "occurrences": 114,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gerda's": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ghoste": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gibeon": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gintscha": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gipsies": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gothel": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gretel": {
+          "occurrences": 35,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "gretna": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "grizeld": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "guant": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "haberdine": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hain": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "halloa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "haroun": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hasn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hassan": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hautboys": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hearest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "heinrich": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hickamore": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hijjus": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hilli": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hindbad": {
+          "occurrences": 14,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hiram": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hitty": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hogley": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "horton": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hou": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "houling": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hugh": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "humouredly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "hurtig": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "huzza": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ichabod": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "iii": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "inchantment": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "indaba": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "inraged": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "intirely": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "isn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "iv": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ivedy": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jeh": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jemima": {
+          "occurrences": 28,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "join'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "jonas": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kashiapa": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kenilworth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kep": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kertyschoo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "khama": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "knowest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kolokolo": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kunlun": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kwat": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kwung": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "kyloe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ladysmock": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lai": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "laoco": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "laotzse": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "le": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "leggins": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lightest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lippity": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ll": {
+          "occurrences": 13,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "loth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "lun": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "magnified": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "marley": {
+          "occurrences": 20,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "marley's": {
+          "occurrences": 16,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "martha": {
+          "occurrences": 10,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "matakin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mazanderan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mcgregor": {
+          "occurrences": 11,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mcgregor's": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "medi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "memnon": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mermaiden": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mermen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "messrs": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "miaw": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mihrage": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mme": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "momotaro": {
+          "occurrences": 59,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "monsieur": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "morgiana": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "morinji": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "moveth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "munifi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "musqueteer": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mustapha": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "mutscha": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "myers": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nacked": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "newmarried": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nightin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "noces": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "notscha": {
+          "occurrences": 60,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "notscha's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nutkin": {
+          "occurrences": 23,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "nutkin's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "o'bower": {
+          "occurrences": 1,
+          "code": 6,
+          "oov": 1,
+          "dropped": 0
+        },
+        "odori": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oerlang": {
+          "occurrences": 25,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oerlang's": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oge": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "onlie": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "oo": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "open'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "originale": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "orotavo": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otis": {
+          "occurrences": 56,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otis's": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "otises": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ovenful": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "overtook": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pass'd": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pastrycook's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "paul's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "phantasmata": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pitied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pitty": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "plaister": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pleasanter": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pleasantest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "podmore": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "poorer": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "popkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "poppetty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "prima": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "purest": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "pylotechnic": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "qui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "quirre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rallied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rapunzel": {
+          "occurrences": 24,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "raschid": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rebeccah": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ree": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "remark'd": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rischt": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ritch": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "robinson": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rohat": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rosetrees": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rufford": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rumpelstiltskin": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rumplestiltskin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "rupert": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "salahat": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sallied": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sanguineous": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "saroni": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sayest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scalesome": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scarred": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schloopy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnapp": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnipp": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "schnurre": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scr": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scro": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scruciating": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scruciatingly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "scufflement": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "serendib": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sha'n": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shakiamuni": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shanklin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shiu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shouldn": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "shung": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sieur": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simon": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simon's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "simpkin": {
+          "occurrences": 36,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sindbad": {
+          "occurrences": 39,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sindbad's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "skreeks": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sleepest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slily": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slipkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "slopkin": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "snappeting": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "socotra": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sofronie": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sonaput": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "souci": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "spilt": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "spitzbergen": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "squshy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "st": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "stablemaster": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "steelsmiths": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "stutfield": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "sufficeth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "surer": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "suzume": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "t'enjoy": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tappan": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tarried": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "teized": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "th": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thank'ee": {
+          "occurrences": 3,
+          "code": 4,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thousandmile": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thro": {
+          "occurrences": 8,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "thumbelina": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tidied": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tighter": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tippitty": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tremouillac": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tschang": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tsing": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "tunbridge": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "turfmoor": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "twere": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "twinkleberry": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "umney": {
+          "occurrences": 7,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "un": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "uncurtained": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "undergone": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "valism": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "ve": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vi": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vii": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vit": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "viz": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vizir": {
+          "occurrences": 12,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "vizir's": {
+          "occurrences": 6,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "waggonette": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wandsworth": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "warn't": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wearied": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "westgate": {
+          "occurrences": 4,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whitechapel": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whiter": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whitest": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whittington's": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "whizz": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wilfully": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "windowframe": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "withdrew": {
+          "occurrences": 5,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "witted": {
+          "occurrences": 2,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wouldn": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "wui": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yarly": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yau": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "yu": {
+          "occurrences": 1,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        },
+        "zi": {
+          "occurrences": 3,
+          "code": -8,
+          "oov": 1,
+          "dropped": 0
+        }
+      }
+    }
+  },
+  "stories": [
+    {
+      "id": "S001",
+      "title": "The Fir Tree",
+      "words": 3256,
+      "unresolved_types": 5,
+      "unresolved": [
+        "avedy",
+        "ivedy",
+        "moveth",
+        "quirre",
+        "vit"
+      ]
+    },
+    {
+      "id": "S002",
+      "title": "The Little Match Girl",
+      "words": 1026,
+      "unresolved_types": 1,
+      "unresolved": [
+        "rischt"
+      ]
+    },
+    {
+      "id": "S003",
+      "title": "A Christmas Carol",
+      "words": 28745,
+      "unresolved_types": 55,
+      "unresolved": [
+        "an't",
+        "belinda",
+        "cornhill",
+        "coverley",
+        "cratchit",
+        "cratchit's",
+        "cratchits",
+        "crusoe",
+        "de",
+        "der",
+        "dilber",
+        "dunstan",
+        "ebenezer",
+        "everyhow",
+        "fancied",
+        "fezziwig",
+        "fezziwig's",
+        "fezziwigs",
+        "frousy",
+        "ful",
+        "halloa",
+        "hilli",
+        "ii",
+        "iii",
+        "iv",
+        "laoco",
+        "lightest",
+        "loth",
+        "marley",
+        "marley's",
+        "martha",
+        "munifi",
+        "oge",
+        "pastrycook's",
+        "paul's",
+        "plaister",
+        "pleasanter",
+        "pleasantest",
+        "purest",
+        "rallied",
+        "robinson",
+        "sallied",
+        "scarred",
+        "scro",
+        "sha'n",
+        "skreeks",
+        "slily",
+        "surer",
+        "thank'ee",
+        "uncurtained",
+        "undergone",
+        "warn't",
+        "whitechapel",
+        "wilfully",
+        "withdrew"
+      ]
+    },
+    {
+      "id": "S004",
+      "title": "The Tailor of Gloucester",
+      "words": 2810,
+      "unresolved_types": 18,
+      "unresolved": [
+        "beautifullest",
+        "buz",
+        "ch",
+        "christmastime",
+        "dinketty",
+        "fourpence",
+        "kyloe",
+        "miaw",
+        "popkin",
+        "poppetty",
+        "simpkin",
+        "slipkin",
+        "slopkin",
+        "snappeting",
+        "sufficeth",
+        "tidied",
+        "westgate",
+        "whittington's"
+      ]
+    },
+    {
+      "id": "S005",
+      "title": "The Gift of the Magi",
+      "words": 2107,
+      "unresolved_types": 9,
+      "unresolved": [
+        "ain",
+        "airshaft",
+        "couldn",
+        "dillingham",
+        "isn",
+        "ll",
+        "mme",
+        "sofronie",
+        "ve"
+      ]
+    },
+    {
+      "id": "S006",
+      "title": "The Canterville Ghost",
+      "words": 11407,
+      "unresolved_types": 76,
+      "unresolved": [
+        "arquebuse",
+        "bernhardt",
+        "bexley",
+        "bilton",
+        "blackfell",
+        "brockley",
+        "bulkeley",
+        "canterville",
+        "canterville's",
+        "cantervilles",
+        "carbury",
+        "castletown",
+        "cecil",
+        "chertsey",
+        "chorton",
+        "counterfeite",
+        "crockford's",
+        "dampier",
+        "de",
+        "devonport",
+        "dobell's",
+        "dumbleton",
+        "eau",
+        "eleanore",
+        "fancied",
+        "furore",
+        "ghoste",
+        "gibeon",
+        "gipsies",
+        "gretna",
+        "guant",
+        "hiram",
+        "hogley",
+        "horton",
+        "ii",
+        "iii",
+        "iv",
+        "jonas",
+        "kenilworth",
+        "le",
+        "medi",
+        "messrs",
+        "monsieur",
+        "myers",
+        "noces",
+        "onlie",
+        "originale",
+        "otis",
+        "otis's",
+        "otises",
+        "phantasmata",
+        "podmore",
+        "prima",
+        "rufford",
+        "rupert",
+        "sallied",
+        "sanguineous",
+        "saroni",
+        "sieur",
+        "simon",
+        "simon's",
+        "spilt",
+        "st",
+        "stutfield",
+        "tappan",
+        "th",
+        "tremouillac",
+        "tunbridge",
+        "twere",
+        "umney",
+        "valism",
+        "vi",
+        "vii",
+        "waggonette",
+        "wandsworth",
+        "witted"
+      ]
+    },
+    {
+      "id": "S007",
+      "title": "The Ugly Duckling",
+      "words": 3785,
+      "unresolved_types": 2,
+      "unresolved": [
+        "chickie",
+        "fancied"
+      ]
+    },
+    {
+      "id": "S008",
+      "title": "The Emperor’s New Clothes",
+      "words": 1872,
+      "unresolved_types": 2,
+      "unresolved": [
+        "purest",
+        "viz"
+      ]
+    },
+    {
+      "id": "S009",
+      "title": "The Princess and the Pea",
+      "words": 413,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S010",
+      "title": "Momotaro",
+      "words": 4427,
+      "unresolved_types": 3,
+      "unresolved": [
+        "daimios",
+        "fii",
+        "momotaro"
+      ]
+    },
+    {
+      "id": "S011",
+      "title": "The Little Mermaid",
+      "words": 9223,
+      "unresolved_types": 7,
+      "unresolved": [
+        "aether",
+        "brilliancy",
+        "fancied",
+        "gayety",
+        "mermen",
+        "pleasanter",
+        "turfmoor"
+      ]
+    },
+    {
+      "id": "S012",
+      "title": "The Snow Queen",
+      "words": 12050,
+      "unresolved_types": 22,
+      "unresolved": [
+        "appleblossom",
+        "bac",
+        "basselurre",
+        "caldron",
+        "caldrons",
+        "copied",
+        "ddsa",
+        "etna",
+        "geometrical",
+        "gerda",
+        "gerda's",
+        "haberdine",
+        "hearest",
+        "leggins",
+        "magnified",
+        "rosetrees",
+        "schnapp",
+        "schnipp",
+        "schnurre",
+        "spitzbergen",
+        "wearied",
+        "whiter"
+      ]
+    },
+    {
+      "id": "S013",
+      "title": "Cinderella",
+      "words": 2608,
+      "unresolved_types": 2,
+      "unresolved": [
+        "ashputtel",
+        "curtsied"
+      ]
+    },
+    {
+      "id": "S014",
+      "title": "Little Red Riding Hood",
+      "words": 1418,
+      "unresolved_types": 1,
+      "unresolved": [
+        "fancied"
+      ]
+    },
+    {
+      "id": "S015",
+      "title": "Hansel and Gretel",
+      "words": 2952,
+      "unresolved_types": 2,
+      "unresolved": [
+        "gretel",
+        "ll"
+      ]
+    },
+    {
+      "id": "S016",
+      "title": "The Bremen Town Musicians",
+      "words": 1368,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S017",
+      "title": "The Frog Prince",
+      "words": 1202,
+      "unresolved_types": 1,
+      "unresolved": [
+        "heinrich"
+      ]
+    },
+    {
+      "id": "S018",
+      "title": "Rumpelstiltskin",
+      "words": 1152,
+      "unresolved_types": 4,
+      "unresolved": [
+        "ichabod",
+        "ll",
+        "rumpelstiltskin",
+        "rumplestiltskin"
+      ]
+    },
+    {
+      "id": "S019",
+      "title": "The Happy Prince",
+      "words": 5889,
+      "unresolved_types": 6,
+      "unresolved": [
+        "baalbec",
+        "denied",
+        "memnon",
+        "mermaiden",
+        "souci",
+        "whiter"
+      ]
+    },
+    {
+      "id": "S020",
+      "title": "The Selfish Giant",
+      "words": 1670,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S021",
+      "title": "The Devoted Friend",
+      "words": 4395,
+      "unresolved_types": 4,
+      "unresolved": [
+        "de",
+        "hugh",
+        "ladysmock",
+        "wouldn"
+      ]
+    },
+    {
+      "id": "S022",
+      "title": "The Tortoise and the Hare",
+      "words": 148,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S023",
+      "title": "The Lion and the Mouse",
+      "words": 176,
+      "unresolved_types": 1,
+      "unresolved": [
+        "humouredly"
+      ]
+    },
+    {
+      "id": "S024",
+      "title": "The Town Mouse and the Country Mouse",
+      "words": 262,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S025",
+      "title": "Aladdin and the Wonderful Lamp",
+      "words": 5312,
+      "unresolved_types": 6,
+      "unresolved": [
+        "knowest",
+        "mustapha",
+        "pitied",
+        "sayest",
+        "vizir",
+        "vizir's"
+      ]
+    },
+    {
+      "id": "S026",
+      "title": "Sleeping Beauty",
+      "words": 3871,
+      "unresolved_types": 11,
+      "unresolved": [
+        "altho",
+        "cantalabutte",
+        "fancied",
+        "hautboys",
+        "inchantment",
+        "inraged",
+        "intirely",
+        "matakin",
+        "pass'd",
+        "tarried",
+        "thro"
+      ]
+    },
+    {
+      "id": "S027",
+      "title": "Puss in Boots",
+      "words": 1842,
+      "unresolved_types": 7,
+      "unresolved": [
+        "carabas",
+        "countrymen",
+        "join'd",
+        "monsieur",
+        "remark'd",
+        "t'enjoy",
+        "thro"
+      ]
+    },
+    {
+      "id": "S028",
+      "title": "Jack and the Beanstalk",
+      "words": 2460,
+      "unresolved_types": 5,
+      "unresolved": [
+        "breakfast'll",
+        "fi",
+        "fo",
+        "robinson",
+        "un"
+      ]
+    },
+    {
+      "id": "S029",
+      "title": "The Elephant’s Child",
+      "words": 2727,
+      "unresolved_types": 14,
+      "unresolved": [
+        "couldn",
+        "curtiosities",
+        "curtiosity",
+        "dretful",
+        "flailsome",
+        "hijjus",
+        "hurtig",
+        "khama",
+        "kolokolo",
+        "ll",
+        "robinson",
+        "scalesome",
+        "schloopy",
+        "squshy"
+      ]
+    },
+    {
+      "id": "S030",
+      "title": "The Tale of Peter Rabbit",
+      "words": 970,
+      "unresolved_types": 8,
+      "unresolved": [
+        "camomile",
+        "flopsy",
+        "kertyschoo",
+        "lippity",
+        "mcgregor",
+        "mcgregor's",
+        "ritch",
+        "scr"
+      ]
+    },
+    {
+      "id": "S031",
+      "title": "The Nightingale",
+      "words": 3573,
+      "unresolved_types": 6,
+      "unresolved": [
+        "chinamen",
+        "nightin",
+        "pe",
+        "tsing",
+        "whizz",
+        "zi"
+      ]
+    },
+    {
+      "id": "S032",
+      "title": "Thumbelina",
+      "words": 4381,
+      "unresolved_types": 1,
+      "unresolved": [
+        "thumbelina"
+      ]
+    },
+    {
+      "id": "S033",
+      "title": "The Steadfast Tin Soldier",
+      "words": 1747,
+      "unresolved_types": 1,
+      "unresolved": [
+        "tighter"
+      ]
+    },
+    {
+      "id": "S034",
+      "title": "Snow White",
+      "words": 2388,
+      "unresolved_types": 2,
+      "unresolved": [
+        "pitied",
+        "windowframe"
+      ]
+    },
+    {
+      "id": "S035",
+      "title": "Rapunzel",
+      "words": 1413,
+      "unresolved_types": 2,
+      "unresolved": [
+        "gothel",
+        "rapunzel"
+      ]
+    },
+    {
+      "id": "S036",
+      "title": "The Golden Goose",
+      "words": 1593,
+      "unresolved_types": 3,
+      "unresolved": [
+        "cellarful",
+        "dummling",
+        "ovenful"
+      ]
+    },
+    {
+      "id": "S037",
+      "title": "The Nightingale and the Rose",
+      "words": 2367,
+      "unresolved_types": 3,
+      "unresolved": [
+        "denied",
+        "mermaiden",
+        "whiter"
+      ]
+    },
+    {
+      "id": "S038",
+      "title": "The Remarkable Rocket",
+      "words": 4416,
+      "unresolved_types": 5,
+      "unresolved": [
+        "catherine",
+        "huzza",
+        "pylotechnic",
+        "spilt",
+        "whizz"
+      ]
+    },
+    {
+      "id": "S039",
+      "title": "The Fox and the Grapes",
+      "words": 80,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S040",
+      "title": "The Ant and the Grasshopper",
+      "words": 126,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S041",
+      "title": "The North Wind and the Sun",
+      "words": 162,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S042",
+      "title": "Little Thumb",
+      "words": 3830,
+      "unresolved_types": 10,
+      "unresolved": [
+        "carrotty",
+        "cloaths",
+        "curs'd",
+        "despis'd",
+        "fancied",
+        "houling",
+        "open'd",
+        "surer",
+        "teized",
+        "thro"
+      ]
+    },
+    {
+      "id": "S043",
+      "title": "Blue Beard",
+      "words": 1998,
+      "unresolved_types": 7,
+      "unresolved": [
+        "causest",
+        "grizeld",
+        "musqueteer",
+        "newmarried",
+        "overtook",
+        "pass'd",
+        "thro"
+      ]
+    },
+    {
+      "id": "S044",
+      "title": "The Three Little Pigs",
+      "words": 968,
+      "unresolved_types": 2,
+      "unresolved": [
+        "chiny",
+        "shanklin"
+      ]
+    },
+    {
+      "id": "S045",
+      "title": "The Story of the Three Bears",
+      "words": 1356,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S046",
+      "title": "How the Camel Got His Hump",
+      "words": 1118,
+      "unresolved_types": 11,
+      "unresolved": [
+        "cameelious",
+        "frouzly",
+        "hasn",
+        "indaba",
+        "ll",
+        "oo",
+        "scruciating",
+        "scruciatingly",
+        "shouldn",
+        "ve",
+        "yarly"
+      ]
+    },
+    {
+      "id": "S047",
+      "title": "How the Rhinoceros Got His Skin",
+      "words": 888,
+      "unresolved_types": 6,
+      "unresolved": [
+        "anantarivo",
+        "gardafui",
+        "mazanderan",
+        "orotavo",
+        "socotra",
+        "sonaput"
+      ]
+    },
+    {
+      "id": "S048",
+      "title": "The Tale of Jemima Puddle-Duck",
+      "words": 1296,
+      "unresolved_types": 4,
+      "unresolved": [
+        "fancied",
+        "jemima",
+        "kep",
+        "rebeccah"
+      ]
+    },
+    {
+      "id": "S049",
+      "title": "The Tale of Squirrel Nutkin",
+      "words": 1242,
+      "unresolved_types": 11,
+      "unresolved": [
+        "hickamore",
+        "hitty",
+        "nacked",
+        "nutkin",
+        "nutkin's",
+        "o'bower",
+        "pitty",
+        "ree",
+        "scufflement",
+        "tippitty",
+        "twinkleberry"
+      ]
+    },
+    {
+      "id": "S050",
+      "title": "The Tongue-Cut Sparrow",
+      "words": 3416,
+      "unresolved_types": 4,
+      "unresolved": [
+        "odori",
+        "shouldn",
+        "suzume",
+        "whitest"
+      ]
+    },
+    {
+      "id": "S051",
+      "title": "The Accomplished and Lucky Tea-Kettle",
+      "words": 566,
+      "unresolved_types": 2,
+      "unresolved": [
+        "morinji",
+        "shiu"
+      ]
+    },
+    {
+      "id": "S052",
+      "title": "Ali Baba and the Forty Thieves",
+      "words": 955,
+      "unresolved_types": 6,
+      "unresolved": [
+        "cassim",
+        "cassim's",
+        "cogia",
+        "hassan",
+        "morgiana",
+        "mustapha"
+      ]
+    },
+    {
+      "id": "S053",
+      "title": "The Voyages of Sindbad the Sailor",
+      "words": 16198,
+      "unresolved_types": 26,
+      "unresolved": [
+        "bagdad",
+        "balsora",
+        "cassel",
+        "cocoanut",
+        "cocoanuts",
+        "comari",
+        "cufa",
+        "deggial",
+        "eyries",
+        "fancied",
+        "fattest",
+        "felix",
+        "haroun",
+        "hindbad",
+        "mihrage",
+        "pleasanter",
+        "raschid",
+        "rohat",
+        "salahat",
+        "serendib",
+        "sindbad",
+        "sindbad's",
+        "sleepest",
+        "undergone",
+        "wearied",
+        "withdrew"
+      ]
+    },
+    {
+      "id": "S054",
+      "title": "The Fox and the Tiger",
+      "words": 173,
+      "unresolved_types": 0,
+      "unresolved": []
+    },
+    {
+      "id": "S055",
+      "title": "Why Dog and Cat Are Enemies",
+      "words": 479,
+      "unresolved_types": 1,
+      "unresolved": [
+        "poorer"
+      ]
+    },
+    {
+      "id": "S056",
+      "title": "Notscha",
+      "words": 2736,
+      "unresolved_types": 10,
+      "unresolved": [
+        "dschou",
+        "dschu",
+        "dsing",
+        "dsing's",
+        "gintscha",
+        "hain",
+        "mutscha",
+        "notscha",
+        "notscha's",
+        "pu"
+      ]
+    },
+    {
+      "id": "S057",
+      "title": "The Ape Sun Wu Kung",
+      "words": 11932,
+      "unresolved_types": 18,
+      "unresolved": [
+        "amitofu",
+        "ananada",
+        "aulai",
+        "dsing",
+        "fulness",
+        "kashiapa",
+        "laotzse",
+        "notscha",
+        "oerlang",
+        "oerlang's",
+        "purest",
+        "sallied",
+        "shakiamuni",
+        "stablemaster",
+        "steelsmiths",
+        "thousandmile",
+        "withdrew",
+        "yu"
+      ]
+    },
+    {
+      "id": "S058",
+      "title": "The Lady of the Moon",
+      "words": 551,
+      "unresolved_types": 4,
+      "unresolved": [
+        "hou",
+        "kunlun",
+        "tschang",
+        "yau"
+      ]
+    },
+    {
+      "id": "S059",
+      "title": "The Herd Boy and the Weaving Maiden",
+      "words": 1096,
+      "unresolved_types": 1,
+      "unresolved": [
+        "chrysophrase"
+      ]
+    },
+    {
+      "id": "S060",
+      "title": "The Proud Fox and the Crab",
+      "words": 530,
+      "unresolved_types": 5,
+      "unresolved": [
+        "kwat",
+        "lai",
+        "qui",
+        "witted",
+        "wui"
+      ]
+    },
+    {
+      "id": "S061",
+      "title": "The Two Mountains",
+      "words": 1519,
+      "unresolved_types": 5,
+      "unresolved": [
+        "bai",
+        "jeh",
+        "kwung",
+        "lun",
+        "shung"
+      ]
+    }
+  ]
+}

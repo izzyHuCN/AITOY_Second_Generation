@@ -1,0 +1,51 @@
+{
+  "id": "S042",
+  "segments": 378,
+  "failed_clauses": 6,
+  "full_text_coverage": false,
+  "native_seconds": 1266.2586666666666,
+  "first_failures": [
+    {
+      "source_start": 262,
+      "source_end": 365,
+      "text": "but it was because his wife went nimbly about her business and never brought fewer than two at a birth.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 933,
+      "source_end": 1019,
+      "text": "more cunning and had a far greater share of wisdom than all his brothers put together,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 1717,
+      "source_end": 1823,
+      "text": "\"and can'st thou thyself have the heart to take thy children out along with thee on purpose to lose them?\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 105
+    },
+    {
+      "source_start": 3201,
+      "source_end": 3291,
+      "text": "for as he came he had taken care to drop all along the way the little white pebbles he had",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 14654,
+      "source_end": 14727,
+      "text": "for this is the first expedient almost all women find in such-like cases.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 79
+    },
+    {
+      "source_start": 15762,
+      "source_end": 15862,
+      "text": "with his long and fruitless journey (for these boots of seven leagues extremely fatigue the wearer),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    }
+  ]
+}

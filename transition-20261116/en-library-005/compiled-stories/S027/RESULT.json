@@ -1,0 +1,30 @@
+{
+  "id": "S027",
+  "segments": 171,
+  "failed_clauses": 9,
+  "full_text_coverage": false,
+  "native_seconds": 575.3613333333333,
+  "first_failures": [
+    {
+      "source_start": 1006,
+      "source_end": 1092,
+      "text": "he had however often seen him play a great many cunning tricks to catch rats and mice;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    },
+    {
+      "source_start": 1189,
+      "source_end": 1285,
+      "text": "so that he did not altogether despair of his affording him some help in his miserable condition.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 103
+    },
+    {
+      "source_start": 2151,
+      "source_end": 2340,
+      "text": "a rabbit of the warren which my noble lord the Marquis of Carabas\" (for that was the title which Puss was pleased to give his master) \"has commanded me to present to your Majesty from him.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 191
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "task": "EN-HOLIDAY-VERIFY-001",
+  "status": "mechanical_complete_pending_review",
+  "freeze_sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e",
+  "frozen_files": 143,
+  "before_mismatches": [],
+  "after_mismatches": [],
+  "runs": [
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "transition-20261115/holiday-v1/independent_controls.py",
+        "--out",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\mechanical-rehearsal\\final-001/controls"
+      ],
+      "exit_code": 0,
+      "log": "command-1.log"
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "transition-20261115/holiday-v1/independent_pipeline.py",
+        "--out",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\mechanical-rehearsal\\final-001/pipeline"
+      ],
+      "exit_code": 0,
+      "log": "command-2.log"
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "transition-20261115/holiday-v1/independent_native.py",
+        "--out",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\mechanical-rehearsal\\final-001/native"
+      ],
+      "exit_code": 0,
+      "log": "command-3.log"
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "transition-20261115/holiday-v1/independent_dialogue.py",
+        "--out",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\mechanical-rehearsal\\final-001/dialogue"
+      ],
+      "exit_code": 0,
+      "log": "command-4.log"
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "transition-20261115/holiday-v1/independent_runtime.py",
+        "--out",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\holiday-v1\\mechanical-rehearsal\\final-001/runtime"
+      ],
+      "exit_code": 0,
+      "log": "command-5.log"
+    }
+  ],
+  "source_modified": false,
+  "content_acceptance": "pending_codex_review",
+  "audio_played": false,
+  "microphone_opened": false,
+  "S3_accepted": false,
+  "source_deleted": false
+}

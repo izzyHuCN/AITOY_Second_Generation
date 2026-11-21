@@ -1,0 +1,30 @@
+{
+  "id": "S003",
+  "segments": 3262,
+  "failed_clauses": 110,
+  "full_text_coverage": false,
+  "native_seconds": 10044.376,
+  "first_failures": [
+    {
+      "source_start": 1456,
+      "source_end": 1539,
+      "text": "If we were not perfectly convinced that Hamlet's Father died before the play began,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 1656,
+      "source_end": 1844,
+      "text": "than there would be in any other middle-aged gentleman rashly turning out after dark in a breezy spot--say Saint Paul's Churchyard for instance-- literally to astonish his son's weak mind.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 185
+    },
+    {
+      "source_start": 3501,
+      "source_end": 3585,
+      "text": "no man or woman ever once in all his life inquired the way to such and such a place,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

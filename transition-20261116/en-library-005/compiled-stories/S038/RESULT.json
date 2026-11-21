@@ -1,0 +1,30 @@
+{
+  "id": "S038",
+  "segments": 491,
+  "failed_clauses": 12,
+  "full_text_coverage": false,
+  "native_seconds": 1530.028,
+  "first_failures": [
+    {
+      "source_start": 1560,
+      "source_end": 1672,
+      "text": "and the bride and bridegroom walked hand in hand under a canopy of purple velvet embroidered with little pearls.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 116
+    },
+    {
+      "source_start": 1734,
+      "source_end": 1831,
+      "text": "The Prince and Princess sat at the top of the Great Hall and drank out of a cup of clear crystal.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 101
+    },
+    {
+      "source_start": 2698,
+      "source_end": 2806,
+      "text": "so the King had given orders that the Royal Pyrotechnist should be in attendance on the day of her marriage.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    }
+  ]
+}

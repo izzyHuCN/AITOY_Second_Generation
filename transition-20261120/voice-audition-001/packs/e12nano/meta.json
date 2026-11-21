@@ -1,0 +1,16 @@
+{
+ "key": "e12nano",
+ "runtime": "snt_nano",
+ "lineage": "en_us_e12nano",
+ "front": "front_q8.bin",
+ "dec": "model_q8.bin",
+ "front_bytes": 175456,
+ "dec_bytes": 164224,
+ "sample_rate": 24000,
+ "hop": 256,
+ "n_fft": 1024,
+ "mel_channels": 100,
+ "vocab_size": 62,
+ "params": 294642,
+ "offsets_header": "nano_q8_meta.h"
+}

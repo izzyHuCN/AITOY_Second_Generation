@@ -1,0 +1,227 @@
+{
+  "id": "S060",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 2293,
+      "source_end": 2398,
+      "text_sha256": "869dfc044f8d09fdb53d455de086a30bff7496ec6e9764e0435500ad059288fe",
+      "protected_spans": [
+        [
+          1,
+          2,
+          "noun_chunk"
+        ],
+        [
+          11,
+          14,
+          "noun_chunk"
+        ],
+        [
+          52,
+          55,
+          "noun_chunk"
+        ],
+        [
+          78,
+          80,
+          "noun_chunk"
+        ],
+        [
+          86,
+          103,
+          "noun_chunk"
+        ],
+        [
+          27,
+          30,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 11,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 20,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 44,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 52,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 56,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 75,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 81,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "“",
+          "punct",
+          "PUNCT",
+          "thought"
+        ],
+        [
+          "I",
+          "nsubj",
+          "PRON",
+          "thought"
+        ],
+        [
+          "thought",
+          "ROOT",
+          "VERB",
+          "thought"
+        ],
+        [
+          "you",
+          "nsubj",
+          "PRON",
+          "were"
+        ],
+        [
+          "were",
+          "ccomp",
+          "AUX",
+          "thought"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "run"
+        ],
+        [
+          "run",
+          "xcomp",
+          "VERB",
+          "were"
+        ],
+        [
+          "ten",
+          "nummod",
+          "NUM",
+          "times"
+        ],
+        [
+          "times",
+          "npadvmod",
+          "NOUN",
+          "faster"
+        ],
+        [
+          "faster",
+          "advmod",
+          "ADV",
+          "run"
+        ],
+        [
+          "than",
+          "prep",
+          "ADP",
+          "faster"
+        ],
+        [
+          "I.",
+          "punct",
+          "PROPN",
+          "than"
+        ],
+        [
+          "You",
+          "nsubj",
+          "PRON",
+          "are"
+        ],
+        [
+          "are",
+          "ROOT",
+          "AUX",
+          "are"
+        ],
+        [
+          "not",
+          "neg",
+          "PART",
+          "are"
+        ],
+        [
+          "even",
+          "advmod",
+          "ADV",
+          "are"
+        ],
+        [
+          "ahead",
+          "advmod",
+          "ADV",
+          "are"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "ahead"
+        ],
+        [
+          "me",
+          "pobj",
+          "PRON",
+          "of"
+        ],
+        [
+          "with",
+          "prep",
+          "ADP",
+          "are"
+        ],
+        [
+          "all",
+          "det",
+          "DET",
+          "boasting"
+        ],
+        [
+          "your",
+          "poss",
+          "PRON",
+          "boasting"
+        ],
+        [
+          "boasting",
+          "pobj",
+          "NOUN",
+          "with"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "are"
+        ],
+        [
+          "”",
+          "punct",
+          "PUNCT",
+          "are"
+        ]
+      ]
+    }
+  ]
+}

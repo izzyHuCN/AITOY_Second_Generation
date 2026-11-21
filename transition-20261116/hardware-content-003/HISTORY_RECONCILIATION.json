@@ -1,0 +1,32 @@
+{
+  "reviewed_via": "Codex read_thread API,not raw chat database/files",
+  "reviewed_threads": [
+    {
+      "id": "01a1c37d-4c61-71d1-a5ee-73a049e407c9",
+      "title": "02_二代玩偶：纯端侧 AI 对话",
+      "reviewed": "two recent pages,20 turns,focused on long-text architecture,approval,handoff and hardware",
+      "relevant_turns": [
+        "01a1de20-ddf5-7952-b5e1-7324b4836074",
+        "01a1de25-ba82-7ef0-a0e0-89cb6529934f",
+        "01a1de79-07b7-7c73-80eb-76dd07e15e7c",
+        "01a1d793-cc74-7e51-abe2-85aa43833939",
+        "01a1d81d-0bf4-7961-99f1-1660d2179749"
+      ]
+    },
+    {
+      "id": "01a1d833-6f33-7592-ab73-df8f8240a2f5",
+      "title": "03_二代玩偶：纯端侧 AI 对话",
+      "reviewed": "current conversation and recent10-turn page;not claim complete lifetime reread"
+    }
+  ],
+  "local_contracts": [
+    "HANDOFF_TO_03_20261115.md",
+    "transition-20261115/IMPLEMENTATION_ORDER.md",
+    "english/ENGINEERING_REPORT.md",
+    "english/speech_pipeline.py",
+    "english/bounded_tts.py",
+    "hardware-review/20261114/硬件软件颗粒度对齐.md",
+    "hardware-review/20261114-followup/补充核查.md"
+  ],
+  "conclusion": "Retain story text + real runtime TTS + natural boundaries/three slots/producer-consumer/cancellation. Current user explicitly supersedes battery history with built-in non-removable Type-C-only charging;exact battery model pending. No source code or frozen history rewritten."
+}

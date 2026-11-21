@@ -1,0 +1,16 @@
+{
+  "id": "S041",
+  "segments": 15,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 49.64933333333333,
+  "first_failures": [
+    {
+      "source_start": 575,
+      "source_end": 662,
+      "text": "who soon unclasped his cloak and walked on with it hanging loosely about his shoulders:",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 86
+    }
+  ]
+}

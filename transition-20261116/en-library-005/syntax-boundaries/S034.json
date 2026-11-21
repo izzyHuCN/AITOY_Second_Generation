@@ -1,0 +1,185 @@
+{
+  "id": "S034",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 802,
+      "source_end": 891,
+      "text_sha256": "20efbda0a0230aaaa559b00601906dca73e4b34856a60fe79887f7f0670ec073",
+      "protected_spans": [
+        [
+          17,
+          20,
+          "noun_chunk"
+        ],
+        [
+          50,
+          56,
+          "noun_chunk"
+        ],
+        [
+          66,
+          75,
+          "noun_chunk"
+        ],
+        [
+          81,
+          84,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 12,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 17,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 36,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 45,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 50,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 66,
+          "kind": "dependency_attr"
+        },
+        {
+          "offset": 76,
+          "kind": "dependency_advcl"
+        },
+        {
+          "offset": 81,
+          "kind": "dependency_nsubj"
+        }
+      ],
+      "tokens": [
+        [
+          "but",
+          "cc",
+          "CCONJ",
+          "vain"
+        ],
+        [
+          "so",
+          "advmod",
+          "ADV",
+          "vain"
+        ],
+        [
+          "vain",
+          "ROOT",
+          "ADJ",
+          "vain"
+        ],
+        [
+          "that",
+          "mark",
+          "SCONJ",
+          "bear"
+        ],
+        [
+          "she",
+          "nsubj",
+          "PRON",
+          "bear"
+        ],
+        [
+          "could",
+          "aux",
+          "AUX",
+          "bear"
+        ],
+        [
+          "not",
+          "neg",
+          "PART",
+          "bear"
+        ],
+        [
+          "bear",
+          "ccomp",
+          "VERB",
+          "vain"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "think"
+        ],
+        [
+          "think",
+          "xcomp",
+          "VERB",
+          "bear"
+        ],
+        [
+          "that",
+          "mark",
+          "SCONJ",
+          "be"
+        ],
+        [
+          "anyone",
+          "nsubj",
+          "PRON",
+          "be"
+        ],
+        [
+          "could",
+          "aux",
+          "AUX",
+          "be"
+        ],
+        [
+          "be",
+          "ccomp",
+          "AUX",
+          "think"
+        ],
+        [
+          "handsomer",
+          "attr",
+          "NOUN",
+          "be"
+        ],
+        [
+          "than",
+          "mark",
+          "SCONJ",
+          "was"
+        ],
+        [
+          "she",
+          "nsubj",
+          "PRON",
+          "was"
+        ],
+        [
+          "was",
+          "advcl",
+          "AUX",
+          "handsomer"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "vain"
+        ]
+      ]
+    }
+  ]
+}

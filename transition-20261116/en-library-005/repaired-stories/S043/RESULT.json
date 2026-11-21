@@ -1,0 +1,44 @@
+{
+  "id": "S043",
+  "segments": 201,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 695.524,
+  "first_failures": [
+    {
+      "source_start": 1255,
+      "source_end": 1354,
+      "text": "that the youngest daughter began to think the master of the house not to have a beard so very blue,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 3446,
+      "source_end": 3529,
+      "text": "who in the mean time no way diverted herself in looking upon all these rich things,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 84
+    },
+    {
+      "source_start": 4592,
+      "source_end": 4601,
+      "text": "* * * * *",
+      "reason": "native_-106",
+      "phoneme_ids_count": 2
+    },
+    {
+      "source_start": 5335,
+      "source_end": 5422,
+      "text": "His wife did all she could to convince him she was extremely glad of his speedy return.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 91
+    },
+    {
+      "source_start": 6724,
+      "source_end": 6733,
+      "text": "* * * * *",
+      "reason": "native_-106",
+      "phoneme_ids_count": 2
+    }
+  ]
+}

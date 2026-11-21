@@ -1,0 +1,10 @@
+{
+  "task": "EN-OFFICIAL-MEDIA-ACQUIRE-001",
+  "status": "prepared_waiting_user_relay",
+  "actually_dispatched": false,
+  "existing_Harness_chat_only": true,
+  "new_chat_created": false,
+  "input_files": 5,
+  "unique_output": "C:/AITOY_NEW/Second_Generation/harness/en-official-media-acquire-001",
+  "frozen_SHA256": "1a206e2f2048c30471c9b06f6ff239317b91330f3aa958be7794415355b0d635"
+}

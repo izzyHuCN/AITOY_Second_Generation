@@ -1,0 +1,30 @@
+{
+  "id": "S024",
+  "segments": 23,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 72.13466666666667,
+  "first_failures": [
+    {
+      "source_start": 53,
+      "source_end": 148,
+      "text": "and the Country Mouse one day invited his friend to come and see him at his home in the fields.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 651,
+      "source_end": 738,
+      "text": "and showed him into a larder containing flour and oatmeal and figs and honey and dates.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    },
+    {
+      "source_start": 930,
+      "source_end": 1023,
+      "text": "The two Mice scampered off and hid themselves in a narrow and exceedingly uncomfortable hole.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    }
+  ]
+}

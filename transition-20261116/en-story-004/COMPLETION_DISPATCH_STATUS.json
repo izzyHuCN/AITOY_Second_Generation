@@ -1,0 +1,15 @@
+{
+  "task": "EN-CLASSICS-COMPLETION-003",
+  "status": "prepared_not_dispatched_UI_kernel_failed",
+  "actually_dispatched": false,
+  "new_chat_created": false,
+  "worker_sizes": [
+    31,
+    30,
+    39,
+    39
+  ],
+  "freeze_inputs": 88,
+  "reason": "node_repl and cua_repl: failed to write kernel assets: system cannot find specified path (os error3)",
+  "manual_relay_prompt": "请在原Second_Generation会话读取并执行 C:/AITOY_NEW/Second_Generation/transition-20261116/en-story-004/HARNESS_TASK_COMPLETION_003.md，核对无在途任务后按四组执行。"
+}

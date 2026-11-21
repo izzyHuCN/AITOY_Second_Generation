@@ -1,0 +1,6 @@
+{
+  "action": "legacy_cleanup_preflight",
+  "applied": false,
+  "source_deleted": false,
+  "reason": "03 is still implementing; holiday_checks.py changed after isolated runtime snapshot. Must rerun final isolation after implementation freezes."
+}

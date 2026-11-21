@@ -1,0 +1,30 @@
+{
+  "id": "S056",
+  "segments": 245,
+  "failed_clauses": 15,
+  "full_text_coverage": false,
+  "native_seconds": 846.9,
+  "first_failures": [
+    {
+      "source_start": 813,
+      "source_end": 914,
+      "text": "About his right arm he wore a golden armlet and around his thighs was wound a length of crimson silk,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    },
+    {
+      "source_start": 4184,
+      "source_end": 4275,
+      "text": "had hastened to Notscha's father Li Dsing and demanded that Notscha be delivered up to him.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 4321,
+      "source_end": 4399,
+      "text": "for my boy is only seven years old and incapable of committing such misdeeds.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 83
+    }
+  ]
+}

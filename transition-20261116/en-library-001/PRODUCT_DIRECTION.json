@@ -1,0 +1,20 @@
+{
+  "task": "EN-LIBRARY-001",
+  "created_at": "2026-11-16T09:56:05.570947+08:00",
+  "product": "offlineEnglishUSfirstage6-9;4GBcarddesign",
+  "ratio_basis": "story_count_and_BGM_count_separately",
+  "holiday_percent": 20,
+  "general_percent": 80,
+  "story_candidates": 30,
+  "story_holiday": 6,
+  "music_candidates": 30,
+  "music_holiday": 6,
+  "original_demo_assets_policy": "exclude_from_future_production_content;retain frozen engineering evidence only until reviewed classic replacement passes;no new original stories or procedurally composed BGM",
+  "story_scope": "Worldwide classic source works;Andersen/Grimm/Wilde required;English translation exactedition recorded",
+  "music_scope": "Usernamed artists represented;candidate list != licensed downloadable shippedrecording",
+  "voice_scope": "Futurebuild/flashchoosesoneprevalidatedvoiceprofile;no unvalidated voice silently substituted;notruntimevoice menu requirement",
+  "runtime_voice_current": "nano baseline only,alternativeweights notintegrated",
+  "No_audio_or_GUI_or_flash_in_this_task": true,
+  "source_books": 14,
+  "story_first_batch_geography": "Nordic/continentalEurope/BritishIrish/Greek/US/Japanese/Arabian source traditions;not claim of complete worldwide coverage"
+}

@@ -1,0 +1,2672 @@
+[
+  {
+    "music_id": "snowlight_parade",
+    "title": "Snowlight Parade",
+    "duration_seconds_from_full_score": 192.0,
+    "bars": 96,
+    "bpm": 120,
+    "score": [
+      {
+        "bar": 1,
+        "section": 1,
+        "root_midi": 60,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 2,
+        "section": 1,
+        "root_midi": 60,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 3,
+        "section": 1,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 4,
+        "section": 1,
+        "root_midi": 65,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 5,
+        "section": 1,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 6,
+        "section": 1,
+        "root_midi": 69,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 7,
+        "section": 1,
+        "root_midi": 67,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 8,
+        "section": 1,
+        "root_midi": 67,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 9,
+        "section": 2,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          77,
+          76
+        ]
+      },
+      {
+        "bar": 10,
+        "section": 2,
+        "root_midi": 65,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          79,
+          78
+        ]
+      },
+      {
+        "bar": 11,
+        "section": 2,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          77,
+          76
+        ]
+      },
+      {
+        "bar": 12,
+        "section": 2,
+        "root_midi": 69,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          79,
+          78
+        ]
+      },
+      {
+        "bar": 13,
+        "section": 2,
+        "root_midi": 67,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          77,
+          76
+        ]
+      },
+      {
+        "bar": 14,
+        "section": 2,
+        "root_midi": 67,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          79,
+          78
+        ]
+      },
+      {
+        "bar": 15,
+        "section": 2,
+        "root_midi": 60,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          77,
+          76
+        ]
+      },
+      {
+        "bar": 16,
+        "section": 2,
+        "root_midi": 60,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          79,
+          78
+        ]
+      },
+      {
+        "bar": 17,
+        "section": 3,
+        "root_midi": 69,
+        "melody_midi": [
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91,
+          88
+        ]
+      },
+      {
+        "bar": 18,
+        "section": 3,
+        "root_midi": 69,
+        "melody_midi": [
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93,
+          90
+        ]
+      },
+      {
+        "bar": 19,
+        "section": 3,
+        "root_midi": 67,
+        "melody_midi": [
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91,
+          88
+        ]
+      },
+      {
+        "bar": 20,
+        "section": 3,
+        "root_midi": 67,
+        "melody_midi": [
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93,
+          90
+        ]
+      },
+      {
+        "bar": 21,
+        "section": 3,
+        "root_midi": 60,
+        "melody_midi": [
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91,
+          88
+        ]
+      },
+      {
+        "bar": 22,
+        "section": 3,
+        "root_midi": 60,
+        "melody_midi": [
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93,
+          90
+        ]
+      },
+      {
+        "bar": 23,
+        "section": 3,
+        "root_midi": 65,
+        "melody_midi": [
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91,
+          88
+        ]
+      },
+      {
+        "bar": 24,
+        "section": 3,
+        "root_midi": 65,
+        "melody_midi": [
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93,
+          90
+        ]
+      },
+      {
+        "bar": 25,
+        "section": 4,
+        "root_midi": 67,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 26,
+        "section": 4,
+        "root_midi": 67,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 27,
+        "section": 4,
+        "root_midi": 60,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 28,
+        "section": 4,
+        "root_midi": 60,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 29,
+        "section": 4,
+        "root_midi": 65,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 30,
+        "section": 4,
+        "root_midi": 65,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 31,
+        "section": 4,
+        "root_midi": 69,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 32,
+        "section": 4,
+        "root_midi": 69,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 33,
+        "section": 5,
+        "root_midi": 60,
+        "melody_midi": [
+          81,
+          79,
+          76,
+          74,
+          76,
+          77,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 34,
+        "section": 5,
+        "root_midi": 60,
+        "melody_midi": [
+          83,
+          81,
+          78,
+          76,
+          78,
+          79,
+          81,
+          83
+        ]
+      },
+      {
+        "bar": 35,
+        "section": 5,
+        "root_midi": 65,
+        "melody_midi": [
+          81,
+          79,
+          76,
+          74,
+          76,
+          77,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 36,
+        "section": 5,
+        "root_midi": 65,
+        "melody_midi": [
+          83,
+          81,
+          78,
+          76,
+          78,
+          79,
+          81,
+          83
+        ]
+      },
+      {
+        "bar": 37,
+        "section": 5,
+        "root_midi": 69,
+        "melody_midi": [
+          81,
+          79,
+          76,
+          74,
+          76,
+          77,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 38,
+        "section": 5,
+        "root_midi": 69,
+        "melody_midi": [
+          83,
+          81,
+          78,
+          76,
+          78,
+          79,
+          81,
+          83
+        ]
+      },
+      {
+        "bar": 39,
+        "section": 5,
+        "root_midi": 67,
+        "melody_midi": [
+          81,
+          79,
+          76,
+          74,
+          76,
+          77,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 40,
+        "section": 5,
+        "root_midi": 67,
+        "melody_midi": [
+          83,
+          81,
+          78,
+          76,
+          78,
+          79,
+          81,
+          83
+        ]
+      },
+      {
+        "bar": 41,
+        "section": 6,
+        "root_midi": 65,
+        "melody_midi": [
+          74,
+          76,
+          79,
+          77,
+          76,
+          74,
+          72,
+          74
+        ]
+      },
+      {
+        "bar": 42,
+        "section": 6,
+        "root_midi": 65,
+        "melody_midi": [
+          76,
+          78,
+          81,
+          79,
+          78,
+          76,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 43,
+        "section": 6,
+        "root_midi": 69,
+        "melody_midi": [
+          74,
+          76,
+          79,
+          77,
+          76,
+          74,
+          72,
+          74
+        ]
+      },
+      {
+        "bar": 44,
+        "section": 6,
+        "root_midi": 69,
+        "melody_midi": [
+          76,
+          78,
+          81,
+          79,
+          78,
+          76,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 45,
+        "section": 6,
+        "root_midi": 67,
+        "melody_midi": [
+          74,
+          76,
+          79,
+          77,
+          76,
+          74,
+          72,
+          74
+        ]
+      },
+      {
+        "bar": 46,
+        "section": 6,
+        "root_midi": 67,
+        "melody_midi": [
+          76,
+          78,
+          81,
+          79,
+          78,
+          76,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 47,
+        "section": 6,
+        "root_midi": 60,
+        "melody_midi": [
+          74,
+          76,
+          79,
+          77,
+          76,
+          74,
+          72,
+          74
+        ]
+      },
+      {
+        "bar": 48,
+        "section": 6,
+        "root_midi": 60,
+        "melody_midi": [
+          76,
+          78,
+          81,
+          79,
+          78,
+          76,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 49,
+        "section": 7,
+        "root_midi": 69,
+        "melody_midi": [
+          96,
+          95,
+          93,
+          91,
+          89,
+          91,
+          93,
+          88
+        ]
+      },
+      {
+        "bar": 50,
+        "section": 7,
+        "root_midi": 69,
+        "melody_midi": [
+          85,
+          84,
+          95,
+          93,
+          91,
+          93,
+          95,
+          90
+        ]
+      },
+      {
+        "bar": 51,
+        "section": 7,
+        "root_midi": 67,
+        "melody_midi": [
+          96,
+          95,
+          93,
+          91,
+          89,
+          91,
+          93,
+          88
+        ]
+      },
+      {
+        "bar": 52,
+        "section": 7,
+        "root_midi": 67,
+        "melody_midi": [
+          85,
+          84,
+          95,
+          93,
+          91,
+          93,
+          95,
+          90
+        ]
+      },
+      {
+        "bar": 53,
+        "section": 7,
+        "root_midi": 60,
+        "melody_midi": [
+          96,
+          95,
+          93,
+          91,
+          89,
+          91,
+          93,
+          88
+        ]
+      },
+      {
+        "bar": 54,
+        "section": 7,
+        "root_midi": 60,
+        "melody_midi": [
+          85,
+          84,
+          95,
+          93,
+          91,
+          93,
+          95,
+          90
+        ]
+      },
+      {
+        "bar": 55,
+        "section": 7,
+        "root_midi": 65,
+        "melody_midi": [
+          96,
+          95,
+          93,
+          91,
+          89,
+          91,
+          93,
+          88
+        ]
+      },
+      {
+        "bar": 56,
+        "section": 7,
+        "root_midi": 65,
+        "melody_midi": [
+          85,
+          84,
+          95,
+          93,
+          91,
+          93,
+          95,
+          90
+        ]
+      },
+      {
+        "bar": 57,
+        "section": 8,
+        "root_midi": 67,
+        "melody_midi": [
+          72,
+          76,
+          79,
+          76,
+          74,
+          72,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 58,
+        "section": 8,
+        "root_midi": 67,
+        "melody_midi": [
+          74,
+          78,
+          81,
+          78,
+          76,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 59,
+        "section": 8,
+        "root_midi": 60,
+        "melody_midi": [
+          72,
+          76,
+          79,
+          76,
+          74,
+          72,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 60,
+        "section": 8,
+        "root_midi": 60,
+        "melody_midi": [
+          74,
+          78,
+          81,
+          78,
+          76,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 61,
+        "section": 8,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          76,
+          79,
+          76,
+          74,
+          72,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 62,
+        "section": 8,
+        "root_midi": 65,
+        "melody_midi": [
+          74,
+          78,
+          81,
+          78,
+          76,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 63,
+        "section": 8,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          76,
+          79,
+          76,
+          74,
+          72,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 64,
+        "section": 8,
+        "root_midi": 69,
+        "melody_midi": [
+          74,
+          78,
+          81,
+          78,
+          76,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 65,
+        "section": 9,
+        "root_midi": 60,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 66,
+        "section": 9,
+        "root_midi": 60,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 67,
+        "section": 9,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 68,
+        "section": 9,
+        "root_midi": 65,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 69,
+        "section": 9,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 70,
+        "section": 9,
+        "root_midi": 69,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 71,
+        "section": 9,
+        "root_midi": 67,
+        "melody_midi": [
+          72,
+          74,
+          76,
+          79,
+          81,
+          79,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 72,
+        "section": 9,
+        "root_midi": 67,
+        "melody_midi": [
+          74,
+          76,
+          78,
+          81,
+          83,
+          81,
+          78,
+          76
+        ]
+      },
+      {
+        "bar": 73,
+        "section": 10,
+        "root_midi": 65,
+        "melody_midi": [
+          76,
+          77,
+          79,
+          81,
+          79,
+          76,
+          74,
+          72
+        ]
+      },
+      {
+        "bar": 74,
+        "section": 10,
+        "root_midi": 65,
+        "melody_midi": [
+          78,
+          79,
+          81,
+          83,
+          81,
+          78,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 75,
+        "section": 10,
+        "root_midi": 69,
+        "melody_midi": [
+          76,
+          77,
+          79,
+          81,
+          79,
+          76,
+          74,
+          72
+        ]
+      },
+      {
+        "bar": 76,
+        "section": 10,
+        "root_midi": 69,
+        "melody_midi": [
+          78,
+          79,
+          81,
+          83,
+          81,
+          78,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 77,
+        "section": 10,
+        "root_midi": 67,
+        "melody_midi": [
+          76,
+          77,
+          79,
+          81,
+          79,
+          76,
+          74,
+          72
+        ]
+      },
+      {
+        "bar": 78,
+        "section": 10,
+        "root_midi": 67,
+        "melody_midi": [
+          78,
+          79,
+          81,
+          83,
+          81,
+          78,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 79,
+        "section": 10,
+        "root_midi": 60,
+        "melody_midi": [
+          76,
+          77,
+          79,
+          81,
+          79,
+          76,
+          74,
+          72
+        ]
+      },
+      {
+        "bar": 80,
+        "section": 10,
+        "root_midi": 60,
+        "melody_midi": [
+          78,
+          79,
+          81,
+          83,
+          81,
+          78,
+          76,
+          74
+        ]
+      },
+      {
+        "bar": 81,
+        "section": 11,
+        "root_midi": 69,
+        "melody_midi": [
+          88,
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91
+        ]
+      },
+      {
+        "bar": 82,
+        "section": 11,
+        "root_midi": 69,
+        "melody_midi": [
+          90,
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93
+        ]
+      },
+      {
+        "bar": 83,
+        "section": 11,
+        "root_midi": 67,
+        "melody_midi": [
+          88,
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91
+        ]
+      },
+      {
+        "bar": 84,
+        "section": 11,
+        "root_midi": 67,
+        "melody_midi": [
+          90,
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93
+        ]
+      },
+      {
+        "bar": 85,
+        "section": 11,
+        "root_midi": 60,
+        "melody_midi": [
+          88,
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91
+        ]
+      },
+      {
+        "bar": 86,
+        "section": 11,
+        "root_midi": 60,
+        "melody_midi": [
+          90,
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93
+        ]
+      },
+      {
+        "bar": 87,
+        "section": 11,
+        "root_midi": 65,
+        "melody_midi": [
+          88,
+          91,
+          93,
+          95,
+          96,
+          95,
+          93,
+          91
+        ]
+      },
+      {
+        "bar": 88,
+        "section": 11,
+        "root_midi": 65,
+        "melody_midi": [
+          90,
+          93,
+          95,
+          84,
+          85,
+          84,
+          95,
+          93
+        ]
+      },
+      {
+        "bar": 89,
+        "section": 12,
+        "root_midi": 67,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 90,
+        "section": 12,
+        "root_midi": 67,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 91,
+        "section": 12,
+        "root_midi": 60,
+        "melody_midi": [
+          77,
+          76,
+          74,
+          72,
+          74,
+          76,
+          77,
+          79
+        ]
+      },
+      {
+        "bar": 92,
+        "section": 12,
+        "root_midi": 60,
+        "melody_midi": [
+          79,
+          78,
+          76,
+          74,
+          76,
+          78,
+          79,
+          81
+        ]
+      },
+      {
+        "bar": 93,
+        "section": 12,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          null,
+          76,
+          null,
+          79,
+          null,
+          72,
+          null
+        ]
+      },
+      {
+        "bar": 94,
+        "section": 12,
+        "root_midi": 65,
+        "melody_midi": [
+          72,
+          null,
+          76,
+          null,
+          79,
+          null,
+          72,
+          null
+        ]
+      },
+      {
+        "bar": 95,
+        "section": 12,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          null,
+          76,
+          null,
+          79,
+          null,
+          72,
+          null
+        ]
+      },
+      {
+        "bar": 96,
+        "section": 12,
+        "root_midi": 69,
+        "melody_midi": [
+          72,
+          null,
+          76,
+          null,
+          79,
+          null,
+          72,
+          null
+        ]
+      }
+    ],
+    "file": "common/music/snowlight_parade.mp3",
+    "sha256": "844efd81285e2b3efc071a069399bbcd64a25822e33fcf7ffa6973a25fb6b797",
+    "source": "Original procedural instrumental composition created for this project by Codex,2026-11-15",
+    "rights": "No third-party samples or melodies intentionally used; machine-assisted generation, no claim of exclusivity or external licensing clearance",
+    "complete_track": true,
+    "short_recording_looped": false
+  },
+  {
+    "music_id": "pumpkin_garden",
+    "title": "Pumpkin Garden Dance",
+    "duration_seconds_from_full_score": 171.43,
+    "bars": 80,
+    "bpm": 112,
+    "score": [
+      {
+        "bar": 1,
+        "section": 1,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 2,
+        "section": 1,
+        "root_midi": 57,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 3,
+        "section": 1,
+        "root_midi": 62,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 4,
+        "section": 1,
+        "root_midi": 62,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "bar": 5,
+        "section": 1,
+        "root_midi": 66,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 6,
+        "section": 1,
+        "root_midi": 66,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 7,
+        "section": 1,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 8,
+        "section": 1,
+        "root_midi": 64,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 9,
+        "section": 2,
+        "root_midi": 62,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          74,
+          73
+        ]
+      },
+      {
+        "bar": 10,
+        "section": 2,
+        "root_midi": 62,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          76,
+          75
+        ]
+      },
+      {
+        "bar": 11,
+        "section": 2,
+        "root_midi": 66,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          74,
+          73
+        ]
+      },
+      {
+        "bar": 12,
+        "section": 2,
+        "root_midi": 66,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          76,
+          75
+        ]
+      },
+      {
+        "bar": 13,
+        "section": 2,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          74,
+          73
+        ]
+      },
+      {
+        "bar": 14,
+        "section": 2,
+        "root_midi": 64,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          76,
+          75
+        ]
+      },
+      {
+        "bar": 15,
+        "section": 2,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          74,
+          73
+        ]
+      },
+      {
+        "bar": 16,
+        "section": 2,
+        "root_midi": 57,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          76,
+          75
+        ]
+      },
+      {
+        "bar": 17,
+        "section": 3,
+        "root_midi": 66,
+        "melody_midi": [
+          88,
+          90,
+          92,
+          93,
+          92,
+          90,
+          88,
+          85
+        ]
+      },
+      {
+        "bar": 18,
+        "section": 3,
+        "root_midi": 66,
+        "melody_midi": [
+          90,
+          92,
+          81,
+          82,
+          81,
+          92,
+          90,
+          87
+        ]
+      },
+      {
+        "bar": 19,
+        "section": 3,
+        "root_midi": 64,
+        "melody_midi": [
+          88,
+          90,
+          92,
+          93,
+          92,
+          90,
+          88,
+          85
+        ]
+      },
+      {
+        "bar": 20,
+        "section": 3,
+        "root_midi": 64,
+        "melody_midi": [
+          90,
+          92,
+          81,
+          82,
+          81,
+          92,
+          90,
+          87
+        ]
+      },
+      {
+        "bar": 21,
+        "section": 3,
+        "root_midi": 57,
+        "melody_midi": [
+          88,
+          90,
+          92,
+          93,
+          92,
+          90,
+          88,
+          85
+        ]
+      },
+      {
+        "bar": 22,
+        "section": 3,
+        "root_midi": 57,
+        "melody_midi": [
+          90,
+          92,
+          81,
+          82,
+          81,
+          92,
+          90,
+          87
+        ]
+      },
+      {
+        "bar": 23,
+        "section": 3,
+        "root_midi": 62,
+        "melody_midi": [
+          88,
+          90,
+          92,
+          93,
+          92,
+          90,
+          88,
+          85
+        ]
+      },
+      {
+        "bar": 24,
+        "section": 3,
+        "root_midi": 62,
+        "melody_midi": [
+          90,
+          92,
+          81,
+          82,
+          81,
+          92,
+          90,
+          87
+        ]
+      },
+      {
+        "bar": 25,
+        "section": 4,
+        "root_midi": 64,
+        "melody_midi": [
+          74,
+          73,
+          71,
+          69,
+          71,
+          73,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 26,
+        "section": 4,
+        "root_midi": 64,
+        "melody_midi": [
+          76,
+          75,
+          73,
+          71,
+          73,
+          75,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 27,
+        "section": 4,
+        "root_midi": 57,
+        "melody_midi": [
+          74,
+          73,
+          71,
+          69,
+          71,
+          73,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 28,
+        "section": 4,
+        "root_midi": 57,
+        "melody_midi": [
+          76,
+          75,
+          73,
+          71,
+          73,
+          75,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 29,
+        "section": 4,
+        "root_midi": 62,
+        "melody_midi": [
+          74,
+          73,
+          71,
+          69,
+          71,
+          73,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 30,
+        "section": 4,
+        "root_midi": 62,
+        "melody_midi": [
+          76,
+          75,
+          73,
+          71,
+          73,
+          75,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 31,
+        "section": 4,
+        "root_midi": 66,
+        "melody_midi": [
+          74,
+          73,
+          71,
+          69,
+          71,
+          73,
+          74,
+          76
+        ]
+      },
+      {
+        "bar": 32,
+        "section": 4,
+        "root_midi": 66,
+        "melody_midi": [
+          76,
+          75,
+          73,
+          71,
+          73,
+          75,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 33,
+        "section": 5,
+        "root_midi": 57,
+        "melody_midi": [
+          78,
+          76,
+          73,
+          71,
+          73,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 34,
+        "section": 5,
+        "root_midi": 57,
+        "melody_midi": [
+          80,
+          78,
+          75,
+          73,
+          75,
+          76,
+          78,
+          80
+        ]
+      },
+      {
+        "bar": 35,
+        "section": 5,
+        "root_midi": 62,
+        "melody_midi": [
+          78,
+          76,
+          73,
+          71,
+          73,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 36,
+        "section": 5,
+        "root_midi": 62,
+        "melody_midi": [
+          80,
+          78,
+          75,
+          73,
+          75,
+          76,
+          78,
+          80
+        ]
+      },
+      {
+        "bar": 37,
+        "section": 5,
+        "root_midi": 66,
+        "melody_midi": [
+          78,
+          76,
+          73,
+          71,
+          73,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 38,
+        "section": 5,
+        "root_midi": 66,
+        "melody_midi": [
+          80,
+          78,
+          75,
+          73,
+          75,
+          76,
+          78,
+          80
+        ]
+      },
+      {
+        "bar": 39,
+        "section": 5,
+        "root_midi": 64,
+        "melody_midi": [
+          78,
+          76,
+          73,
+          71,
+          73,
+          74,
+          76,
+          78
+        ]
+      },
+      {
+        "bar": 40,
+        "section": 5,
+        "root_midi": 64,
+        "melody_midi": [
+          80,
+          78,
+          75,
+          73,
+          75,
+          76,
+          78,
+          80
+        ]
+      },
+      {
+        "bar": 41,
+        "section": 6,
+        "root_midi": 62,
+        "melody_midi": [
+          71,
+          73,
+          76,
+          74,
+          73,
+          71,
+          69,
+          71
+        ]
+      },
+      {
+        "bar": 42,
+        "section": 6,
+        "root_midi": 62,
+        "melody_midi": [
+          73,
+          75,
+          78,
+          76,
+          75,
+          73,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 43,
+        "section": 6,
+        "root_midi": 66,
+        "melody_midi": [
+          71,
+          73,
+          76,
+          74,
+          73,
+          71,
+          69,
+          71
+        ]
+      },
+      {
+        "bar": 44,
+        "section": 6,
+        "root_midi": 66,
+        "melody_midi": [
+          73,
+          75,
+          78,
+          76,
+          75,
+          73,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 45,
+        "section": 6,
+        "root_midi": 64,
+        "melody_midi": [
+          71,
+          73,
+          76,
+          74,
+          73,
+          71,
+          69,
+          71
+        ]
+      },
+      {
+        "bar": 46,
+        "section": 6,
+        "root_midi": 64,
+        "melody_midi": [
+          73,
+          75,
+          78,
+          76,
+          75,
+          73,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 47,
+        "section": 6,
+        "root_midi": 57,
+        "melody_midi": [
+          71,
+          73,
+          76,
+          74,
+          73,
+          71,
+          69,
+          71
+        ]
+      },
+      {
+        "bar": 48,
+        "section": 6,
+        "root_midi": 57,
+        "melody_midi": [
+          73,
+          75,
+          78,
+          76,
+          75,
+          73,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 49,
+        "section": 7,
+        "root_midi": 66,
+        "melody_midi": [
+          93,
+          92,
+          90,
+          88,
+          86,
+          88,
+          90,
+          85
+        ]
+      },
+      {
+        "bar": 50,
+        "section": 7,
+        "root_midi": 66,
+        "melody_midi": [
+          82,
+          81,
+          92,
+          90,
+          88,
+          90,
+          92,
+          87
+        ]
+      },
+      {
+        "bar": 51,
+        "section": 7,
+        "root_midi": 64,
+        "melody_midi": [
+          93,
+          92,
+          90,
+          88,
+          86,
+          88,
+          90,
+          85
+        ]
+      },
+      {
+        "bar": 52,
+        "section": 7,
+        "root_midi": 64,
+        "melody_midi": [
+          82,
+          81,
+          92,
+          90,
+          88,
+          90,
+          92,
+          87
+        ]
+      },
+      {
+        "bar": 53,
+        "section": 7,
+        "root_midi": 57,
+        "melody_midi": [
+          93,
+          92,
+          90,
+          88,
+          86,
+          88,
+          90,
+          85
+        ]
+      },
+      {
+        "bar": 54,
+        "section": 7,
+        "root_midi": 57,
+        "melody_midi": [
+          82,
+          81,
+          92,
+          90,
+          88,
+          90,
+          92,
+          87
+        ]
+      },
+      {
+        "bar": 55,
+        "section": 7,
+        "root_midi": 62,
+        "melody_midi": [
+          93,
+          92,
+          90,
+          88,
+          86,
+          88,
+          90,
+          85
+        ]
+      },
+      {
+        "bar": 56,
+        "section": 7,
+        "root_midi": 62,
+        "melody_midi": [
+          82,
+          81,
+          92,
+          90,
+          88,
+          90,
+          92,
+          87
+        ]
+      },
+      {
+        "bar": 57,
+        "section": 8,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          73,
+          76,
+          73,
+          71,
+          69,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 58,
+        "section": 8,
+        "root_midi": 64,
+        "melody_midi": [
+          71,
+          75,
+          78,
+          75,
+          73,
+          71,
+          73,
+          75
+        ]
+      },
+      {
+        "bar": 59,
+        "section": 8,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          73,
+          76,
+          73,
+          71,
+          69,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 60,
+        "section": 8,
+        "root_midi": 57,
+        "melody_midi": [
+          71,
+          75,
+          78,
+          75,
+          73,
+          71,
+          73,
+          75
+        ]
+      },
+      {
+        "bar": 61,
+        "section": 8,
+        "root_midi": 62,
+        "melody_midi": [
+          69,
+          73,
+          76,
+          73,
+          71,
+          69,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 62,
+        "section": 8,
+        "root_midi": 62,
+        "melody_midi": [
+          71,
+          75,
+          78,
+          75,
+          73,
+          71,
+          73,
+          75
+        ]
+      },
+      {
+        "bar": 63,
+        "section": 8,
+        "root_midi": 66,
+        "melody_midi": [
+          69,
+          73,
+          76,
+          73,
+          71,
+          69,
+          71,
+          73
+        ]
+      },
+      {
+        "bar": 64,
+        "section": 8,
+        "root_midi": 66,
+        "melody_midi": [
+          71,
+          75,
+          78,
+          75,
+          73,
+          71,
+          73,
+          75
+        ]
+      },
+      {
+        "bar": 65,
+        "section": 9,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 66,
+        "section": 9,
+        "root_midi": 57,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 67,
+        "section": 9,
+        "root_midi": 62,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 68,
+        "section": 9,
+        "root_midi": 62,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 69,
+        "section": 9,
+        "root_midi": 66,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 70,
+        "section": 9,
+        "root_midi": 66,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 71,
+        "section": 9,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          71,
+          73,
+          76,
+          78,
+          76,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 72,
+        "section": 9,
+        "root_midi": 64,
+        "melody_midi": [
+          71,
+          73,
+          75,
+          78,
+          80,
+          78,
+          75,
+          73
+        ]
+      },
+      {
+        "bar": 73,
+        "section": 10,
+        "root_midi": 62,
+        "melody_midi": [
+          73,
+          74,
+          76,
+          78,
+          76,
+          73,
+          71,
+          69
+        ]
+      },
+      {
+        "bar": 74,
+        "section": 10,
+        "root_midi": 62,
+        "melody_midi": [
+          75,
+          76,
+          78,
+          80,
+          78,
+          75,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 75,
+        "section": 10,
+        "root_midi": 66,
+        "melody_midi": [
+          73,
+          74,
+          76,
+          78,
+          76,
+          73,
+          71,
+          69
+        ]
+      },
+      {
+        "bar": 76,
+        "section": 10,
+        "root_midi": 66,
+        "melody_midi": [
+          75,
+          76,
+          78,
+          80,
+          78,
+          75,
+          73,
+          71
+        ]
+      },
+      {
+        "bar": 77,
+        "section": 10,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          null,
+          73,
+          null,
+          76,
+          null,
+          69,
+          null
+        ]
+      },
+      {
+        "bar": 78,
+        "section": 10,
+        "root_midi": 64,
+        "melody_midi": [
+          69,
+          null,
+          73,
+          null,
+          76,
+          null,
+          69,
+          null
+        ]
+      },
+      {
+        "bar": 79,
+        "section": 10,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          null,
+          73,
+          null,
+          76,
+          null,
+          69,
+          null
+        ]
+      },
+      {
+        "bar": 80,
+        "section": 10,
+        "root_midi": 57,
+        "melody_midi": [
+          69,
+          null,
+          73,
+          null,
+          76,
+          null,
+          69,
+          null
+        ]
+      }
+    ],
+    "file": "common/music/pumpkin_garden.mp3",
+    "sha256": "f79355e01e6f8e12013b6484f1022f2b010892ca6d0fb85bfec597683c8d0169",
+    "source": "Original procedural instrumental composition created for this project by Codex,2026-11-15",
+    "rights": "No third-party samples or melodies intentionally used; machine-assisted generation, no claim of exclusivity or external licensing clearance",
+    "complete_track": true,
+    "short_recording_looped": false
+  }
+]

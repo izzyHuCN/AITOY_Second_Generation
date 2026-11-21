@@ -1,0 +1,81 @@
+{
+  "reviewed_at": "2026-11-15T17:37:38.634041+08:00",
+  "task": "EN-HOLIDAY-VERIFY-001",
+  "decision": "mechanical_receipt_independently_verified",
+  "DONE_sha256": "1f927795a92c9279b29abff0576802cd51216ce2bdd6e5fab5b512d4c6a9ba59",
+  "output_manifest_sha256": "2a21a2ca15198208cf7124a6cd72593243ae3ebab5fa7d2314431f25bd566ea5",
+  "manifest_checked": 13,
+  "mismatches": [],
+  "actual_output_files": 15,
+  "actual_output_bytes": 8169812,
+  "groups": {
+    "controls/independent-controls.json": {
+      "passed": 62,
+      "total": 62,
+      "actual_audio_played": false
+    },
+    "pipeline/independent-pipeline.json": {
+      "passed": 36,
+      "total": 36,
+      "real_nano_used": false,
+      "actual_audio_played": false
+    },
+    "native/RESULT.json": {
+      "passed": 18,
+      "total": 18,
+      "audio_device_opened": false
+    },
+    "dialogue/independent-dialogue.json": {
+      "passed": 20,
+      "total": 20,
+      "ASR_tested": false
+    },
+    "runtime/independent-runtime.json": {
+      "passed": 3,
+      "total": 3
+    }
+  },
+  "passed": 139,
+  "total": 139,
+  "freeze143_current_mismatches": [],
+  "reexecuted": false,
+  "source_modified_during_review": false,
+  "limits": [
+    "pipeline fault-injected scheduling; not real nano",
+    "dialogue text only; no ASR",
+    "no real audio/microphone, listening, child,15min,1hour,S3 or TF acceptance"
+  ],
+  "output_logs_read": [
+    "command-1.log",
+    "command-2.log",
+    "command-3.log",
+    "command-4.log",
+    "command-5.log"
+  ],
+  "individual_assertions": {
+    "checked": 139,
+    "failures": [],
+    "groups": {
+      "controls/independent-controls.json": {
+        "checked": 62,
+        "failed": []
+      },
+      "pipeline/independent-pipeline.json": {
+        "checked": 36,
+        "failed": []
+      },
+      "native/RESULT.json": {
+        "checked": 18,
+        "failed": []
+      },
+      "dialogue/independent-dialogue.json": {
+        "checked": 20,
+        "failed": []
+      },
+      "runtime/independent-runtime.json": {
+        "checked": 3,
+        "failed": []
+      }
+    }
+  }
+}

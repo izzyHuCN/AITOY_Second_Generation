@@ -1,0 +1,30 @@
+{
+  "id": "S011",
+  "segments": 834,
+  "failed_clauses": 30,
+  "full_text_coverage": false,
+  "native_seconds": 2896.84,
+  "first_failures": [
+    {
+      "source_start": 338,
+      "source_end": 426,
+      "text": "We must not imagine that there is nothing at the bottom of the sea but bare yellow sand.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 3044,
+      "source_end": 3158,
+      "text": "and while her sisters would be delighted with the wonderful things which they obtained from the wrecks of vessels,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 105
+    },
+    {
+      "source_start": 3908,
+      "source_end": 4013,
+      "text": "To her it seemed most wonderful and beautiful to hear that the flowers of the land should have fragrance,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 103
+    }
+  ]
+}

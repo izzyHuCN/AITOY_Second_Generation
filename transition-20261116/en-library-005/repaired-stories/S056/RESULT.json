@@ -1,0 +1,44 @@
+{
+  "id": "S056",
+  "segments": 265,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 911.108,
+  "first_failures": [
+    {
+      "source_start": 4321,
+      "source_end": 4399,
+      "text": "for my boy is only seven years old and incapable of committing such misdeeds.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 6471,
+      "source_end": 6566,
+      "text": "Therefore Notscha's mother sent him to the rear of the house to keep out of his father's sight.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 8621,
+      "source_end": 8700,
+      "text": "who performs so many miracles that people come from far and near to honor him.\"",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 11645,
+      "source_end": 11745,
+      "text": "and when he regained consciousness found himself bound to a golden column with three thongs of gold,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 13687,
+      "source_end": 13796,
+      "text": "When Notscha had eaten and drunk he suddenly heard a crash at his left side and another arm grew out from it.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 113
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "S050",
+  "segments": 295,
+  "failed_clauses": 20,
+  "full_text_coverage": false,
+  "native_seconds": 987.516,
+  "first_failures": [
+    {
+      "source_start": 3790,
+      "source_end": 3884,
+      "text": "I shouldn't wonder if the ungrateful bird had flown away and left you after all your petting!”",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 4283,
+      "source_end": 4375,
+      "text": "and how finally she had driven the bird away and forbidden her to return to the house again.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 5760,
+      "source_end": 5857,
+      "text": "and there sure enough at the edge of the wood he saw his own dear sparrow waiting to welcome him.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 7290,
+      "source_end": 7393,
+      "text": "and the cushions that the sparrow brought out for him to sit on were made of the finest silk and crape.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 101
+    },
+    {
+      "source_start": 8255,
+      "source_end": 8343,
+      "text": "with all these fairy sparrows to wait upon him and to feast him and to dance before him.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 8541,
+      "source_end": 8635,
+      "text": "and begged her for his sake to forget all she had suffered at the hands of his cross old wife.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 95
+    }
+  ]
+}

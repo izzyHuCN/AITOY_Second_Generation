@@ -1,0 +1,138 @@
+{
+  "id": "S001",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 5904,
+      "source_end": 5979,
+      "text_sha256": "a9c29b6f1ec4367102ba8d68e0812a09e5a99e716347f4916d0595b547cfd458",
+      "protected_spans": [
+        [
+          9,
+          34,
+          "noun_chunk"
+        ],
+        [
+          41,
+          64,
+          "noun_chunk"
+        ],
+        [
+          70,
+          75,
+          "noun_chunk"
+        ],
+        [
+          41,
+          44,
+          "named_entity"
+        ],
+        [
+          51,
+          58,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 9,
+          "kind": "dependency_pobj"
+        },
+        {
+          "offset": 35,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 41,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 65,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "stood"
+        ],
+        [
+          "near",
+          "prep",
+          "ADP",
+          "stood"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "stove"
+        ],
+        [
+          "white",
+          "amod",
+          "ADJ",
+          "porcelain"
+        ],
+        [
+          "porcelain",
+          "compound",
+          "NOUN",
+          "stove"
+        ],
+        [
+          "stove",
+          "pobj",
+          "NOUN",
+          "near"
+        ],
+        [
+          "stood",
+          "ROOT",
+          "VERB",
+          "stood"
+        ],
+        [
+          "two",
+          "nummod",
+          "NUM",
+          "vases"
+        ],
+        [
+          "large",
+          "amod",
+          "ADJ",
+          "vases"
+        ],
+        [
+          "Chinese",
+          "amod",
+          "ADJ",
+          "vases"
+        ],
+        [
+          "vases",
+          "dobj",
+          "NOUN",
+          "stood"
+        ],
+        [
+          "with",
+          "prep",
+          "ADP",
+          "stood"
+        ],
+        [
+          "lions",
+          "pobj",
+          "NOUN",
+          "with"
+        ]
+      ]
+    }
+  ]
+}

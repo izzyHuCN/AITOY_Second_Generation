@@ -1,0 +1,55 @@
+{
+  "task": "EN-HOLIDAY-004",
+  "passed": true,
+  "actual_native_nano_used": true,
+  "actual_owner_loop_used": true,
+  "devices": "fake checksum output and blocking input;no actual device opened",
+  "microphone_opened": false,
+  "audio_played": false,
+  "notices": [
+    {
+      "event": "talk_notice_finished",
+      "generation": 1,
+      "role": "open",
+      "text": "Hello! I am ready to chat."
+    },
+    {
+      "event": "talk_notice_finished",
+      "generation": 2,
+      "role": "close",
+      "text": "Goodbye! Talk to you next time."
+    }
+  ],
+  "PCM": [
+    {
+      "samples": 30560,
+      "sha256": "fa27da3db18d492ecf85d3364e1d7410aeb87becd83c098c8ca9ad1aee92a861"
+    },
+    {
+      "samples": 44896,
+      "sha256": "071f90edc9a768ca94f88690b81f3830b669e49f9a39257b9ec875383fef708d"
+    },
+    {
+      "samples": 32864,
+      "sha256": "ccfb93e79833a382519ab5271f403b1ff7325383ee433dfd7e6c950bd9045664"
+    },
+    {
+      "samples": 46176,
+      "sha256": "8b0477601ba06eb395436c76a816ae3a45af613a648265cb13027fff03b4f6d8"
+    }
+  ],
+  "order": [
+    "PCM",
+    "PCM",
+    "drain",
+    "capture",
+    "PCM",
+    "PCM",
+    "drain"
+  ],
+  "worker_released": true,
+  "background_control_dispatch_used": true,
+  "GUI_module_imported_without_window": true,
+  "all_project_modules_isolated": true,
+  "human_listening": "pending"
+}

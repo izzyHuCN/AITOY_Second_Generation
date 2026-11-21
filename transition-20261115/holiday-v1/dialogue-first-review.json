@@ -1,0 +1,153 @@
+{
+  "status": "issues_found_in_progress_snapshot",
+  "cases": [
+    [
+      {
+        "input": "What is Christmas?",
+        "action": "speak",
+        "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+        "decision": "christmas.meaning.1",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "meaning",
+          "facet": 1,
+          "pending_choice": null,
+          "last_story": null
+        }
+      },
+      {
+        "input": "When is it?",
+        "action": "speak",
+        "text": "That is outside my small library. You can choose a story instead.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "meaning",
+          "facet": 1,
+          "pending_choice": null,
+          "last_story": null
+        }
+      },
+      {
+        "input": "What do people usually do?",
+        "action": "speak",
+        "text": "I do not have that answer. We can talk about a holiday.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "meaning",
+          "facet": 1,
+          "pending_choice": null,
+          "last_story": null
+        }
+      },
+      {
+        "input": "Does everyone celebrate it?",
+        "action": "speak",
+        "text": "I do not know that yet. We can try a holiday question.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "meaning",
+          "facet": 1,
+          "pending_choice": null,
+          "last_story": null
+        }
+      }
+    ],
+    [
+      {
+        "input": "Tell me a story",
+        "action": "story",
+        "text": "The Lantern Path",
+        "decision": null,
+        "story_id": "lantern_path",
+        "state": {
+          "holiday": "christmas",
+          "topic": "story",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": "lantern_path"
+        }
+      },
+      {
+        "input": "Another one, please.",
+        "action": "speak",
+        "text": "I do not have that answer. We can talk about a holiday.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "story",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": "lantern_path"
+        }
+      }
+    ],
+    [
+      {
+        "input": "Can I hear The Blue Scarf?",
+        "action": "speak",
+        "text": "I do not know that yet. We can try a holiday question.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": null,
+          "topic": null,
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        }
+      }
+    ],
+    [
+      {
+        "input": "Tell me The Blue Scarf story",
+        "action": "story",
+        "text": "The Blue Scarf",
+        "decision": null,
+        "story_id": "blue_scarf",
+        "state": {
+          "holiday": "christmas",
+          "topic": "story",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": "blue_scarf"
+        }
+      },
+      {
+        "input": "Thank you",
+        "action": "speak",
+        "text": "You are welcome. I am glad to help.",
+        "decision": "identity.thanks",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "common",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        }
+      },
+      {
+        "input": "Another one, please.",
+        "action": "speak",
+        "text": "I do not know that yet. We can try a holiday question.",
+        "decision": "fallback.knowledge",
+        "story_id": null,
+        "state": {
+          "holiday": "christmas",
+          "topic": "common",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        }
+      }
+    ]
+  ]
+}

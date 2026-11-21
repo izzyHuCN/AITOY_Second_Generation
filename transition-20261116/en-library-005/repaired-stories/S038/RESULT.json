@@ -1,0 +1,44 @@
+{
+  "id": "S038",
+  "segments": 505,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 1574.948,
+  "first_failures": [
+    {
+      "source_start": 1734,
+      "source_end": 1831,
+      "text": "The Prince and Princess sat at the top of the Great Hall and drank out of a cup of clear crystal.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 101
+    },
+    {
+      "source_start": 6425,
+      "source_end": 6517,
+      "text": "When she made her great public appearance she spun round nineteen times before she went out,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 9538,
+      "source_end": 9650,
+      "text": "The only thing that sustains one through life is the consciousness of the immense inferiority of everybody else,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 10911,
+      "source_end": 11006,
+      "text": "If they had lost their only son there would be no use in saying anything more about the matter.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 18053,
+      "source_end": 18141,
+      "text": "and I am so clever that sometimes I don't understand a single word of what I am saying.”",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    }
+  ]
+}

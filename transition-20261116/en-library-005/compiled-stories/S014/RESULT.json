@@ -1,0 +1,30 @@
+{
+  "id": "S014",
+  "segments": 143,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 458.14,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 90,
+      "text": "Once upon a time there was a dear little girl who was loved by everyone who looked at her,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 5829,
+      "source_end": 5914,
+      "text": "It also related that once when Red-Cap was again taking cakes to the old grandmother,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 7113,
+      "source_end": 7214,
+      "text": "and at last stretched out his neck so far that he could no longer keep his footing and began to slip,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 104
+    }
+  ]
+}

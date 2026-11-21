@@ -1,0 +1,16 @@
+{
+  "id": "S023",
+  "segments": 16,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 52.87466666666666,
+  "first_failures": [
+    {
+      "source_start": 288,
+      "source_end": 390,
+      "text": "The idea of so insignificant a creature ever being able to do anything for him amused the Lion so much",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 112
+    }
+  ]
+}

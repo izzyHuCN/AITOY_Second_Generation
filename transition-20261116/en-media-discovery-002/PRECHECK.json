@@ -1,0 +1,17 @@
+{
+  "prepared": true,
+  "input_files_verified": 9,
+  "input_differences": [],
+  "unique_assigned_music": 79,
+  "group_sizes": {
+    "g1": 20,
+    "g2": 20,
+    "g3": 20,
+    "g4": 19
+  },
+  "existing_sample_inputs_verified": 204,
+  "sample_differences": [],
+  "actual_new_audio_downloads": 0,
+  "actually_dispatched": false,
+  "runtime_or_model_changes": false
+}

@@ -1,0 +1,11 @@
+{
+  "changed_files": [
+    "holiday_app.py",
+    "holiday_dialogue.py",
+    "holiday_runtime.py",
+    "run.ps1"
+  ],
+  "other_152_files_unchanged": true,
+  "old_manifest_unchanged": true,
+  "native_DLL_ASR_TTS_models_unchanged": true
+}

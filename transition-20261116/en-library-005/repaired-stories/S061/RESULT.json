@@ -1,0 +1,16 @@
+{
+  "id": "S061",
+  "segments": 155,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 503.5853333333333,
+  "first_failures": [
+    {
+      "source_start": 2727,
+      "source_end": 2824,
+      "text": "You shall have this wonderful fan made of the feathers from one hundred and twenty San-Chi birds,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 100
+    }
+  ]
+}

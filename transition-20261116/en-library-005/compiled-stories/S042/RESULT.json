@@ -1,0 +1,30 @@
+{
+  "id": "S042",
+  "segments": 372,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 1250.6506666666667,
+  "first_failures": [
+    {
+      "source_start": 170,
+      "source_end": 261,
+      "text": "One might wonder how that the faggot-maker could have so many children in so little a time;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 262,
+      "source_end": 365,
+      "text": "but it was because his wife went nimbly about her business and never brought fewer than two at a birth.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 933,
+      "source_end": 1019,
+      "text": "more cunning and had a far greater share of wisdom than all his brothers put together,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    }
+  ]
+}

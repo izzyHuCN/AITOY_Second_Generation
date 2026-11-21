@@ -1,0 +1,31 @@
+﻿id,title,author,source_id,category,holiday_relation,review_note,product_status,language_target
+S001,The Fir Tree,Hans Christian Andersen,andersen1597,holiday,explicit Christmas/NewYear narrative,Christmas;loss/death ending requires child review,candidate_not_approved,en-US
+S002,The Little Match Girl,Hans Christian Andersen,andersen1597,holiday,explicit Christmas/NewYear narrative,"NewYearEve;childdeath/grief high-risk,not autoapproved",candidate_not_approved,en-US
+S003,A Christmas Carol,Charles Dickens,dickens46,holiday,explicit Christmas/NewYear narrative,"Christmas;ghosts/death/poverty,likely age6-9 abridgment required",candidate_not_approved,en-US
+S004,The Tailor of Gloucester,Beatrix Potter,potter14868,holiday,explicit Christmas/NewYear narrative,Christmas;archaic words/names require edit,candidate_not_approved,en-US
+S005,The Gift of the Magi,O. Henry,ohenry7256,holiday,explicit Christmas/NewYear narrative,Christmas;adultrelationship/irony understanding review,candidate_not_approved,en-US
+S006,The Canterville Ghost,Oscar Wilde,wilde14522,holiday,Halloween thematic;not claim of calendar setting,Halloween thematic curation only;not an original Halloween event;ghost/murder/grief hold,candidate_not_approved,en-US
+S007,The Ugly Duckling,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US
+S008,The Emperor’s New Clothes,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US
+S009,The Princess and the Pea,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US
+S010,Momotaro,Japanese traditional;Yei Theodora Ozaki edition,japan4018,general,,English translator/edition and martial/violence/cultural wording require review,candidate_not_approved,en-US
+S011,The Little Mermaid,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US
+S012,The Snow Queen,Hans Christian Andersen,andersen1597,general,,Locate exact translated edition/chapter;violence/loss/religion and suitability not presumed,candidate_not_approved,en-US
+S013,Cinderella,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S014,Little Red Riding Hood,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S015,Hansel and Gretel,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S016,The Bremen Town Musicians,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S017,The Frog Prince,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S018,Rumpelstiltskin,Jacob and Wilhelm Grimm,grimm2591,general,,Record actual English title/translator;violence/punishment require review,candidate_not_approved,en-US
+S019,The Happy Prince,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US
+S020,The Selfish Giant,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US
+S021,The Devoted Friend,Oscar Wilde,wilde902,general,,Sacrifice/death/religious imagery;do not autoapprove by author fame,candidate_not_approved,en-US
+S022,The Tortoise and the Hare,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US
+S023,The Lion and the Mouse,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US
+S024,The Town Mouse and the Country Mouse,Aesop,aesop11339,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US
+S025,Aladdin and the Wonderful Lamp,Arabian Nights tradition;Andrew Lang edition,arabian128,general,,Version/translator/cultural stereotypes/violence review;not modern film retelling,candidate_not_approved,en-US
+S026,Sleeping Beauty,Charles Perrault,perrault29021,general,,"Different authored version,not duplicate Grimm edition;record translator",candidate_not_approved,en-US
+S027,Puss in Boots,Charles Perrault,perrault29021,general,,"Different authored version,not duplicate Grimm edition;record translator",candidate_not_approved,en-US
+S028,Jack and the Beanstalk,Joseph Jacobs,jacobs7439,general,,Editorial and pronunciation review pending,candidate_not_approved,en-US
+S029,The Elephant’s Child,Rudyard Kipling,kipling2781,general,,Historical language/stereotypes/editorial review,candidate_not_approved,en-US
+S030,The Tale of Peter Rabbit,Beatrix Potter,potter14838,general,,Danger/death reference;adaptation review,candidate_not_approved,en-US

@@ -1,0 +1,49 @@
+{
+  "task": "EN-HOLIDAY-002",
+  "status": "mechanical_complete_pending_listening_review",
+  "passed": true,
+  "new_frozen_manifest_sha256": "8010adff1536812e50660f8043b3a234a4ea31ee847e76a287af1d251095408f",
+  "input_files": 145,
+  "before_mismatches": [],
+  "after_mismatches": [],
+  "elapsed_s": 6.212230799999816,
+  "runs": [
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\verify_notice_runtime_002.py",
+        "--output-dir",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\frozen-verification\\independent-notice-runtime"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "actual_nano_prompts": true,
+  "actual_audio_played": false,
+  "microphone_opened": false,
+  "native_DLL_or_model_changed": false,
+  "human_listening": "pending"
+}

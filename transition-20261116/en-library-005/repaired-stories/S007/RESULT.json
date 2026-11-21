@@ -1,0 +1,23 @@
+{
+  "id": "S007",
+  "segments": 388,
+  "failed_clauses": 2,
+  "full_text_coverage": false,
+  "native_seconds": 1297.424,
+  "first_failures": [
+    {
+      "source_start": 10290,
+      "source_end": 10378,
+      "text": "that the door was not quite closed in consequence of one of the hinges having given way.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    },
+    {
+      "source_start": 18631,
+      "source_end": 18720,
+      "text": "because it enabled him to enjoy so much better all the pleasure and happiness around him;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

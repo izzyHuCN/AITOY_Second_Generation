@@ -1,0 +1,30 @@
+{
+  "id": "S047",
+  "segments": 65,
+  "failed_clauses": 10,
+  "full_text_coverage": false,
+  "native_seconds": 232.47333333333333,
+  "first_failures": [
+    {
+      "source_start": 73,
+      "source_end": 176,
+      "text": "there lived a Parsee from whose hat the rays of the sun were reflected in more-than-oriental splendour.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 102
+    },
+    {
+      "source_start": 177,
+      "source_end": 283,
+      "text": "And the Parsee lived by the Red Sea with nothing but his hat and his knife and a cooking-stove of the kind",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 324,
+      "source_end": 404,
+      "text": "And one day he took flour and water and currants and plums and sugar and things,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    }
+  ]
+}

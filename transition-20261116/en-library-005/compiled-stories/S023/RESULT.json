@@ -1,0 +1,23 @@
+{
+  "id": "S023",
+  "segments": 13,
+  "failed_clauses": 2,
+  "full_text_coverage": false,
+  "native_seconds": 45.172,
+  "first_failures": [
+    {
+      "source_start": 288,
+      "source_end": 413,
+      "text": "The idea of so insignificant a creature ever being able to do anything for him amused the Lion so much that he laughed aloud,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 132
+    },
+    {
+      "source_start": 485,
+      "source_end": 572,
+      "text": "One day the Lion got entangled in a net which had been spread for game by some hunters,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

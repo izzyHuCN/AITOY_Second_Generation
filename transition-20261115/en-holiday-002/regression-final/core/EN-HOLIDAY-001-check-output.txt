@@ -1,0 +1,21 @@
+test_01_button_thresholds_edges_and_no_short_after_long (__main__.HolidayChecks.test_01_button_thresholds_edges_and_no_short_after_long) ... ok
+test_02_exclusive_last_operation_generation_and_silence (__main__.HolidayChecks.test_02_exclusive_last_operation_generation_and_silence) ... ok
+test_03_sentence_integrity_and_empty_rejection (__main__.HolidayChecks.test_03_sentence_integrity_and_empty_rejection) ... ok
+test_04_fixed_native_capacity_canaries_cancel_recovery (__main__.HolidayChecks.test_04_fixed_native_capacity_canaries_cancel_recovery) ... ok
+test_05_real_native_pipeline_slots_order_backpressure_and_cancel (__main__.HolidayChecks.test_05_real_native_pipeline_slots_order_backpressure_and_cancel) ... ok
+test_06_pipeline_failure_releases_all_slots_and_recovers (__main__.HolidayChecks.test_06_pipeline_failure_releases_all_slots_and_recovers) ... ok
+test_07_holiday_facets_and_topic_switch (__main__.HolidayChecks.test_07_holiday_facets_and_topic_switch) ... ok
+test_08_six_four_turn_groups_per_holiday (__main__.HolidayChecks.test_08_six_four_turn_groups_per_holiday) ... ok
+test_09_story_names_another_courtesy_and_boundaries (__main__.HolidayChecks.test_09_story_names_another_courtesy_and_boundaries) ... ok
+test_10_all_story_segments_and_real900second_length (__main__.HolidayChecks.test_10_all_story_segments_and_real900second_length) ... ok
+test_11_card_integrity_voice_and_path_rejection (__main__.HolidayChecks.test_11_card_integrity_voice_and_path_rejection) ... ok
+test_12_fallback_variants_same_action_and_no_repeat (__main__.HolidayChecks.test_12_fallback_variants_same_action_and_no_repeat) ... ok
+test_13_preserve_real_asr_and24_common_answers (__main__.HolidayChecks.test_13_preserve_real_asr_and24_common_answers) ... ok
+test_14_event_log_concurrency_and_bounded_callback_status (__main__.HolidayChecks.test_14_event_log_concurrency_and_bounded_callback_status) ... ok
+test_15_polite_request_frames_and_story_intent_scope (__main__.HolidayChecks.test_15_polite_request_frames_and_story_intent_scope) ... ok
+test_16_single_overlay_package_is_independently_usable (__main__.HolidayChecks.test_16_single_overlay_package_is_independently_usable) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.023s
+
+OK

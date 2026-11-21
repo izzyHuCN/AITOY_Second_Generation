@@ -1,0 +1,73 @@
+{
+  "updated_at": "2026-11-16T09:36:19.970457+08:00",
+  "threshold_implementation": {
+    "task": "EN-HOLIDAY-004",
+    "status": "mechanical_complete_pending_user_UI_review",
+    "passed": true,
+    "new_frozen_manifest_sha256": "bcfe11051435fcbdb6dd281830989a4807d223785c2fb5a246a61bed94e5ab70",
+    "input_files": 156,
+    "before_mismatches": [],
+    "after_mismatches": [],
+    "elapsed_s": 12.018864199999825,
+    "runs": [
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_004.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks_004.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_004.py",
+          "--output-dir",
+          "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-004\\frozen-verification\\independent-notice-runtime"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "actual_nano_prompts": true,
+    "actual_audio_played": false,
+    "microphone_opened": false,
+    "native_DLL_or_model_changed": false,
+    "on_off_voice_feature_user_confirmed": true,
+    "actual_UI_hold_handfeel": "pending"
+  },
+  "Harness_verified": true,
+  "archive_action": "No repeat: priorfullverification+freshmetadata5of5match",
+  "dialogue_scope_guide": "research/voice-content-20261116/当前对话能力范围.md",
+  "text_probe": "research/voice-content-20261116/CURRENT_SCOPE_PROBE.json",
+  "voice_guide": "research/voice-content-20261116/音色候选与原始链接.md",
+  "intake_assets": 7,
+  "intake_bytes": 20981835,
+  "new_product_content_accepted": false,
+  "no_audio_GUI_opened": true,
+  "native_DLL_model_card_content_unchanged": true
+}

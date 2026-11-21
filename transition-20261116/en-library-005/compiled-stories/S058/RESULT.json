@@ -1,0 +1,30 @@
+{
+  "id": "S058",
+  "segments": 44,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 144.29333333333332,
+  "first_failures": [
+    {
+      "source_start": 149,
+      "source_end": 241,
+      "text": "and shone so brightly and burned so fiercely that the people on earth could not endure them.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    },
+    {
+      "source_start": 353,
+      "source_end": 443,
+      "text": "Hou I also had a horse which ran so swiftly that even the wind could not catch up with it.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 1290,
+      "source_end": 1383,
+      "text": "Beside it stood a cassia tree which blossomed and gave forth a fragrance filling all the air.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    }
+  ]
+}

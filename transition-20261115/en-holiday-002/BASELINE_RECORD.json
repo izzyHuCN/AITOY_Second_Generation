@@ -1,0 +1,10 @@
+{
+  "task": "EN-HOLIDAY-002",
+  "reason": "User requests audible open/close feedback",
+  "previous143_manifest_sha256": "c36658dd7ec3a978c1751958aadb5fc29c2784f4f3e162bad45fce90b5c4c05e",
+  "143_verified_before": true,
+  "snapshotted_files": 143,
+  "snapshot": "baseline-143",
+  "old_frozen_manifests_and_task_unchanged": true,
+  "native_DLL_to_remain_unchanged": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+}

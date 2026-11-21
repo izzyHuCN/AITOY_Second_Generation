@@ -1,0 +1,377 @@
+{
+  "attachment_sha256": "43458cea3b45ce4d920519314bd7d2a6c5876db3d47689e53fcb6738b7940918",
+  "user_live_events": [
+    {
+      "event": "actual_microphone_asr",
+      "transcript": "hello tell me gristmas storiog",
+      "sequence": 53
+    },
+    {
+      "event": "decision",
+      "transcript": "hello tell me gristmas storiog",
+      "action": "speak",
+      "text": "I do not know that yet. We can try a holiday question.",
+      "decision": "fallback.knowledge",
+      "sequence": 54
+    },
+    {
+      "event": "actual_microphone_asr",
+      "transcript": "tam me a stary",
+      "sequence": 66
+    },
+    {
+      "event": "decision",
+      "transcript": "tam me a stary",
+      "action": "speak",
+      "text": "That is outside my small library. You can choose a story instead.",
+      "decision": "fallback.knowledge",
+      "sequence": 67
+    }
+  ],
+  "text_replay_not_ASR_accuracy_test": [
+    {
+      "text": "hello tell me gristmas storiog",
+      "result": {
+        "action": "speak",
+        "text": "I do not have that answer. We can talk about a holiday.",
+        "segments": [
+          {
+            "text": "I do not have that answer.",
+            "source_start": 0,
+            "source_end": 26,
+            "sha256": "7d1d992d2b56cff17bca90a0ffd62c6b97eb909a1cf4708b4cda4d6c0db52e58",
+            "pause_ms": 100
+          },
+          {
+            "text": "We can talk about a holiday.",
+            "source_start": 27,
+            "source_end": 55,
+            "sha256": "52dd5262b28d1f83f224d382da73eea03fa93083b33c987fc9249a639b6b40a0",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": null,
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "fallback.knowledge"
+      }
+    },
+    {
+      "text": "tam me a stary",
+      "result": {
+        "action": "speak",
+        "text": "I do not have that answer. We can talk about a holiday.",
+        "segments": [
+          {
+            "text": "I do not have that answer.",
+            "source_start": 0,
+            "source_end": 26,
+            "sha256": "7d1d992d2b56cff17bca90a0ffd62c6b97eb909a1cf4708b4cda4d6c0db52e58",
+            "pause_ms": 100
+          },
+          {
+            "text": "We can talk about a holiday.",
+            "source_start": 27,
+            "source_end": 55,
+            "sha256": "52dd5262b28d1f83f224d382da73eea03fa93083b33c987fc9249a639b6b40a0",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": null,
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "fallback.knowledge"
+      }
+    },
+    {
+      "text": "Can you tell me a story?",
+      "result": {
+        "action": "story",
+        "text": "The Fox and the Tiger",
+        "story_id": "S054",
+        "segments": [
+          {
+            "text": "One day a fox met a tiger.",
+            "source_start": 0,
+            "source_end": 26,
+            "sha256": "7c95c201a33b9976e9b7d1d74b033f6b5be0402a2fdeab478244b8d775448a2f",
+            "pause_ms": 100,
+            "number": 0,
+            "samples": 56832,
+            "duration_s": 2.368,
+            "g2p_ms": 0.03,
+            "synth_ms": 14.153,
+            "prepare_ms": 14.225499999156455,
+            "peak": 3645,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 221,
+            "phonemes": 33,
+            "rtf": 0.006007390202346476,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The tiger showed his teeth and stretched out his claws.",
+            "source_start": 27,
+            "source_end": 82,
+            "sha256": "14bd580b1c63faffb96dc8c36af360304cf1c212ec75630f8bafc1f4e6dda5af",
+            "pause_ms": 100,
+            "number": 1,
+            "samples": 78336,
+            "duration_s": 3.264,
+            "g2p_ms": 0.047,
+            "synth_ms": 19.589,
+            "prepare_ms": 19.683300000906456,
+            "peak": 2876,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 305,
+            "phonemes": 52,
+            "rtf": 0.006030422794395361,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The fox said that his own courage was greater.",
+            "source_start": 83,
+            "source_end": 129,
+            "sha256": "a7f351f88f1ff2c0113b2fd73af34e7d6d0b1048539ae598b00cd388ca9d21cc",
+            "pause_ms": 100,
+            "number": 2,
+            "samples": 71424,
+            "duration_s": 2.976,
+            "g2p_ms": 0.03,
+            "synth_ms": 19.836,
+            "prepare_ms": 19.913200001610676,
+            "peak": 3707,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 278,
+            "phonemes": 47,
+            "rtf": 0.0066912634414014365,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "He asked the tiger to walk behind him.",
+            "source_start": 130,
+            "source_end": 168,
+            "sha256": "44755dbedd6dc660390292c5bf3a4e8961b4c1f9f5dda984f6997ed9ec9449b4",
+            "pause_ms": 100,
+            "number": 3,
+            "samples": 65280,
+            "duration_s": 2.72,
+            "g2p_ms": 0.037,
+            "synth_ms": 14.771,
+            "prepare_ms": 14.85320000210777,
+            "peak": 3263,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 254,
+            "phonemes": 43,
+            "rtf": 0.005460735294892562,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "He said the people would be afraid of the fox.",
+            "source_start": 169,
+            "source_end": 215,
+            "sha256": "3b2514d546a92813882356b53d5eaed2615b289ceaf538602e26b7c8b64a47c1",
+            "pause_ms": 100,
+            "number": 4,
+            "samples": 67328,
+            "duration_s": 2.8053333333333335,
+            "g2p_ms": 0.03,
+            "synth_ms": 17.316,
+            "prepare_ms": 17.390299999533454,
+            "peak": 3382,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 262,
+            "phonemes": 47,
+            "rtf": 0.006199013783103655,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The tiger agreed to follow him along a road.",
+            "source_start": 216,
+            "source_end": 260,
+            "sha256": "f0fc78cbcb60551f4767fac5b203b21cf46e7cb98a3afad1ea2fb22cee095d68",
+            "pause_ms": 100,
+            "number": 5,
+            "samples": 71168,
+            "duration_s": 2.965333333333333,
+            "g2p_ms": 0.022,
+            "synth_ms": 18.007,
+            "prepare_ms": 18.079599998600315,
+            "peak": 2755,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 277,
+            "phonemes": 46,
+            "rtf": 0.006096987409599927,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The people saw the tiger and ran away.",
+            "source_start": 261,
+            "source_end": 299,
+            "sha256": "8ae75c0a9fb90ed53c2d067f2e7ac9b21fc34993dae2f48e04b3d0d2f2fd69ab",
+            "pause_ms": 100,
+            "number": 6,
+            "samples": 65792,
+            "duration_s": 2.7413333333333334,
+            "g2p_ms": 0.03,
+            "synth_ms": 17.302,
+            "prepare_ms": 17.380699999193894,
+            "peak": 3448,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 256,
+            "phonemes": 40,
+            "rtf": 0.006340235894647578,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The fox said the people were afraid of him.",
+            "source_start": 300,
+            "source_end": 343,
+            "sha256": "778c81e8932a6ac86a6429d620ee448a22470e563bdfa5da697282a72a63fc77",
+            "pause_ms": 100,
+            "number": 7,
+            "samples": 63232,
+            "duration_s": 2.6346666666666665,
+            "g2p_ms": 0.024,
+            "synth_ms": 14.884,
+            "prepare_ms": 14.957700001104968,
+            "peak": 3684,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 246,
+            "phonemes": 45,
+            "rtf": 0.0056772646765327565,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The tiger believed the fox and ran away too.",
+            "source_start": 344,
+            "source_end": 388,
+            "sha256": "4965e676ad430c38f817e41a4ea7edb5cf8111d93f6016811b55e563fe30db08",
+            "pause_ms": 100,
+            "number": 8,
+            "samples": 76032,
+            "duration_s": 3.168,
+            "g2p_ms": 0.031,
+            "synth_ms": 18.692,
+            "prepare_ms": 18.77710000189836,
+            "peak": 3687,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 296,
+            "phonemes": 47,
+            "rtf": 0.005927114899589129,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "But the people had really been afraid of the tiger.",
+            "source_start": 389,
+            "source_end": 440,
+            "sha256": "5986e098d572dc39cf7fa2d198ccb5fb5abf82f891609f1ec64e4fca9b3dc216",
+            "pause_ms": 100,
+            "number": 9,
+            "samples": 73216,
+            "duration_s": 3.050666666666667,
+            "g2p_ms": 0.03,
+            "synth_ms": 18.106,
+            "prepare_ms": 18.18490000005113,
+            "peak": 3206,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 285,
+            "phonemes": 52,
+            "rtf": 0.005960959353163613,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          },
+          {
+            "text": "The fox had borrowed the tiger's power.",
+            "source_start": 441,
+            "source_end": 480,
+            "sha256": "749dd868c78f4faad964330ae8f18ab52b479d896c9aef536bb8294b3d9f9f0d",
+            "pause_ms": 100,
+            "number": 10,
+            "samples": 61952,
+            "duration_s": 2.5813333333333333,
+            "g2p_ms": 0.034,
+            "synth_ms": 13.874,
+            "prepare_ms": 13.953599998785648,
+            "peak": 2849,
+            "clipped_samples": 0,
+            "arena_peak": 84208,
+            "callbacks": 241,
+            "phonemes": 39,
+            "rtf": 0.005405578511926259,
+            "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+            "pcm_slot_bytes": 262144
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": "story",
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": "S054"
+        },
+        "source": "common/stories/S054.txt",
+        "explicit_title": false
+      }
+    },
+    {
+      "text": "Tell me a Christmas story",
+      "result": {
+        "action": "speak",
+        "text": "You have heard the other stories in this group. You can ask for a title to hear it again.",
+        "segments": [
+          {
+            "text": "You have heard the other stories in this group.",
+            "source_start": 0,
+            "source_end": 47,
+            "sha256": "45a940ba4fa3bb29b1afcc0706228226ff5034a1ee57f8ad6dfe7c4890bca3ce",
+            "pause_ms": 100
+          },
+          {
+            "text": "You can ask for a title to hear it again.",
+            "source_start": 48,
+            "source_end": 89,
+            "sha256": "95c64fe3eb98b345e56fa66608aa7cd64a7ebdbaeec5ed297f96cf8742910ce7",
+            "pause_ms": 100
+          }
+        ],
+        "state": {
+          "holiday": null,
+          "topic": null,
+          "facet": 0,
+          "pending_choice": null,
+          "last_story": null
+        },
+        "decision": "stories.exhausted"
+      }
+    }
+  ],
+  "frozen204_before_mismatches": []
+}

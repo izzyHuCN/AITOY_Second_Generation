@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-11-15T16:29:36.335521+08:00",
+  "direction": "BabyTalk English offline PC demo",
+  "archive_repository": "izzyHuCN/aitoy-archive",
+  "archive_private": true,
+  "archive_tag": "second-generation-zh-20261115-v1",
+  "archive_release_url": "https://github.com/izzyHuCN/aitoy-archive/releases/tag/second-generation-zh-20261115-v1",
+  "source_files": 5341,
+  "source_bytes": 4656545507,
+  "archive_volumes": 4,
+  "compressed_bytes": 1816219699,
+  "archive_uploaded": true,
+  "archive_remote_verified": true,
+  "legacy_source_deleted": true,
+  "board_tested": false,
+  "human_trial_accepted": false,
+  "human_trial_state": "first_live_failed_voice_wake_gate; diagnostic repair and retest pending",
+  "legacy_venv_rebuild": {
+    "sg-retrieval-006": "Python 3.12.10; _rebuild/sg-retrieval-006-requirements.txt",
+    "sg-voice-017-asr": "Python 3.12.10; _rebuild/sg-voice-017-asr-requirements.txt"
+  },
+  "snapshot_ledger": "archive-work/inventory.json",
+  "comments": [
+    "Exact old data/code/failed tests are archived, not reclassified as accepted.",
+    "C4 stopped at mechanical-verified/content-not-accepted.",
+    "No raw new microphone audio or new English trial logs selected for legacy archive."
+  ],
+  "archive_remote_verification": "archive-work/remote-verification.json",
+  "active_product_strategy": "EN-HOLIDAY-001",
+  "active_contract": "IMPLEMENTATION_ORDER.md",
+  "legacy_holiday_reuse_record": "holiday-v1/REUSE_AND_CONTENT_REVIEW.md",
+  "cleanup_state": "complete_remote_verified_new_runtime_independent_and_post_delete_retested",
+  "legacy_deleted_logical_bytes": 5631717653,
+  "temporary_archive_and_copy_deleted_logical_bytes": 4822806576,
+  "cleanup_receipt": "holiday-v1/legacy-cleanup-receipt.json",
+  "temporary_cleanup_receipt": "holiday-v1/archive-temp-cleanup-receipt.json",
+  "new_runtime_independence": "holiday-v1/runtime-independent-review.json",
+  "archive_restore_instructions": "ARCHIVE_LOCATION_AND_RESTORE.md"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "S057",
+  "segments": 1076,
+  "failed_clauses": 58,
+  "full_text_coverage": false,
+  "native_seconds": 3641.306666666667,
+  "first_failures": [
+    {
+      "source_start": 27,
+      "source_end": 118,
+      "text": "in the midst of the Great Sea there is an island called the Mountain of Flowers and Fruits.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 557,
+      "source_end": 666,
+      "text": "and two streams of golden radiance broke from his eyes which shot up to the highest of the castles of heaven,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 108
+    },
+    {
+      "source_start": 843,
+      "source_end": 952,
+      "text": "\"The rays shine from the eyes of the stone ape who was hatched out of the egg which came from the magic rock.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 102
+    }
+  ]
+}

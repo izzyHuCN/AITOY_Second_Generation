@@ -1,0 +1,30 @@
+{
+  "id": "S049",
+  "segments": 127,
+  "failed_clauses": 4,
+  "full_text_coverage": false,
+  "native_seconds": 408.61466666666666,
+  "first_failures": [
+    {
+      "source_start": 432,
+      "source_end": 570,
+      "text": "and the leaves on the hazel bushes were golden and green--Nutkin and Twinkleberry and all the other little squirrels came out of the wood,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 137
+    },
+    {
+      "source_start": 2538,
+      "source_end": 2633,
+      "text": "But Nutkin gathered oak-apples--yellow and scarlet--and sat upon a beech-stump playing marbles,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 4811,
+      "source_end": 4905,
+      "text": "they brought a new-laid _egg_ in a little rush basket as a last parting present for Old Brown.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    }
+  ]
+}

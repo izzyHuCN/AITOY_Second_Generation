@@ -1,0 +1,393 @@
+{
+  "events": [
+    {
+      "event": "ready",
+      "contract": "EN-HOLIDAY-002",
+      "wake_required": false,
+      "selected_card": "christmas",
+      "card_root": "C:\\AITOY_NEW\\Second_Generation\\production_library\\prototype-card-002",
+      "card_usage": "private_engineering_sample",
+      "buttons": "Music short=start/next,long=stop;Talk long=on/off with voice notices,short=interrupt/submit",
+      "pcm_pool_bytes": 786432,
+      "raw_recording_saved": false
+    },
+    {
+      "event": "button_event",
+      "event_name": "MusicShort",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release",
+        [
+          "play_music",
+          0
+        ]
+      ],
+      "state": {
+        "mode": "music",
+        "talk": false,
+        "generation": 1,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "event": "music_started",
+      "generation": 1,
+      "title": "1"
+    },
+    {
+      "event": "playback_primed",
+      "generation": 1,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 47.0000000022992
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 0,
+      "samples": 120000,
+      "deadline": 23183.718,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 5.0
+    },
+    {
+      "event": "segment_playing",
+      "generation": 1,
+      "segment": 1,
+      "samples": 120000,
+      "deadline": 23183.718,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 1,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 5.0
+    },
+    {
+      "event": "button_event",
+      "event_name": "MusicLong",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release"
+      ],
+      "state": {
+        "mode": "idle",
+        "talk": false,
+        "generation": 2,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.3829000015684869
+    },
+    {
+      "event": "button_event",
+      "event_name": "TalkLong",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release",
+        "listen"
+      ],
+      "state": {
+        "mode": "opening",
+        "talk": true,
+        "generation": 3,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.15560000247205608
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.03060000017285347
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 1,
+      "played_segments": 2,
+      "cancelled": true,
+      "failure": null
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 1,
+      "flush_call_ms": 0.023100001271814108
+    },
+    {
+      "event": "talk_notice_started",
+      "generation": 3,
+      "role": "open",
+      "text": "Hello! I am ready to chat.",
+      "voice": "en_us_e12nano",
+      "microphone_open": false
+    },
+    {
+      "event": "segment_ready",
+      "generation": 3,
+      "segment": 0,
+      "ready_slots": 1,
+      "ready_s": 1.2733333333333334,
+      "read_and_prepare_ms": 6.8771999976888765,
+      "samples": 28160,
+      "duration_s": 1.1733333333333333,
+      "g2p_ms": 0.024,
+      "synth_ms": 6.551,
+      "prepare_ms": 6.657500001892913,
+      "peak": 2732,
+      "clipped_samples": 0,
+      "arena_peak": 70576,
+      "callbacks": 109,
+      "phonemes": 8,
+      "rtf": 0.00567400568343146,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_ready",
+      "generation": 3,
+      "segment": 1,
+      "ready_slots": 2,
+      "ready_s": 3.144,
+      "read_and_prepare_ms": 10.577699998975731,
+      "samples": 42496,
+      "duration_s": 1.7706666666666666,
+      "g2p_ms": 0.014,
+      "synth_ms": 10.395,
+      "prepare_ms": 10.475200000655605,
+      "peak": 2802,
+      "clipped_samples": 0,
+      "arena_peak": 81328,
+      "callbacks": 165,
+      "phonemes": 22,
+      "rtf": 0.005915963855791946,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "playback_primed",
+      "generation": 3,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 14.999999999417923
+    },
+    {
+      "event": "segment_playing",
+      "generation": 3,
+      "segment": 0,
+      "samples": 30560,
+      "deadline": 23180.038333333334,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 3,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.2733333333333334
+    },
+    {
+      "event": "segment_playing",
+      "generation": 3,
+      "segment": 1,
+      "samples": 44896,
+      "deadline": 23180.635666666665,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 3,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.8706666666666667
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 3,
+      "played_segments": 2,
+      "cancelled": false,
+      "failure": null
+    },
+    {
+      "event": "talk_notice_finished",
+      "generation": 3,
+      "role": "open",
+      "text": "Hello! I am ready to chat."
+    },
+    {
+      "event": "listening",
+      "generation": 3,
+      "state": {
+        "mode": "listening",
+        "talk": true,
+        "generation": 3,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "event": "button_event",
+      "event_name": "TalkLong",
+      "effects": [
+        "flush_output",
+        "cancel_generation",
+        "clear_queue",
+        "wait_compute_release"
+      ],
+      "state": {
+        "mode": "closing",
+        "talk": false,
+        "generation": 4,
+        "track": 0,
+        "context": {}
+      }
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 3,
+      "flush_call_ms": 0.01080000220099464
+    },
+    {
+      "event": "recording_finished",
+      "generation": 3,
+      "reason": "cancelled",
+      "samples": 0
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 3,
+      "flush_call_ms": 0.0015000005078036338
+    },
+    {
+      "event": "talk_notice_started",
+      "generation": 4,
+      "role": "close",
+      "text": "Goodbye! Talk to you next time.",
+      "voice": "en_us_e12nano",
+      "microphone_open": false
+    },
+    {
+      "event": "segment_ready",
+      "generation": 4,
+      "segment": 0,
+      "ready_slots": 1,
+      "ready_s": 1.3693333333333333,
+      "read_and_prepare_ms": 6.822399998782203,
+      "samples": 30464,
+      "duration_s": 1.2693333333333334,
+      "g2p_ms": 0.024,
+      "synth_ms": 6.714,
+      "prepare_ms": 6.775099998776568,
+      "peak": 3159,
+      "clipped_samples": 0,
+      "arena_peak": 72304,
+      "callbacks": 118,
+      "phonemes": 10,
+      "rtf": 0.005337526259540363,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "segment_ready",
+      "generation": 4,
+      "segment": 1,
+      "ready_slots": 2,
+      "ready_s": 3.293333333333333,
+      "read_and_prepare_ms": 10.648499999660999,
+      "samples": 43776,
+      "duration_s": 1.824,
+      "g2p_ms": 0.036,
+      "synth_ms": 10.549,
+      "prepare_ms": 10.616199997457443,
+      "peak": 2625,
+      "clipped_samples": 0,
+      "arena_peak": 82288,
+      "callbacks": 170,
+      "phonemes": 25,
+      "rtf": 0.005820285086325352,
+      "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+      "pcm_slot_bytes": 262144
+    },
+    {
+      "event": "playback_primed",
+      "generation": 4,
+      "ready_slots": 2,
+      "first_ready_latency_ms": 15.99999999962165
+    },
+    {
+      "event": "segment_playing",
+      "generation": 4,
+      "segment": 0,
+      "samples": 32864,
+      "deadline": 23180.197333333334,
+      "ready_slots": 1
+    },
+    {
+      "event": "segment_played",
+      "generation": 4,
+      "segment": 0,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.3693333333333333
+    },
+    {
+      "event": "segment_playing",
+      "generation": 4,
+      "segment": 1,
+      "samples": 46176,
+      "deadline": 23180.752,
+      "ready_slots": 0
+    },
+    {
+      "event": "segment_played",
+      "generation": 4,
+      "segment": 1,
+      "play_wall_s": 0.0,
+      "nominal_s": 1.924
+    },
+    {
+      "event": "pipeline_finished",
+      "generation": 4,
+      "played_segments": 2,
+      "cancelled": false,
+      "failure": null
+    },
+    {
+      "event": "talk_notice_finished",
+      "generation": 4,
+      "role": "close",
+      "text": "Goodbye! Talk to you next time."
+    },
+    {
+      "event": "cancel_requested",
+      "generation": 4,
+      "flush_call_ms": 0.01849999898695387
+    },
+    {
+      "event": "closed",
+      "audio_released": true
+    }
+  ],
+  "devices": "checksum sink + fake blocking microphone",
+  "real_native_used": true,
+  "released": true
+}

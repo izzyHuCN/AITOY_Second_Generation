@@ -1,0 +1,7 @@
+{
+  "operation": "Attempt reuse of old frozen independent script with new batch output",
+  "reason": "Old output scope guard correctly rejects EN-HOLIDAY-002 directory",
+  "log": "regression/command-1.log",
+  "algorithm_failure": false,
+  "resolution": "Copy original4probes byte-for-byte to new batch;new batch output guard only;do not edit old frozen script/expectations"
+}

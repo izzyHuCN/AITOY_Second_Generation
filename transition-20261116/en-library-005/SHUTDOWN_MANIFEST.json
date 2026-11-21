@@ -1,0 +1,36 @@
+{
+  "files": {
+    "transition-20261116/en-library-005/SHUTDOWN_CHECKPOINT.json": {
+      "bytes": 3640,
+      "sha256": "e66a2c524afd5c937c799aff46a9e9def6fd43b5c34b0993c8aa7f3462408d64"
+    },
+    "transition-20261116/en-library-005/NEXT_ENGINEERING_STEPS.json": {
+      "bytes": 755,
+      "sha256": "4528c123dca6b073228cb32f0ec1fc17b373209ed7035eb8ef4f0e0715eaeddf"
+    },
+    "transition-20261116/en-library-005/FINAL_CHECKPOINT.json": {
+      "bytes": 13914,
+      "sha256": "9a5aefc957948914fde27674b146eb6c41b7d5ebee47a589108b203da501320f"
+    },
+    "transition-20261116/en-library-005/full-native-check/CHECKPOINT.json": {
+      "bytes": 80,
+      "sha256": "beba46842a342c28a3b0c63b6e35fc7e40e6d6ac4b24f1dce4857a7abb0156a3"
+    },
+    "transition-20261116/en-library-005/full-native-check/INPUTS.json": {
+      "bytes": 34693,
+      "sha256": "b9a911d842d663ef7b6bd457540c3913927258889d2adfd3f06b474405d58d1e"
+    },
+    "transition-20261116/en-library-005/full-native-check/PAUSED.json": {
+      "bytes": 954,
+      "sha256": "aacd4c85b0b05c93a58db585023960b41253990535eb56a39ad1d96f4b81fffd"
+    },
+    "transition-20261116/en-library-005/dialogue-check-002/RESULT.json": {
+      "bytes": 403,
+      "sha256": "0c8e02b691e979a21267f0b4381a837449ea0dc637ea3f701b9f4272bd2ccce0"
+    },
+    "transition-20261116/en-library-005/legacy-regressions/RESULT.json": {
+      "bytes": 1284,
+      "sha256": "4c134df71193d1b8603646322f3bdfbbae38aa802146d83087588bc46ff0703d"
+    }
+  }
+}

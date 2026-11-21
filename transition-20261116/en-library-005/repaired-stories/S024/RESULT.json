@@ -1,0 +1,16 @@
+{
+  "id": "S024",
+  "segments": 27,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 84.59866666666667,
+  "first_failures": [
+    {
+      "source_start": 651,
+      "source_end": 738,
+      "text": "and showed him into a larder containing flour and oatmeal and figs and honey and dates.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 91
+    }
+  ]
+}

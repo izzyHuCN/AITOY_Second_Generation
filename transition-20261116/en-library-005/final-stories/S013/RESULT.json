@@ -1,0 +1,9 @@
+{
+  "id": "S013",
+  "segments": 253,
+  "failed_clauses": 0,
+  "full_text_coverage": true,
+  "native_seconds": 853.876,
+  "layout_only_omissions": 0,
+  "first_failures": []
+}

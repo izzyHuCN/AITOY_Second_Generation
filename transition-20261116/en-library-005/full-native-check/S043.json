@@ -1,0 +1,12 @@
+{
+  "id": "S043",
+  "segments": 206,
+  "samples": 17103000,
+  "nominal_s": 712.625,
+  "PCM_stream_SHA256": "b7d5ca259f34e748eec332a21d782e8bfcbb387880c47ba7adcc411a49cb606c",
+  "wall_s": 7.030017500001122,
+  "every_segment_PCM_identical_to_preflight": true,
+  "streamed_source": true,
+  "bounded_recent_record_count": 16,
+  "all_slots_returned": true
+}

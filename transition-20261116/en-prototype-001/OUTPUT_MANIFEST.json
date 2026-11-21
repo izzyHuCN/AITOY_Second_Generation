@@ -1,0 +1,412 @@
+{
+  "files": {
+    "ACTUAL_AUDIO_ACQUISITION.json": {
+      "bytes": 2096,
+      "sha256": "861ddf5d44368ed73999ab9e4f1f25504eff605c14c6c8871b1312b40444ce80"
+    },
+    "BASELINE.json": {
+      "bytes": 300,
+      "sha256": "4548dd5ba429a0016601d10cedf9ca233a720cef3ae7b5deea4855afa3324072"
+    },
+    "CARD_BUILD_RESULT.json": {
+      "bytes": 1115,
+      "sha256": "3ebf932ccf878082c499089526cdaf2f3d4b9136e4496f7ebb66d39d42e3d5a8"
+    },
+    "CC_SOURCE_PAGE_CHECK.json": {
+      "bytes": 464,
+      "sha256": "cc2ffa81111ef53228c0ea4847ea08ee5124dbec00ccdef1fae4cc7438c58434"
+    },
+    "CODEX_REVIEW.json": {
+      "bytes": 1012,
+      "sha256": "439b88f2980f55c8a2473a63aebdf5fedf9dd26c50a367b9cfa4b3f7b7c4ddf7"
+    },
+    "EXPECTED_004_DELTAS.json": {
+      "bytes": 247,
+      "sha256": "6f128109e1e302c96ea4845ad4308162d4d62e8bf76a24bf85554ae4c4ab285a"
+    },
+    "FROZEN.json": {
+      "bytes": 34515,
+      "sha256": "fbe1ca1bd38f809aa821bed03917ab268525e4841667666db86d120c43ffb580"
+    },
+    "FROZEN_004_ORIGINAL.json": {
+      "bytes": 24351,
+      "sha256": "bcfe11051435fcbdb6dd281830989a4807d223785c2fb5a246a61bed94e5ab70"
+    },
+    "HARNESS_TASK_EN_OFFICIAL_MEDIA_ACQUIRE_001.md": {
+      "bytes": 5263,
+      "sha256": "a1452a4668a61ff2e9e1c7a79fd3ebdc58bc59a8fe61d3de76b2c0975cb4d576"
+    },
+    "IMPLEMENTATION_ORDER.json": {
+      "bytes": 882,
+      "sha256": "16ad5b8a2e9f9f9489fe817d94e447390a14616b9ca75c9177414fd0c6e93acf"
+    },
+    "M055-decode.log": {
+      "bytes": 1080,
+      "sha256": "ddd008d7e8a22c724d9dbd82995d775a9499d577e57e8b4aed0728dab64491f1"
+    },
+    "M056-decode.log": {
+      "bytes": 1081,
+      "sha256": "8cf90ce55ca678535430c22ea18797f9feb70ff1c50f4aa99a2c6bbe9804a11c"
+    },
+    "MEDIA_ACQUISITION_QUEUE_079.json": {
+      "bytes": 46464,
+      "sha256": "41b4adcd5224cc4a83dcafc2355e0ad9e87718941c4231042580a773cc1d9a03"
+    },
+    "MEDIA_DISPATCH_STATUS.json": {
+      "bytes": 396,
+      "sha256": "25197a51f6911dcf8463493e54faf3dcf716621d15a1f7fa57f28180167df6c3"
+    },
+    "MEDIA_TASK_FREEZE.json": {
+      "bytes": 1008,
+      "sha256": "1a206e2f2048c30471c9b06f6ff239317b91330f3aa958be7794415355b0d635"
+    },
+    "SELECTED_PUBLIC_CC_RESOURCES.json": {
+      "bytes": 616,
+      "sha256": "174b10515bd92432d7a8a254900dd1695d27ba0db5af0c6742bcd11f8251214e"
+    },
+    "STORY_FIRST_FAILURE.json": {
+      "bytes": 214,
+      "sha256": "80cdc08534ce87a3fce72721962c805baedea085ac60cd730da26114006dd72c"
+    },
+    "样品进展与操作.md": {
+      "bytes": 3392,
+      "sha256": "1d619dd2442e74ecb199018d8d1fdf376c39239c2cbda14e27cfa154f2079245"
+    },
+    "baseline-004/holiday_app.py": {
+      "bytes": 4667,
+      "sha256": "20df408636cd9dc3a685d83af1b6069fd74ad6e4f015c2486994ec7e87fec70d"
+    },
+    "baseline-004/holiday_dialogue.py": {
+      "bytes": 10594,
+      "sha256": "fbe54a6a436fb903708c81ca919d820ee7d1a9dbbf18026a5405650f4e6cfa9c"
+    },
+    "baseline-004/holiday_runtime.py": {
+      "bytes": 8432,
+      "sha256": "e8b959a19bed8b9c1c1f19a42a4db5557b5377898a6456871e0e3a8573187a0d"
+    },
+    "baseline-004/run.ps1": {
+      "bytes": 1302,
+      "sha256": "c4f3b073834df0230ab1aae46525c55a7af39eaf76f402a857b2ddf13086a559"
+    },
+    "checks-001/DONE.json": {
+      "bytes": 1813,
+      "sha256": "3faa42ed0c67246585ac079dfb4330929cd7e846f1d15bddd46402d26f51774f"
+    },
+    "checks-001/EN-HOLIDAY-001-check-output.txt": {
+      "bytes": 2300,
+      "sha256": "516064becee609f505e7af83a76c348cd4bc776d3b15c87cbd1901e44c32255b"
+    },
+    "checks-001/EN-HOLIDAY-001-check-status.json": {
+      "bytes": 226,
+      "sha256": "111f3dd658c8a9d24ab75195e5493a764f5b6efca8c6bd87b0f383c2c8f43f8a"
+    },
+    "checks-001/EN-HOLIDAY-001-checks.json": {
+      "bytes": 5335,
+      "sha256": "53aea407deb1e5b9fda470a25eae9401b555f400bbc2e8dd1cbdadb55eb5cd4e"
+    },
+    "checks-001/IMPORT_CHECKS.json": {
+      "bytes": 298,
+      "sha256": "55cece74a476e2174ee30d662c2320db9d74ac2b34664c9b2f1dab9d05875c72"
+    },
+    "checks-001/NATIVE_SAMPLE.json": {
+      "bytes": 1304,
+      "sha256": "77fafdf999db935af50353f202313d5d64f68d64fa5f4b98da852915e888892f"
+    },
+    "checks-001/OWNER_SAMPLE.json": {
+      "bytes": 9679,
+      "sha256": "25513f6bdaf64ef4b0534d4fbe661a893db4fd792b1d521d20f0d777a372262f"
+    },
+    "checks-001/regression-1.log": {
+      "bytes": 1832,
+      "sha256": "661164dfdb8e88b27eceef84fd41ae074256e292e2028c4f14e315e9c480ee08"
+    },
+    "checks-001/regression-2.log": {
+      "bytes": 1724,
+      "sha256": "bab1b15d8d013aea12f5ddd41c2eee1db4236deffb80c5cf64c4eac97fd2f605"
+    },
+    "checks-001/regression-3.log": {
+      "bytes": 2302,
+      "sha256": "093156e90e0b86017b06ed5fa20c763ea4466df6f8fb2bbd78dd68da178bddf0"
+    },
+    "checks-001/regression-4.log": {
+      "bytes": 888,
+      "sha256": "cc69b12fbfa1cf854ad92ae01de6afe650808abe387c14f591d3d6678501e28d"
+    },
+    "checks-001/talk-notices-output.txt": {
+      "bytes": 1722,
+      "sha256": "1efadc49014c01fb173cce80e895ca9658f4ae57e02524b5da1da38926b59473"
+    },
+    "checks-001/talk-notices-result.json": {
+      "bytes": 1488,
+      "sha256": "034622af8009730572b2e4ab6ab466de2b6ad89236d5e86a538a46a87d404b64"
+    },
+    "checks-001/threaded-log-fixture-aa8f5a312d954811bce6e0565e7ddd3b.jsonl": {
+      "bytes": 33812,
+      "sha256": "13d97c990915b9b46edae37eb805de58486190869e6962e150a0da0e4237579c"
+    },
+    "checks-001/ui-hold-output.txt": {
+      "bytes": 1830,
+      "sha256": "da12633cc6633485467d84c1fbf8ba0560b6e88f0496d511dbe45f56394e1472"
+    },
+    "checks-001/ui-hold-result.json": {
+      "bytes": 455,
+      "sha256": "f733d995b08353f25928755e91d3fdcee84938a661030b2c55544012a583b75b"
+    },
+    "checks-001/isolated-004-regression/RESULT.json": {
+      "bytes": 1399,
+      "sha256": "30899cab783a44961fc2bd2a69f362e075d094c34ab050d6bfcc9f4a19f7d48d"
+    },
+    "checks-001/isolated-004-regression/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checks-001/isolated-004-regression/stdout.txt": {
+      "bytes": 886,
+      "sha256": "ee691298f3535a1e60479cd518366a805ebdb1398f32e75e4ec2df0b4c100248"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/bounded_tts.py": {
+      "bytes": 1941,
+      "sha256": "ff08b6902d49a954f1920bf9aff964571711c62e8e7dd1c3e01c681eb7f3e076"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/button_settings.py": {
+      "bytes": 104,
+      "sha256": "b82ef844a6ee6979ad8a300302aad53d51bfdbf8c2b1ac6fc7191d109b9cda14"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/content_preflight.py": {
+      "bytes": 2396,
+      "sha256": "7fc567a1262b96e3c926b2a77ba3b6e3f3e3ed8d986bf6c9840369fc3a6fd7c6"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/engines.py": {
+      "bytes": 4822,
+      "sha256": "099e6f1c29ad09f1bbfc717046372361d28d9e1c6113f0ae28e7c9c828c30734"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/event_log.py": {
+      "bytes": 1705,
+      "sha256": "822b3ed435f6cd8aa4a8d5fe54f785796fb5e66d98baff2d5dc82e901b1de1e9"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_app.py": {
+      "bytes": 4999,
+      "sha256": "1ceb9d28f138b3d6bceeff12f0c6f71586bccf79baeebd3a23d11199dc5a3d49"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_audio.py": {
+      "bytes": 4687,
+      "sha256": "946452176dded4b6b32b442a34feaa9449cc83e8659ab1d02866d4ad09ba9c1d"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_cards.py": {
+      "bytes": 1941,
+      "sha256": "13463ce8d042072cb1fa824e3a13d3b6d7c7612f64db1521e383ab57ba72a34c"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_controls.py": {
+      "bytes": 3172,
+      "sha256": "9f8c2cac2afade3a00b5646b9a19b4530618c92167709aad21b8c9716a2163e8"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_dialogue.py": {
+      "bytes": 10663,
+      "sha256": "d3b6e22bbf5188b6d5df9196f2369e2ab56bf0244bedc0b99dbc6bd671ffc572"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/holiday_runtime.py": {
+      "bytes": 8653,
+      "sha256": "d3cae1c3b79018b6ff7a98a29fe87986afe8723c2015544cbb3bf0df5edaa33d"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/RESULT.json": {
+      "bytes": 1399,
+      "sha256": "30899cab783a44961fc2bd2a69f362e075d094c34ab050d6bfcc9f4a19f7d48d"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/router.py": {
+      "bytes": 9556,
+      "sha256": "c353cdfc74f81c66321e18526c91337e5689b5a96f1cf13a126b2d79cf829172"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/runtime_lock.py": {
+      "bytes": 841,
+      "sha256": "8b30c5fb7b9e0822cef05087b2fd655c981e9b79bed3ea6e5d31c504cdaf6f5d"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/speech_pipeline.py": {
+      "bytes": 8176,
+      "sha256": "db9d23ac497e01fab027904528508045cc60ab620301b6dbde7acda55568e5aa"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/ui_interaction.py": {
+      "bytes": 7437,
+      "sha256": "a53dacc15cf20138e1c3c6f566d8157a4fd3120cf0341cc9edeee20787dc9aaf"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/build/babytalk_host.dll": {
+      "bytes": 2042368,
+      "sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/models/citrinet256_int4.mmrt": {
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/christmas/dialogue.json": {
+      "bytes": 46908,
+      "sha256": "7bae0569cfb4af4164f4c50ca56e91b44a30328f50f3eb66eecbd57eaca74bba"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/christmas/manifest.json": {
+      "bytes": 4734,
+      "sha256": "549e9653cc2388ea3ce93b7a1f4663043a7d95111b5b890b082a09160638e6f2"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/catalog.json": {
+      "bytes": 2451,
+      "sha256": "b804dc266156ba6a03273c967018a471bc775ee374c935e9d6a8276001e3c9a7"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/halloween/dialogue.json": {
+      "bytes": 46824,
+      "sha256": "e48ed194b7459ba136b4f6376efdabd2b4e247ab857278c95ff9aeeb48a3ac6f"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/halloween/manifest.json": {
+      "bytes": 4734,
+      "sha256": "324305b064de9425a53a452781c782cf97bcd66bb308fd1b800b28db34ae9ebb"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/music/pumpkin_garden.mp3": {
+      "bytes": 2744108,
+      "sha256": "f79355e01e6f8e12013b6484f1022f2b010892ca6d0fb85bfec597683c8d0169"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/music/SCORES_AND_SOURCES.json": {
+      "bytes": 44396,
+      "sha256": "87d46725d79b2b715135a743aa5b57c485684783e0856ae41cace263e3c65d5d"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/music/snowlight_parade.mp3": {
+      "bytes": 3073196,
+      "sha256": "844efd81285e2b3efc071a069399bbcd64a25822e33fcf7ffa6973a25fb6b797"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/index.json": {
+      "bytes": 8202,
+      "sha256": "15b0dc942f09367277bc727d6f114e5d12393f78ea6b5bc54c1a7a0fcd5a9dd6"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/questions.json": {
+      "bytes": 3935,
+      "sha256": "8063b7fafec603314946b4fc1659c3c84f5257e50437a63744b514cf4d5d7693"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/blue_scarf.segments.json": {
+      "bytes": 18024,
+      "sha256": "3fab50b8285205d4ed75eeb4ef72d34b86f6c249de5e390500a6c97f67065162"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/blue_scarf.txt": {
+      "bytes": 1296,
+      "sha256": "d1b6199d0b93e266d0072e5781b52fd534639b427d8fc3624a491c4853a38af3"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/kind_pumpkin.segments.json": {
+      "bytes": 18044,
+      "sha256": "c529591726ce5355890e01cbf6247f9a3ab3d4f6329742085bffa5b7298968ce"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/kind_pumpkin.txt": {
+      "bytes": 1324,
+      "sha256": "3dfece77975eea6fdcb46d6f6985d487e256668f282d700fbbd4593d4df8aa33"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/lantern_path.segments.json": {
+      "bytes": 192354,
+      "sha256": "2fdae0d5480c9c33411ff90eb1ecfd383af722f45a786acb142bb4b49c6dad1a"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/lantern_path.txt": {
+      "bytes": 14355,
+      "sha256": "0848dfc3a6e5f4e10aeb5183012d85d3b39b749031bd4d6491ce61cbdefff589"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/owl_bridge.segments.json": {
+      "bytes": 17285,
+      "sha256": "db3d009819851ca58927cd4f70367c32a5812cfb9faa696009bf42b8eb5b3e71"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/stories/owl_bridge.txt": {
+      "bytes": 1266,
+      "sha256": "e2c3f609d49dfa8e715934a6526582ed2f2d98dbe8828b045144919f22434410"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/system/talk_prompts.json": {
+      "bytes": 3505,
+      "sha256": "e8abe84650ff42dbf1ae0589c79f4029ab78788c4cd694f9b08a709072f7095f"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/animals/bee.txt": {
+      "bytes": 85,
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/animals/penguin.txt": {
+      "bytes": 66,
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/animals/spider.txt": {
+      "bytes": 51,
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/animals/whale.txt": {
+      "bytes": 69,
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/everyday/day.txt": {
+      "bytes": 48,
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/everyday/food.txt": {
+      "bytes": 55,
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/everyday/help.txt": {
+      "bytes": 62,
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/everyday/weather.txt": {
+      "bytes": 85,
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/feelings/angry.txt": {
+      "bytes": 75,
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/feelings/happy.txt": {
+      "bytes": 42,
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/feelings/sad.txt": {
+      "bytes": 72,
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/feelings/scared.txt": {
+      "bytes": 81,
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/identity/hello.txt": {
+      "bytes": 37,
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/identity/human.txt": {
+      "bytes": 60,
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/identity/name.txt": {
+      "bytes": 46,
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/identity/thanks.txt": {
+      "bytes": 37,
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/math/add.txt": {
+      "bytes": 70,
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/math/even.txt": {
+      "bytes": 102,
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/math/multiply.txt": {
+      "bytes": 70,
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/math/zero.txt": {
+      "bytes": 52,
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/space/earth.txt": {
+      "bytes": 51,
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/space/mars.txt": {
+      "bytes": 53,
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/space/moon.txt": {
+      "bytes": 65,
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad"
+    },
+    "checks-001/isolated-004-regression/isolated-runtime/tf-card/common/qa/answers/space/sun.txt": {
+      "bytes": 59,
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00"
+    }
+  }
+}

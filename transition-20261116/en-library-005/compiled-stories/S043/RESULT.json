@@ -1,0 +1,30 @@
+{
+  "id": "S043",
+  "segments": 195,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 675.1053333333333,
+  "first_failures": [
+    {
+      "source_start": 1255,
+      "source_end": 1354,
+      "text": "that the youngest daughter began to think the master of the house not to have a beard so very blue,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 1457,
+      "source_end": 1576,
+      "text": "About a month afterwards Blue Beard told his wife that he was obliged to take a country journey for six weeks at least,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 123
+    },
+    {
+      "source_start": 3446,
+      "source_end": 3529,
+      "text": "who in the mean time no way diverted herself in looking upon all these rich things,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 84
+    }
+  ]
+}

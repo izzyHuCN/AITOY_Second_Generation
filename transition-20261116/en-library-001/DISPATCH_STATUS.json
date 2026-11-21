@@ -1,0 +1,28 @@
+{
+  "task": "EN-CLASSICS-INTAKE-001",
+  "prepared_at": "2026-11-16T10:03:54.960440+08:00",
+  "status": "receipt_received_mechanical_review_passed_with_content_holds",
+  "input_freeze_sha256": "fd7f038ebcefc1298ef5a282e9dfd25823909c87f6daeb6a0f2bf4a59d2cf2b4",
+  "source_books": 14,
+  "story_candidates": 30,
+  "music_candidates": 30,
+  "story_holiday_general": [
+    6,
+    24
+  ],
+  "music_holiday_general": [
+    6,
+    24
+  ],
+  "unique_output": "C:/AITOY_NEW/Second_Generation/harness/en-classics-intake-001",
+  "product_content_accepted": false,
+  "multivoice_firmware_complete": false,
+  "GUI_audio_serial_or_flash_used": false,
+  "review": "CODEX_INTAKE_REVIEW.json",
+  "preview": "首批经典候选清单.md",
+  "story_sources_pending": [
+    "S007",
+    "S011"
+  ],
+  "music_rights_pending_all": true
+}

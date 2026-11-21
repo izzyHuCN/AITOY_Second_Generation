@@ -1,0 +1,47 @@
+{
+  "runs": [
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_ui_hold_004.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\check_talk_notices_002.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks_004.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\AITOY_NEW\\Second_Generation\\english\\verify_ui_runtime_004.py",
+        "--output-dir",
+        "C:\\AITOY_NEW\\Second_Generation\\transition-20261116\\en-library-005\\legacy-regressions\\isolated-native"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "all_passed": true
+}

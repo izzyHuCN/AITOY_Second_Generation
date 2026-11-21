@@ -1,0 +1,30 @@
+{
+  "id": "S010",
+  "segments": 380,
+  "failed_clauses": 39,
+  "full_text_coverage": false,
+  "native_seconds": 1215.408,
+  "first_failures": [
+    {
+      "source_start": 302,
+      "source_end": 419,
+      "text": "One day the old man went to the hills as usual to cut grass and the old woman took some clothes to the river to wash.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 125
+    },
+    {
+      "source_start": 443,
+      "source_end": 556,
+      "text": "and the country was very beautiful to see in its fresh greenness as the two old people went on their way to work.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 115
+    },
+    {
+      "source_start": 913,
+      "source_end": 995,
+      "text": "The old woman at last found a nice spot by the river bank and put her basket down.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 90
+    }
+  ]
+}

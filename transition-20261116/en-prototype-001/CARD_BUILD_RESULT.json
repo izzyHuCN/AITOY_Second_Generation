@@ -1,0 +1,38 @@
+{
+  "built_at": "2026-11-16T15:18:53.677848+08:00",
+  "root": "C:\\AITOY_NEW\\Second_Generation\\production_library\\prototype-card-002",
+  "stories": [
+    {
+      "id": "S022",
+      "segments": 13,
+      "actual_nano_seconds": 35.01733333333334,
+      "prepare_seconds": 0.19891099999949802
+    },
+    {
+      "id": "S023",
+      "segments": 14,
+      "actual_nano_seconds": 36.984,
+      "prepare_seconds": 0.2122373999991396
+    },
+    {
+      "id": "S054",
+      "segments": 11,
+      "actual_nano_seconds": 32.37466666666667,
+      "prepare_seconds": 0.18739910000294913
+    },
+    {
+      "id": "S060",
+      "segments": 14,
+      "actual_nano_seconds": 40.30133333333333,
+      "prepare_seconds": 0.22602179998648353
+    }
+  ],
+  "music_files": 2,
+  "classics_replace_original_story_fixtures_in_this_sample": true,
+  "new_original_BGM_used": false,
+  "commercial_signoff_blocks_private_preflight": false,
+  "actual_audio_played": false,
+  "GUI_microphone_or_flash_used": false,
+  "human_listening_and_age_accepted": false,
+  "active_default_card_overwritten": false
+}

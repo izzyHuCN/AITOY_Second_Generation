@@ -1,0 +1,193 @@
+{
+  "id": "S036",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 5090,
+      "source_end": 5184,
+      "text_sha256": "b7d38c638a66fc59a62c10f2a1e96c340612bc5c8e1f1c928b5b5587cbf4f4db",
+      "protected_spans": [
+        [
+          3,
+          5,
+          "noun_chunk"
+        ],
+        [
+          20,
+          28,
+          "noun_chunk"
+        ],
+        [
+          34,
+          43,
+          "noun_chunk"
+        ],
+        [
+          67,
+          76,
+          "noun_chunk"
+        ],
+        [
+          90,
+          93,
+          "noun_chunk"
+        ],
+        [
+          10,
+          19,
+          "phrasal_verb"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 10,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 20,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 29,
+          "kind": "dependency_relcl"
+        },
+        {
+          "offset": 34,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 59,
+          "kind": "dependency_xcomp"
+        },
+        {
+          "offset": 67,
+          "kind": "dependency_ccomp"
+        }
+      ],
+      "tokens": [
+        [
+          "So",
+          "advmod",
+          "ADV",
+          "put"
+        ],
+        [
+          "he",
+          "nsubj",
+          "PRON",
+          "put"
+        ],
+        [
+          "had",
+          "aux",
+          "AUX",
+          "put"
+        ],
+        [
+          "put",
+          "ROOT",
+          "VERB",
+          "put"
+        ],
+        [
+          "forth",
+          "prt",
+          "ADP",
+          "put"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "decree"
+        ],
+        [
+          "decree",
+          "dobj",
+          "NOUN",
+          "put"
+        ],
+        [
+          "that",
+          "mark",
+          "PRON",
+          "be"
+        ],
+        [
+          "whosoever",
+          "nsubj",
+          "PROPN",
+          "be"
+        ],
+        [
+          "should",
+          "aux",
+          "AUX",
+          "be"
+        ],
+        [
+          "be",
+          "relcl",
+          "AUX",
+          "decree"
+        ],
+        [
+          "able",
+          "acomp",
+          "ADJ",
+          "be"
+        ],
+        [
+          "to",
+          "aux",
+          "PART",
+          "make"
+        ],
+        [
+          "make",
+          "xcomp",
+          "VERB",
+          "able"
+        ],
+        [
+          "her",
+          "poss",
+          "PRON",
+          "laugh"
+        ],
+        [
+          "laugh",
+          "nsubj",
+          "NOUN",
+          "marry"
+        ],
+        [
+          "should",
+          "aux",
+          "AUX",
+          "marry"
+        ],
+        [
+          "marry",
+          "ccomp",
+          "VERB",
+          "make"
+        ],
+        [
+          "her",
+          "dobj",
+          "PRON",
+          "marry"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "put"
+        ]
+      ]
+    }
+  ]
+}

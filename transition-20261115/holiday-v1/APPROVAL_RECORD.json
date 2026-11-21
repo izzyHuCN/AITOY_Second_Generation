@@ -1,0 +1,44 @@
+{
+  "task": "EN-HOLIDAY-001",
+  "approved": true,
+  "implementation_requested": true,
+  "user_approval_text": "好的，比准计划",
+  "implementation_request": "Please implement the plan.",
+  "market_request": {
+    "source": "C:\\Users\\26922\\Desktop\\二代.txt",
+    "snapshot": "MARKET_REQUEST_20261115.txt",
+    "bytes": 3450,
+    "sha256": "7292132e2b12d98693d438b3a653a2f98d4e4e694acf803f7826dff036f95c3c"
+  },
+  "explicit_decisions": {
+    "power_switch": "separate whole-device switch",
+    "bgm_button": "short next/start, long stop",
+    "talk_button": "long on/off, short interrupt then speak",
+    "mode_arbitration": "mutually exclusive; latest requested function wins; no auto resume",
+    "story_storage": "text with segmented actual TTS",
+    "market": "US first",
+    "age": "6-9",
+    "story_editorial": "selected age-appropriate adaptations",
+    "general_knowledge": "small reviewed subset retained",
+    "voice": "nano first; reserve SKU binding"
+  },
+  "design_defaults": {
+    "long_press_ms": 1000,
+    "debounce_ms": 30,
+    "card_min_GB": 4,
+    "compatible_card_GB": [
+      8,
+      16
+    ],
+    "capacity_envelope_music_tracks": 100,
+    "capacity_envelope_stories": 1000,
+    "capacity_envelope_is_launch_commitment": false
+  },
+  "not_accepted": [
+    "actual_child_experience",
+    "real_user20",
+    "S3_hardware",
+    "physical_TF",
+    "long_actual_audible_playback"
+  ]
+}

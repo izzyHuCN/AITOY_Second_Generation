@@ -1,0 +1,7 @@
+{
+  "kind": "concurrent_logging_with_yielding_clock",
+  "records": 160,
+  "unique_sequence_numbers": 160,
+  "pass": true,
+  "source_sha256": "822b3ed435f6cd8aa4a8d5fe54f785796fb5e66d98baff2d5dc82e901b1de1e9"
+}

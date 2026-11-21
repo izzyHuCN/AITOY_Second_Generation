@@ -1,0 +1,16 @@
+{
+  "id": "S020",
+  "segments": 170,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 549.576,
+  "first_failures": [
+    {
+      "source_start": 7484,
+      "source_end": 7573,
+      "text": "In the farthest corner of the garden was a tree quite covered with lovely white blossoms.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 89
+    }
+  ]
+}

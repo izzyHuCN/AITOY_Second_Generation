@@ -1,0 +1,161 @@
+{
+  "id": "S020",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 7484,
+      "source_end": 7573,
+      "text_sha256": "483631962766077663e947f98dfcd562773f761f7da70ca8ef5f34956bb3434f",
+      "protected_spans": [
+        [
+          3,
+          22,
+          "noun_chunk"
+        ],
+        [
+          26,
+          36,
+          "noun_chunk"
+        ],
+        [
+          41,
+          47,
+          "noun_chunk"
+        ],
+        [
+          67,
+          88,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 23,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 37,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 41,
+          "kind": "dependency_attr"
+        },
+        {
+          "offset": 48,
+          "kind": "dependency_acl"
+        },
+        {
+          "offset": 62,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "In",
+          "prep",
+          "ADP",
+          "was"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "corner"
+        ],
+        [
+          "farthest",
+          "amod",
+          "ADJ",
+          "corner"
+        ],
+        [
+          "corner",
+          "pobj",
+          "NOUN",
+          "In"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "corner"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "garden"
+        ],
+        [
+          "garden",
+          "pobj",
+          "NOUN",
+          "of"
+        ],
+        [
+          "was",
+          "ROOT",
+          "AUX",
+          "was"
+        ],
+        [
+          "a",
+          "det",
+          "DET",
+          "tree"
+        ],
+        [
+          "tree",
+          "attr",
+          "NOUN",
+          "was"
+        ],
+        [
+          "quite",
+          "advmod",
+          "ADV",
+          "covered"
+        ],
+        [
+          "covered",
+          "acl",
+          "ADJ",
+          "tree"
+        ],
+        [
+          "with",
+          "prep",
+          "ADP",
+          "covered"
+        ],
+        [
+          "lovely",
+          "amod",
+          "ADJ",
+          "blossoms"
+        ],
+        [
+          "white",
+          "amod",
+          "ADJ",
+          "blossoms"
+        ],
+        [
+          "blossoms",
+          "pobj",
+          "NOUN",
+          "with"
+        ],
+        [
+          ".",
+          "punct",
+          "PUNCT",
+          "was"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "old_manifest_unchanged": true,
+  "old143_modified_paths": [
+    "english/holiday_app.py",
+    "english/holiday_runtime.py",
+    "english/README.md",
+    "english/run.ps1",
+    "english/setup.ps1",
+    "english/tf-card/christmas/manifest.json",
+    "english/tf-card/halloween/manifest.json"
+  ],
+  "new_files": [
+    "ENGINEERING_REPORT_002.md",
+    "build_talk_prompts_002.py",
+    "check_talk_notices_002.py",
+    "packages/EN-HOLIDAY-001-christmas-v1.zip",
+    "packages/EN-HOLIDAY-001-halloween-v1.zip",
+    "packages/EN-HOLIDAY-002-christmas-v1.zip",
+    "packages/EN-HOLIDAY-002-halloween-v1.zip",
+    "packages/PACKAGES.json",
+    "tf-card/common/system/talk_prompts.json",
+    "verify_en_holiday_002.py",
+    "verify_notice_runtime_002.py"
+  ]
+}

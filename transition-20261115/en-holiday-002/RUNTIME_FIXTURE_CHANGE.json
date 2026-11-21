@@ -1,0 +1,7 @@
+{
+  "original_path": "transition-20261115/holiday-v1/independent_runtime.py",
+  "original_sha256": "f90cefc303bec3d7c83c95214a625e7376d83994fe8e8832e152833d83532f92",
+  "new_fixture": "independent_runtime_002.py",
+  "changes": "Only fake Pipeline.start/cancel_token and fake Output.drain_and_pause supplied for new notice API. Original3fault checks unchanged; original frozen file unchanged.",
+  "old_mechanical_task": "completed historical EN-HOLIDAY-VERIFY-001; do not rerun against changed candidate"
+}

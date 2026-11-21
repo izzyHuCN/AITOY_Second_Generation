@@ -1,0 +1,120 @@
+Des     Side   Value                  LCSC       MfrPart                      LC_Model
+C1      top    22uF                   C7419435   FCC0805X226M250FT            22uF ±20% 25V
+C2      top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C3      top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C4      top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C5      top    10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C6      top    10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C7      top    10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C8      top    22uF                   C22367823  HGC0402R5226M100NTEJ         22uF ±20% 10V
+C9      top    10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C10     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C11     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C12     top    22uF                   C7419435   FCC0805X226M250FT            22uF ±20% 25V
+C13     top    10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C14     top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C15     bottom 10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C16     top    4.7uF                  C6119795   CGA0402X5R475M250GT          4.7uF ±20% 25V
+C17     top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C18     top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C19     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C20     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C21     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C22     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C23     bottom 100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C24     bottom 10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C25     bottom 100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C26     top    22pF                   C5137569   FCC0402N220J500AT            22pF ±5% 50V
+C27     top    22pF                   C5137569   FCC0402N220J500AT            22pF ±5% 50V
+C28     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+C29     top    100uF                  C7469983   FVH010ADA101M0554            100uF ±20% 10V
+C30     bottom 100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C31     bottom 100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C32     bottom 10uF                   C46635916  FCC0402X106M6R3AT            10uF ±20% 6.3V
+C33     top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C34     top    100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C35     top    22uF                   C7419435   FCC0805X226M250FT            22uF ±20% 25V
+C36     bottom 100nF                  C5137468   FCC0402B104K160AT            100nF ±10% 16V
+C37     top    22pF                   C5137569   FCC0402N220J500AT            22pF ±5% 50V
+C38     top    22pF                   C5137569   FCC0402N220J500AT            22pF ±5% 50V
+C41     top    1uF                    C5137473   FCC0402X105K100AT            1uF ±10% 10V
+CARD1   bottom TF PUSH                C393941    TF PUSH                      自弹式 MicroSD卡(TF卡) 卡座
+D1      bottom SS34                   C7420365   SS34                         电压:40V 电流:3A
+D2      bottom 1N4007                 C3014023   1N4007                       1kV 1A
+D5      bottom SMF5.0A                C19077497  SMF5.0A                      单向TVS 5V截止 峰值浪涌电流：21.7A@10/1000us
+H2      top    LAIL-PZ2.54-6P-L       C54950607  LAIL-PZ2.54-6P-L             1x6P 间距:2.54mm 方针 直插
+L1      top    2.2uH                  C43389     SWPA3015S2R2MT               2.2uH ±20%
+L2      top    1uH                    C435392    DFE252012F-1R0M=P2           1uH ±20% 4.7A
+LED1    top    GL0603UG01             C51933293  GL0603UG01                   0603 翠绿 高亮
+LED2    bottom GL0603UG01             C51933293  GL0603UG01                   0603 翠绿 高亮
+LED3    bottom GL0603UR01             C51933292  GL0603UR01                   0603 红灯 高亮
+MIC1    top    MIC-4013-G-G00         C42371093  MIC-4013-G-G00               4mm绿板高温绑定无电容麦克风
+NTC1    bottom SDNT1608X103F3950FTF   C279936    SDNT1608X103F3950FTF         10kΩ 3950K 100mW 片式NTC热敏电阻器
+Q2      top    S8050                  C20069125  S8050                        hFE:200-350，丝印:J3Y NPN 500mA 25V
+Q3      top    AO3419                 C88053     AO3419                       1个P沟道 耐压:20V
+R1      top    10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R2      top    0Ω                     C2906858   FRC0402F0000TS               0Ω ±1% 62.5mW 厚膜电阻
+R3      top    2.2kΩ                  C2906865   FRC0402F2201TS               2.2kΩ ±1% 62.5mW 厚膜电阻
+R4      top    1kΩ                    C2906864   FRC0402F1001TS               1kΩ ±1% 62.5mW 厚膜电阻
+R5      bottom 1kΩ                    C2906864   FRC0402F1001TS               1kΩ ±1% 62.5mW 厚膜电阻
+R6      bottom 1kΩ                    C2906864   FRC0402F1001TS               1kΩ ±1% 62.5mW 厚膜电阻
+R7      bottom 400mΩ                  C2907356   FRL1206FR400TS               400mΩ ±1% 250mW 厚膜电阻
+R8      bottom 4.7kΩ                  C2906869   FRC0402F4701TS               4.7kΩ ±1% 62.5mW 厚膜电阻
+R9      bottom 47kΩ                   C2906872   FRC0402F4702TS               47kΩ ±1% 62.5mW 厚膜电阻
+R10     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R11     top    4.7kΩ                  C2906869   FRC0402F4701TS               4.7kΩ ±1% 62.5mW 厚膜电阻
+R12     bottom 2kΩ                    C2909344   FRC0402F2001TS               2kΩ ±1% 62.5mW 厚膜电阻
+R13     top    4.7kΩ                  C2906869   FRC0402F4701TS               4.7kΩ ±1% 62.5mW 厚膜电阻
+R14     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R15     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R16     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R17     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R18     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R19     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R20     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R21     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R22     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R23     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R24     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R25     bottom 22Ω                    C2929994   FRC0402F22R0TS               22Ω ±1% 62.5mW 厚膜电阻
+R26     top    10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R27     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R28     bottom 10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R29     top    4.7kΩ                  C2906869   FRC0402F4701TS               4.7kΩ ±1% 62.5mW 厚膜电阻
+R30     top    20kΩ                   C2906867   FRC0402F2002TS               20kΩ ±1% 62.5mW 厚膜电阻
+R31     top    20kΩ                   C2906867   FRC0402F2002TS               20kΩ ±1% 62.5mW 厚膜电阻
+R32     top    732kΩ                  C5159692   FRC0402F7323TS               732kΩ ±1% 62.5mW 厚膜电阻
+R33     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R34     bottom 150kΩ                  C2909320   FRC0402F1503TS               150kΩ ±1% 62.5mW 厚膜电阻
+R35     top    1kΩ                    C2906864   FRC0402F1001TS               1kΩ ±1% 62.5mW 厚膜电阻
+R36     top    1kΩ                    C2906864   FRC0402F1001TS               1kΩ ±1% 62.5mW 厚膜电阻
+R38     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R39     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R42     top    10kΩ                   C2906861   FRC0402F1002TS               10kΩ ±1% 62.5mW 厚膜电阻
+R43     bottom 330Ω                   C2930002   FRC0402F3300TS               330Ω ±1% 62.5mW 厚膜电阻
+R48     top    5.1kΩ                  C2906874   FRC0402F5101TS               5.1kΩ ±1% 62.5mW 厚膜电阻
+R49     top    5.1kΩ                  C2906874   FRC0402F5101TS               5.1kΩ ±1% 62.5mW 厚膜电阻
+R50     bottom 100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R51     top    200kΩ                  C2906866   FRC0402F2003TS               200kΩ ±1% 62.5mW 厚膜电阻
+R52     top    150kΩ                  C2909320   FRC0402F1503TS               150kΩ ±1% 62.5mW 厚膜电阻
+R53     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+R54     top    100kΩ                  C2906859   FRC0402F1003TS               100kΩ ±1% 62.5mW 厚膜电阻
+SW1     top    TS-1187F-1516          C596270    TS-1187F-1516                3.4*3.4*1.5mm 立贴 轻触开关
+SW3     top    TS-1187F-1516          C596270    TS-1187F-1516                3.4*3.4*1.5mm 立贴 轻触开关
+U1      top    2.4GHz                 C3013946   ESP32-S3-WROOM-1U-N16R8      不带固件 不带固件 2.4GHz Wi-Fi (802.11b/g/n) + 蓝牙 5 (LE) 模组
+U2      top    ES8311                 C962342    ES8311                       低功耗单声道音频编解码器
+U3      top    FM8002A                C94625     FM8002A                      2W音频功放IC
+U4      bottom TP4056                 C725790    TP4056                       1A独立式线性锂离子电池充电器
+U5      top    TPS61023DRLR           C919459    TPS61023DRLR                 升压型 3A 500mV~5.5V
+U6      top    ZX-MX1.25-2PWT         C7430468   ZX-MX1.25-2PWT               1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U8      top    ZX-MX1.25-2PWT         C7430468   ZX-MX1.25-2PWT               1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U9      bottom ZX-MX1.25-2PWT         C7430468   ZX-MX1.25-2PWT               1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U10     bottom ZX-MX1.25-2PWT         C7430468   ZX-MX1.25-2PWT               1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U11     top    ZX-MX1.25-2PWT         C7430468   ZX-MX1.25-2PWT               1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U12     top    XB7608AJ               C2681921   XB7608AJ                     单节锂离子/聚合物电池保护集成电路
+U15     bottom ZX-MX1.25-3PWT         C7430469   ZX-MX1.25-3PWT               1x3P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+U16     top    SY8088AAC              C79313     SY8088AAC                    降压型 1A 2.5V~5.5V
+USB1    top    LCK-TCF832-L735YL-G1   C53184832  LCK-TCF832-L735YL-G1         Type-C 母 全贴
+
+LCSC codes with >1 designator: {'C7419435': 3, 'C5137468': 12, 'C5137473': 9, 'C46635916': 8, 'C5137569': 4, 'C51933293': 2, 'C2906861': 11, 'C2906864': 5, 'C2906869': 4, 'C2906859': 7, 'C2929994': 6, 'C2906867': 2, 'C2909320': 2, 'C2906874': 2, 'C596270': 2, 'C7430468': 5}
+unique LCSC: 48

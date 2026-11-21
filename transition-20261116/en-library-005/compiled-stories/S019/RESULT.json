@@ -1,0 +1,30 @@
+{
+  "id": "S019",
+  "segments": 576,
+  "failed_clauses": 16,
+  "full_text_coverage": false,
+  "native_seconds": 1891.296,
+  "first_failures": [
+    {
+      "source_start": 287,
+      "source_end": 385,
+      "text": "” remarked one of the Town Councillors who wished to gain a reputation for having artistic tastes;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 101
+    },
+    {
+      "source_start": 856,
+      "source_end": 953,
+      "text": "as they came out of the cathedral in their bright scarlet cloaks and their clean white pinafores.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 1376,
+      "source_end": 1467,
+      "text": "He had met her early in the spring as he was flying down the river after a big yellow moth,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    }
+  ]
+}

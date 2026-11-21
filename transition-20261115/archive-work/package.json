@@ -1,0 +1,31 @@
+{
+  "tag": "second-generation-zh-20261115-v1",
+  "repo": "izzyHuCN/aitoy-archive",
+  "source_files": 5341,
+  "source_bytes": 4656545507,
+  "parts": [
+    {
+      "name": "legacy.tar.gz.part001",
+      "bytes": 536870912,
+      "sha256": "f5ac3fe1f277060937c5d153c866ac90f1d08f5f89824a6a1b23ee96dc473eab"
+    },
+    {
+      "name": "legacy.tar.gz.part002",
+      "bytes": 536870912,
+      "sha256": "5a2daa5a132dd827808e2b1105877f1eb563bbfbdfc35f14c5671df424cf7943"
+    },
+    {
+      "name": "legacy.tar.gz.part003",
+      "bytes": 536870912,
+      "sha256": "88a4282d06adbd770a538b6ac4455a9b1a17fd701f980b17515576bf09fcaf79"
+    },
+    {
+      "name": "legacy.tar.gz.part004",
+      "bytes": 205606963,
+      "sha256": "7a4c7007bbfbfcec02f4f9ddefe28d27853e2b742a90783e18c94cd7d58a07f8"
+    }
+  ],
+  "manifest_sha256": "1cb9422a570144fdac2055aa17cd4346e903a6f6287bb51154caad9ef5c6ab5b",
+  "inventory_sha256": "40a93a5811527605965217a88e6f92f6ef3117c9b4db21897dde5926b1d2b2af",
+  "format": "gzip tar split at 512MiB; concatenate lexicographically"
+}

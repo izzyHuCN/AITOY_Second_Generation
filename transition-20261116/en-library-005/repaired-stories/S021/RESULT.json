@@ -1,0 +1,16 @@
+{
+  "id": "S021",
+  "segments": 443,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 1463.3613333333333,
+  "first_failures": [
+    {
+      "source_start": 3913,
+      "source_end": 4022,
+      "text": "than to listen to all the wonderful things the Miller used to say about the unselfishness of true friendship.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 108
+    }
+  ]
+}

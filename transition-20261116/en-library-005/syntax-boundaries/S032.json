@@ -1,0 +1,156 @@
+{
+  "id": "S032",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 17427,
+      "source_end": 17514,
+      "text_sha256": "0becae1276ffc7793a7167f7e86a71b177761b8b9b4ae6fcd9d88a065e1188f7",
+      "protected_spans": [
+        [
+          0,
+          14,
+          "noun_chunk"
+        ],
+        [
+          35,
+          46,
+          "noun_chunk"
+        ],
+        [
+          69,
+          86,
+          "noun_chunk"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 15,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 32,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 47,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 57,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 66,
+          "kind": "dependency_prep"
+        }
+      ],
+      "tokens": [
+        [
+          "The",
+          "det",
+          "DET",
+          "child"
+        ],
+        [
+          "poor",
+          "amod",
+          "ADJ",
+          "child"
+        ],
+        [
+          "child",
+          "nsubj",
+          "NOUN",
+          "was"
+        ],
+        [
+          "was",
+          "ROOT",
+          "AUX",
+          "was"
+        ],
+        [
+          "very",
+          "advmod",
+          "ADV",
+          "unhappy"
+        ],
+        [
+          "unhappy",
+          "acomp",
+          "ADJ",
+          "was"
+        ],
+        [
+          "at",
+          "prep",
+          "ADP",
+          "was"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "thought"
+        ],
+        [
+          "thought",
+          "pobj",
+          "NOUN",
+          "at"
+        ],
+        [
+          "of",
+          "prep",
+          "ADP",
+          "thought"
+        ],
+        [
+          "saying",
+          "pcomp",
+          "VERB",
+          "of"
+        ],
+        [
+          "farewell",
+          "dobj",
+          "INTJ",
+          "saying"
+        ],
+        [
+          "to",
+          "prep",
+          "ADP",
+          "saying"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "sun"
+        ],
+        [
+          "beautiful",
+          "amod",
+          "ADJ",
+          "sun"
+        ],
+        [
+          "sun",
+          "pobj",
+          "NOUN",
+          "to"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "was"
+        ]
+      ]
+    }
+  ]
+}

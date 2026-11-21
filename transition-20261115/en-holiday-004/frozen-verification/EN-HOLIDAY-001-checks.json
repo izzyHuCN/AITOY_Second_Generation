@@ -1,0 +1,187 @@
+{
+  "scope": "silent native/code tests; no microphone, speaker or window; no human or S3 acceptance",
+  "fixed_sink": {
+    "bytes_per_slot": 262144,
+    "guard_canaries_intact": true,
+    "native_cooperative_cancel_and_recovery": true,
+    "cancel_return_ms": 29.677300000003015,
+    "audible_stop_latency": "pending"
+  },
+  "pipeline": {
+    "real_native_segments": 4,
+    "ordered": true,
+    "pool_bytes": 786432,
+    "cancel_and_join_ms": 0.4713000000720058,
+    "output_sink": "checksum; separate cancellation sink is silent real-wall-time",
+    "not_audible_playback": true,
+    "events": [
+      {
+        "event": "segment_ready",
+        "generation": 11,
+        "segment": 0,
+        "ready_slots": 1,
+        "ready_s": 1.732,
+        "read_and_prepare_ms": 18.516600000111794,
+        "samples": 39168,
+        "duration_s": 1.632,
+        "g2p_ms": 0.03,
+        "synth_ms": 18.292,
+        "prepare_ms": 18.404099999997925,
+        "peak": 3193,
+        "clipped_samples": 0,
+        "arena_peak": 78832,
+        "callbacks": 152,
+        "phonemes": 19,
+        "rtf": 0.011277022058822259,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      },
+      {
+        "event": "segment_ready",
+        "generation": 11,
+        "segment": 1,
+        "ready_slots": 2,
+        "ready_s": 3.6239999999999997,
+        "read_and_prepare_ms": 20.726400000057765,
+        "samples": 43008,
+        "duration_s": 1.792,
+        "g2p_ms": 0.142,
+        "synth_ms": 20.423,
+        "prepare_ms": 20.6450999999106,
+        "peak": 2450,
+        "clipped_samples": 0,
+        "arena_peak": 81712,
+        "callbacks": 167,
+        "phonemes": 24,
+        "rtf": 0.011520703124950111,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      },
+      {
+        "event": "playback_primed",
+        "generation": 11,
+        "ready_slots": 2,
+        "first_ready_latency_ms": 46.99999999979809
+      },
+      {
+        "event": "segment_playing",
+        "generation": 11,
+        "segment": 0,
+        "samples": 41568,
+        "deadline": 1284.9189999999999,
+        "ready_slots": 1
+      },
+      {
+        "event": "segment_played",
+        "generation": 11,
+        "segment": 0,
+        "play_wall_s": 0.0,
+        "nominal_s": 1.732
+      },
+      {
+        "event": "segment_playing",
+        "generation": 11,
+        "segment": 1,
+        "samples": 45408,
+        "deadline": 1285.079,
+        "ready_slots": 0
+      },
+      {
+        "event": "segment_played",
+        "generation": 11,
+        "segment": 1,
+        "play_wall_s": 0.0,
+        "nominal_s": 1.892
+      },
+      {
+        "event": "segment_ready",
+        "generation": 11,
+        "segment": 2,
+        "ready_slots": 1,
+        "ready_s": 1.7853333333333334,
+        "read_and_prepare_ms": 18.582700000024488,
+        "samples": 40448,
+        "duration_s": 1.6853333333333333,
+        "g2p_ms": 0.056,
+        "synth_ms": 18.399,
+        "prepare_ms": 18.509999999878346,
+        "peak": 2768,
+        "clipped_samples": 0,
+        "arena_peak": 79792,
+        "callbacks": 157,
+        "phonemes": 21,
+        "rtf": 0.01098299050625693,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      },
+      {
+        "event": "segment_playing",
+        "generation": 11,
+        "segment": 2,
+        "samples": 42848,
+        "deadline": 1284.9883333333332,
+        "ready_slots": 0
+      },
+      {
+        "event": "segment_played",
+        "generation": 11,
+        "segment": 2,
+        "play_wall_s": 0.0,
+        "nominal_s": 1.7853333333333334
+      },
+      {
+        "event": "segment_ready",
+        "generation": 11,
+        "segment": 3,
+        "ready_slots": 1,
+        "ready_s": 1.988,
+        "read_and_prepare_ms": 20.176900000024034,
+        "samples": 45312,
+        "duration_s": 1.888,
+        "g2p_ms": 0.032,
+        "synth_ms": 20.014,
+        "prepare_ms": 20.099500000014814,
+        "peak": 3961,
+        "clipped_samples": 0,
+        "arena_peak": 83440,
+        "callbacks": 176,
+        "phonemes": 23,
+        "rtf": 0.010645921610177338,
+        "postprocess": "fixed_gain10240,no_per_segment_peak_normalization,no_overlap",
+        "pcm_slot_bytes": 262144
+      },
+      {
+        "event": "segment_playing",
+        "generation": 11,
+        "segment": 3,
+        "samples": 47712,
+        "deadline": 1285.2060000000001,
+        "ready_slots": 0
+      },
+      {
+        "event": "segment_played",
+        "generation": 11,
+        "segment": 3,
+        "play_wall_s": 0.0,
+        "nominal_s": 1.988
+      },
+      {
+        "event": "pipeline_finished",
+        "generation": 11,
+        "played_segments": 4,
+        "cancelled": false,
+        "failure": null
+      }
+    ]
+  },
+  "holiday_groups": {
+    "groups": 12,
+    "turns": 48,
+    "contextual_facets_separately_tested": true
+  },
+  "long_story": {
+    "actual_nano_seconds": 921.7386666666662,
+    "real15minute_playback": "pending",
+    "human_listening": "pending"
+  }
+}

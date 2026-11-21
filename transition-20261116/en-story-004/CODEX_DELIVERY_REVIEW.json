@@ -1,0 +1,36 @@
+{
+  "task": "EN-STORY-004",
+  "status": "ready_for_user_story_playback_review_not_full_library_complete",
+  "source_route_and_native_checks_passed": true,
+  "frozen_files": 257,
+  "expected_changed_sources": [
+    "english/holiday_app.py",
+    "english/holiday_dialogue.py",
+    "english/holiday_runtime.py",
+    "english/run.ps1"
+  ],
+  "raw_ASR_improvement_claimed": false,
+  "catalog_direct_selection_is_ASR_test": false,
+  "runtime_sources": "4 approved candidate deltas;old snapshots preserved",
+  "story_count": 5,
+  "music_file_count": 2,
+  "long_story": {
+    "id": "S007",
+    "title": "The Ugly Duckling",
+    "native_segments": 554,
+    "nominal_seconds": 1385.3306666666667,
+    "text_coverage_checked": true,
+    "audible_listening_passed": false
+  },
+  "all61_source_candidates_prepared": true,
+  "all61_editorial_or_runtime_ready": false,
+  "all81_music_downloaded": false,
+  "remaining_music_files": 78,
+  "ZIP": "C:\\AITOY_NEW\\Second_Generation\\production_library\\EN-USER-TEST-004.zip",
+  "ZIP_bytes": 15857146,
+  "ZIP_sha256": "28a441f3bbd16aaaebf073698393a5dcc13dc07aa3bef54ab7cb2939f9a10982",
+  "ZIP_CRC_passed": true,
+  "native_DLL_ASR_model_changed": false,
+  "new_GUI_audio_microphone_serial_or_flash_used": false,
+  "Harness_dispatched": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "S002",
+  "segments": 104,
+  "failed_clauses": 2,
+  "full_text_coverage": false,
+  "native_seconds": 342.88,
+  "first_failures": [
+    {
+      "source_start": 2307,
+      "source_end": 2398,
+      "text": "It seemed really to the little maiden as though she were sitting before a large iron stove,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 2978,
+      "source_end": 3063,
+      "text": "and the roast goose was steaming famously with its stuffing of apple and dried plums.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 83
+    }
+  ]
+}

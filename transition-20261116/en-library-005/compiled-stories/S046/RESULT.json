@@ -1,0 +1,30 @@
+{
+  "id": "S046",
+  "segments": 110,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 340.6426666666667,
+  "first_failures": [
+    {
+      "source_start": 2108,
+      "source_end": 2221,
+      "text": "'there's a thing in the middle of your Howling Desert (and he's a Howler himself) with a long neck and long legs,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 108
+    },
+    {
+      "source_start": 4885,
+      "source_end": 4970,
+      "text": "We shiver and scowl and we grunt and we growl At our bath and our boots and our toys;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 93
+    },
+    {
+      "source_start": 5467,
+      "source_end": 5563,
+      "text": "If I haven't enough to do-oo-oo-- We all get hump-- Cameelious hump-- Kiddies and grown-ups too!",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿source_id,expected_title,text_url,existing_local_path,existing_sha256,max_bytes
+aesop11339,Aesop's Fables; a new translation,https://www.gutenberg.org/cache/epub/11339/pg11339.txt,harness/en-classics-intake-001/sources/aesop11339.txt,0a2e7b971b00b76164071563e7e4bfa9cf962118ef67db9259020fc7c3b83602,2000000
+andersen27200,Fairy Tales of Hans Christian Andersen,https://www.gutenberg.org/cache/epub/27200/pg27200.txt,,,8000000
+arabian128,The Arabian Nights Entertainments,https://www.gutenberg.org/cache/epub/128/pg128.txt,harness/en-classics-intake-001/sources/arabian128.txt,9b3f88ffdb36b112f8b3f23899efd71dbb7572cc765f33e9ad5a1a0f44f57eea,2000000
+chinese29939,The Chinese Fairy Book,https://www.gutenberg.org/cache/epub/29939/pg29939.txt,research/classics-expansion-20261116/pg29939.txt,4a9de7b9026435fff34d48367b909388242f8a3c903efd100df66d270738e1ef,2000000
+chinese74897,Chinese Fables and Folk Stories,https://www.gutenberg.org/cache/epub/74897/pg74897.txt,research/classics-expansion-20261116/pg74897.txt,3a68b198cd8278b1abeb61c717125f4b1b7a20437021a646c68b48be21dc96cf,2000000
+grimm2591,Grimms' Fairy Tales,https://www.gutenberg.org/cache/epub/2591/pg2591.txt,harness/en-classics-intake-001/sources/grimm2591.txt,377ebb8ca06cd8bc0b1015ddb54766c44f50dece731c53bb030f1cc00f54092a,2000000
+jacobs7439,English Fairy Tales,https://www.gutenberg.org/cache/epub/7439/pg7439.txt,harness/en-classics-intake-001/sources/jacobs7439.txt,8b83b419cc1296ab58195624068ef60b2822501c4a78676ee9faceb2b3d8510b,2000000
+japan4018,Japanese Fairy Tales,https://www.gutenberg.org/cache/epub/4018/pg4018.txt,harness/en-classics-intake-001/sources/japan4018.txt,881d87f7b494e06d60c7bf5205870481afa470d008b24d1a919ba60d59c0c66b,2000000
+kipling2781,Just so stories,https://www.gutenberg.org/cache/epub/2781/pg2781.txt,harness/en-classics-intake-001/sources/kipling2781.txt,92de2f58f18955871b7be4c162e17bf7724aeb42f3e995af1fdb0d19333a8744,2000000
+perrault29021,The Fairy Tales of Charles Perrault,https://www.gutenberg.org/cache/epub/29021/pg29021.txt,harness/en-classics-intake-001/sources/perrault29021.txt,10328ff810e01bc67c8f6c474aab81d78ba123e84f69e376de57053a4de07880,2000000
+potter14814,The Tale of Jemima Puddle-Duck,https://www.gutenberg.org/cache/epub/14814/pg14814.txt,,,2000000
+potter14872,The Tale of Squirrel Nutkin,https://www.gutenberg.org/cache/epub/14872/pg14872.txt,,,2000000
+wilde902,"The Happy Prince, and Other Tales",https://www.gutenberg.org/cache/epub/902/pg902.txt,harness/en-classics-intake-001/sources/wilde902.txt,77ae1b3c7be77aea82b1f935e531e53f4df43db572cbc14af39d6cd0d5ba50da,2000000

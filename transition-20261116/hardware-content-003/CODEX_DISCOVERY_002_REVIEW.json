@@ -1,0 +1,29 @@
+{
+  "reviewed_at": "2026-11-16T18:48:22.823010+08:00",
+  "task_reviewed": "EN-MEDIA-DISCOVERY-002",
+  "output_files_checked": 858,
+  "total_bytes": 22040890,
+  "output_differences": [],
+  "manifest_sha256": "b05f4a8478d0e73d6256e065271f025c98e9b9faa8f15dfed72bd1ce48cb96bf",
+  "DONE_sha256": "1c6f31f82ab9263a4eec8911d2ff7da4a0f7ae0064cc9a1dff8995252452f197",
+  "input_files_checked": 9,
+  "input_differences": [],
+  "music_ids": 79,
+  "reported_queries": 401,
+  "candidates": 198,
+  "downloaded_files": 1,
+  "downloaded_specified_complete": 0,
+  "M006_actual_file": {
+    "relative_path": "harness\\en-media-discovery-002\\workers\\g4\\audio\\M006\\DanseMacabre_PhiladelphiaSymphonyOrch_IA_CC0.mp3",
+    "bytes": 13411643,
+    "sha256": "d12fed32fd11e0e056740fd0faf097e35e16ce0cbfaef0ebdade8a14373cb9c6",
+    "independent_full_decode_exit_code": 0,
+    "duration_s_reported": 419.04,
+    "recording_identity": "Philadelphia Symphony Orchestra, Victor 6505, 1925 (reported;full metadata being checked)",
+    "child_or_product_accepted": false,
+    "licence_conclusion": "IA metadata label does not itself verify recording identity or all territories"
+  },
+  "download_goal_achieved": false,
+  "mechanical_receipt_review": "output integrity verified;recording and availability claims remain separate",
+  "scope": "no old outputs edited,no speakers/microphone/GUI/serial/flash"
+}

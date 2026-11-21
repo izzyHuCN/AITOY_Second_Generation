@@ -1,0 +1,16 @@
+{
+  "id": "S049",
+  "segments": 133,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 429.48133333333334,
+  "first_failures": [
+    {
+      "source_start": 6116,
+      "source_end": 6125,
+      "text": "* * * * *",
+      "reason": "native_-106",
+      "phoneme_ids_count": 2
+    }
+  ]
+}

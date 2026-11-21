@@ -1,0 +1,72 @@
+[
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\independent_controls.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression-final\\controls"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\independent_pipeline.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression-final\\pipeline"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\independent_native.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression-final\\native"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\independent_dialogue.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression-final\\dialogue"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\independent_runtime_002.py",
+      "--out",
+      "C:\\AITOY_NEW\\Second_Generation\\transition-20261115\\en-holiday-002\\regression-final\\runtime"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "C:\\AITOY_NEW\\Second_Generation\\english\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\AITOY_NEW\\Second_Generation\\english\\holiday_checks.py"
+    ],
+    "exit_code": 0
+  }
+]

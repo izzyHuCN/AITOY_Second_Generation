@@ -1,0 +1,165 @@
+{
+  "scope": "text-only independent reading of trial phrases, not human ASR or freshness accuracy",
+  "rows": [
+    {
+      "input": "What is your name?",
+      "decision": "library",
+      "answer_id": "identity.name",
+      "text": "You can call me Buddy. I am a toy companion.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "Are you a real person?",
+      "decision": "library",
+      "answer_id": "identity.human",
+      "text": "I am a toy, so I do not have a human body or a human life.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "How are you?",
+      "decision": "library",
+      "answer_id": "everyday.day",
+      "text": "I am ready to chat. How are you feeling today?",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "I am happy today.",
+      "decision": "unknown",
+      "answer_id": "fallback.unknown",
+      "text": "I do not know that yet. You can ask about animals, space, or simple math.",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "I am not sad.",
+      "decision": "feeling_negated",
+      "answer_id": "sharing.feeling_negated",
+      "text": "Thanks for telling me. How are you feeling?",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "Can you comfort my mom?",
+      "decision": "support_recipient",
+      "answer_id": "sharing.person_support",
+      "text": "You could say to your mom: I am here with you. Would you like to talk?",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "I wish Dad would comfort me.",
+      "decision": "wish",
+      "answer_id": "sharing.actor_wish",
+      "text": "You wish your dad would comfort you. You could tell them how you feel.",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "I will learn to ride a bike next week.",
+      "decision": "future_plan",
+      "answer_id": "sharing.future",
+      "text": "That is a plan for later. What would you like to tell me about your plan?",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "You are amazing!",
+      "decision": "compliment",
+      "answer_id": "sharing.compliment",
+      "text": "Thank you! That is kind of you to say.",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "What is the Sun?",
+      "decision": "library",
+      "answer_id": "space.sun",
+      "text": "The Sun is a star. Its light and heat help life on Earth.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "What is the Moon?",
+      "decision": "library",
+      "answer_id": "space.moon",
+      "text": "The Moon is Earth's natural satellite. It travels around Earth.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "Why is Mars red?",
+      "decision": "library",
+      "answer_id": "space.mars",
+      "text": "Rust in the dust on Mars makes the planet look red.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "How many legs does a spider have?",
+      "decision": "library",
+      "answer_id": "animals.spider",
+      "text": "A spider has eight legs. Spiders are not insects.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "Are whales fish?",
+      "decision": "library",
+      "answer_id": "animals.whale",
+      "text": "Whales are mammals. They breathe air and feed milk to their babies.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "Can penguins fly?",
+      "decision": "library",
+      "answer_id": "animals.penguin",
+      "text": "Penguins cannot fly through the air. Their wings help them swim.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "What does addition mean?",
+      "decision": "library",
+      "answer_id": "math.add",
+      "text": "Addition means putting amounts together. Two plus three equals five.",
+      "action": "speak",
+      "score": 1.0
+    },
+    {
+      "input": "What is two times sixteen?",
+      "decision": "arithmetic",
+      "answer_id": "math.calculated",
+      "text": "2 times 16 equals 32.",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "Don't calculate two times sixteen.",
+      "decision": "negation",
+      "answer_id": "boundary.negation",
+      "text": "Thanks for telling me. What would you like to ask?",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "Can you build a spaceship?",
+      "decision": "unknown",
+      "answer_id": "fallback.unknown",
+      "text": "I do not know that yet. You can ask about animals, space, or simple math.",
+      "action": "speak",
+      "score": 0.0
+    },
+    {
+      "input": "Thank you, Buddy.",
+      "decision": "unknown",
+      "answer_id": "fallback.unknown",
+      "text": "I do not know that yet. You can ask about animals, space, or simple math.",
+      "action": "speak",
+      "score": 0.0
+    }
+  ]
+}

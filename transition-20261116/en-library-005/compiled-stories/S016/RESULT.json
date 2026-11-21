@@ -1,0 +1,30 @@
+{
+  "id": "S016",
+  "segments": 125,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 427.2733333333333,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 92,
+      "text": "An honest farmer had once an ass that had been a faithful servant to him a great many years,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 161,
+      "source_end": 251,
+      "text": "His master therefore was tired of keeping him and began to think of putting an end to him;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 96
+    },
+    {
+      "source_start": 992,
+      "source_end": 1100,
+      "text": "They had not gone far before they saw a cat sitting in the middle of the road and making a most rueful face.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 107
+    }
+  ]
+}

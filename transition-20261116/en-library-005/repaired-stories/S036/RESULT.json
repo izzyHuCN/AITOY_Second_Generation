@@ -1,0 +1,16 @@
+{
+  "id": "S036",
+  "segments": 148,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 507.1093333333333,
+  "first_failures": [
+    {
+      "source_start": 5090,
+      "source_end": 5184,
+      "text": "So he had put forth a decree that whosoever should be able to make her laugh should marry her.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 96
+    }
+  ]
+}

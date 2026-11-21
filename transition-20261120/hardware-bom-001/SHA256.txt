@@ -1,0 +1,41 @@
+# 二代 3.1 板 BOM 核对 — SHA256 指纹
+# 生成：2026-11-20（+08:00 本地时间），只读计算，未修改任何源文件
+# 格式：SHA256  |  字节数  |  mtime(+08:00)  |  标签  |  完整路径
+
+## 一、两份 11-20 BOM（本次核对对象）
+
+A26C79CFC552B3CD5C0538E6A64A939703EC5E14EE0AAD825FA12C9A909DBDC0  |  25963  |  2026-11-20 00:24:56 +08:00  |  BOM A  (11-20 第一份)  |  C:\Users\26922\Documents\xwechat_files\wxid_wjer1f9z7owy22_4184\msg\file\2026-11\BOM_Board1_PCB1_2026-11-20.xlsx
+A9F053EDAEFA1BA033BCAA94D8512FE04652C5A3D7B536DE69EF66CDEAC45125  |  12775  |  2026-11-20 13:08:30 +08:00  |  BOM B  (11-20 第二份 (1))  |  C:\Users\26922\Documents\xwechat_files\wxid_wjer1f9z7owy22_4184\msg\file\2026-11\BOM_Board1_PCB1_2026-11-20(1).xlsx
+
+## 二、3.1 硬件基线与参照
+
+B379A26FEA706A8733D4F94E8A72F771C5D419225E14DE44ACDCDE3A74B56042  |  977623  |  2026-11-19 17:03:03 +08:00  |  3.1 工程 epro2  |  C:\Users\26922\Desktop\AI机芯_3.1.epro2
+F4441F470C1C170959516F9142915479F1FFAA8553B8379CAB1A2A44FF547FB0  |  8451  |  2026-11-19 17:25:59 +08:00  |  3.1 硬件评审  |  C:\AITOY_NEW\Second_Generation\transition-20261119\hardware-3.1-review\HARDWARE_3.1_REVIEW.md
+167146F42E675F108A121E0EAF5C6822EB9E31D0130C163F8A38BA2D2FCFA204  |  10495  |  2026-11-19 17:59:55 +08:00  |  3.1 遗留备忘录  |  C:\AITOY_NEW\Second_Generation\transition-20261119\hardware-3.1-review\HARDWARE_3.1_DEFERRED_MEMO.md
+F66BF0E654FCF33C431D0B28D4A66AFFDE1C44F8034E79C51AFB7A383937F3B5  |  15116  |  2026-11-19 17:16:15 +08:00  |  3.1 网表推导 components.tsv  |  C:\AITOY_NEW\Second_Generation\transition-20261119\hardware-3.1-review\analysis\components.tsv
+5412EFD8D14D3CA8382407607EE51D2BF411EFC0F5173DFC612F06BF9F4820E1  |  24883  |  2026-11-19 17:18:25 +08:00  |  3.1 iBOM 位号表  |  C:\AITOY_NEW\Second_Generation\transition-20261119\hardware-3.1-review\analysis\ibom-designators.tsv
+258A703AB1461E32A483371F5E8C3E320A8C4C2A420482E54A44DA304B56A25D  |  157732  |  2026-11-19 17:16:58 +08:00  |  3.1 iBOM BOM 视图  |  C:\AITOY_NEW\Second_Generation\transition-20261119\hardware-3.1-review\analysis\ibom-bom.json
+1888317419CC4B8F251F42987C1C28B63F5511E1F821993A335B59E98C969F68  |  13014  |  2026-11-19 18:15:12 +08:00  |  M31 软件契约  |  C:\AITOY_NEW\Second_Generation\transition-20261119\software-program\M31_BOARD_SOFTWARE_CONTRACT.md
+DA66BFEF0BB15DB5704DD967AA5A59BD3E23C024A104DFEDEE7FF89C584244A7  |  26453  |  2026-11-14 11:47:30 +08:00  |  2.0 BOM（端子 1.5mm 参照）  |  C:\AITOY_NEW\Second_Generation\hardware-review\20261114-followup\BOM_Board1_PCB1_2026-11-14.xlsx
+B3961CDF3CFE205E6F7B9111E7020B1C1B80194F6147733BEC5462FB85302566  |  33638049  |  2026-11-14 09:01:35 +08:00  |  2.0 3D STEP（3.1 无，参照）  |  C:\AITOY_NEW\Second_Generation\hardware-review\20261114\inputs\3D_Board1_PCB1_2026-11-14.step
+MISSING  |  -  |  -  |  11-19 3.1 BOM（任务指定）  |  C:\Users\26922\Desktop\BOM_Board1_PCB1_2026-11-19.xlsx
+
+## 三、本次产出（自校验，SHA256.txt 自身不列）
+
+49A06C33ECACA72D54A01E335D1DC1DFB7C42E1DB8FCC64EF4757FF510FDF0BC  |  26212  |  2026-11-20 17:59:48 +08:00  |  核对报告  |  C:\AITOY_NEW\Second_Generation\transition-20261120\hardware-bom-001\BOM_CHECK.md
+C21B86F52B81A45359768B18ED64DC0CE30A27FCE5BCCED662CE0BF1C51A8931  |  4727  |  2026-11-20 17:58:47 +08:00  |  采购清单  |  C:\AITOY_NEW\Second_Generation\transition-20261120\hardware-bom-001\PURCHASE_LIST.csv
+
+## 四、判定
+
+1. 两份 11-20 BOM 的 SHA256 不同 → **不是同一个文件**（25,963 B vs 12,775 B，mtime 相差 12 小时 44 分）。
+2. 但 48 行组件字段逐行比对 **0 处差异**；116 位号集合完全相同、无重复；数量合计 116 = 116 → **内容等价**，采购拿哪一份结果都一样。
+3. 差异仅在列结构：B 版多出 1 列（无表头），存放 10 条「厂商 + 封装 + 数字」备注（Q2/U3/U2/U16/U5/U12/D5/U4/D2/D1），无币种、无单位 → 不据此计算金额。
+4. 11-19 的 3.1 BOM **不存在**（MISSING）→ 无法做 11-19 → 11-20 的纵向 diff。
+5. 3.1 无 3D STEP、无 iBOM HTML（工作区只有 2.0 的 STEP 与 3.1 的 .tsv/json 数据）→ 外壳/螺丝等结构件无输入。
+
+## 五、方法
+
+- SHA256：node:crypto 对文件原始字节计算，大写十六进制；字节数取 stat.size；时间取 mtime 并换算为 +08:00。
+- BOM 解析：openpyxl（dsh-primary-runtime 内置 Python 3），data_only=True。
+- 位号对齐：与 3.1 epro2 解包网表（components.tsv）和 iBOM 位号表（ibom-designators.tsv）做双向差集，结果为空集。
+- 全部操作只读：未打开串口/烧录/麦克风/声卡，未写回任何 BOM、epro2、评审或代码文件。

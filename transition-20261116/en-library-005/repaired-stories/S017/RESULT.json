@@ -1,0 +1,16 @@
+{
+  "id": "S017",
+  "segments": 108,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 373.296,
+  "first_failures": [
+    {
+      "source_start": 5651,
+      "source_end": 5750,
+      "text": "who had bewailed the misfortunes of his dear master during his enchantment so long and so bitterly,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 103
+    }
+  ]
+}

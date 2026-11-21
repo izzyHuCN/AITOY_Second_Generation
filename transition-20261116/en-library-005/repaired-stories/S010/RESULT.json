@@ -1,0 +1,51 @@
+{
+  "id": "S010",
+  "segments": 445,
+  "failed_clauses": 8,
+  "full_text_coverage": false,
+  "native_seconds": 1421.684,
+  "first_failures": [
+    {
+      "source_start": 2148,
+      "source_end": 2246,
+      "text": "as soon as she began to repeat this little song the peach began to come nearer and nearer the bank",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 8477,
+      "source_end": 8582,
+      "text": "Momotaro was very sorry to leave his old parents (though he knew he was coming back as soon as he could),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 106
+    },
+    {
+      "source_start": 9058,
+      "source_end": 9141,
+      "text": "While he was thus having his lunch a dog almost as large as a colt came running out",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 14076,
+      "source_end": 14158,
+      "text": "When we are not at peace amongst ourselves it is no easy thing to subdue an enemy.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 83
+    },
+    {
+      "source_start": 16975,
+      "source_end": 17075,
+      "text": "and one day when the sun was shining brightly a sight of land rewarded the four watchers at the bow.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 17887,
+      "source_end": 17982,
+      "text": "The great Japanese general Momotaro has come to fight you and to take your stronghold from you.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    }
+  ]
+}

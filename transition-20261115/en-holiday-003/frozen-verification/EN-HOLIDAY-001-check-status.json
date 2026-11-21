@@ -1,0 +1,11 @@
+{
+  "tests": 16,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "audio_devices_opened": false,
+  "real15minute_playback": "pending",
+  "real1hour_stress": "pending",
+  "human20": "pending",
+  "S3": "pending"
+}

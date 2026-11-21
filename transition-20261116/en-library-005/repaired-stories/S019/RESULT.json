@@ -1,0 +1,30 @@
+{
+  "id": "S019",
+  "segments": 602,
+  "failed_clauses": 3,
+  "full_text_coverage": false,
+  "native_seconds": 1974.2053333333333,
+  "first_failures": [
+    {
+      "source_start": 11985,
+      "source_end": 12082,
+      "text": "and next spring I will bring you back two beautiful jewels in place of those you have given away.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 97
+    },
+    {
+      "source_start": 14412,
+      "source_end": 14501,
+      "text": "and saw the white faces of starving children looking out listlessly at the black streets.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 29838,
+      "source_end": 29934,
+      "text": "I don't believe you have even got silver buckles to your shoes as the Chamberlain's nephew has”;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    }
+  ]
+}

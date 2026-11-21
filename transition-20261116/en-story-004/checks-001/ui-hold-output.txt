@@ -1,0 +1,18 @@
+test_00_authorized599_600_601_boundaries_for_both_buttons (__main__.UIHoldChecks.test_00_authorized599_600_601_boundaries_for_both_buttons) ... ok
+test_01_exact600ms_and_release_once (__main__.UIHoldChecks.test_01_exact600ms_and_release_once) ... ok
+test_02_short599_cancels_pending_deadline (__main__.UIHoldChecks.test_02_short599_cancels_pending_deadline) ... ok
+test_03_early_timer_never_shortens_threshold (__main__.UIHoldChecks.test_03_early_timer_never_shortens_threshold) ... ok
+test_04_duplicate_press_does_not_restart_clock (__main__.UIHoldChecks.test_04_duplicate_press_does_not_restart_clock) ... ok
+test_05_release_fallback_reports_real_delay (__main__.UIHoldChecks.test_05_release_fallback_reports_real_delay) ... ok
+test_06_focus_release_and_debounce (__main__.UIHoldChecks.test_06_focus_release_and_debounce) ... ok
+test_07_old_deadline_cannot_trigger_new_press (__main__.UIHoldChecks.test_07_old_deadline_cannot_trigger_new_press) ... ok
+test_08_two_buttons_have_independent_deadlines (__main__.UIHoldChecks.test_08_two_buttons_have_independent_deadlines) ... ok
+test_09_blocked_logging_never_blocks_emit_and_queues_stay_bounded (__main__.UIHoldChecks.test_09_blocked_logging_never_blocks_emit_and_queues_stay_bounded) ... ok
+test_10_background_control_does_not_block_post_and_preserves_order (__main__.UIHoldChecks.test_10_background_control_does_not_block_post_and_preserves_order) ... ok
+test_11_log_error_is_explicit_and_raw_audio_rejected (__main__.UIHoldChecks.test_11_log_error_is_explicit_and_raw_audio_rejected) ... ok
+test_12_real_wall_deadline_with_blocked_console_is_not_Tk_acceptance (__main__.UIHoldChecks.test_12_real_wall_deadline_with_blocked_console_is_not_Tk_acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.744s
+
+OK

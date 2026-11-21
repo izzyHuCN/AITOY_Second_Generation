@@ -1,0 +1,16 @@
+{
+  "id": "S048",
+  "segments": 138,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 447.08,
+  "first_failures": [
+    {
+      "source_start": 3161,
+      "source_end": 3242,
+      "text": "Jemima Puddle-duck was rather surprised to find such a vast quantity of feathers.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 85
+    }
+  ]
+}

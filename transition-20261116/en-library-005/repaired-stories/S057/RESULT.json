@@ -1,0 +1,51 @@
+{
+  "id": "S057",
+  "segments": 1160,
+  "failed_clauses": 16,
+  "full_text_coverage": false,
+  "native_seconds": 3901.7813333333334,
+  "first_failures": [
+    {
+      "source_start": 27,
+      "source_end": 118,
+      "text": "in the midst of the Great Sea there is an island called the Mountain of Flowers and Fruits.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    },
+    {
+      "source_start": 4235,
+      "source_end": 4328,
+      "text": "The apes dragged up peaches and other fruits and sweet wine to celebrate the parting banquet,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 7603,
+      "source_end": 7683,
+      "text": "A long passage led past magnificent buildings and quiet hidden huts to the place",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 84
+    },
+    {
+      "source_start": 8215,
+      "source_end": 8303,
+      "text": "The master ordered his oldest disciple to instruct Sun Wu Kung in sweeping and cleaning,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 92
+    },
+    {
+      "source_start": 13429,
+      "source_end": 13513,
+      "text": "Every one who wishes to accomplish something out of the ordinary is exposed to them,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 88
+    },
+    {
+      "source_start": 13567,
+      "source_end": 13654,
+      "text": "And only those who can overcome these three great dangers live as long as the heavens.\"",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 87
+    }
+  ]
+}

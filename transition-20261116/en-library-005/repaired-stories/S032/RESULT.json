@@ -1,0 +1,16 @@
+{
+  "id": "S032",
+  "segments": 431,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 1455.9106666666667,
+  "first_failures": [
+    {
+      "source_start": 17427,
+      "source_end": 17514,
+      "text": "The poor child was very unhappy at the thought of saying farewell to the beautiful sun,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 85
+    }
+  ]
+}

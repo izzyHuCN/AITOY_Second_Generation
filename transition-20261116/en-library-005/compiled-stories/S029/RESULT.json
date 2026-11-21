@@ -1,0 +1,30 @@
+{
+  "id": "S029",
+  "segments": 240,
+  "failed_clauses": 16,
+  "full_text_coverage": false,
+  "native_seconds": 830.4533333333334,
+  "first_failures": [
+    {
+      "source_start": 215,
+      "source_end": 317,
+      "text": "But there was one Elephant--a new Elephant--an Elephant's Child--who was full of 'satiable curtiosity,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 99
+    },
+    {
+      "source_start": 1288,
+      "source_end": 1411,
+      "text": "One fine morning in the middle of the Precession of the Equinoxes this 'satiable Elephant's Child asked a new fine question",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 122
+    },
+    {
+      "source_start": 2238,
+      "source_end": 2331,
+      "text": "this 'satiable Elephant's Child took a hundred pounds of bananas (the little short red kind),",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 95
+    }
+  ]
+}

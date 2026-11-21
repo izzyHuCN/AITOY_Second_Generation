@@ -1,0 +1,16 @@
+{
+  "id": "S034",
+  "segments": 241,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 795.8546666666666,
+  "first_failures": [
+    {
+      "source_start": 802,
+      "source_end": 891,
+      "text": "but so vain that she could not bear to think that anyone could be handsomer than she was.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 88
+    }
+  ]
+}

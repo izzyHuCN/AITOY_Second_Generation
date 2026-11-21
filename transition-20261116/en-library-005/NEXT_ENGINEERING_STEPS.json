@@ -1,0 +1,24 @@
+{
+  "status": "paused_at_user_request",
+  "authoritative_checkpoint": "SHUTDOWN_CHECKPOINT.json",
+  "implemented": "compiled pronunciation metadata + real native nano + bounded JSONL playback;61preflight complete",
+  "replay_completed": 48,
+  "replay_remaining": [
+    "S049",
+    "S050",
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061"
+  ],
+  "dialogue_checked_turns": 356,
+  "do_not_claim_all61_playback_or005_final_delivery": true,
+  "next": "After explicit resume,verify only remaining13 in new output dir;then compiled native guard/cancel+isolated owner integration;final005freeze/launcher/-Check. No repeated music search;user collecting."
+}

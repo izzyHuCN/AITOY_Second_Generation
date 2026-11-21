@@ -1,0 +1,464 @@
+{
+  "clean": {
+    "model": "english\\models\\citrinet256_int4.mmrt",
+    "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+    "rows": [
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0001_generation_1.wav",
+        "duration_s": 2.12,
+        "text": "stary w",
+        "features_ms": 0.89,
+        "model_ms": 199.31,
+        "ctc_ms": 0.02,
+        "wall_ms": 201.22
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0002_generation_1.wav",
+        "duration_s": 2.5,
+        "text": "story w",
+        "features_ms": 1.44,
+        "model_ms": 256.3,
+        "ctc_ms": 0.02,
+        "wall_ms": 258.0
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0003_generation_1.wav",
+        "duration_s": 2.8,
+        "text": "story one",
+        "features_ms": 1.13,
+        "model_ms": 282.22,
+        "ctc_ms": 0.03,
+        "wall_ms": 283.55
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0004_generation_3.wav",
+        "duration_s": 2.26,
+        "text": "track one",
+        "features_ms": 0.88,
+        "model_ms": 234.98,
+        "ctc_ms": 0.02,
+        "wall_ms": 236.07
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0005_generation_6.wav",
+        "duration_s": 3.0,
+        "text": "track aeion",
+        "features_ms": 1.64,
+        "model_ms": 301.16,
+        "ctc_ms": 0.05,
+        "wall_ms": 303.27
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0006_generation_6.wav",
+        "duration_s": 3.26,
+        "text": "track a tin",
+        "features_ms": 2.83,
+        "model_ms": 331.75,
+        "ctc_ms": 0.03,
+        "wall_ms": 334.91
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0007_generation_6.wav",
+        "duration_s": 2.74,
+        "text": "track eighty one",
+        "features_ms": 1.16,
+        "model_ms": 304.56,
+        "ctc_ms": 0.03,
+        "wall_ms": 305.93
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0008_generation_8.wav",
+        "duration_s": 3.2,
+        "text": "play hone califonnia",
+        "features_ms": 1.28,
+        "model_ms": 331.96,
+        "ctc_ms": 0.03,
+        "wall_ms": 333.52
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0009_generation_8.wav",
+        "duration_s": 3.7,
+        "text": "blay home tow california",
+        "features_ms": 1.84,
+        "model_ms": 475.02,
+        "ctc_ms": 0.06,
+        "wall_ms": 477.4
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0010_generation_8.wav",
+        "duration_s": 3.26,
+        "text": "play hunaeu califonnia",
+        "features_ms": 3.08,
+        "model_ms": 477.48,
+        "ctc_ms": 0.05,
+        "wall_ms": 481.0
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0011_generation_8.wav",
+        "duration_s": 3.06,
+        "text": "play honta canifuia",
+        "features_ms": 2.29,
+        "model_ms": 412.96,
+        "ctc_ms": 0.05,
+        "wall_ms": 415.57
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0012_generation_8.wav",
+        "duration_s": 3.08,
+        "text": "play hotel califonnia",
+        "features_ms": 2.33,
+        "model_ms": 422.54,
+        "ctc_ms": 0.05,
+        "wall_ms": 425.44
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0013_generation_8.wav",
+        "duration_s": 1.92,
+        "text": "yes",
+        "features_ms": 1.4,
+        "model_ms": 244.67,
+        "ctc_ms": 0.03,
+        "wall_ms": 246.37
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0014_generation_10.wav",
+        "duration_s": 2.72,
+        "text": "play a fair tree",
+        "features_ms": 1.92,
+        "model_ms": 356.57,
+        "ctc_ms": 0.04,
+        "wall_ms": 358.79
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0015_generation_10.wav",
+        "duration_s": 3.44,
+        "text": "play de lito match grow",
+        "features_ms": 2.81,
+        "model_ms": 444.69,
+        "ctc_ms": 0.06,
+        "wall_ms": 447.9
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0016_generation_10.wav",
+        "duration_s": 2.66,
+        "text": "play the peach boy",
+        "features_ms": 1.29,
+        "model_ms": 359.2,
+        "ctc_ms": 0.04,
+        "wall_ms": 360.79
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0001_generation_1.wav",
+        "duration_s": 2.7,
+        "text": "what is cremas",
+        "features_ms": 2.16,
+        "model_ms": 417.07,
+        "ctc_ms": 0.04,
+        "wall_ms": 419.57
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0002_generation_1.wav",
+        "duration_s": 2.84,
+        "text": "wadees cresmas",
+        "features_ms": 2.21,
+        "model_ms": 396.38,
+        "ctc_ms": 0.03,
+        "wall_ms": 398.92
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0003_generation_1.wav",
+        "duration_s": 3.5,
+        "text": "wat is crez mass",
+        "features_ms": 2.44,
+        "model_ms": 528.41,
+        "ctc_ms": 0.06,
+        "wall_ms": 531.3
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0004_generation_1.wav",
+        "duration_s": 2.64,
+        "text": "w is craz mass",
+        "features_ms": 2.3,
+        "model_ms": 425.28,
+        "ctc_ms": 0.06,
+        "wall_ms": 428.14
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0005_generation_1.wav",
+        "duration_s": 2.56,
+        "text": "wad is craz mass",
+        "features_ms": 2.33,
+        "model_ms": 422.47,
+        "ctc_ms": 0.04,
+        "wall_ms": 425.1
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0006_generation_1.wav",
+        "duration_s": 3.18,
+        "text": "what is christmas",
+        "features_ms": 2.4,
+        "model_ms": 437.4,
+        "ctc_ms": 0.04,
+        "wall_ms": 440.43
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0007_generation_1.wav",
+        "duration_s": 2.72,
+        "text": "one is eight",
+        "features_ms": 2.5,
+        "model_ms": 361.51,
+        "ctc_ms": 0.05,
+        "wall_ms": 364.34
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0008_generation_1.wav",
+        "duration_s": 2.98,
+        "text": "w christmas",
+        "features_ms": 2.41,
+        "model_ms": 436.65,
+        "ctc_ms": 0.05,
+        "wall_ms": 439.39
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0009_generation_1.wav",
+        "duration_s": 3.28,
+        "text": "wot cras mas",
+        "features_ms": 2.6,
+        "model_ms": 485.19,
+        "ctc_ms": 0.05,
+        "wall_ms": 488.19
+      }
+    ]
+  },
+  "noisy": {
+    "model": "english\\vendor\\babytalk-25c9a73b1d54a48b649b781572ac37fdad761d80\\models\\citrinet256_noisy_int4.mmrt",
+    "sha256": "39a875c9a494efa1afc51d6be7c34564d8339ffc9752b5100d830312c5995edf",
+    "rows": [
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0001_generation_1.wav",
+        "duration_s": 2.12,
+        "text": "starewan",
+        "features_ms": 1.71,
+        "model_ms": 253.07,
+        "ctc_ms": 0.04,
+        "wall_ms": 255.14
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0002_generation_1.wav",
+        "duration_s": 2.5,
+        "text": "stary w",
+        "features_ms": 2.17,
+        "model_ms": 400.06,
+        "ctc_ms": 0.08,
+        "wall_ms": 402.81
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0003_generation_1.wav",
+        "duration_s": 2.8,
+        "text": "stary one",
+        "features_ms": 1.91,
+        "model_ms": 402.37,
+        "ctc_ms": 0.03,
+        "wall_ms": 404.53
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0004_generation_3.wav",
+        "duration_s": 2.26,
+        "text": "track one",
+        "features_ms": 1.97,
+        "model_ms": 324.34,
+        "ctc_ms": 0.04,
+        "wall_ms": 326.81
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0005_generation_6.wav",
+        "duration_s": 3.0,
+        "text": "track a d one",
+        "features_ms": 2.68,
+        "model_ms": 460.13,
+        "ctc_ms": 0.05,
+        "wall_ms": 463.19
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0006_generation_6.wav",
+        "duration_s": 3.26,
+        "text": "track a i ten",
+        "features_ms": 3.36,
+        "model_ms": 427.21,
+        "ctc_ms": 0.05,
+        "wall_ms": 430.99
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0007_generation_6.wav",
+        "duration_s": 2.74,
+        "text": "track eighty one",
+        "features_ms": 1.57,
+        "model_ms": 368.88,
+        "ctc_ms": 0.05,
+        "wall_ms": 370.98
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0008_generation_8.wav",
+        "duration_s": 3.2,
+        "text": "tlay hun tae california",
+        "features_ms": 2.79,
+        "model_ms": 417.62,
+        "ctc_ms": 0.06,
+        "wall_ms": 420.85
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0009_generation_8.wav",
+        "duration_s": 3.7,
+        "text": "blay hm tow califvonnia",
+        "features_ms": 3.22,
+        "model_ms": 531.59,
+        "ctc_ms": 0.06,
+        "wall_ms": 535.26
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0010_generation_8.wav",
+        "duration_s": 3.26,
+        "text": "play home ta catafornia",
+        "features_ms": 2.77,
+        "model_ms": 493.5,
+        "ctc_ms": 0.05,
+        "wall_ms": 496.67
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0011_generation_8.wav",
+        "duration_s": 3.06,
+        "text": "play hometa tanfonia",
+        "features_ms": 2.45,
+        "model_ms": 444.59,
+        "ctc_ms": 0.05,
+        "wall_ms": 447.34
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0012_generation_8.wav",
+        "duration_s": 3.08,
+        "text": "play hot tel california",
+        "features_ms": 2.38,
+        "model_ms": 404.9,
+        "ctc_ms": 0.03,
+        "wall_ms": 407.5
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0013_generation_8.wav",
+        "duration_s": 1.92,
+        "text": "yas",
+        "features_ms": 0.94,
+        "model_ms": 213.65,
+        "ctc_ms": 0.02,
+        "wall_ms": 214.8
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0014_generation_10.wav",
+        "duration_s": 2.72,
+        "text": "lay a faire tree",
+        "features_ms": 1.08,
+        "model_ms": 385.85,
+        "ctc_ms": 0.04,
+        "wall_ms": 387.22
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0015_generation_10.wav",
+        "duration_s": 3.44,
+        "text": "play the leto match grow",
+        "features_ms": 2.36,
+        "model_ms": 506.09,
+        "ctc_ms": 0.07,
+        "wall_ms": 508.93
+      },
+      {
+        "wav": "english\\output\\asr-captures\\89373eaf03bc4c03b85b675aa6999177\\utterance_0016_generation_10.wav",
+        "duration_s": 2.66,
+        "text": "play the peach boy",
+        "features_ms": 2.08,
+        "model_ms": 358.48,
+        "ctc_ms": 0.03,
+        "wall_ms": 360.79
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0001_generation_1.wav",
+        "duration_s": 2.7,
+        "text": "what is creymass",
+        "features_ms": 0.97,
+        "model_ms": 372.15,
+        "ctc_ms": 0.04,
+        "wall_ms": 373.43
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0002_generation_1.wav",
+        "duration_s": 2.84,
+        "text": "w is creesmas",
+        "features_ms": 1.15,
+        "model_ms": 444.31,
+        "ctc_ms": 0.05,
+        "wall_ms": 445.8
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0003_generation_1.wav",
+        "duration_s": 3.5,
+        "text": "what is craz s mass",
+        "features_ms": 3.07,
+        "model_ms": 558.0,
+        "ctc_ms": 0.07,
+        "wall_ms": 561.9
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0004_generation_1.wav",
+        "duration_s": 2.64,
+        "text": "what is craz mass",
+        "features_ms": 2.32,
+        "model_ms": 397.94,
+        "ctc_ms": 0.03,
+        "wall_ms": 400.5
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0005_generation_1.wav",
+        "duration_s": 2.56,
+        "text": "what is craz s mass",
+        "features_ms": 2.2,
+        "model_ms": 438.33,
+        "ctc_ms": 0.05,
+        "wall_ms": 441.1
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0006_generation_1.wav",
+        "duration_s": 3.18,
+        "text": "wat a s creismas",
+        "features_ms": 2.73,
+        "model_ms": 513.3,
+        "ctc_ms": 0.06,
+        "wall_ms": 516.49
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0007_generation_1.wav",
+        "duration_s": 2.72,
+        "text": "one a eight",
+        "features_ms": 2.56,
+        "model_ms": 452.67,
+        "ctc_ms": 0.05,
+        "wall_ms": 455.81
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0008_generation_1.wav",
+        "duration_s": 2.98,
+        "text": "w is creesmas",
+        "features_ms": 2.76,
+        "model_ms": 520.36,
+        "ctc_ms": 0.05,
+        "wall_ms": 523.57
+      },
+      {
+        "wav": "english\\output\\asr-captures\\a6d3498015fc4992b072389ac40fd09b\\utterance_0009_generation_1.wav",
+        "duration_s": 3.28,
+        "text": "w a creymas",
+        "features_ms": 2.94,
+        "model_ms": 524.74,
+        "ctc_ms": 0.05,
+        "wall_ms": 528.12
+      }
+    ]
+  }
+}

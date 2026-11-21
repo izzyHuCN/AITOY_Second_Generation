@@ -1,0 +1,47 @@
+{
+  "id": "S049",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 6116,
+      "source_end": 6125,
+      "text_sha256": "1cec0fa1fffc54374c4b78b2e63d1395db1a15a7f0472ab86a41bc09ee0f2094",
+      "protected_spans": [],
+      "boundaries": [],
+      "tokens": [
+        [
+          "*",
+          "ROOT",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ],
+        [
+          "*",
+          "punct",
+          "PUNCT",
+          "*"
+        ]
+      ]
+    }
+  ]
+}

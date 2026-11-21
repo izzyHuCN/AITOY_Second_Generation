@@ -1,0 +1,199 @@
+{
+  "id": "S037",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 11490,
+      "source_end": 11586,
+      "text_sha256": "31aee0a681b8ffe77ea514b7d3a2f4c68ee64005491ae9e96912621d45554720",
+      "protected_spans": [
+        [
+          0,
+          1,
+          "noun_chunk"
+        ],
+        [
+          16,
+          19,
+          "noun_chunk"
+        ],
+        [
+          34,
+          48,
+          "noun_chunk"
+        ],
+        [
+          52,
+          62,
+          "noun_chunk"
+        ],
+        [
+          66,
+          90,
+          "noun_chunk"
+        ],
+        [
+          70,
+          81,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 8,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 16,
+          "kind": "dependency_ccomp"
+        },
+        {
+          "offset": 34,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 49,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 63,
+          "kind": "dependency_prep"
+        },
+        {
+          "offset": 66,
+          "kind": "dependency_pobj"
+        }
+      ],
+      "tokens": [
+        [
+          "I",
+          "nsubj",
+          "PRON",
+          "believe"
+        ],
+        [
+          "do",
+          "aux",
+          "AUX",
+          "believe"
+        ],
+        [
+          "n't",
+          "neg",
+          "PART",
+          "believe"
+        ],
+        [
+          "believe",
+          "ROOT",
+          "VERB",
+          "believe"
+        ],
+        [
+          "you",
+          "nsubj",
+          "PRON",
+          "got"
+        ],
+        [
+          "have",
+          "aux",
+          "AUX",
+          "got"
+        ],
+        [
+          "even",
+          "advmod",
+          "ADV",
+          "got"
+        ],
+        [
+          "got",
+          "ccomp",
+          "VERB",
+          "believe"
+        ],
+        [
+          "silver",
+          "amod",
+          "ADJ",
+          "buckles"
+        ],
+        [
+          "buckles",
+          "dobj",
+          "NOUN",
+          "got"
+        ],
+        [
+          "to",
+          "prep",
+          "ADP",
+          "got"
+        ],
+        [
+          "your",
+          "poss",
+          "PRON",
+          "shoes"
+        ],
+        [
+          "shoes",
+          "pobj",
+          "NOUN",
+          "to"
+        ],
+        [
+          "as",
+          "prep",
+          "ADP",
+          "got"
+        ],
+        [
+          "the",
+          "det",
+          "DET",
+          "Chamberlain"
+        ],
+        [
+          "Chamberlain",
+          "poss",
+          "PROPN",
+          "nephew"
+        ],
+        [
+          "'s",
+          "case",
+          "PART",
+          "Chamberlain"
+        ],
+        [
+          "nephew",
+          "pobj",
+          "NOUN",
+          "as"
+        ],
+        [
+          "has",
+          "conj",
+          "VERB",
+          "believe"
+        ],
+        [
+          "”",
+          "punct",
+          "PUNCT",
+          "believe"
+        ],
+        [
+          ";",
+          "punct",
+          "PUNCT",
+          "believe"
+        ]
+      ]
+    }
+  ]
+}

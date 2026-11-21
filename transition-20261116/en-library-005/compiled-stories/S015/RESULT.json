@@ -1,0 +1,30 @@
+{
+  "id": "S015",
+  "segments": 277,
+  "failed_clauses": 6,
+  "full_text_coverage": false,
+  "native_seconds": 955.444,
+  "first_failures": [
+    {
+      "source_start": 0,
+      "source_end": 83,
+      "text": "Hard by a great forest dwelt a poor wood-cutter with his wife and his two children.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 542,
+      "source_end": 640,
+      "text": "'early tomorrow morning we will take the children out into the forest to where it is the thickest;",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 94
+    },
+    {
+      "source_start": 895,
+      "source_end": 1011,
+      "text": "how can I bear to leave my children alone in the forest?--the wild animals would soon come and tear them to pieces.'",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 112
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "S047",
+  "model": "en_core_web_sm-3.8.0",
+  "spacy": "3.8.18",
+  "content_build_only": true,
+  "segments": [
+    {
+      "source_start": 324,
+      "source_end": 404,
+      "text_sha256": "ab3c001aa89407d397d7fc7c7caf0f3261c7291d70fd03451a4ec0dc73370bb6",
+      "protected_spans": [
+        [
+          12,
+          14,
+          "noun_chunk"
+        ],
+        [
+          20,
+          25,
+          "noun_chunk"
+        ],
+        [
+          30,
+          35,
+          "noun_chunk"
+        ],
+        [
+          40,
+          48,
+          "noun_chunk"
+        ],
+        [
+          53,
+          58,
+          "noun_chunk"
+        ],
+        [
+          63,
+          68,
+          "noun_chunk"
+        ],
+        [
+          73,
+          79,
+          "noun_chunk"
+        ],
+        [
+          4,
+          11,
+          "named_entity"
+        ]
+      ],
+      "boundaries": [
+        {
+          "offset": 12,
+          "kind": "dependency_nsubj"
+        },
+        {
+          "offset": 15,
+          "kind": "subject_predicate"
+        },
+        {
+          "offset": 20,
+          "kind": "dependency_dobj"
+        },
+        {
+          "offset": 30,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 40,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 53,
+          "kind": "dependency_conj"
+        },
+        {
+          "offset": 63,
+          "kind": "dependency_conj"
+        }
+      ],
+      "tokens": [
+        [
+          "And",
+          "cc",
+          "CCONJ",
+          "took"
+        ],
+        [
+          "one",
+          "nummod",
+          "NUM",
+          "day"
+        ],
+        [
+          "day",
+          "npadvmod",
+          "NOUN",
+          "took"
+        ],
+        [
+          "he",
+          "nsubj",
+          "PRON",
+          "took"
+        ],
+        [
+          "took",
+          "ROOT",
+          "VERB",
+          "took"
+        ],
+        [
+          "flour",
+          "dobj",
+          "NOUN",
+          "took"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "flour"
+        ],
+        [
+          "water",
+          "conj",
+          "NOUN",
+          "flour"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "water"
+        ],
+        [
+          "currants",
+          "conj",
+          "NOUN",
+          "water"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "currants"
+        ],
+        [
+          "plums",
+          "conj",
+          "NOUN",
+          "currants"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "plums"
+        ],
+        [
+          "sugar",
+          "conj",
+          "NOUN",
+          "plums"
+        ],
+        [
+          "and",
+          "cc",
+          "CCONJ",
+          "sugar"
+        ],
+        [
+          "things",
+          "conj",
+          "NOUN",
+          "sugar"
+        ],
+        [
+          ",",
+          "punct",
+          "PUNCT",
+          "took"
+        ]
+      ]
+    }
+  ]
+}

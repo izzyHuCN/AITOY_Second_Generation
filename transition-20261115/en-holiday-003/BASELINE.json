@@ -1,0 +1,9 @@
+{
+  "previous_task": "EN-HOLIDAY-002",
+  "files_verified": 145,
+  "mismatches": [],
+  "freeze_sha256": "8010adff1536812e50660f8043b3a234a4ea31ee847e76a287af1d251095408f",
+  "snapshot": "baseline-002",
+  "long_press_threshold_to_preserve_ms": 1000,
+  "no_DDL_or_model_change_planned": true
+}

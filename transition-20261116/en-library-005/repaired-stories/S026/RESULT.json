@@ -1,0 +1,44 @@
+{
+  "id": "S026",
+  "segments": 385,
+  "failed_clauses": 5,
+  "full_text_coverage": false,
+  "native_seconds": 1316.1,
+  "first_failures": [
+    {
+      "source_start": 3329,
+      "source_end": 3414,
+      "text": "the young Princess happened one day to divert herself running up and down the palace;",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 86
+    },
+    {
+      "source_start": 7491,
+      "source_end": 7500,
+      "text": "* * * * *",
+      "reason": "native_-106",
+      "phoneme_ids_count": 2
+    },
+    {
+      "source_start": 19616,
+      "source_end": 19722,
+      "text": "when the King (who was not so soon expected) entered the court on horse-back (for he came post) and asked,",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 111
+    },
+    {
+      "source_start": 19925,
+      "source_end": 20022,
+      "text": "and was instantly devoured by the ugly creatures she had ordered to be thrown into it for others.",
+      "reason": "native_PCM_over5s",
+      "phoneme_ids_count": 98
+    },
+    {
+      "source_start": 20481,
+      "source_end": 20559,
+      "text": "But yet this Fable seems to let us know That very often Hymen's blisses sweet,",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 84
+    }
+  ]
+}

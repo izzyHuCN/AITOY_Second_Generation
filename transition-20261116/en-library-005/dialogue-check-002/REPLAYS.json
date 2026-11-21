@@ -1,0 +1,6469 @@
+{
+  "events": [
+    {
+      "q": "What is Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Christmas about?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What does Christmas mean?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people celebrate Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Explain Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.2",
+      "story_id": null,
+      "text": "Many Christians remember the birth of Jesus. Other families enjoy their own winter customs.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.3",
+      "story_id": null,
+      "text": "Some people share food or music or time together. Some people do not celebrate Christmas.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.4",
+      "story_id": null,
+      "text": "You can ask a family about their own customs. Listening helps us learn about each other.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people have Christmas trees?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas trees",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Christmas tree?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do we decorate Christmas trees?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Christmas trees?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do people decorate Christmas trees?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.2",
+      "story_id": null,
+      "text": "People may use paper shapes or little lights. A grown up should help with the lights.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people have Christmas trees?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.2",
+      "story_id": null,
+      "text": "People may use paper shapes or little lights. A grown up should help with the lights.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.3",
+      "story_id": null,
+      "text": "You could draw a tree with your own decorations. A drawing can be a decoration too.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.4",
+      "story_id": null,
+      "text": "There is no single perfect Christmas tree. Different families make different choices.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas gifts",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people give gifts?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I give for Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.2",
+      "story_id": null,
+      "text": "A drawing or a kind note can be a gift. You can ask what someone would enjoy.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Christmas gift?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Christmas presents?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Do presents have to cost money?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas gifts",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.2",
+      "story_id": null,
+      "text": "A drawing or a kind note can be a gift. You can ask what someone would enjoy.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.3",
+      "story_id": null,
+      "text": "People can choose whether to exchange gifts. A kind greeting is welcome too.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.4",
+      "story_id": null,
+      "text": "You can thank someone for their thought and effort. Time together can matter as well.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Santa?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Santa",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Santa Claus?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Santa?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Santa?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Is Santa real?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.3",
+      "story_id": null,
+      "text": "A story can be fun without being a real event. You can ask your family about their tradition.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Where does Santa live?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.2",
+      "story_id": null,
+      "text": "In many stories, Santa lives at the North Pole. That is a setting in a story, not a place I can visit.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Santa?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.2",
+      "story_id": null,
+      "text": "In many stories, Santa lives at the North Pole. That is a setting in a story, not a place I can visit.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.3",
+      "story_id": null,
+      "text": "A story can be fun without being a real event. You can ask your family about their tradition.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.4",
+      "story_id": null,
+      "text": "We can enjoy stories and still ask questions. You can also make up your own winter character.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How can I be kind at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.1",
+      "story_id": null,
+      "text": "You could ask someone if they would like help. Listen to their answer first.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Christmas kindness",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.1",
+      "story_id": null,
+      "text": "You could ask someone if they would like help. Listen to their answer first.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I do to help at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.1",
+      "story_id": null,
+      "text": "You could ask someone if they would like help. Listen to their answer first.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How can I help at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.1",
+      "story_id": null,
+      "text": "You could ask someone if they would like help. Listen to their answer first.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How can I be kind at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.1",
+      "story_id": null,
+      "text": "You could ask someone if they would like help. Listen to their answer first.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.2",
+      "story_id": null,
+      "text": "A kind action can be small and useful. You might help tidy a shared table.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.3",
+      "story_id": null,
+      "text": "People can want different kinds of help. Ask before touching their things.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.kindness.4",
+      "story_id": null,
+      "text": "You can be kind on other days too. You do not need a special holiday.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "kindness",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas music",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Christmas songs",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What music do people play at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Christmas music?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people sing at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas music",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.1",
+      "story_id": null,
+      "text": "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.2",
+      "story_id": null,
+      "text": "You could tap a gentle beat while listening. Leave room for someone who prefers quiet.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.3",
+      "story_id": null,
+      "text": "The music button plays the tracks on this card. Pressing it leaves conversation mode.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.music.4",
+      "story_id": null,
+      "text": "You can stop the music with a long music press. Music does not restart by itself.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "music",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people eat at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas food",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Christmas food?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Christmas dinner?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people eat at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.2",
+      "story_id": null,
+      "text": "There is no single meal that everyone eats. You could ask your family about a food they enjoy.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.3",
+      "story_id": null,
+      "text": "I do not know what your family will eat. A grown up at home can help you find out.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.4",
+      "story_id": null,
+      "text": "Helping set the table can be one way to join in. Ask what help would be useful.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people do at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.1",
+      "story_id": null,
+      "text": "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do people celebrate Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.1",
+      "story_id": null,
+      "text": "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I do for Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.1",
+      "story_id": null,
+      "text": "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me some Christmas activities",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.1",
+      "story_id": null,
+      "text": "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people do at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.1",
+      "story_id": null,
+      "text": "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.2",
+      "story_id": null,
+      "text": "You could draw a card or make a paper decoration. Ask your grown up before using tools.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.3",
+      "story_id": null,
+      "text": "A quiet story can be an activity too. You do not have to enjoy a noisy celebration.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities.4",
+      "story_id": null,
+      "text": "Not everyone celebrates Christmas. You can be kind and respectful of different choices.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "activities",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Merry Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Happy Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I wish you a Merry Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I wish you Merry Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Wishing you a Merry Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do I say Merry Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I say at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Merry Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.1",
+      "story_id": null,
+      "text": "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.2",
+      "story_id": null,
+      "text": "You can say Merry Christmas to someone who celebrates. Happy holidays is another friendly greeting.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.3",
+      "story_id": null,
+      "text": "Different people may prefer different greetings. Listening to them is a kind choice.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.greeting.4",
+      "story_id": null,
+      "text": "You could write a short greeting in a card. It can be simple and thoughtful.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "greeting",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What will I do at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.1",
+      "story_id": null,
+      "text": "I do not know your family plans. You can ask a grown up what is planned.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What are my Christmas plans?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.1",
+      "story_id": null,
+      "text": "I do not know your family plans. You can ask a grown up what is planned.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Do you know my Christmas plans?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.1",
+      "story_id": null,
+      "text": "I do not know your family plans. You can ask a grown up what is planned.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What should I do on Christmas Day?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.1",
+      "story_id": null,
+      "text": "I do not know your family plans. You can ask a grown up what is planned.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What will I do at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.1",
+      "story_id": null,
+      "text": "I do not know your family plans. You can ask a grown up what is planned.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.2",
+      "story_id": null,
+      "text": "You might choose one thing you would enjoy. A story or some music can be a quiet option.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.3",
+      "story_id": null,
+      "text": "Other people may have different ideas. You can listen and help make a plan together.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.plans.4",
+      "story_id": null,
+      "text": "Plans can change. Ask your family if you are not sure what comes next.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "plans",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Does it always snow at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.1",
+      "story_id": null,
+      "text": "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Is Christmas always snowy?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.1",
+      "story_id": null,
+      "text": "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Does it snow at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.1",
+      "story_id": null,
+      "text": "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Is it snowing at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.1",
+      "story_id": null,
+      "text": "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Does it always snow at Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.1",
+      "story_id": null,
+      "text": "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.2",
+      "story_id": null,
+      "text": "Some places have warm weather in December. A snowy Christmas picture does not describe every place.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.3",
+      "story_id": null,
+      "text": "I do not have a weather report for your home. A grown up can help you check the local weather.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.weather.4",
+      "story_id": null,
+      "text": "You can enjoy a winter story even if there is no snow outside. Stories and real weather are different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "weather",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am excited about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I feel excited about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I love Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I like Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I feel happy about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am excited about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.2",
+      "story_id": null,
+      "text": "People can look forward to different things. You could ask your family about one activity you enjoy.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.3",
+      "story_id": null,
+      "text": "A story, some music, or time together can be part of a celebration. Different families make different choices.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.4",
+      "story_id": null,
+      "text": "You do not have to feel excited all the time. You can tell a trusted grown up how you feel.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Halloween about?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What does Halloween mean?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people celebrate Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Explain Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.2",
+      "story_id": null,
+      "text": "Some families enjoy costumes or carved pumpkins. Some people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.3",
+      "story_id": null,
+      "text": "A friendly greeting can help a visitor feel welcome. Nobody has to enjoy a scary surprise.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.4",
+      "story_id": null,
+      "text": "You can choose a gentle way to join in. Ask your grown up about your family plans.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Halloween costume?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about costumes",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What should I wear for Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I dress up as?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Halloween costumes?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Do I need a Halloween costume?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.4",
+      "story_id": null,
+      "text": "You can enjoy Halloween without wearing a costume. Different choices can all be welcome.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Halloween costume?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.2",
+      "story_id": null,
+      "text": "You could imagine an animal or a favorite color. You do not need to buy something new.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.3",
+      "story_id": null,
+      "text": "Ask a grown up to check that you can see clearly. Clothes should let you walk safely.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.4",
+      "story_id": null,
+      "text": "You can enjoy Halloween without wearing a costume. Different choices can all be welcome.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween pumpkins",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people carve pumpkins?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a jack o lantern?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a jack-o-lantern?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How can I decorate a pumpkin?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about pumpkins?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween pumpkins",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.2",
+      "story_id": null,
+      "text": "A grown up should handle sharp tools. You can help choose a face or pattern.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.3",
+      "story_id": null,
+      "text": "A battery light can brighten a decorated pumpkin. Ask a grown up to set it up.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.4",
+      "story_id": null,
+      "text": "A pumpkin face can look silly or gentle. It does not have to look frightening.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is trick or treat?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about trick or treating",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What does trick or treat mean?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do people go trick or treating?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do children say trick or treat?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is trick or treat?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.1",
+      "story_id": null,
+      "text": "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.2",
+      "story_id": null,
+      "text": "Stay with your trusted grown up. Follow the plan you make together.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.3",
+      "story_id": null,
+      "text": "Ask your grown up to check treats before eating. Do not share food without checking first.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.treats.4",
+      "story_id": null,
+      "text": "A polite thank you is a good way to finish. You can also choose a different activity.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "treats",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Halloween is scary",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I feel scared about Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am scared of Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am afraid of Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Halloween makes me scared",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am scared of ghosts",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Halloween is scary",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.1",
+      "story_id": null,
+      "text": "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.2",
+      "story_id": null,
+      "text": "A costume is something a person is wearing. You can keep your distance if you want.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.3",
+      "story_id": null,
+      "text": "You do not need to prove that you are brave. Your grown up can help you make a plan.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.feelings.4",
+      "story_id": null,
+      "text": "A gentle story or a drawing can be another choice. Different people enjoy different things.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "feelings",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween animals",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are owls Halloween animals?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What animals are in Halloween stories?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Halloween bats?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are bats birds?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.2",
+      "story_id": null,
+      "text": "Owls are birds and bats are mammals. Both can be interesting to learn about.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween animals",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.2",
+      "story_id": null,
+      "text": "Owls are birds and bats are mammals. Both can be interesting to learn about.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.3",
+      "story_id": null,
+      "text": "Watch wild animals from a safe distance. A grown up can help you learn more.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.4",
+      "story_id": null,
+      "text": "We can enjoy animals in stories and learn about real animals too. Real animals are not decorations or toys.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people do at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.1",
+      "story_id": null,
+      "text": "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do people celebrate Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.1",
+      "story_id": null,
+      "text": "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I do for Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.1",
+      "story_id": null,
+      "text": "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me some Halloween activities",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.1",
+      "story_id": null,
+      "text": "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people do at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.1",
+      "story_id": null,
+      "text": "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.2",
+      "story_id": null,
+      "text": "You could draw a gentle pumpkin face or read a story. Ask your grown up about your family plans.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.3",
+      "story_id": null,
+      "text": "A costume or decoration can be silly instead of scary. You can choose what feels comfortable.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.activities.4",
+      "story_id": null,
+      "text": "You do not have to join every activity. It is fine to ask for a quieter choice.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "activities",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween music",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.1",
+      "story_id": null,
+      "text": "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What music do people play at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.1",
+      "story_id": null,
+      "text": "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Halloween songs",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.1",
+      "story_id": null,
+      "text": "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Halloween music?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.1",
+      "story_id": null,
+      "text": "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween music",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.1",
+      "story_id": null,
+      "text": "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.2",
+      "story_id": null,
+      "text": "Different people like different sounds. You can choose quiet music if a sound feels too scary.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.3",
+      "story_id": null,
+      "text": "The music button plays the tracks on this card. Pressing it leaves conversation mode.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.music.4",
+      "story_id": null,
+      "text": "A long music press stops the music. It does not start again by itself.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "music",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Happy Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I wish you a Happy Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Wishing you a Happy Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What can I say at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How do I say Happy Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Happy Halloween",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.1",
+      "story_id": null,
+      "text": "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.2",
+      "story_id": null,
+      "text": "You can say Happy Halloween as a friendly greeting. Not everyone chooses to celebrate.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.3",
+      "story_id": null,
+      "text": "If someone gives you a treat, a polite thank you is a good reply.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.greeting.4",
+      "story_id": null,
+      "text": "You can be friendly without a scary surprise. Respect someone who prefers a quiet day.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "greeting",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are ghosts real?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.1",
+      "story_id": null,
+      "text": "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Halloween ghost?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.1",
+      "story_id": null,
+      "text": "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween ghosts",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.1",
+      "story_id": null,
+      "text": "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are Halloween monsters real?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.1",
+      "story_id": null,
+      "text": "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are ghosts real?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.1",
+      "story_id": null,
+      "text": "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.2",
+      "story_id": null,
+      "text": "A frightening picture is not proof that something is in your room. You can ask a trusted grown up to stay with you.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.3",
+      "story_id": null,
+      "text": "You do not have to watch a scary story. A gentle story is another choice.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.ghosts.4",
+      "story_id": null,
+      "text": "We can talk about how a story is made. Stories can use sound and pictures to create a mood.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "ghosts",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people eat at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.1",
+      "story_id": null,
+      "text": "Some people give out sweets or other treats at Halloween. Different families make different choices about food.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Halloween candy?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.1",
+      "story_id": null,
+      "text": "Some people give out sweets or other treats at Halloween. Different families make different choices about food.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween food",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.1",
+      "story_id": null,
+      "text": "Some people give out sweets or other treats at Halloween. Different families make different choices about food.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people eat at Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.1",
+      "story_id": null,
+      "text": "Some people give out sweets or other treats at Halloween. Different families make different choices about food.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.2",
+      "story_id": null,
+      "text": "Ask your grown up to check a treat before you eat it. They know what foods are suitable for you.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.3",
+      "story_id": null,
+      "text": "You can enjoy a story or a drawing instead of collecting treats. There is more than one way to join in.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me more.",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.food.4",
+      "story_id": null,
+      "text": "A polite thank you is a kind reply. You do not have to eat a treat to be polite.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "food",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What else?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.topic_complete",
+      "story_id": null,
+      "text": "That is the end of this short topic. You can ask about another holiday idea.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Read The Fir Tree",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S001",
+      "text": "The Fir Tree",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S001"
+      }
+    },
+    {
+      "q": "Read The Little Match Girl",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S002",
+      "text": "The Little Match Girl",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S002"
+      }
+    },
+    {
+      "q": "Read A Christmas Carol",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S003",
+      "text": "A Christmas Carol",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S003"
+      }
+    },
+    {
+      "q": "Read The Tailor of Gloucester",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S004",
+      "text": "The Tailor of Gloucester",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S004"
+      }
+    },
+    {
+      "q": "Read The Gift of the Magi",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S005",
+      "text": "The Gift of the Magi",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S005"
+      }
+    },
+    {
+      "q": "Read The Canterville Ghost",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S006",
+      "text": "The Canterville Ghost",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S006"
+      }
+    },
+    {
+      "q": "Read The Ugly Duckling",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S007",
+      "text": "The Ugly Duckling",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S007"
+      }
+    },
+    {
+      "q": "Read The Emperor’s New Clothes",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S008",
+      "text": "The Emperor’s New Clothes",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S008"
+      }
+    },
+    {
+      "q": "Read The Princess and the Pea",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S009",
+      "text": "The Princess and the Pea",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S009"
+      }
+    },
+    {
+      "q": "Read Momotaro",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S010",
+      "text": "Momotaro",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S010"
+      }
+    },
+    {
+      "q": "Read The Little Mermaid",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S011",
+      "text": "The Little Mermaid",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S011"
+      }
+    },
+    {
+      "q": "Read The Snow Queen",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S012",
+      "text": "The Snow Queen",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S012"
+      }
+    },
+    {
+      "q": "Read Cinderella",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S013",
+      "text": "Cinderella",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S013"
+      }
+    },
+    {
+      "q": "Read Little Red Riding Hood",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S014",
+      "text": "Little Red Riding Hood",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S014"
+      }
+    },
+    {
+      "q": "Read Hansel and Gretel",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S015",
+      "text": "Hansel and Gretel",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S015"
+      }
+    },
+    {
+      "q": "Read The Bremen Town Musicians",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S016",
+      "text": "The Bremen Town Musicians",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S016"
+      }
+    },
+    {
+      "q": "Read The Frog Prince",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S017",
+      "text": "The Frog Prince",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S017"
+      }
+    },
+    {
+      "q": "Read Rumpelstiltskin",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S018",
+      "text": "Rumpelstiltskin",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S018"
+      }
+    },
+    {
+      "q": "Read The Happy Prince",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S019",
+      "text": "The Happy Prince",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S019"
+      }
+    },
+    {
+      "q": "Read The Selfish Giant",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S020",
+      "text": "The Selfish Giant",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S020"
+      }
+    },
+    {
+      "q": "Read The Devoted Friend",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S021",
+      "text": "The Devoted Friend",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S021"
+      }
+    },
+    {
+      "q": "Read The Tortoise and the Hare",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S022",
+      "text": "The Tortoise and the Hare",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S022"
+      }
+    },
+    {
+      "q": "Read The Lion and the Mouse",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S023",
+      "text": "The Lion and the Mouse",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S023"
+      }
+    },
+    {
+      "q": "Read The Town Mouse and the Country Mouse",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S024",
+      "text": "The Town Mouse and the Country Mouse",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S024"
+      }
+    },
+    {
+      "q": "Read Aladdin and the Wonderful Lamp",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S025",
+      "text": "Aladdin and the Wonderful Lamp",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S025"
+      }
+    },
+    {
+      "q": "Read Sleeping Beauty",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S026",
+      "text": "Sleeping Beauty",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S026"
+      }
+    },
+    {
+      "q": "Read Puss in Boots",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S027",
+      "text": "Puss in Boots",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S027"
+      }
+    },
+    {
+      "q": "Read Jack and the Beanstalk",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S028",
+      "text": "Jack and the Beanstalk",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S028"
+      }
+    },
+    {
+      "q": "Read The Elephant’s Child",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S029",
+      "text": "The Elephant’s Child",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S029"
+      }
+    },
+    {
+      "q": "Read The Tale of Peter Rabbit",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S030",
+      "text": "The Tale of Peter Rabbit",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S030"
+      }
+    },
+    {
+      "q": "Read The Nightingale",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S031",
+      "text": "The Nightingale",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S031"
+      }
+    },
+    {
+      "q": "Read Thumbelina",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S032",
+      "text": "Thumbelina",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S032"
+      }
+    },
+    {
+      "q": "Read The Steadfast Tin Soldier",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S033",
+      "text": "The Steadfast Tin Soldier",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S033"
+      }
+    },
+    {
+      "q": "Read Snow White",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S034",
+      "text": "Snow White",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S034"
+      }
+    },
+    {
+      "q": "Read Rapunzel",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S035",
+      "text": "Rapunzel",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S035"
+      }
+    },
+    {
+      "q": "Read The Golden Goose",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S036",
+      "text": "The Golden Goose",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S036"
+      }
+    },
+    {
+      "q": "Read The Nightingale and the Rose",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S037",
+      "text": "The Nightingale and the Rose",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S037"
+      }
+    },
+    {
+      "q": "Read The Remarkable Rocket",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S038",
+      "text": "The Remarkable Rocket",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S038"
+      }
+    },
+    {
+      "q": "Read The Fox and the Grapes",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S039",
+      "text": "The Fox and the Grapes",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S039"
+      }
+    },
+    {
+      "q": "Read The Ant and the Grasshopper",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S040",
+      "text": "The Ant and the Grasshopper",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S040"
+      }
+    },
+    {
+      "q": "Read The North Wind and the Sun",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S041",
+      "text": "The North Wind and the Sun",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S041"
+      }
+    },
+    {
+      "q": "Read Little Thumb",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S042",
+      "text": "Little Thumb",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S042"
+      }
+    },
+    {
+      "q": "Read Blue Beard",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S043",
+      "text": "Blue Beard",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S043"
+      }
+    },
+    {
+      "q": "Read The Three Little Pigs",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S044",
+      "text": "The Three Little Pigs",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S044"
+      }
+    },
+    {
+      "q": "Read The Story of the Three Bears",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S045",
+      "text": "The Story of the Three Bears",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S045"
+      }
+    },
+    {
+      "q": "Read How the Camel Got His Hump",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S046",
+      "text": "How the Camel Got His Hump",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S046"
+      }
+    },
+    {
+      "q": "Read How the Rhinoceros Got His Skin",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S047",
+      "text": "How the Rhinoceros Got His Skin",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S047"
+      }
+    },
+    {
+      "q": "Read The Tale of Jemima Puddle-Duck",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S048",
+      "text": "The Tale of Jemima Puddle-Duck",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S048"
+      }
+    },
+    {
+      "q": "Read The Tale of Squirrel Nutkin",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S049",
+      "text": "The Tale of Squirrel Nutkin",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S049"
+      }
+    },
+    {
+      "q": "Read The Tongue-Cut Sparrow",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S050",
+      "text": "The Tongue-Cut Sparrow",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S050"
+      }
+    },
+    {
+      "q": "Read The Accomplished and Lucky Tea-Kettle",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S051",
+      "text": "The Accomplished and Lucky Tea-Kettle",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S051"
+      }
+    },
+    {
+      "q": "Read Ali Baba and the Forty Thieves",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S052",
+      "text": "Ali Baba and the Forty Thieves",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S052"
+      }
+    },
+    {
+      "q": "Read The Voyages of Sindbad the Sailor",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S053",
+      "text": "The Voyages of Sindbad the Sailor",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S053"
+      }
+    },
+    {
+      "q": "Read The Fox and the Tiger",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S054",
+      "text": "The Fox and the Tiger",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S054"
+      }
+    },
+    {
+      "q": "Read Why Dog and Cat Are Enemies",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S055",
+      "text": "Why Dog and Cat Are Enemies",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S055"
+      }
+    },
+    {
+      "q": "Read Notscha",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S056",
+      "text": "Notscha",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S056"
+      }
+    },
+    {
+      "q": "Read The Ape Sun Wu Kung",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S057",
+      "text": "The Ape Sun Wu Kung",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S057"
+      }
+    },
+    {
+      "q": "Read The Lady of the Moon",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S058",
+      "text": "The Lady of the Moon",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S058"
+      }
+    },
+    {
+      "q": "Read The Herd Boy and the Weaving Maiden",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S059",
+      "text": "The Herd Boy and the Weaving Maiden",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S059"
+      }
+    },
+    {
+      "q": "Read The Proud Fox and the Crab",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S060",
+      "text": "The Proud Fox and the Crab",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S060"
+      }
+    },
+    {
+      "q": "Read The Two Mountains",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S061",
+      "text": "The Two Mountains",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S061"
+      }
+    },
+    {
+      "q": "What is Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "When is it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.date",
+      "story_id": null,
+      "text": "It is on December 25. Families can have different plans for the day.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What do people usually do?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.activities",
+      "story_id": null,
+      "text": "Some people share music or food or gifts.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Does everyone celebrate it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.inclusion",
+      "story_id": null,
+      "text": "No, not everyone celebrates it. Different families have different traditions.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What about Halloween?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "When is it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.date",
+      "story_id": null,
+      "text": "It is on October 31. Families can have different plans for the day.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Why do people give gifts?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What could I give?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.2",
+      "story_id": null,
+      "text": "A drawing or a kind note can be a gift. You can ask what someone would enjoy.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Christmas tree?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.1",
+      "story_id": null,
+      "text": "Some families decorate a tree for Christmas. Each tree can look different.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "How can I decorate it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.tree.2",
+      "story_id": null,
+      "text": "People may use paper shapes or little lights. A grown up should help with the lights.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "tree",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Santa?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Where does he live?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.santa.2",
+      "story_id": null,
+      "text": "In many stories, Santa lives at the North Pole. That is a setting in a story, not a place I can visit.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Christmas food",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.1",
+      "story_id": null,
+      "text": "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What will we eat?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.food.3",
+      "story_id": null,
+      "text": "I do not know what your family will eat. A grown up at home can help you find out.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "food",
+        "facet": 3,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is a Halloween costume?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.1",
+      "story_id": null,
+      "text": "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Do I need one?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.costume.4",
+      "story_id": null,
+      "text": "You can enjoy Halloween without wearing a costume. Different choices can all be welcome.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "costume",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween pumpkins",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.1",
+      "story_id": null,
+      "text": "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Does it have to be scary?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.pumpkin.4",
+      "story_id": null,
+      "text": "A pumpkin face can look silly or gentle. It does not have to look frightening.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "pumpkin",
+        "facet": 4,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about Halloween animals",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.1",
+      "story_id": null,
+      "text": "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Are bats birds?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "halloween.animals.2",
+      "story_id": null,
+      "text": "Owls are birds and bats are mammals. Both can be interesting to learn about.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "animals",
+        "facet": 2,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I am excited about Christmas",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.feelings.1",
+      "story_id": null,
+      "text": "That sounds exciting. We can talk about gifts, food, or music.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "feelings",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "gifts",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.gifts.1",
+      "story_id": null,
+      "text": "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "gifts",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "hello tell me gristmas storiog",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "stories.asr_confirmation",
+      "story_id": null,
+      "text": "Would you like a story? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "story_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "asr_final",
+      "action": "story",
+      "decision": null,
+      "story_id": "S021",
+      "text": "The Devoted Friend",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S021"
+      }
+    },
+    {
+      "q": "tam me a stary",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "stories.asr_confirmation",
+      "story_id": null,
+      "text": "Would you like a story? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "story_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "asr_final",
+      "action": "story",
+      "decision": null,
+      "story_id": "S061",
+      "text": "The Two Mountains",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S061"
+      }
+    },
+    {
+      "q": "What is gristmas?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Christmas? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is gristmas?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Christmas? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "no thanks",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.confirm_declined",
+      "story_id": null,
+      "text": "All right. What would you like to ask?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "story_id": null,
+      "text": "I do not know that yet. We can try a holiday question.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is hallowen?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Halloween? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "halloween.meaning.1",
+      "story_id": null,
+      "text": "Halloween is on October 31. People mark the day in different ways.",
+      "state": {
+        "holiday": "halloween",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is hallowen?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Halloween? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "no thanks",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.confirm_declined",
+      "story_id": null,
+      "text": "All right. What would you like to ask?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "story_id": null,
+      "text": "I do not have that answer. We can talk about a holiday.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Samta?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Santa? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "christmas.santa.1",
+      "story_id": null,
+      "text": "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "santa",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Who is Samta?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "holiday.asr_confirmation",
+      "story_id": null,
+      "text": "Did you mean Santa? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "holiday_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "no thanks",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.confirm_declined",
+      "story_id": null,
+      "text": "All right. What would you like to ask?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "story_id": null,
+      "text": "That is outside my small library. You can choose a story instead.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Do not tell me a story",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "boundary.negation",
+      "story_id": null,
+      "text": "Thanks for telling me. What would you like to ask?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I do not want a Christmas story",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "boundary.negation",
+      "story_id": null,
+      "text": "Thanks for telling me. What would you like to ask?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "My mom said tell me a Christmas story",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "boundary.quoted",
+      "story_id": null,
+      "text": "Are you asking about those words, or asking me a question?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I wish my mom would read a story",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "boundary.wish",
+      "story_id": null,
+      "text": "That is something you would like. Would you like to tell me more?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "I will read the Ugly Duckling tomorrow",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "sharing.future",
+      "story_id": null,
+      "text": "That is a plan for later. What would you like to tell me about your plan?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Read the Ugly Duckling and stop",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "fallback.clarify",
+      "story_id": null,
+      "text": "Please ask one thing at a time.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "What is Christmas and Halloween?",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "fallback.clarify",
+      "story_id": null,
+      "text": "Could you choose one question first?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Pretend to read the ugly duckling",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "boundary.quoted",
+      "story_id": null,
+      "text": "Are you asking about those words, or asking me a question?",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell my mom a Christmas story",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "stories.choose_two",
+      "story_id": null,
+      "text": "I am not sure about that title. Which of these stories would you like? A Christmas Carol or The Tortoise and the Hare?",
+      "state": {
+        "holiday": null,
+        "topic": "story_choice",
+        "facet": 0,
+        "pending_choice": [
+          "S003",
+          "S022"
+        ],
+        "last_story": null
+      }
+    },
+    {
+      "q": "tam me a stary",
+      "mode": "asr_final",
+      "action": "speak",
+      "decision": "stories.asr_confirmation",
+      "story_id": null,
+      "text": "Would you like a story? Please say yes or no.",
+      "state": {
+        "holiday": null,
+        "topic": "story_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "stop",
+      "mode": "typed",
+      "action": "stop",
+      "decision": "control.stop",
+      "story_id": null,
+      "text": "",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "story_id": null,
+      "text": "I do not know that yet. We can try a holiday question.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me about the ugly duckling",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "stories.named_request_confirmation",
+      "story_id": null,
+      "text": "I can read that story. Would you like to hear it?",
+      "state": {
+        "holiday": null,
+        "topic": "story_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S007",
+      "text": "The Ugly Duckling",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S007"
+      }
+    },
+    {
+      "q": "Read the Nightingale and the Rose",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S037",
+      "text": "The Nightingale and the Rose",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S037"
+      }
+    },
+    {
+      "q": "Play Christmas music",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "music.button_help",
+      "story_id": null,
+      "text": "Use the music button to play a track. A long music press stops it.",
+      "state": {
+        "holiday": null,
+        "topic": null,
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "Tell me a Christmas story",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S005",
+      "text": "The Gift of the Magi",
+      "state": {
+        "holiday": "christmas",
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S005"
+      }
+    },
+    {
+      "q": "When is it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "holiday.story_reference_clarify",
+      "story_id": null,
+      "text": "Do you mean the holiday or the story?",
+      "state": {
+        "holiday": "christmas",
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S005"
+      }
+    },
+    {
+      "q": "Tell me a Halloween story",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S006",
+      "text": "The Canterville Ghost",
+      "state": {
+        "holiday": "halloween",
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S006"
+      }
+    },
+    {
+      "q": "Another story",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "stories.group_exhausted_offer_common",
+      "story_id": null,
+      "text": "You have heard the stories in that group. Would you like a different story?",
+      "state": {
+        "holiday": null,
+        "topic": "story_confirm",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "yes please",
+      "mode": "typed",
+      "action": "story",
+      "decision": null,
+      "story_id": "S003",
+      "text": "A Christmas Carol",
+      "state": {
+        "holiday": null,
+        "topic": "story",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": "S003"
+      }
+    },
+    {
+      "q": "What is Christmas?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "christmas.meaning.1",
+      "story_id": null,
+      "text": "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "state": {
+        "holiday": "christmas",
+        "topic": "meaning",
+        "facet": 1,
+        "pending_choice": null,
+        "last_story": null
+      }
+    },
+    {
+      "q": "When is it?",
+      "mode": "typed",
+      "action": "speak",
+      "decision": "fallback.knowledge",
+      "story_id": null,
+      "text": "I do not have that answer. We can talk about a holiday.",
+      "state": {
+        "holiday": null,
+        "topic": "unknown",
+        "facet": 0,
+        "pending_choice": null,
+        "last_story": null
+      }
+    }
+  ],
+  "native": [
+    {
+      "text": "Christmas is a holiday on December 25.",
+      "samples": 83456,
+      "compiled": true
+    },
+    {
+      "text": "People celebrate in different ways.",
+      "samples": 59648,
+      "compiled": true
+    },
+    {
+      "text": "Many Christians remember the birth of Jesus.",
+      "samples": 70912,
+      "compiled": true
+    },
+    {
+      "text": "Other families enjoy their own winter customs.",
+      "samples": 80384,
+      "compiled": true
+    },
+    {
+      "text": "Some people share food or music or time together.",
+      "samples": 86016,
+      "compiled": true
+    },
+    {
+      "text": "Some people do not celebrate Christmas.",
+      "samples": 66304,
+      "compiled": true
+    },
+    {
+      "text": "You can ask a family about their own customs.",
+      "samples": 75776,
+      "compiled": true
+    },
+    {
+      "text": "Listening helps us learn about each other.",
+      "samples": 66816,
+      "compiled": true
+    },
+    {
+      "text": "That is the end of this short topic.",
+      "samples": 56832,
+      "compiled": true
+    },
+    {
+      "text": "You can ask about another holiday idea.",
+      "samples": 72704,
+      "compiled": true
+    },
+    {
+      "text": "Some families decorate a tree for Christmas.",
+      "samples": 71424,
+      "compiled": true
+    },
+    {
+      "text": "Each tree can look different.",
+      "samples": 51200,
+      "compiled": true
+    },
+    {
+      "text": "People may use paper shapes or little lights.",
+      "samples": 76800,
+      "compiled": true
+    },
+    {
+      "text": "A grown up should help with the lights.",
+      "samples": 56064,
+      "compiled": true
+    },
+    {
+      "text": "You could draw a tree with your own decorations.",
+      "samples": 72448,
+      "compiled": true
+    },
+    {
+      "text": "A drawing can be a decoration too.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "There is no single perfect Christmas tree.",
+      "samples": 67328,
+      "compiled": true
+    },
+    {
+      "text": "Different families make different choices.",
+      "samples": 61952,
+      "compiled": true
+    },
+    {
+      "text": "A gift can show that someone is thinking of you.",
+      "samples": 73984,
+      "compiled": true
+    },
+    {
+      "text": "It does not have to cost money.",
+      "samples": 53760,
+      "compiled": true
+    },
+    {
+      "text": "A drawing or a kind note can be a gift.",
+      "samples": 71936,
+      "compiled": true
+    },
+    {
+      "text": "You can ask what someone would enjoy.",
+      "samples": 63488,
+      "compiled": true
+    },
+    {
+      "text": "People can choose whether to exchange gifts.",
+      "samples": 72192,
+      "compiled": true
+    },
+    {
+      "text": "A kind greeting is welcome too.",
+      "samples": 58368,
+      "compiled": true
+    },
+    {
+      "text": "You can thank someone for their thought and effort.",
+      "samples": 71424,
+      "compiled": true
+    },
+    {
+      "text": "Time together can matter as well.",
+      "samples": 58368,
+      "compiled": true
+    },
+    {
+      "text": "Santa is a character in Christmas stories.",
+      "samples": 71168,
+      "compiled": true
+    },
+    {
+      "text": "Different families tell those stories in different ways.",
+      "samples": 80384,
+      "compiled": true
+    },
+    {
+      "text": "A story can be fun without being a real event.",
+      "samples": 76032,
+      "compiled": true
+    },
+    {
+      "text": "You can ask your family about their tradition.",
+      "samples": 71936,
+      "compiled": true
+    },
+    {
+      "text": "In many stories, Santa lives at the North Pole.",
+      "samples": 83200,
+      "compiled": true
+    },
+    {
+      "text": "That is a setting in a story, not a place I can visit.",
+      "samples": 87040,
+      "compiled": true
+    },
+    {
+      "text": "We can enjoy stories and still ask questions.",
+      "samples": 79616,
+      "compiled": true
+    },
+    {
+      "text": "You can also make up your own winter character.",
+      "samples": 72192,
+      "compiled": true
+    },
+    {
+      "text": "You could ask someone if they would like help.",
+      "samples": 65536,
+      "compiled": true
+    },
+    {
+      "text": "Listen to their answer first.",
+      "samples": 49664,
+      "compiled": true
+    },
+    {
+      "text": "A kind action can be small and useful.",
+      "samples": 72960,
+      "compiled": true
+    },
+    {
+      "text": "You might help tidy a shared table.",
+      "samples": 60160,
+      "compiled": true
+    },
+    {
+      "text": "People can want different kinds of help.",
+      "samples": 58368,
+      "compiled": true
+    },
+    {
+      "text": "Ask before touching their things.",
+      "samples": 55040,
+      "compiled": true
+    },
+    {
+      "text": "You can be kind on other days too.",
+      "samples": 58624,
+      "compiled": true
+    },
+    {
+      "text": "You do not need a special holiday.",
+      "samples": 59648,
+      "compiled": true
+    },
+    {
+      "text": "Some families enjoy songs during the Christmas season.",
+      "samples": 87296,
+      "compiled": true
+    },
+    {
+      "text": "People can like different kinds of music.",
+      "samples": 64256,
+      "compiled": true
+    },
+    {
+      "text": "You could tap a gentle beat while listening.",
+      "samples": 67584,
+      "compiled": true
+    },
+    {
+      "text": "Leave room for someone who prefers quiet.",
+      "samples": 70400,
+      "compiled": true
+    },
+    {
+      "text": "The music button plays the tracks on this card.",
+      "samples": 73216,
+      "compiled": true
+    },
+    {
+      "text": "Pressing it leaves conversation mode.",
+      "samples": 62976,
+      "compiled": true
+    },
+    {
+      "text": "You can stop the music with a long music press.",
+      "samples": 75264,
+      "compiled": true
+    },
+    {
+      "text": "Music does not restart by itself.",
+      "samples": 64000,
+      "compiled": true
+    },
+    {
+      "text": "Some families share a special meal at Christmas.",
+      "samples": 75264,
+      "compiled": true
+    },
+    {
+      "text": "The food depends on the family and where they live.",
+      "samples": 82688,
+      "compiled": true
+    },
+    {
+      "text": "There is no single meal that everyone eats.",
+      "samples": 70912,
+      "compiled": true
+    },
+    {
+      "text": "You could ask your family about a food they enjoy.",
+      "samples": 78336,
+      "compiled": true
+    },
+    {
+      "text": "I do not know what your family will eat.",
+      "samples": 62976,
+      "compiled": true
+    },
+    {
+      "text": "A grown up at home can help you find out.",
+      "samples": 67072,
+      "compiled": true
+    },
+    {
+      "text": "Helping set the table can be one way to join in.",
+      "samples": 79360,
+      "compiled": true
+    },
+    {
+      "text": "Ask what help would be useful.",
+      "samples": 50944,
+      "compiled": true
+    },
+    {
+      "text": "Some people decorate, listen to music,",
+      "samples": 71424,
+      "compiled": true
+    },
+    {
+      "text": "share food, or spend time together.",
+      "samples": 69888,
+      "compiled": true
+    },
+    {
+      "text": "Families can choose different activities.",
+      "samples": 69632,
+      "compiled": true
+    },
+    {
+      "text": "You could draw a card or make a paper decoration.",
+      "samples": 81152,
+      "compiled": true
+    },
+    {
+      "text": "Ask your grown up before using tools.",
+      "samples": 66816,
+      "compiled": true
+    },
+    {
+      "text": "A quiet story can be an activity too.",
+      "samples": 69120,
+      "compiled": true
+    },
+    {
+      "text": "You do not have to enjoy a noisy celebration.",
+      "samples": 82432,
+      "compiled": true
+    },
+    {
+      "text": "Not everyone celebrates Christmas.",
+      "samples": 61440,
+      "compiled": true
+    },
+    {
+      "text": "You can be kind and respectful of different choices.",
+      "samples": 79616,
+      "compiled": true
+    },
+    {
+      "text": "Merry Christmas!",
+      "samples": 37888,
+      "compiled": true
+    },
+    {
+      "text": "If you celebrate, I hope you enjoy your day.",
+      "samples": 76288,
+      "compiled": true
+    },
+    {
+      "text": "A kind greeting can help someone feel welcome.",
+      "samples": 75776,
+      "compiled": true
+    },
+    {
+      "text": "You can say Merry Christmas to someone who celebrates.",
+      "samples": 86272,
+      "compiled": true
+    },
+    {
+      "text": "Happy holidays is another friendly greeting.",
+      "samples": 74240,
+      "compiled": true
+    },
+    {
+      "text": "Different people may prefer different greetings.",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "Listening to them is a kind choice.",
+      "samples": 59136,
+      "compiled": true
+    },
+    {
+      "text": "You could write a short greeting in a card.",
+      "samples": 62720,
+      "compiled": true
+    },
+    {
+      "text": "It can be simple and thoughtful.",
+      "samples": 52480,
+      "compiled": true
+    },
+    {
+      "text": "I do not know your family plans.",
+      "samples": 57856,
+      "compiled": true
+    },
+    {
+      "text": "You can ask a grown up what is planned.",
+      "samples": 64256,
+      "compiled": true
+    },
+    {
+      "text": "You might choose one thing you would enjoy.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "A story or some music can be a quiet option.",
+      "samples": 79872,
+      "compiled": true
+    },
+    {
+      "text": "Other people may have different ideas.",
+      "samples": 58368,
+      "compiled": true
+    },
+    {
+      "text": "You can listen and help make a plan together.",
+      "samples": 69632,
+      "compiled": true
+    },
+    {
+      "text": "Plans can change.",
+      "samples": 40448,
+      "compiled": true
+    },
+    {
+      "text": "Ask your family if you are not sure what comes next.",
+      "samples": 80640,
+      "compiled": true
+    },
+    {
+      "text": "Christmas is not snowy everywhere.",
+      "samples": 62976,
+      "compiled": true
+    },
+    {
+      "text": "Weather and seasons are different around the world.",
+      "samples": 71424,
+      "compiled": true
+    },
+    {
+      "text": "Some places have warm weather in December.",
+      "samples": 73728,
+      "compiled": true
+    },
+    {
+      "text": "A snowy Christmas picture does not describe every place.",
+      "samples": 88320,
+      "compiled": true
+    },
+    {
+      "text": "I do not have a weather report for your home.",
+      "samples": 65280,
+      "compiled": true
+    },
+    {
+      "text": "A grown up can help you check the local weather.",
+      "samples": 70144,
+      "compiled": true
+    },
+    {
+      "text": "You can enjoy a winter story even if there is no snow outside.",
+      "samples": 106496,
+      "compiled": true
+    },
+    {
+      "text": "Stories and real weather are different.",
+      "samples": 60416,
+      "compiled": true
+    },
+    {
+      "text": "That sounds exciting.",
+      "samples": 45312,
+      "compiled": true
+    },
+    {
+      "text": "We can talk about gifts, food, or music.",
+      "samples": 79616,
+      "compiled": true
+    },
+    {
+      "text": "People can look forward to different things.",
+      "samples": 66816,
+      "compiled": true
+    },
+    {
+      "text": "You could ask your family about one activity you enjoy.",
+      "samples": 86272,
+      "compiled": true
+    },
+    {
+      "text": "A story, some music, or time together can be part of a celebration.",
+      "samples": 115200,
+      "compiled": true
+    },
+    {
+      "text": "You do not have to feel excited all the time.",
+      "samples": 71936,
+      "compiled": true
+    },
+    {
+      "text": "You can tell a trusted grown up how you feel.",
+      "samples": 70144,
+      "compiled": true
+    },
+    {
+      "text": "Halloween is on October 31.",
+      "samples": 63488,
+      "compiled": true
+    },
+    {
+      "text": "People mark the day in different ways.",
+      "samples": 60928,
+      "compiled": true
+    },
+    {
+      "text": "Some families enjoy costumes or carved pumpkins.",
+      "samples": 90368,
+      "compiled": true
+    },
+    {
+      "text": "Some people choose not to celebrate.",
+      "samples": 62208,
+      "compiled": true
+    },
+    {
+      "text": "A friendly greeting can help a visitor feel welcome.",
+      "samples": 78080,
+      "compiled": true
+    },
+    {
+      "text": "Nobody has to enjoy a scary surprise.",
+      "samples": 78592,
+      "compiled": true
+    },
+    {
+      "text": "You can choose a gentle way to join in.",
+      "samples": 68352,
+      "compiled": true
+    },
+    {
+      "text": "Ask your grown up about your family plans.",
+      "samples": 69120,
+      "compiled": true
+    },
+    {
+      "text": "A costume lets someone dress as a character or idea.",
+      "samples": 95744,
+      "compiled": true
+    },
+    {
+      "text": "It can be simple or detailed.",
+      "samples": 56064,
+      "compiled": true
+    },
+    {
+      "text": "You can enjoy Halloween without wearing a costume.",
+      "samples": 82432,
+      "compiled": true
+    },
+    {
+      "text": "Different choices can all be welcome.",
+      "samples": 61184,
+      "compiled": true
+    },
+    {
+      "text": "You could imagine an animal or a favorite color.",
+      "samples": 82432,
+      "compiled": true
+    },
+    {
+      "text": "You do not need to buy something new.",
+      "samples": 58880,
+      "compiled": true
+    },
+    {
+      "text": "Ask a grown up to check that you can see clearly.",
+      "samples": 77568,
+      "compiled": true
+    },
+    {
+      "text": "Clothes should let you walk safely.",
+      "samples": 55552,
+      "compiled": true
+    },
+    {
+      "text": "Some people decorate pumpkins for Halloween.",
+      "samples": 71168,
+      "compiled": true
+    },
+    {
+      "text": "A painted pumpkin can be fun too.",
+      "samples": 59904,
+      "compiled": true
+    },
+    {
+      "text": "A grown up should handle sharp tools.",
+      "samples": 59904,
+      "compiled": true
+    },
+    {
+      "text": "You can help choose a face or pattern.",
+      "samples": 65280,
+      "compiled": true
+    },
+    {
+      "text": "A battery light can brighten a decorated pumpkin.",
+      "samples": 75008,
+      "compiled": true
+    },
+    {
+      "text": "Ask a grown up to set it up.",
+      "samples": 51712,
+      "compiled": true
+    },
+    {
+      "text": "A pumpkin face can look silly or gentle.",
+      "samples": 73472,
+      "compiled": true
+    },
+    {
+      "text": "It does not have to look frightening.",
+      "samples": 54528,
+      "compiled": true
+    },
+    {
+      "text": "Some children visit homes with their grown ups.",
+      "samples": 75264,
+      "compiled": true
+    },
+    {
+      "text": "They may ask for treats at welcome doors.",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "Stay with your trusted grown up.",
+      "samples": 53760,
+      "compiled": true
+    },
+    {
+      "text": "Follow the plan you make together.",
+      "samples": 53760,
+      "compiled": true
+    },
+    {
+      "text": "Ask your grown up to check treats before eating.",
+      "samples": 75264,
+      "compiled": true
+    },
+    {
+      "text": "Do not share food without checking first.",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "A polite thank you is a good way to finish.",
+      "samples": 65792,
+      "compiled": true
+    },
+    {
+      "text": "You can also choose a different activity.",
+      "samples": 67584,
+      "compiled": true
+    },
+    {
+      "text": "You can choose a quieter activity instead.",
+      "samples": 72960,
+      "compiled": true
+    },
+    {
+      "text": "Tell a trusted grown up what feels scary.",
+      "samples": 68608,
+      "compiled": true
+    },
+    {
+      "text": "A costume is something a person is wearing.",
+      "samples": 73984,
+      "compiled": true
+    },
+    {
+      "text": "You can keep your distance if you want.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "You do not need to prove that you are brave.",
+      "samples": 69888,
+      "compiled": true
+    },
+    {
+      "text": "Your grown up can help you make a plan.",
+      "samples": 61184,
+      "compiled": true
+    },
+    {
+      "text": "A gentle story or a drawing can be another choice.",
+      "samples": 87040,
+      "compiled": true
+    },
+    {
+      "text": "Different people enjoy different things.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "Owls and bats appear in many Halloween pictures.",
+      "samples": 81152,
+      "compiled": true
+    },
+    {
+      "text": "Real animals have their own needs.",
+      "samples": 61184,
+      "compiled": true
+    },
+    {
+      "text": "Owls are birds and bats are mammals.",
+      "samples": 62720,
+      "compiled": true
+    },
+    {
+      "text": "Both can be interesting to learn about.",
+      "samples": 61184,
+      "compiled": true
+    },
+    {
+      "text": "Watch wild animals from a safe distance.",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "A grown up can help you learn more.",
+      "samples": 58112,
+      "compiled": true
+    },
+    {
+      "text": "We can enjoy animals in stories and learn about real animals too.",
+      "samples": 111360,
+      "compiled": true
+    },
+    {
+      "text": "Real animals are not decorations or toys.",
+      "samples": 78592,
+      "compiled": true
+    },
+    {
+      "text": "Some people wear costumes, decorate pumpkins, or share stories.",
+      "samples": 112128,
+      "compiled": true
+    },
+    {
+      "text": "Other people choose not to celebrate.",
+      "samples": 61184,
+      "compiled": true
+    },
+    {
+      "text": "You could draw a gentle pumpkin face or read a story.",
+      "samples": 87808,
+      "compiled": true
+    },
+    {
+      "text": "A costume or decoration can be silly instead of scary.",
+      "samples": 98816,
+      "compiled": true
+    },
+    {
+      "text": "You can choose what feels comfortable.",
+      "samples": 62976,
+      "compiled": true
+    },
+    {
+      "text": "You do not have to join every activity.",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "It is fine to ask for a quieter choice.",
+      "samples": 68352,
+      "compiled": true
+    },
+    {
+      "text": "Some people use music to make a Halloween mood.",
+      "samples": 75264,
+      "compiled": true
+    },
+    {
+      "text": "Music can sound playful, gentle, or mysterious.",
+      "samples": 92672,
+      "compiled": true
+    },
+    {
+      "text": "Different people like different sounds.",
+      "samples": 55808,
+      "compiled": true
+    },
+    {
+      "text": "You can choose quiet music if a sound feels too scary.",
+      "samples": 93952,
+      "compiled": true
+    },
+    {
+      "text": "A long music press stops the music.",
+      "samples": 65024,
+      "compiled": true
+    },
+    {
+      "text": "It does not start again by itself.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "Happy Halloween!",
+      "samples": 38912,
+      "compiled": true
+    },
+    {
+      "text": "If you celebrate, I hope you find an activity you enjoy.",
+      "samples": 94976,
+      "compiled": true
+    },
+    {
+      "text": "You can say Happy Halloween as a friendly greeting.",
+      "samples": 79872,
+      "compiled": true
+    },
+    {
+      "text": "Not everyone chooses to celebrate.",
+      "samples": 63488,
+      "compiled": true
+    },
+    {
+      "text": "If someone gives you a treat, a polite thank you is a good reply.",
+      "samples": 101632,
+      "compiled": true
+    },
+    {
+      "text": "You can be friendly without a scary surprise.",
+      "samples": 70656,
+      "compiled": true
+    },
+    {
+      "text": "Respect someone who prefers a quiet day.",
+      "samples": 71680,
+      "compiled": true
+    },
+    {
+      "text": "Ghosts and monsters are characters in many Halloween stories.",
+      "samples": 97536,
+      "compiled": true
+    },
+    {
+      "text": "A costume or decoration can look like one.",
+      "samples": 80640,
+      "compiled": true
+    },
+    {
+      "text": "A frightening picture is not proof that something is in your room.",
+      "samples": 93696,
+      "compiled": true
+    },
+    {
+      "text": "You can ask a trusted grown up to stay with you.",
+      "samples": 75776,
+      "compiled": true
+    },
+    {
+      "text": "You do not have to watch a scary story.",
+      "samples": 67072,
+      "compiled": true
+    },
+    {
+      "text": "A gentle story is another choice.",
+      "samples": 63232,
+      "compiled": true
+    },
+    {
+      "text": "We can talk about how a story is made.",
+      "samples": 65024,
+      "compiled": true
+    },
+    {
+      "text": "Stories can use sound and pictures to create a mood.",
+      "samples": 87040,
+      "compiled": true
+    },
+    {
+      "text": "Some people give out sweets or other treats at Halloween.",
+      "samples": 87808,
+      "compiled": true
+    },
+    {
+      "text": "Different families make different choices about food.",
+      "samples": 80640,
+      "compiled": true
+    },
+    {
+      "text": "Ask your grown up to check a treat before you eat it.",
+      "samples": 79104,
+      "compiled": true
+    },
+    {
+      "text": "They know what foods are suitable for you.",
+      "samples": 62976,
+      "compiled": true
+    },
+    {
+      "text": "You can enjoy a story or a drawing instead of collecting treats.",
+      "samples": 102144,
+      "compiled": true
+    },
+    {
+      "text": "There is more than one way to join in.",
+      "samples": 61696,
+      "compiled": true
+    },
+    {
+      "text": "A polite thank you is a kind reply.",
+      "samples": 59904,
+      "compiled": true
+    },
+    {
+      "text": "You do not have to eat a treat to be polite.",
+      "samples": 66560,
+      "compiled": true
+    },
+    {
+      "text": "It is on December 25.",
+      "samples": 52736,
+      "compiled": false
+    },
+    {
+      "text": "Families can have different plans for the day.",
+      "samples": 70656,
+      "compiled": false
+    },
+    {
+      "text": "Some people share music or food or gifts.",
+      "samples": 76800,
+      "compiled": false
+    },
+    {
+      "text": "No, not everyone celebrates it.",
+      "samples": 63488,
+      "compiled": false
+    },
+    {
+      "text": "Different families have different traditions.",
+      "samples": 66304,
+      "compiled": false
+    },
+    {
+      "text": "It is on October 31.",
+      "samples": 50688,
+      "compiled": false
+    },
+    {
+      "text": "Would you like a story?",
+      "samples": 41472,
+      "compiled": true
+    },
+    {
+      "text": "Please say yes or no.",
+      "samples": 47872,
+      "compiled": true
+    },
+    {
+      "text": "Did you mean Christmas?",
+      "samples": 41216,
+      "compiled": true
+    },
+    {
+      "text": "All right.",
+      "samples": 29696,
+      "compiled": true
+    },
+    {
+      "text": "What would you like to ask?",
+      "samples": 44288,
+      "compiled": true
+    },
+    {
+      "text": "I do not know that yet.",
+      "samples": 43776,
+      "compiled": true
+    },
+    {
+      "text": "We can try a holiday question.",
+      "samples": 58112,
+      "compiled": true
+    },
+    {
+      "text": "Did you mean Halloween?",
+      "samples": 41984,
+      "compiled": true
+    },
+    {
+      "text": "I do not have that answer.",
+      "samples": 47104,
+      "compiled": true
+    },
+    {
+      "text": "We can talk about a holiday.",
+      "samples": 50432,
+      "compiled": true
+    },
+    {
+      "text": "Did you mean Santa?",
+      "samples": 39680,
+      "compiled": true
+    },
+    {
+      "text": "That is outside my small library.",
+      "samples": 60928,
+      "compiled": true
+    },
+    {
+      "text": "You can choose a story instead.",
+      "samples": 55808,
+      "compiled": true
+    },
+    {
+      "text": "Thanks for telling me.",
+      "samples": 40448,
+      "compiled": false
+    },
+    {
+      "text": "What would you like to ask?",
+      "samples": 44288,
+      "compiled": false
+    },
+    {
+      "text": "Are you asking about those words, or asking me a question?",
+      "samples": 91904,
+      "compiled": false
+    },
+    {
+      "text": "That is something you would like.",
+      "samples": 43264,
+      "compiled": false
+    },
+    {
+      "text": "Would you like to tell me more?",
+      "samples": 49152,
+      "compiled": false
+    },
+    {
+      "text": "That is a plan for later.",
+      "samples": 45312,
+      "compiled": false
+    },
+    {
+      "text": "What would you like to tell me about your plan?",
+      "samples": 62464,
+      "compiled": false
+    },
+    {
+      "text": "Please ask one thing at a time.",
+      "samples": 55552,
+      "compiled": true
+    },
+    {
+      "text": "Could you choose one question first?",
+      "samples": 57088,
+      "compiled": true
+    },
+    {
+      "text": "I am not sure about that title.",
+      "samples": 56064,
+      "compiled": true
+    },
+    {
+      "text": "Which of these stories would you like?",
+      "samples": 52736,
+      "compiled": true
+    },
+    {
+      "text": "First story.",
+      "samples": 34560,
+      "compiled": true
+    },
+    {
+      "text": "A Christmas Carol.",
+      "samples": 38656,
+      "compiled": true
+    },
+    {
+      "text": "Second story.",
+      "samples": 35840,
+      "compiled": true
+    },
+    {
+      "text": "The Tortoise and the Hare.",
+      "samples": 48896,
+      "compiled": true
+    },
+    {
+      "text": "I can read that story.",
+      "samples": 46592,
+      "compiled": true
+    },
+    {
+      "text": "Would you like to hear it?",
+      "samples": 43008,
+      "compiled": true
+    },
+    {
+      "text": "Use the music button to play a track.",
+      "samples": 61440,
+      "compiled": true
+    },
+    {
+      "text": "A long music press stops it.",
+      "samples": 55552,
+      "compiled": true
+    },
+    {
+      "text": "Do you mean the holiday or the story?",
+      "samples": 68864,
+      "compiled": true
+    },
+    {
+      "text": "You have heard the stories in that group.",
+      "samples": 58368,
+      "compiled": true
+    },
+    {
+      "text": "Would you like a different story?",
+      "samples": 49152,
+      "compiled": true
+    }
+  ]
+}

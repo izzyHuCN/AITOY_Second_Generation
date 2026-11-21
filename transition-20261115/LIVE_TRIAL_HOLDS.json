@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-15",
+  "voice_user_confirmed_wake": true,
+  "real_user_20_rounds_accepted": false,
+  "known_text_holds": [
+    {
+      "input": "I am happy today.",
+      "actual": "I do not know that yet. You can ask about animals, space, or simple math.",
+      "decision": "unknown",
+      "reason": "ordinary happy-with-time-modifier or thanks-with-toy-name wrongly rejected"
+    },
+    {
+      "input": "Thank you, Buddy.",
+      "actual": "I do not know that yet. You can ask about animals, space, or simple math.",
+      "decision": "unknown",
+      "reason": "ordinary happy-with-time-modifier or thanks-with-toy-name wrongly rejected"
+    }
+  ],
+  "live_candidate_frozen_during_trial": true,
+  "compressor_paused_for_trial": true,
+  "latest_observation": "user reported hearing wake acknowledgement; producer application not yet logged played user turns"
+}

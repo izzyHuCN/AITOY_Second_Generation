@@ -1,0 +1,16 @@
+{
+  "sample_root": "C:\\AITOY_NEW\\Second_Generation\\production_library\\user-test-003",
+  "ZIP": "C:\\AITOY_NEW\\Second_Generation\\production_library\\EN-USER-TEST-003.zip",
+  "ZIP_bytes": 2398779,
+  "ZIP_sha256": "716242dd57716f84ee06e77a008139ad01e28e0541fb926c50417701d585b1fa",
+  "ZIP_CRC_passed": true,
+  "both_card_manifests_validated": true,
+  "generic_named_another_story_passed": true,
+  "old204_frozen_unchanged": true,
+  "stories": 4,
+  "segments": 52,
+  "music": 1,
+  "audio_played": false,
+  "runtime_source_changed": false,
+  "first_draft_failure_preserved": true
+}

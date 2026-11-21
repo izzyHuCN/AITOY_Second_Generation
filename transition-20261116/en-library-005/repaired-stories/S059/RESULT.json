@@ -1,0 +1,16 @@
+{
+  "id": "S059",
+  "segments": 105,
+  "failed_clauses": 1,
+  "full_text_coverage": false,
+  "native_seconds": 357.10266666666666,
+  "first_failures": [
+    {
+      "source_start": 1251,
+      "source_end": 1331,
+      "text": "Then round about him the Herd Boy saw forests of chrysophrase and trees of jade.",
+      "reason": "duration_with_pause_over5s",
+      "phoneme_ids_count": 83
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "input": "When is Christmas?",
+  "after": "What is Halloween?",
+  "only_card": "halloween",
+  "actual": {
+    "action": "speak",
+    "text": "That holiday pack is not on this card.",
+    "state": {
+      "holiday": "halloween",
+      "topic": "meaning",
+      "facet": 1,
+      "pending_choice": null,
+      "last_story": null
+    },
+    "decision": "card.holiday_missing"
+  },
+  "wrong_date": false
+}
