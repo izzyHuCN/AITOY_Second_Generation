@@ -18,7 +18,7 @@ def main():
     emit=bridge.emit
     window=tk.Tk();window.title('AIToy Holiday — EN-STORY-004');window.geometry('920x720')
     tk.Label(window,text='英文节日 / 故事玩偶',font=('Segoe UI',19)).pack(pady=8)
-    tk.Label(window,text=f'音乐：短按开/切，长按停止   对话：长按开/关；播放时短按一次：停声、说“I am listening.”并直接进入对话\n长按需持续{LONG_PRESS_MS/1000:g}秒；不需要唤醒词。按键开启后才使用音频设备。').pack()
+    tk.Label(window,text=f'音乐：短按开/切，长按停止；播放中可说 stop / continue / bye bye   对话：长按开/关；播放时短按一次：停声、说“I am listening.”并直接进入对话\n长按需持续{LONG_PRESS_MS/1000:g}秒；不需要唤醒词。按键开启后才使用音频设备。').pack()
     frame=tk.Frame(window);frame.pack(pady=14)
     capture_dir=ROOT/'output/asr-captures'/uuid.uuid4().hex if a.save_asr_samples else None
     runtime=HolidayRuntime(emit,a.holiday,a.input_device,a.output_device,a.threshold,card_root=a.card_root,asr_capture_dir=capture_dir)

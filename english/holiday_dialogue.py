@@ -17,29 +17,44 @@ _HOLIDAY_NOISE={'mean','means','about','exactly','please','again','then','now','
 _GOODNIGHT={'good night','goodnight','night night','good nite'}
 def _squash_phon(key):
     return re.sub(r'(.)\1+',r'\1',key)
-def holiday_word_repair(n):
+def holiday_word_repair(n,allow_missing_final_s=False):
     """Repair one phonetically damaged holiday name for matching only; never rewrites ASR.
 
     Returns (holiday, repaired_utterance) or None. A literal holiday word is left to
-    the exact trigger path. Requires >=4 consonant-skeleton characters so that
+    the exact trigger path. The scan covers the whole utterance, not only its tail:
+    a story request can put the holiday name before the noun ("tell me a chrestmas
+    story"). Requires >=4 consonant-skeleton characters so that
     'cross'/'crema'/'crime'/'mass' cannot be repaired into 'christmas'.
+
+    allow_missing_final_s is used only when the caller has already established a
+    story/holiday context; it admits the observed ASR damage 'creasm' (krsm) without
+    opening ordinary short words such as 'cross' (krs, only 3 characters).
     """
     if re.search(r'\b(?:christmas|halloween)\b',n):return None
     from media_names import _phon_key
     tokens=n.split()
     keep=[i for i,w in enumerate(tokens) if w not in _HOLIDAY_NOISE]
-    for size in (1,2):
-        if len(keep)<size:continue
-        tail_index=keep[-size:]
-        key=_squash_phon(''.join(_phon_key(tokens[i]) for i in tail_index))
-        probe=key[:-1] if key.endswith('g') else key
-        for holiday,(target,starts,ends) in _HOLIDAY_PHON.items():
-            if len(probe)<4 or not probe.startswith(starts) or not probe.endswith(ends):continue
-            if difflib.SequenceMatcher(None,probe,target).ratio()>=.75:
-                fixed=list(tokens);fixed[tail_index[0]]=holiday
-                for i in tail_index[1:]:fixed[i]=''
-                return holiday,' '.join(w for w in fixed if w)
-    return None
+    best=None
+    for start in range(len(keep)):
+        for size in (1,2,3):
+            indexes=keep[start:start+size]
+            if len(indexes)<size:continue
+            key=_squash_phon(''.join(_phon_key(tokens[i]) for i in indexes))
+            probes=[key]
+            if key.endswith('g'):probes.append(key[:-1])
+            if allow_missing_final_s and len(key)>=4:probes.append(key+'s')
+            for probe in probes:
+                if len(probe)<4:continue
+                for holiday,(target,starts,ends) in _HOLIDAY_PHON.items():
+                    if not probe.startswith(starts) or not probe.endswith(ends):continue
+                    ratio=difflib.SequenceMatcher(None,probe,target).ratio()
+                    if ratio<.75:continue
+                    if best is None or ratio>best[0]:
+                        fixed=list(tokens);fixed[indexes[0]]=holiday
+                        for i in indexes[1:]:fixed[i]=''
+                        best=(ratio,holiday,' '.join(w for w in fixed if w))
+    if best is None:return None
+    return best[1],best[2]
 
 def request_frame(n):
     """Unwrap only an explicit bounded request; never erase actor/negation."""
@@ -314,7 +329,8 @@ class HolidayDialogue:
         missing_holiday=next((h for h in ['christmas','halloween'] if h not in self.cards and re.search(r'\b'+h+r'\b',n)),None)
         if missing_holiday:return self._result('speak','That holiday pack is not on this card.',decision='card.holiday_missing')
         # A new explicit topic always outranks a previous clarification/follow-up.
-        repaired=holiday_word_repair(n)
+        damaged_story_context=bool(re.search(r'\b(story|stories|read|tell|hear|listen)\b',n))
+        repaired=holiday_word_repair(n,allow_missing_final_s=damaged_story_context)
         for holiday,groups in self.groups.items():
             match_texts=(n,core)+((repaired[1],) if repaired and repaired[0]==holiday else ())
             for group in groups:
@@ -382,7 +398,7 @@ class HolidayDialogue:
             return self._result('speak','That is the end of this short topic. You can ask about another holiday idea.',decision='holiday.topic_complete')
         if self.state['topic']=='story_confirm' and n in ('yes','yes please','okay','ok','sure','please do'):
             if self.pending_story_id:return self._story(next(x for x in self.catalog if x['story_id']==self.pending_story_id),True)
-            return self._random_story()
+            return self._random_story(self.state['holiday'])
         if self.engine_profile=='compiled_e12_v1' and self.state['holiday']:
             h=self.state['holiday'];topic=self.state['topic']
             context_requests={
@@ -421,6 +437,17 @@ class HolidayDialogue:
             return self._result('speak',response,decision=context_holiday+'.'+facet)
         # Exact audited title aliases; no nearest-title auto execution.
         request=story_request
+        story_text=repaired[1] if repaired else n
+        story_core,_=request_frame(story_text)
+        if request and repaired and input_mode=='asr_final' and damaged_story_context:
+            holiday,fixed=repaired
+            if holiday in self.groups:
+                self.pending_story_id=None
+                self.state.update(holiday=holiday,topic='story_confirm',facet=0,pending_choice=None,last_story=None)
+                label=HOLIDAY_LABELS[holiday]['meaning']
+                return self._result('speak',f'Did you mean a {label} story? Please say yes or no.',
+                    decision='stories.asr_confirmation',original_transcript=text,proposed_holiday=holiday,
+                    requires_confirmation=True)
         if request and len(named)==1:
             if self.engine_profile=='compiled_e12_v1':
                 masked=n
@@ -444,14 +471,14 @@ class HolidayDialogue:
             if self.state['topic']=='story':return self._random_story(self.state['holiday'])
             return self.fallback('clarify')
         if request and (re.search(r'\b(story|stories)\b',n) or re.match(r'^(?:please )?(?:read|play|can i hear|could i hear)\b',n)):
-            if self.engine_profile=='compiled_e12_v1' and re.search(r'\b(music|song|songs|track|tracks)\b',core) and not named:
-                holiday='christmas' if 'christmas' in n else 'halloween' if 'halloween' in n else None
+            if self.engine_profile=='compiled_e12_v1' and re.search(r'\b(music|song|songs|track|tracks)\b',story_core) and not named:
+                holiday='christmas' if 'christmas' in story_text else 'halloween' if 'halloween' in story_text else None
                 if holiday=='christmas' and self.media_order['music']:
                     self.state.update(holiday='christmas',topic='music',facet=0,pending_choice=None,last_story=None)
                     return self._result('music','',decision='music.holiday_request',music_id=self.media_order['music'][0],holiday='christmas')
                 return self._result('speak','Use the music button to play a track. A long music press stops it.',decision='music.button_help')
-            holiday='christmas' if 'christmas' in n else 'halloween' if 'halloween' in n else None
-            generic=bool(re.fullmatch(r'(?:(?:(?:tell|read|play)(?: me)?|hear|listen to) )?(?:a |an |the |random )?(?:(christmas|halloween) )?stor(?:y|ies)',core))
+            holiday='christmas' if 'christmas' in story_text else 'halloween' if 'halloween' in story_text else None
+            generic=bool(re.fullmatch(r'(?:(?:(?:tell|read|play)(?: me)?|hear|listen to) )?(?:a |an |the |random )?(?:(christmas|halloween) )?stor(?:y|ies)',story_core))
             if generic:return self._random_story(holiday)
             if input_mode=='asr_final' and self.media_names:
                 self.clear();return self.fallback('unclear')

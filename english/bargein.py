@@ -1,0 +1,120 @@
+"""PC-only voice barge-in prototype: full-duplex capture, AEC and three commands.
+
+The production S3 path will use the ESP-SR AEC/MultiNet stack.  This module is
+deliberately isolated from the card/content runtime: it opens an input stream only
+while story or music is playing, never rewrites a transcript, and dispatches only
+the closed command set requested for the PC prototype.
+
+Commands: stop (pause at the current PCM position), continue (resume that PCM),
+bye bye/goodbye (close talk and BGM, no spoken goodbye prompt).
+"I am listening." is a device prompt, never matched as a user command.
+"""
+import queue,re,threading,time
+from pathlib import Path
+import numpy as np
+from router import normalize
+try:
+    from pyaec import Aec
+except Exception:
+    Aec=None
+
+_COMMANDS={
+ 'Stop':{'stop','stop it','stop now','please stop','please stop it','stop playing','stop the music','stop the song','pause','pause it','pause playing'},
+ 'Continue':{'continue','continue playing','continue the story','please continue','resume','resume playing','go on','keep going','carry on'},
+ 'Goodbye':{'bye','bye bye','goodbye','good bye','see you','see you later','good night','goodnight','night night'},
+}
+
+def command_from_text(text):
+    n=normalize(text)
+    for command,phrases in _COMMANDS.items():
+        if n in phrases:return command
+    return None
+
+def _resample_24_to_16(pcm):
+    if pcm is None or len(pcm)==0:return np.zeros(0,np.int16)
+    pcm=np.asarray(pcm,dtype=np.int16).reshape(-1)
+    if len(pcm)==1:return pcm.copy()
+    out_len=max(1,int(round(len(pcm)*16000/24000)))
+    x=np.linspace(0,len(pcm)-1,out_len)
+    return np.interp(x,np.arange(len(pcm)),pcm).astype(np.int16)
+
+class BargeInMonitor:
+    """One bounded monitor; the runtime owns lifecycle and command semantics."""
+    def __init__(self,sink,engine,on_command,emit=lambda *a,**k:None,threshold=450,device=None):
+        self.sink=sink;self.engine=engine;self.on_command=on_command;self.emit=emit;self.threshold=threshold;self.device=device
+        self.thread=None;self.stop_event=threading.Event();self.queue=queue.Queue(maxsize=32)
+        self.aec=None;self.pre=[];self.buf=[];self.speaking=False;self.silence=0;self.spoken=0;self.cooldown=0
+        self.last_text='';self.started_at=None
+    def start(self):
+        if self.thread and self.thread.is_alive():return
+        self.stop_event.clear();self.thread=threading.Thread(target=self._run,daemon=True,name='bargein-monitor');self.thread.start()
+    def stop(self,wait=True):
+        self.stop_event.set()
+        if wait and self.thread and self.thread is not threading.current_thread():
+            self.thread.join(2)
+    def _input(self,indata,frames,time_info,status):
+        if status:self.emit('bargein_input_status',status=str(status))
+        try:self.queue.put_nowait(bytes(indata))
+        except queue.Full:self.emit('bargein_queue_dropped',frames=frames)
+    def _run(self):
+        try:
+            import sounddevice as sd
+            self.aec=None
+            if Aec is not None:
+                try:self.aec=Aec(320,2048,16000)
+                except Exception as exc:self.emit('bargein_aec_unavailable',message=str(exc))
+            self.started_at=time.monotonic()
+            self.emit('bargein_started',sample_rate=16000,frame_samples=320,aec_available=self.aec is not None,commands=sorted(_COMMANDS))
+            with sd.RawInputStream(samplerate=16000,channels=1,dtype='int16',blocksize=320,device=self.device,callback=self._input):
+                while not self.stop_event.is_set():
+                    try:raw=self.queue.get(timeout=.1)
+                    except queue.Empty:continue
+                    self._process(np.frombuffer(raw,dtype='<i2'))
+        except Exception as exc:
+            self.emit('bargein_error',message=str(exc),aec_available=self.aec is not None)
+        finally:
+            self.emit('bargein_stopped',elapsed_s=None if self.started_at is None else time.monotonic()-self.started_at)
+            self.thread=None
+    def _cancel_echo(self,mic):
+        if self.aec is None:return mic.astype(np.float32)
+        try:
+            reference=_resample_24_to_16(self.sink.reference_snapshot(.6))
+            if len(reference)<len(mic):return mic.astype(np.float32)
+            far=np.asarray(reference[-len(mic):],dtype=np.int16).tolist()
+            near=np.asarray(mic,dtype=np.int16).tolist()
+            out=self.aec.cancel_echo(near,far)
+            return np.asarray(out,dtype=np.float32)
+        except Exception as exc:
+            self.emit('bargein_aec_error',message=str(exc));return mic.astype(np.float32)
+    def _process(self,mic):
+        clean=self._cancel_echo(mic)
+        rms=float(np.sqrt(np.mean(clean.astype(np.float32)**2))) if len(clean) else 0.0
+        now=time.monotonic()
+        if self.cooldown>now:return
+        if not self.speaking:
+            self.pre.append(clean)
+            self.pre=self.pre[-4:]
+            if rms>=self.threshold:
+                self.speaking=True;self.buf=[x.copy() for x in self.pre]
+                self.pre=[];self.silence=0;self.spoken=sum(len(x) for x in self.buf)
+            return
+        self.buf.append(clean);self.spoken+=len(clean)
+        if rms<self.threshold*.7:self.silence+=len(clean)
+        else:self.silence=0
+        if self.silence>=4800 or self.spoken>=19200:
+            self._finish()
+    def _finish(self):
+        pcm=np.concatenate(self.buf) if self.buf else np.zeros(0,np.int16)
+        self.buf=[];self.speaking=False;self.silence=0;self.spoken=0
+        if len(pcm)<2400:return
+        pcm=pcm[-19200:].astype(np.int16)
+        try:
+            text,stats=self.engine.asr(pcm)
+        except Exception as exc:
+            self.emit('bargein_asr_error',message=str(exc));return
+        command=command_from_text(text)
+        self.emit('bargein_asr',transcript=text,command=command,samples=len(pcm),**{k:v for k,v in stats.items() if k in ('asr_ms','model_ms','features_ms','ctc_ms')})
+        if command is None:return
+        self.last_text=text;self.cooldown=time.monotonic()+.8
+        try:self.on_command(command,text)
+        except Exception as exc:self.emit('bargein_command_error',command=command,message=str(exc))

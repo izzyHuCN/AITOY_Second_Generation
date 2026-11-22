@@ -7,12 +7,13 @@ from holiday_dialogue import HolidayDialogue,request_frame
 from router import normalize
 import hotword_spot
 from holiday_audio import DeviceSink,Microphone
+from bargein import BargeInMonitor
 from speech_pipeline import SpeechPipeline
 from asr_diagnostics import LocalASRSamples,summarize_pcm
 class HolidayRuntime:
     def __init__(self,emit,holiday='christmas',input_device=None,output_device=None,threshold=450,card_root=None,asr_capture_dir=None):
         self.card_root=Path(card_root).resolve() if card_root else ROOT/'tf-card'
-        self.emit=emit;self.state_lock=threading.RLock();self.controller=Controller();self.dialogue=HolidayDialogue(self.card_root,holiday=holiday);self.asr_samples=LocalASRSamples(asr_capture_dir)
+        self.emit=emit;self.state_lock=threading.RLock();self.controller=Controller();self.dialogue=HolidayDialogue(self.card_root,holiday=holiday);self.asr_samples=LocalASRSamples(asr_capture_dir);self.input_device=input_device;self.threshold=threshold
         prompt_path=self.card_root/'common/system/talk_prompts.json'
         if not prompt_path.is_file():raise RuntimeError('Talk prompt data missing; use the EN-HOLIDAY-002 card pack')
         prompt_data=json.loads(prompt_path.read_text(encoding='utf8'))
@@ -24,7 +25,7 @@ class HolidayRuntime:
             if 'common/system/output_levels.json' not in self.dialogue.cards[holiday]['files']:raise RuntimeError('Output profile missing from card manifest')
             levels=json.loads(level_path.read_text(encoding='utf8'))
             self.sink.configure_levels(levels)
-        self.pipeline=SpeechPipeline(self.engine,self.sink,emit);self.pipeline.record_limit=16;self.commands=queue.Queue();self.mic_cancel=threading.Event();self.mic_submit=threading.Event();self.closed=False
+        self.pipeline=SpeechPipeline(self.engine,self.sink,emit);self.pipeline.record_limit=16;self.commands=queue.Queue();self.mic_cancel=threading.Event();self.mic_submit=threading.Event();self.closed=False;self.bargein=None
         self.music=json.loads((self.card_root/'common/music/SCORES_AND_SOURCES.json').read_text());self.controller.music_count=len(self.music);self.story_cursor=-1;self.worker=threading.Thread(target=self._work,daemon=True,name='single-audio-owner');self.worker.start()
         self.emit('ready',contract=self.dialogue.cards[holiday].get('content_version','EN-HOLIDAY-002'),wake_required=False,selected_card=holiday,card_root=str(self.card_root),card_usage=self.dialogue.cards[holiday].get('usage','engineering_fixture'),buttons='Music short=start/next,long=stop;Talk long=on/off;Talk short=stop any activity,say I am listening and open talk in one press',pcm_pool_bytes=786432,raw_recording_saved=False,ASR_recording_opt_in=self.asr_samples.directory is not None,ASR_sample_directory=str(self.asr_samples.directory) if self.asr_samples.directory else None)
     def handle(self,event):
@@ -44,6 +45,7 @@ class HolidayRuntime:
         self.emit('button_event',event_name=event,effects=effects,state=state)
         if not effects:return
         if effects==['submit_recording']:self.mic_submit.set();return
+        self._stop_bargein()
         self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
         generation=state['generation']
         intent='interrupt' if state['mode']=='interrupted' else 'open_talk' if state['mode']=='opening' else 'close_talk' if state['mode']=='closing' else 'music' if state['mode']=='music' else 'listen' if state['talk'] else 'idle'
@@ -56,6 +58,7 @@ class HolidayRuntime:
             if self.closed:return
             if expected_generation is not None and not self._valid(expected_generation):return
             self.controller.generation+=1;self.controller.talk=False;self.controller.mode='music';self.controller.track=matching[0];self.controller.context.clear();g=self.controller.generation
+        self._stop_bargein()
         self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
         self.emit('catalog_music_requested',music_id=music_id,title=self.music[matching[0]]['title'],generation=g,input_source=input_source,ASR_tested=input_source=='asr_final')
         self.commands.put((g,'music',True))
@@ -65,6 +68,7 @@ class HolidayRuntime:
             if self.closed:return
             notice=not self.controller.talk;self.controller.generation+=1;self.controller.talk=True;self.controller.mode='opening' if notice else 'speaking';self.controller.context.clear();g=self.controller.generation
             self.story_cursor=next(i for i,x in enumerate(self.dialogue.catalog) if x['story_id']==story_id)
+        self._stop_bargein()
         self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
         self.emit('catalog_story_requested',story_id=story_id,generation=g,input_source='catalog_button',ASR_tested=False)
         self.commands.put((g,'catalog_story',{'story_id':story_id,'open_notice':notice}))
@@ -119,6 +123,39 @@ class HolidayRuntime:
                     self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear()
         self.emit('goodnight_notice_finished' if completed else 'goodnight_notice_cancelled',generation=g,text=text)
         return completed
+    def _start_bargein(self,g):
+        self._stop_bargein()
+        monitor=BargeInMonitor(self.sink,self.engine,lambda command,text:self._voice_command(g,command,text),self.emit,threshold=self.threshold,device=self.input_device)
+        self.bargein=monitor;monitor.start()
+    def _stop_bargein(self):
+        monitor=self.bargein;self.bargein=None
+        if monitor is not None:monitor.stop()
+    def _voice_command(self,g,command,text):
+        with self.state_lock:
+            if not self._valid(g):return
+            mode=self.controller.mode;paused=self.sink.paused.is_set()
+        if command=='Stop':
+            if mode not in ('speaking','music') or not self.pipeline.is_alive():
+                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason='no_active_playback');return
+            self.sink.pause()
+            self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect='paused_at_current_pcm')
+            return
+        if command=='Continue':
+            if not paused:
+                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason='not_paused');return
+            self.sink.resume()
+            self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect='resumed_current_pcm')
+            return
+        if command=='Goodbye':
+            self._voice_close(g,text)
+    def _voice_close(self,g,text):
+        with self.state_lock:
+            if not self._valid(g):return
+            self.controller.generation+=1;self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear();new_g=self.controller.generation
+        self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
+        self.dialogue.clear()
+        self._stop_bargein()
+        self.emit('voice_closed',generation=new_g,from_generation=g,text=text,all_channels_closed=True,spoken_goodbye=False)
     def _work(self):
         while not self.closed:
             try:g,intent,reset_context=self.commands.get(timeout=.1)
@@ -137,7 +174,9 @@ class HolidayRuntime:
                         if not self._valid(g):continue
                         self.controller.mode='speaking';self.controller.context=dict(decision['state']);self.pipeline.start(decision['segments'],g)
                     self.emit('catalog_story_started',story_id=item['story_id'],title=item['title'],generation=g,input_source='catalog_button',ASR_tested=False)
+                    self._start_bargein(g)
                     self._wait_pipeline(g)
+                    self._stop_bargein()
                     if self._valid(g):
                         self.emit('catalog_story_finished',story_id=item['story_id'],generation=g)
                         with self.state_lock:
@@ -145,6 +184,7 @@ class HolidayRuntime:
                             self.mic_cancel.clear()
                         self.dialogue.last_time=time.monotonic();self._listen(g)
                 elif intent=='music':
+                    self._start_bargein(g)
                     while self._valid(g) and self.controller.mode=='music':
                         track=self.music[self.controller.track];self.emit('music_started',generation=g,title=track['title'])
                         with self.state_lock:
@@ -153,6 +193,7 @@ class HolidayRuntime:
                         self._wait_pipeline(g,drain=False)
                         with self.state_lock:
                             if self._valid(g):self.controller.track=(self.controller.track+1)%len(self.music)
+                    self._stop_bargein()
                 elif intent=='interrupt':
                     if self._interrupt_notice(g) and self.controller.talk:
                         with self.state_lock:
@@ -177,6 +218,7 @@ class HolidayRuntime:
                     instruction='Short Talk press retries;long Talk press closes. No automatic device retry.' if self.controller.talk else 'Talk is off;long Talk press opens it again. Voice notice failed.'
                     self.emit('retry_required',generation=g,instruction=instruction)
     def _listen(self,g):
+        self._stop_bargein();self.sink.paused.clear()
         while self._valid(g) and self.controller.talk:
             if not self._mode(g,'listening'):return
             self.emit('listening',generation=g,state=self.controller.snapshot())
@@ -226,6 +268,7 @@ class HolidayRuntime:
             if self._valid(g) and not decision.get('context_preserved'):
                 self.dialogue.last_time=time.monotonic()
     def close(self):
+        self._stop_bargein()
         with self.state_lock:self.closed=True;self.controller.generation+=1
         self.mic_cancel.set();self.pipeline.cancel();self.sink.flush()
         self.worker.join(10)

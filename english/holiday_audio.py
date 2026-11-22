@@ -8,6 +8,9 @@ class DeviceSink:
         self.device=output_device;self.emit=emit;self.stream=None;self.data=None;self.position=0;self.finished=threading.Event();self.epoch=0;self.errors=deque(maxlen=8);self.error_counts=Counter();self.reported_errors=0;self.tail_dac=0;self.tail_wall=0
         self.zero=bytes(960)
         self.levels=None;self.content_type='speech';self.output_lock=threading.RLock()
+        # Reference signal for the PC barge-in prototype.  The audio callback owns
+        # the only writer; snapshots are copies so the monitor never touches playback.
+        self.reference_blocks=deque(maxlen=64);self.reference_lock=threading.Lock();self.paused=threading.Event()
     def configure_levels(self,profile):
         if self.stream is not None or self.levels is not None:raise RuntimeError('Output levels can only be configured once before opening a device')
         from audio_levels import OutputLevels
@@ -18,7 +21,10 @@ class DeviceSink:
     def _callback(self,out,frames,timing,status):
         if status:self.errors.append(str(status));self.error_counts['callback_status']+=1
         epoch=self.epoch;data=self.data
-        if data is None:out[:]=self.zero[:len(out)];return
+        if self.paused.is_set() or data is None:
+            out[:]=self.zero[:len(out)]
+            with self.reference_lock:self.reference_blocks.append((time.monotonic(),bytes(out)))
+            return
         count=min(len(out),len(data)-self.position)
         out[:count]=data[self.position:self.position+count]
         if count<len(out):out[count:]=self.zero[:len(out)-count]
@@ -26,12 +32,16 @@ class DeviceSink:
         dac=float(timing.outputBufferDacTime);self.tail_dac=dac+count/48000 if dac>0 else 0
         self.tail_wall=time.monotonic()+float(self.stream.latency)+count/48000
         if epoch!=self.epoch:out[:]=self.zero[:len(out)]
+        with self.reference_lock:self.reference_blocks.append((time.monotonic(),bytes(out)))
         if self.position>=len(data):self.data=None;self.finished.set()
     def play(self,slot,n,cancel):
+        if cancel.is_set():return
+        while self.paused.is_set() and not cancel.is_set():time.sleep(.01)
         if cancel.is_set():return
         with self.output_lock:epoch=self.epoch
         if self.levels is not None and self.content_type=='speech':
             if not self.levels.apply_speech(slot,n,cancel):return
+        while self.paused.is_set() and not cancel.is_set():time.sleep(.01)
         if cancel.is_set() or epoch!=self.epoch:return
         import sounddevice as sd
         if self.stream is None:
@@ -45,19 +55,42 @@ class DeviceSink:
         with self.output_lock:
             if cancel.is_set() or epoch!=self.epoch:return
             self.finished.clear();self.position=0;self.data=memoryview(slot).cast('B')[:n*2]
-            if not self.stream.active:self.stream.start()
+            if not self.paused.is_set() and not self.stream.active:self.stream.start()
         while not self.finished.wait(.01):
             if cancel.is_set():self.flush();return
+            if self.paused.is_set():
+                with self.output_lock:
+                    if self.stream is not None and self.stream.active:self.stream.abort()
         total=sum(self.error_counts.values())
         if total!=self.reported_errors:
             self.emit('output_device_status',total_errors=total,recent=list(self.errors));self.reported_errors=total
         # Callback has copied the last samples into the driver's buffer. The
         # slot may now be reused; waiting another device latency here would
         # insert an artificial gap between every pair of natural sentences.
+    def pause(self):
+        """Freeze the current PCM at its callback position; flush() is NOT called."""
+        self.paused.set()
+        with self.output_lock:
+            self.tail_dac=0;self.tail_wall=0
+            if self.stream is not None and self.stream.active:self.stream.abort()
+        with self.reference_lock:self.reference_blocks.clear()
+    def resume(self):
+        """Continue the frozen PCM from the exact callback position."""
+        self.paused.clear()
+        with self.output_lock:
+            if self.data is not None and self.position<len(self.data) and self.stream is not None and not self.stream.active:
+                self.stream.start()
+    def reference_snapshot(self,seconds=.6):
+        """Recent 24 kHz playback reference; empty when no audio has played."""
+        blocks=max(1,int(seconds/.02)+1)
+        with self.reference_lock:chunks=[block for _,block in list(self.reference_blocks)[-blocks:]]
+        if not chunks:return np.zeros(0,np.int16)
+        return np.frombuffer(b''.join(chunks),dtype='<i2').copy()
     def flush(self):
         with self.output_lock:
-            self.epoch+=1;self.data=None;self.tail_dac=0;self.tail_wall=0;self.finished.set()
+            self.paused.clear();self.epoch+=1;self.data=None;self.tail_dac=0;self.tail_wall=0;self.finished.set()
             if self.stream is not None and self.stream.active:self.stream.abort()
+        with self.reference_lock:self.reference_blocks.clear()
     def drain_and_pause(self,cancel=None):
         stream=self.stream
         if stream is None:return
