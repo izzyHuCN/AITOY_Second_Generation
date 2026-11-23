@@ -127,8 +127,10 @@ class HolidayRuntime:
         self._stop_bargein()
         monitor=BargeInMonitor(self.sink,self.engine,lambda command,text:self._voice_command(g,command,text),self.emit,threshold=self.threshold,device=self.input_device)
         self.bargein=monitor;monitor.start()
-    def _stop_bargein(self):
-        monitor=self.bargein;self.bargein=None
+    def _stop_bargein(self,monitor=None):
+        current=self.bargein
+        if monitor is None:monitor=current
+        if current is monitor:self.bargein=None
         if monitor is not None:monitor.stop()
     def _voice_command(self,g,command,text):
         if command=='Stop':
@@ -168,8 +170,9 @@ class HolidayRuntime:
             # Cancel the shared audio owner under the same lock, so a concurrent
             # new track cannot be torn down by the previous generation's close.
             self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
-        self.dialogue.clear()
-        self._stop_bargein()
+            self.dialogue.clear()
+            old_monitor=self.bargein;self.bargein=None
+        self._stop_bargein(old_monitor)
         self.emit('voice_closed',generation=new_g,from_generation=g,text=text,all_channels_closed=True,spoken_goodbye=False)
     def _work(self):
         while not self.closed:

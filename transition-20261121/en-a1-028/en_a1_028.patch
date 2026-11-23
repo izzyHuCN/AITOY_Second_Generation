@@ -36,11 +36,19 @@ index c74cce7..08fc019 100644
  
  def _resample_24_to_16(pcm):
 diff --git a/english/holiday_runtime.py b/english/holiday_runtime.py
-index 7c88ee9..8a63d8e 100644
+index 7c88ee9..dcd35de 100644
 --- a/english/holiday_runtime.py
 +++ b/english/holiday_runtime.py
-@@ -131,20 +131,33 @@ class HolidayRuntime:
-         monitor=self.bargein;self.bargein=None
+@@ -127,24 +127,39 @@ class HolidayRuntime:
+         self._stop_bargein()
+         monitor=BargeInMonitor(self.sink,self.engine,lambda command,text:self._voice_command(g,command,text),self.emit,threshold=self.threshold,device=self.input_device)
+         self.bargein=monitor;monitor.start()
+-    def _stop_bargein(self):
+-        monitor=self.bargein;self.bargein=None
++    def _stop_bargein(self,monitor=None):
++        current=self.bargein
++        if monitor is None:monitor=current
++        if current is monitor:self.bargein=None
          if monitor is not None:monitor.stop()
      def _voice_command(self,g,command,text):
 -        with self.state_lock:
@@ -84,18 +92,23 @@ index 7c88ee9..8a63d8e 100644
              return
          if command=='Goodbye':
              self._voice_close(g,text)
-@@ -152,7 +165,9 @@ class HolidayRuntime:
+@@ -152,9 +167,12 @@ class HolidayRuntime:
          with self.state_lock:
              if not self._valid(g):return
              self.controller.generation+=1;self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear();new_g=self.controller.generation
 -        self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
+-        self.dialogue.clear()
+-        self._stop_bargein()
 +            # Cancel the shared audio owner under the same lock, so a concurrent
 +            # new track cannot be torn down by the previous generation's close.
 +            self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
-         self.dialogue.clear()
-         self._stop_bargein()
++            self.dialogue.clear()
++            old_monitor=self.bargein;self.bargein=None
++        self._stop_bargein(old_monitor)
          self.emit('voice_closed',generation=new_g,from_generation=g,text=text,all_channels_closed=True,spoken_goodbye=False)
-@@ -175,8 +190,8 @@ class HolidayRuntime:
+     def _work(self):
+         while not self.closed:
+@@ -175,8 +193,8 @@ class HolidayRuntime:
                          self.controller.mode='speaking';self.controller.context=dict(decision['state']);self.pipeline.start(decision['segments'],g)
                      self.emit('catalog_story_started',story_id=item['story_id'],title=item['title'],generation=g,input_source='catalog_button',ASR_tested=False)
                      self._start_bargein(g)
@@ -106,7 +119,7 @@ index 7c88ee9..8a63d8e 100644
                      if self._valid(g):
                          self.emit('catalog_story_finished',story_id=item['story_id'],generation=g)
                          with self.state_lock:
-@@ -185,15 +200,16 @@ class HolidayRuntime:
+@@ -185,15 +203,16 @@ class HolidayRuntime:
                          self.dialogue.last_time=time.monotonic();self._listen(g)
                  elif intent=='music':
                      self._start_bargein(g)
@@ -132,7 +145,7 @@ index 7c88ee9..8a63d8e 100644
                  elif intent=='interrupt':
                      if self._interrupt_notice(g) and self.controller.talk:
                          with self.state_lock:
-@@ -264,7 +280,9 @@ class HolidayRuntime:
+@@ -264,7 +283,9 @@ class HolidayRuntime:
              with self.state_lock:
                  if not self._valid(g):return
                  self.controller.mode='speaking';self.pipeline.start(decision['segments'],g)

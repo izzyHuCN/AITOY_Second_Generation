@@ -89,8 +89,8 @@
     },
     {
       "path": "english/holiday_runtime.py",
-      "bytes": 19807,
-      "sha256": "f6b7fa705da7bb934c2323d3711e8a9d6e83ffc6f7e4b8bc2cf0648d9bd844f4"
+      "bytes": 19963,
+      "sha256": "e41b9a982e3c31f6160017059db1bcd57f2c93bcb7170761e639bb8fc55759da"
     },
     {
       "path": "english/hotword_spot.py",
@@ -2723,7 +2723,7 @@
       "sha256": "b5c354bd0fe6d7fced521a936383f36650b32e2dd528aecf391263194a900e91"
     }
   ],
-  "frozen_at": "2026-11-23T12:05:14.518130+08:00",
+  "frozen_at": "2026-11-23T12:17:03.847562+08:00",
   "supersedes": "EN-A1-027",
   "cleanup_excluded_prefixes": [
     "transition-20261117/"

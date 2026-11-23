@@ -26,7 +26,7 @@
 - _listen 的故事播放分支在 pipeline.start 后调用 _start_bargein(g)，用 try/finally 包住 _wait_pipeline(g) 并停止监听。
 - catalog_story 与 music 循环也改为 try/finally，异常时也能停监听。
 - _voice_command 的 Stop/Continue 在 state_lock 内完成 generation 校验和 sink.pause/resume；事件 emit 移到锁外。
-- _voice_close 在 state_lock 内完成 generation+1、talk/mode/context、mic_cancel、pipeline.cancel、sink.flush、mic_submit.clear；锁外只清 dialogue、停监听、发 voice_closed。
+- _voice_close 在 state_lock 内完成 generation+1、talk/mode/context、mic_cancel、pipeline.cancel、sink.flush、mic_submit.clear、dialogue.clear，并捕获旧 monitor；锁外只停那一个旧 monitor、发 voice_closed。_stop_bargein(monitor) 只停传入的 monitor，不按 self.bargein 盲停，避免旧 close 停掉新 generation 的监听。
 
 ### english/run.ps1
 
@@ -43,5 +43,5 @@
 - py_compile 通过。
 - .tmp/test_bargein_logic.py：观察到的 Continue/Goodbye 变体全部命中；contain、country、can you、stop the music please、hello there 均不命中。
 - .tmp/test_runtime_voice.py：Stop/Continue/Goodbye 状态与事件通过。
-- .tmp/test_voice_race.py：暂停持锁期间新 generation 不能推进；旧 Stop 不会留下新曲暂停。
+- .tmp/test_voice_race.py：暂停持锁期间新 generation 不能推进；旧 Stop 不会留下新曲暂停；旧 close 只停旧 monitor，不停新 monitor。
 - verify_runtime_028.py：passed=true，543 项冻结、912 条路由断言、devices_opened=false。
