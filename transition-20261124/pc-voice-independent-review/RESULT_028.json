@@ -1,0 +1,114 @@
+{
+  "bargein_source_sha256": "ecaaca44c4b651727cf2d076487bbbc7a9df1c377a04602a86039eb3bfe1dda8",
+  "audio_devices_opened": false,
+  "live_session": {
+    "session_id": "57abe93f5f4e4db7829f872bd06127d7",
+    "bargein_decodes": 28,
+    "dispatches": {
+      "Stop": 3,
+      "Continue": 1
+    },
+    "voice_closes": 6,
+    "story_pause_sequences": [
+      211
+    ],
+    "non_story_reply_monitor_starts": [
+      {
+        "sequence": 142,
+        "decision": "stories.asr_confirmation"
+      },
+      {
+        "sequence": 160,
+        "decision": "fallback.unclear"
+      },
+      {
+        "sequence": 178,
+        "decision": "stories.asr_confirmation"
+      }
+    ]
+  },
+  "command_cases": [
+    {
+      "text": "stop",
+      "expected": "Stop",
+      "actual": "Stop"
+    },
+    {
+      "text": "continue",
+      "expected": "Continue",
+      "actual": "Continue"
+    },
+    {
+      "text": "bye bye",
+      "expected": "Goodbye",
+      "actual": "Goodbye"
+    },
+    {
+      "text": "goodbye",
+      "expected": "Goodbye",
+      "actual": "Goodbye"
+    },
+    {
+      "text": "I am listening.",
+      "expected": null,
+      "actual": null
+    },
+    {
+      "text": "stock",
+      "expected": null,
+      "actual": null
+    },
+    {
+      "text": "do not stop",
+      "expected": null,
+      "actual": null
+    },
+    {
+      "text": "continue the song is the name of a chapter",
+      "expected": null,
+      "actual": "Continue"
+    },
+    {
+      "text": "resume the music later",
+      "expected": null,
+      "actual": "Continue"
+    },
+    {
+      "text": "resumed yesterday",
+      "expected": null,
+      "actual": "Continue"
+    },
+    {
+      "text": "goodbye is only a word",
+      "expected": null,
+      "actual": "Goodbye"
+    },
+    {
+      "text": "see you tomorrow in the story",
+      "expected": null,
+      "actual": "Goodbye"
+    },
+    {
+      "text": "I said bye bye",
+      "expected": null,
+      "actual": null
+    }
+  ],
+  "command_case_failures": 5,
+  "reference_probe": {
+    "queued_input_types": [
+      "bytes",
+      "bytes"
+    ],
+    "paired_input_and_reference": [
+      {
+        "near_marker": 11,
+        "far_marker": 4
+      },
+      {
+        "near_marker": 12,
+        "far_marker": 4
+      }
+    ]
+  }
+}

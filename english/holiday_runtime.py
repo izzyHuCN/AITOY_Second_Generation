@@ -283,9 +283,11 @@ class HolidayRuntime:
             with self.state_lock:
                 if not self._valid(g):return
                 self.controller.mode='speaking';self.pipeline.start(decision['segments'],g)
-            self._start_bargein(g)
+            monitor_playback=decision['action']=='story'
+            if monitor_playback:self._start_bargein(g)
             try:self._wait_pipeline(g)
-            finally:self._stop_bargein()
+            finally:
+                if monitor_playback:self._stop_bargein()
             if self._valid(g) and not decision.get('context_preserved'):
                 self.dialogue.last_time=time.monotonic()
     def close(self):

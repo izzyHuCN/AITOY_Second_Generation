@@ -86,6 +86,20 @@ class DeviceSink:
         with self.reference_lock:chunks=[block for _,block in list(self.reference_blocks)[-blocks:]]
         if not chunks:return np.zeros(0,np.int16)
         return np.frombuffer(b''.join(chunks),dtype='<i2').copy()
+    def reference_snapshot_at(self,capture_time,seconds=.6):
+        """Playback reference written at or before one microphone capture.
+
+        The old snapshot always returned the newest blocks, so two microphone
+        frames captured at different times were paired with the same reference
+        tail.  The callback timestamps are monotonic; selecting a window ending
+        at the capture time keeps each near frame paired with the far audio that
+        could actually have been audible when it was recorded.
+        """
+        if capture_time is None:return self.reference_snapshot(seconds)
+        horizon=capture_time-seconds
+        with self.reference_lock:chunks=[block for stamp,block in list(self.reference_blocks) if horizon<=stamp<=capture_time]
+        if not chunks:return np.zeros(0,np.int16)
+        return np.frombuffer(b''.join(chunks),dtype='<i2').copy()
     def flush(self):
         with self.output_lock:
             self.paused.clear();self.epoch+=1;self.data=None;self.tail_dac=0;self.tail_wall=0;self.finished.set()

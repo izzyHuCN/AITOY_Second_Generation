@@ -27,8 +27,9 @@ _COMMANDS={
 # deliberately a finite allow-list, not an open-ended fuzzy match: 'contain'
 # must not resume playback, even though it is close to 'continue'.
 _EXTRA={
- 'Continue':{'containu','contanu','containyou','cantanio','canu','comiu','conani','canio'},
- 'Goodbye':{'bbay','babay','tobye','goodby'},
+ 'Stop':{'stopck'},
+ 'Continue':{'continu','contiu','contenu','ctiiu','containu','contanu','containyou','cantanio','canu','comiu','conani','canio'},
+ 'Goodbye':{'bybye','byby','bbay','babay','tobye','goodby','byebye'},
 }
 
 def _compact(text):
@@ -41,9 +42,18 @@ def command_from_text(text):
     c=_compact(n)
     for command,forms in _EXTRA.items():
         if c in forms:return command
-    if c.startswith(('continue','continu','contine','resume')):return 'Continue'
-    if c.startswith(('goodbye','byebye','seeyou')):return 'Goodbye'
+    # A bounded Continue repair for the PC ASR forms that drop or swap one
+    # vowel.  It deliberately does not accept contain/content/country/can you,
+    # and it does not turn an ordinary sentence into a command by prefix.
+    if re.fullmatch(r'cont[a-z]{1,5}u',c):return 'Continue'
     return None
+
+class _QueuedPCM(bytes):
+    """A queued microphone block carrying its callback capture time."""
+    def __new__(cls,data,captured_at):
+        obj=super().__new__(cls,data)
+        obj.captured_at=captured_at
+        return obj
 
 def _resample_24_to_16(pcm):
     if pcm is None or len(pcm)==0:return np.zeros(0,np.int16)
@@ -69,7 +79,8 @@ class BargeInMonitor:
             self.thread.join(2)
     def _input(self,indata,frames,time_info,status):
         if status:self.emit('bargein_input_status',status=str(status))
-        try:self.queue.put_nowait(bytes(indata))
+        payload=_QueuedPCM(bytes(indata),time.monotonic())
+        try:self.queue.put_nowait(payload)
         except queue.Full:self.emit('bargein_queue_dropped',frames=frames)
     def _run(self):
         try:
@@ -84,16 +95,19 @@ class BargeInMonitor:
                 while not self.stop_event.is_set():
                     try:raw=self.queue.get(timeout=.1)
                     except queue.Empty:continue
-                    self._process(np.frombuffer(raw,dtype='<i2'))
+                    self._process(np.frombuffer(raw,dtype='<i2'),getattr(raw,'captured_at',None))
         except Exception as exc:
             self.emit('bargein_error',message=str(exc),aec_available=self.aec is not None)
         finally:
             self.emit('bargein_stopped',elapsed_s=None if self.started_at is None else time.monotonic()-self.started_at)
             self.thread=None
-    def _cancel_echo(self,mic):
+    def _cancel_echo(self,mic,capture_time=None):
         if self.aec is None:return mic.astype(np.float32)
         try:
-            reference=_resample_24_to_16(self.sink.reference_snapshot(.6))
+            if capture_time is not None and hasattr(self.sink,'reference_snapshot_at'):
+                reference=_resample_24_to_16(self.sink.reference_snapshot_at(capture_time,.6))
+            else:
+                reference=_resample_24_to_16(self.sink.reference_snapshot(.6))
             if len(reference)<len(mic):return mic.astype(np.float32)
             far=np.asarray(reference[-len(mic):],dtype=np.int16).tolist()
             near=np.asarray(mic,dtype=np.int16).tolist()
@@ -101,8 +115,8 @@ class BargeInMonitor:
             return np.asarray(out,dtype=np.float32)
         except Exception as exc:
             self.emit('bargein_aec_error',message=str(exc));return mic.astype(np.float32)
-    def _process(self,mic):
-        clean=self._cancel_echo(mic)
+    def _process(self,mic,capture_time=None):
+        clean=self._cancel_echo(mic,capture_time)
         rms=float(np.sqrt(np.mean(clean.astype(np.float32)**2))) if len(clean) else 0.0
         now=time.monotonic()
         if self.cooldown>now:return
