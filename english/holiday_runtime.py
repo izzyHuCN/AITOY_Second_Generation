@@ -131,20 +131,33 @@ class HolidayRuntime:
         monitor=self.bargein;self.bargein=None
         if monitor is not None:monitor.stop()
     def _voice_command(self,g,command,text):
-        with self.state_lock:
-            if not self._valid(g):return
-            mode=self.controller.mode;paused=self.sink.paused.is_set()
         if command=='Stop':
-            if mode not in ('speaking','music') or not self.pipeline.is_alive():
-                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason='no_active_playback');return
-            self.sink.pause()
-            self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect='paused_at_current_pcm')
+            with self.state_lock:
+                if not self._valid(g):return
+                mode=self.controller.mode
+                if mode not in ('speaking','music') or not self.pipeline.is_alive():
+                    reason='no_active_playback';action=None
+                else:
+                    # Keep generation and pause atomic: a concurrent MusicShort
+                    # must not let an old command pause the new track.
+                    self.sink.pause();action='paused_at_current_pcm';reason=None
+            if action:
+                self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect=action)
+            else:
+                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason=reason)
             return
         if command=='Continue':
-            if not paused:
-                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason='not_paused');return
-            self.sink.resume()
-            self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect='resumed_current_pcm')
+            with self.state_lock:
+                if not self._valid(g):return
+                mode=self.controller.mode
+                if not self.sink.paused.is_set():
+                    reason='not_paused';action=None
+                else:
+                    self.sink.resume();action='resumed_current_pcm';reason=None
+            if action:
+                self.emit('voice_command',generation=g,command=command,text=text,mode=mode,effect=action)
+            else:
+                self.emit('voice_command_ignored',generation=g,command=command,text=text,mode=mode,reason=reason)
             return
         if command=='Goodbye':
             self._voice_close(g,text)
@@ -152,7 +165,9 @@ class HolidayRuntime:
         with self.state_lock:
             if not self._valid(g):return
             self.controller.generation+=1;self.controller.talk=False;self.controller.mode='idle';self.controller.context.clear();new_g=self.controller.generation
-        self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
+            # Cancel the shared audio owner under the same lock, so a concurrent
+            # new track cannot be torn down by the previous generation's close.
+            self.mic_cancel.set();self.pipeline.cancel();self.sink.flush();self.mic_submit.clear()
         self.dialogue.clear()
         self._stop_bargein()
         self.emit('voice_closed',generation=new_g,from_generation=g,text=text,all_channels_closed=True,spoken_goodbye=False)
@@ -175,8 +190,8 @@ class HolidayRuntime:
                         self.controller.mode='speaking';self.controller.context=dict(decision['state']);self.pipeline.start(decision['segments'],g)
                     self.emit('catalog_story_started',story_id=item['story_id'],title=item['title'],generation=g,input_source='catalog_button',ASR_tested=False)
                     self._start_bargein(g)
-                    self._wait_pipeline(g)
-                    self._stop_bargein()
+                    try:self._wait_pipeline(g)
+                    finally:self._stop_bargein()
                     if self._valid(g):
                         self.emit('catalog_story_finished',story_id=item['story_id'],generation=g)
                         with self.state_lock:
@@ -185,15 +200,16 @@ class HolidayRuntime:
                         self.dialogue.last_time=time.monotonic();self._listen(g)
                 elif intent=='music':
                     self._start_bargein(g)
-                    while self._valid(g) and self.controller.mode=='music':
-                        track=self.music[self.controller.track];self.emit('music_started',generation=g,title=track['title'])
-                        with self.state_lock:
-                            if not self._valid(g):break
-                            self.pipeline.start([],g,music=self.card_root/track['file'])
-                        self._wait_pipeline(g,drain=False)
-                        with self.state_lock:
-                            if self._valid(g):self.controller.track=(self.controller.track+1)%len(self.music)
-                    self._stop_bargein()
+                    try:
+                        while self._valid(g) and self.controller.mode=='music':
+                            track=self.music[self.controller.track];self.emit('music_started',generation=g,title=track['title'])
+                            with self.state_lock:
+                                if not self._valid(g):break
+                                self.pipeline.start([],g,music=self.card_root/track['file'])
+                            self._wait_pipeline(g,drain=False)
+                            with self.state_lock:
+                                if self._valid(g):self.controller.track=(self.controller.track+1)%len(self.music)
+                    finally:self._stop_bargein()
                 elif intent=='interrupt':
                     if self._interrupt_notice(g) and self.controller.talk:
                         with self.state_lock:
@@ -264,7 +280,9 @@ class HolidayRuntime:
             with self.state_lock:
                 if not self._valid(g):return
                 self.controller.mode='speaking';self.pipeline.start(decision['segments'],g)
-            self._wait_pipeline(g)
+            self._start_bargein(g)
+            try:self._wait_pipeline(g)
+            finally:self._stop_bargein()
             if self._valid(g) and not decision.get('context_preserved'):
                 self.dialogue.last_time=time.monotonic()
     def close(self):

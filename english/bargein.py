@@ -19,15 +19,30 @@ except Exception:
     Aec=None
 
 _COMMANDS={
- 'Stop':{'stop','stop it','stop now','please stop','please stop it','stop playing','stop the music','stop the song','pause','pause it','pause playing'},
- 'Continue':{'continue','continue playing','continue the story','please continue','resume','resume playing','go on','keep going','carry on'},
+ 'Stop':{'stop','stop it','stop now','please stop','please stop it','stop please','stop playing','stop the music','stop the song','pause','pause it','pause playing'},
+ 'Continue':{'continue','continue playing','continue the story','continue please','please continue','resume','resume playing','please resume','go on','keep going','carry on'},
  'Goodbye':{'bye','bye bye','goodbye','good bye','see you','see you later','good night','goodnight','night night'},
 }
+# Observed PC ASR forms from the 2026-11-23 real-microphone run.  These are
+# deliberately a finite allow-list, not an open-ended fuzzy match: 'contain'
+# must not resume playback, even though it is close to 'continue'.
+_EXTRA={
+ 'Continue':{'containu','contanu','containyou','cantanio','canu','comiu','conani','canio'},
+ 'Goodbye':{'bbay','babay','tobye','goodby'},
+}
+
+def _compact(text):
+    return re.sub(r'[^a-z]','',normalize(text))
 
 def command_from_text(text):
     n=normalize(text)
     for command,phrases in _COMMANDS.items():
         if n in phrases:return command
+    c=_compact(n)
+    for command,forms in _EXTRA.items():
+        if c in forms:return command
+    if c.startswith(('continue','continu','contine','resume')):return 'Continue'
+    if c.startswith(('goodbye','byebye','seeyou')):return 'Goodbye'
     return None
 
 def _resample_24_to_16(pcm):
