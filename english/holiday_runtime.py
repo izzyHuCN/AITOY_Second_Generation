@@ -125,7 +125,7 @@ class HolidayRuntime:
         return completed
     def _start_bargein(self,g):
         self._stop_bargein()
-        monitor=BargeInMonitor(self.sink,self.engine,lambda command,text:self._voice_command(g,command,text),self.emit,threshold=self.threshold,device=self.input_device)
+        monitor=BargeInMonitor(self.sink,self.engine,lambda command,text:self._voice_command(g,command,text),self.emit,threshold=self.threshold,device=self.input_device,generation=g,asr_samples=self.asr_samples)
         self.bargein=monitor;monitor.start()
     def _stop_bargein(self,monitor=None):
         current=self.bargein

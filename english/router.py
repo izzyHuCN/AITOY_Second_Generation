@@ -22,7 +22,7 @@ class Decision:
 NUMBERS={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
 OPERATORS={'plus':'+','added to':'+','minus':'-','times':'*','multiplied by':'*','divided by':'/'}
 STOPS={'stop','stop talking','be quiet','cancel','please stop','please be quiet'}
-SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
+SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','byebye','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
 HELPERS=set('what is are a an the do does can could would you me tell about please how many explain number of'.split())
 SYNONYMS={'spiders':'spider','whales':'whale','penguins':'penguin','bees':'bee','flowers':'flower','humans':'human','numbers':'number','legs':'leg','able':'can'}
 def tokens(text):

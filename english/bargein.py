@@ -29,7 +29,7 @@ _COMMANDS={
 _EXTRA={
  'Stop':{'stopck'},
  'Continue':{'continu','contiu','contenu','ctiiu','containu','contanu','containyou','cantanio','canu','comiu','conani','canio'},
- 'Goodbye':{'bybye','byby','bbay','babay','tobye','goodby','byebye'},
+ 'Goodbye':{'bybye','byby','bbay','babay','tobye','goodby','byebye','bybyay','byeby','bubay','goodbyy','goodbyye'},
 }
 
 def _compact(text):
@@ -65,8 +65,8 @@ def _resample_24_to_16(pcm):
 
 class BargeInMonitor:
     """One bounded monitor; the runtime owns lifecycle and command semantics."""
-    def __init__(self,sink,engine,on_command,emit=lambda *a,**k:None,threshold=450,device=None):
-        self.sink=sink;self.engine=engine;self.on_command=on_command;self.emit=emit;self.threshold=threshold;self.device=device
+    def __init__(self,sink,engine,on_command,emit=lambda *a,**k:None,threshold=450,device=None,generation=None,asr_samples=None):
+        self.sink=sink;self.engine=engine;self.on_command=on_command;self.emit=emit;self.threshold=threshold;self.device=device;self.generation=generation;self.asr_samples=asr_samples
         self.thread=None;self.stop_event=threading.Event();self.queue=queue.Queue(maxsize=32)
         self.aec=None;self.pre=[];self.buf=[];self.speaking=False;self.silence=0;self.spoken=0;self.cooldown=0
         self.last_text='';self.started_at=None
@@ -90,7 +90,7 @@ class BargeInMonitor:
                 try:self.aec=Aec(320,2048,16000)
                 except Exception as exc:self.emit('bargein_aec_unavailable',message=str(exc))
             self.started_at=time.monotonic()
-            self.emit('bargein_started',sample_rate=16000,frame_samples=320,aec_available=self.aec is not None,commands=sorted(_COMMANDS))
+            self.emit('bargein_started',sample_rate=16000,frame_samples=320,aec_available=self.aec is not None,asr_diagnostics=self.asr_samples is not None and getattr(self.asr_samples,'directory',None) is not None,commands=sorted(_COMMANDS))
             with sd.RawInputStream(samplerate=16000,channels=1,dtype='int16',blocksize=320,device=self.device,callback=self._input):
                 while not self.stop_event.is_set():
                     try:raw=self.queue.get(timeout=.1)
@@ -102,47 +102,68 @@ class BargeInMonitor:
             self.emit('bargein_stopped',elapsed_s=None if self.started_at is None else time.monotonic()-self.started_at)
             self.thread=None
     def _cancel_echo(self,mic,capture_time=None):
-        if self.aec is None:return mic.astype(np.float32)
+        far=None
         try:
             if capture_time is not None and hasattr(self.sink,'reference_snapshot_at'):
                 reference=_resample_24_to_16(self.sink.reference_snapshot_at(capture_time,.6))
             else:
                 reference=_resample_24_to_16(self.sink.reference_snapshot(.6))
-            if len(reference)<len(mic):return mic.astype(np.float32)
-            far=np.asarray(reference[-len(mic):],dtype=np.int16).tolist()
-            near=np.asarray(mic,dtype=np.int16).tolist()
-            out=self.aec.cancel_echo(near,far)
-            return np.asarray(out,dtype=np.float32)
+            if len(reference)>=len(mic):far=np.asarray(reference[-len(mic):],dtype=np.int16)
         except Exception as exc:
-            self.emit('bargein_aec_error',message=str(exc));return mic.astype(np.float32)
+            self.emit('bargein_aec_error',message=str(exc))
+            far=None
+        if self.aec is None or far is None:return mic.astype(np.float32),far
+        try:
+            out=self.aec.cancel_echo(np.asarray(mic,dtype=np.int16).tolist(),far.tolist())
+            return np.asarray(out,dtype=np.float32),far
+        except Exception as exc:
+            self.emit('bargein_aec_error',message=str(exc));return mic.astype(np.float32),far
     def _process(self,mic,capture_time=None):
-        clean=self._cancel_echo(mic,capture_time)
+        clean,reference=self._cancel_echo(mic,capture_time)
+        clean16=np.clip(clean,-32768,32767).astype(np.int16)
         rms=float(np.sqrt(np.mean(clean.astype(np.float32)**2))) if len(clean) else 0.0
         now=time.monotonic()
         if self.cooldown>now:return
+        frame=(np.asarray(mic,dtype=np.int16).reshape(-1).copy(),clean16,None if reference is None else np.asarray(reference,dtype=np.int16).reshape(-1).copy())
         if not self.speaking:
-            self.pre.append(clean)
+            self.pre.append(frame)
             self.pre=self.pre[-4:]
             if rms>=self.threshold:
-                self.speaking=True;self.buf=[x.copy() for x in self.pre]
-                self.pre=[];self.silence=0;self.spoken=sum(len(x) for x in self.buf)
+                self.speaking=True;self.buf=[(a.copy(),b.copy(),None if c is None else c.copy()) for a,b,c in self.pre]
+                self.pre=[];self.silence=0;self.spoken=sum(len(b) for _,b,_ in self.buf)
             return
-        self.buf.append(clean);self.spoken+=len(clean)
-        if rms<self.threshold*.7:self.silence+=len(clean)
+        self.buf.append(frame);self.spoken+=len(clean16)
+        if rms<self.threshold*.7:self.silence+=len(clean16)
         else:self.silence=0
         if self.silence>=4800 or self.spoken>=19200:
             self._finish()
     def _finish(self):
-        pcm=np.concatenate(self.buf) if self.buf else np.zeros(0,np.int16)
+        if not self.buf:
+            self.speaking=False;self.silence=0;self.spoken=0;return
+        raw=np.concatenate([x[0] for x in self.buf])
+        pcm=np.concatenate([x[1] for x in self.buf])
+        reference=np.concatenate([x[2] for x in self.buf]) if all(x[2] is not None for x in self.buf) else None
         self.buf=[];self.speaking=False;self.silence=0;self.spoken=0
         if len(pcm)<2400:return
-        pcm=pcm[-19200:].astype(np.int16)
+        raw=raw[-19200:].astype(np.int16);pcm=pcm[-19200:].astype(np.int16)
+        if reference is not None:reference=reference[-19200:].astype(np.int16)
+        raw_rms=float(np.sqrt(np.mean(raw.astype(np.float32)**2)))
+        clean_rms=float(np.sqrt(np.mean(pcm.astype(np.float32)**2)))
+        reference_rms=float(np.sqrt(np.mean(reference.astype(np.float32)**2))) if reference is not None else None
+        diagnostics={'raw_rms':round(raw_rms,2),'clean_rms':round(clean_rms,2),'reference_rms':None if reference_rms is None else round(reference_rms,2),'duration_s':round(len(pcm)/16000,3),'reference_samples':0 if reference is None else len(reference),'aec_available':self.aec is not None}
         try:
             text,stats=self.engine.asr(pcm)
         except Exception as exc:
-            self.emit('bargein_asr_error',message=str(exc));return
+            self.emit('bargein_asr_error',message=str(exc),**diagnostics);return
+        stats={} if stats is None else stats
         command=command_from_text(text)
-        self.emit('bargein_asr',transcript=text,command=command,samples=len(pcm),**{k:v for k,v in stats.items() if k in ('asr_ms','model_ms','features_ms','ctc_ms')})
+        if self.asr_samples is not None and self.asr_samples.directory is not None:
+            try:
+                saved=self.asr_samples.save_bargein(raw,pcm,reference,text,command,self.generation,stats,self.aec is not None)
+                self.emit('bargein_diagnostic_saved',command=command,path=saved,local_only=True,recording_opt_in=True,**diagnostics)
+            except Exception as exc:
+                self.emit('bargein_diagnostic_save_failed',command=command,message=str(exc),normal_bargein_continues=True)
+        self.emit('bargein_asr',transcript=text,command=command,samples=len(pcm),**diagnostics,**{k:v for k,v in stats.items() if k in ('asr_ms','model_ms','features_ms','ctc_ms')})
         if command is None:return
         self.last_text=text;self.cooldown=time.monotonic()+.8
         try:self.on_command(command,text)
