@@ -4,7 +4,7 @@
 
 ## 先读这三处
 
-- [软件部门评审 PDF](reviews/20261208/software-technical-review.pdf) 包括项目现状、4 GB 存储预算、ASR 选型、对话与兜底、三方历程和协作任务。
+- [项目介绍 PDF](reviews/20261208/software-technical-review.pdf) 包括项目现状、4 GB 存储预算、ASR 选型、对话与兜底、三方历程和协作任务。
 - [产品总纲](PRODUCT_CONSTRAINTS.md) 和 [工程状态](STATUS.md) 记录既有需求与验收证据。12 月 8 日补充要求为节日、科普、情绪陪伴合计约 1,000 句起步。正文中的“验收测试句数”和“内容库存”分别统计。
 - [新板记录](zcode-software-review-20261206/board-bringup-20261207/BRINGUP_REPORT.md) 的 ES8311 无应答按用户现场确认归于样机焊接。最新硬件工程见 [12 月 7 日设计](hardware-review/20261207/zuixinAI机芯_2026-12-07.epro2)。SHA-256 为 `33646f9c389465e69b5a1a3a40795cdd36517b3b97c5dfe3d3ea63c266bee96b`。
 
