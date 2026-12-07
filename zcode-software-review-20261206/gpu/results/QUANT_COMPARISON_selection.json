@@ -1,0 +1,1313 @@
+{
+  "model_sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+  "summary": {
+    "child": {
+      "clips": 64,
+      "float": {
+        "wer": 0.28169014084507044,
+        "substitutions": 38,
+        "deletions": 15,
+        "insertions": 7,
+        "hits": 160
+      },
+      "int8": {
+        "wer": 0.3051643192488263,
+        "substitutions": 49,
+        "deletions": 10,
+        "insertions": 6,
+        "hits": 154
+      }
+    },
+    "adult": {
+      "clips": 95,
+      "float": {
+        "wer": 0.07604251839738348,
+        "substitutions": 80,
+        "deletions": 7,
+        "insertions": 6,
+        "hits": 1136
+      },
+      "int8": {
+        "wer": 0.09566639411283728,
+        "substitutions": 103,
+        "deletions": 7,
+        "insertions": 7,
+        "hits": 1113
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "ocsc_6017_01519410_01521070",
+      "corpus": "child",
+      "ref": "tie his shoes",
+      "int8": "tie your shoes",
+      "float": "tie it your shoes",
+      "audio_sha256": "2c720cbf21340655892f0b2bf77a6a60bfbf85ba0c630043c93ff279188e7015"
+    },
+    {
+      "id": "ocsc_6017_00519860_00520960",
+      "corpus": "child",
+      "ref": "six",
+      "int8": "six",
+      "float": "six",
+      "audio_sha256": "3bf6a964667d5c0f387d53a5f71ca1bd66e6dbb1800f6e8638c256afb66f2c8c"
+    },
+    {
+      "id": "ocsc_6017_00061400_00064090",
+      "corpus": "child",
+      "ref": "the cat",
+      "int8": "t cat",
+      "float": "the cat",
+      "audio_sha256": "bb7aa0d355c8d7fafa8ea2e8e278272340a80a6f36c9cd3487d6220eb7106477"
+    },
+    {
+      "id": "ocsc_6017_02088090_02090520",
+      "corpus": "child",
+      "ref": "a hat",
+      "int8": "a head",
+      "float": "a hat",
+      "audio_sha256": "df34758cd144b3b7ee250e48debe1b0da0e38e2fb55bc8eb7908020b6b89090e"
+    },
+    {
+      "id": "ocsc_6017_00074420_00076970",
+      "corpus": "child",
+      "ref": "e elephant",
+      "int8": "e elephant",
+      "float": "e elephant",
+      "audio_sha256": "eab61046e0471593f82ba8f052f353b807aa386800dbbba469cf1fa95bee5c4f"
+    },
+    {
+      "id": "ocsc_6017_00964250_00967510",
+      "corpus": "child",
+      "ref": "and they see all the things",
+      "int8": "and they see all the bings",
+      "float": "and they see all the things",
+      "audio_sha256": "662ef9f723fe8eb236453d15c88afcc8c602443434534b59cfde6ec081ca1d7d"
+    },
+    {
+      "id": "ocsc_6017_00303810_00308000",
+      "corpus": "child",
+      "ref": "aw r red",
+      "int8": "he r red",
+      "float": "r red",
+      "audio_sha256": "a5bab077809b9bba8c0ff0417d4c938573b6d09d5991e8c1598aac59b37c3620"
+    },
+    {
+      "id": "ocsc_6017_01132060_01133120",
+      "corpus": "child",
+      "ref": "there's a mouse",
+      "int8": "there's a mouse",
+      "float": "there's a mouse",
+      "audio_sha256": "e90f1c87e6084572941ec069440794996b605171b7432cc5769a37f8bbadc925"
+    },
+    {
+      "id": "ocsc_6018_01641630_01644940",
+      "corpus": "child",
+      "ref": "and then shake it around",
+      "int8": "and then shake it around",
+      "float": "and then shake it around",
+      "audio_sha256": "00149dbca3f751ca9b7913a806722f3932a258345a9a6ca055a2ec0c9186a484"
+    },
+    {
+      "id": "ocsc_6018_01056550_01057840",
+      "corpus": "child",
+      "ref": "that's funny",
+      "int8": "t duck funny",
+      "float": "t duck funny",
+      "audio_sha256": "6e4ee96ec9e523b6565894cf2eb252209ab264c8635880d3af40959a4c029f0d"
+    },
+    {
+      "id": "ocsc_6018_01020670_01022580",
+      "corpus": "child",
+      "ref": "nope",
+      "int8": "no",
+      "float": "no",
+      "audio_sha256": "4d2bd0b858dd30b180d42c0da75cd040eee9dc6ce3e4603543b58408a5ad75cd"
+    },
+    {
+      "id": "ocsc_6018_01242620_01246040",
+      "corpus": "child",
+      "ref": "mm",
+      "int8": "f",
+      "float": "f",
+      "audio_sha256": "b1c0bb3241e85b04cc059fcfcc334e3f8631ae6f1d0f181b5060d531b1b52c81"
+    },
+    {
+      "id": "ocsc_6018_01467570_01469640",
+      "corpus": "child",
+      "ref": "taped up",
+      "int8": "te duck",
+      "float": "pak duck",
+      "audio_sha256": "f0148c3506df656ffd64168e39f0a8656e4d4728639b66a37ae3630a66046de9"
+    },
+    {
+      "id": "ocsc_6018_01443350_01444450",
+      "corpus": "child",
+      "ref": "watermelons",
+      "int8": "whatr melons",
+      "float": "whatr melons",
+      "audio_sha256": "8b8dd4de43de0a0748360706f8a73e7e40a05e804878a494c83630e346e0d6bb"
+    },
+    {
+      "id": "ocsc_6018_01624070_01625420",
+      "corpus": "child",
+      "ref": "i was gonna hit both",
+      "int8": "i'e g bot",
+      "float": "i've",
+      "audio_sha256": "0591e527521ab1d518cf058abc008c3b5c189775e50f5c1d347cee0670bb83e0"
+    },
+    {
+      "id": "ocsc_6018_00992570_00994770",
+      "corpus": "child",
+      "ref": "i've never met a lion",
+      "int8": "i never made a lion",
+      "float": "i ve never mad a lion",
+      "audio_sha256": "17d53375c84d6a35436bbc8224fff92d479f928b222db706ffbabf16b490b2e4"
+    },
+    {
+      "id": "ocsc_7018_00827720_00830290",
+      "corpus": "child",
+      "ref": "cause these might be fishes",
+      "int8": "cause these might be fishing",
+      "float": "cause these might be fishes",
+      "audio_sha256": "3e67b6c5e8c7e77b9878b2fd17943ba436a49bb21d255ae6953361ed20c1989a"
+    },
+    {
+      "id": "ocsc_7018_00141650_00146400",
+      "corpus": "child",
+      "ref": "e elephant experiment",
+      "int8": "e elephant experiment",
+      "float": "e elephant experiment",
+      "audio_sha256": "36efd86f64bec19b4ea93cc00617c83eb2563a5e77ecc53bbca5a461ee54cba6"
+    },
+    {
+      "id": "ocsc_7018_01212380_01214530",
+      "corpus": "child",
+      "ref": "and it was ginormous",
+      "int8": "and it was ginonormous",
+      "float": "and it was ginonormous",
+      "audio_sha256": "2b6f6fb610e2358cc982b3ac4d2f5f7a1a3d4529bb9cbc4c8f4221d66b7737e1"
+    },
+    {
+      "id": "ocsc_7018_00435000_00436440",
+      "corpus": "child",
+      "ref": "ten",
+      "int8": "ten",
+      "float": "ten",
+      "audio_sha256": "e69279cf543ffe75af89623d6161ec6c6900c1289700d3d7e07e18d894ae2c07"
+    },
+    {
+      "id": "ocsc_7018_00293210_00298750",
+      "corpus": "child",
+      "ref": "r red ride",
+      "int8": "r red ride",
+      "float": "r red ride",
+      "audio_sha256": "abe7d16a9660533e3dd94b86535ffa3a42f8a62ae4f08b040685576b56cd958d"
+    },
+    {
+      "id": "ocsc_7018_01462840_01470260",
+      "corpus": "child",
+      "ref": "balls and lessons",
+      "int8": "balls and less sons",
+      "float": "balls and lessns",
+      "audio_sha256": "37197d5d9c36437742a42689701ab9c3518216e1766772ecb734ee4373335b36"
+    },
+    {
+      "id": "ocsc_7018_00525630_00527780",
+      "corpus": "child",
+      "ref": "one thousand",
+      "int8": "now tw",
+      "float": "now on tow",
+      "audio_sha256": "561bbf8145519aeaf698ce6583ecb8955ddc74063cc2cf4aea7d126def141ccd"
+    },
+    {
+      "id": "ocsc_7018_00506270_00507760",
+      "corpus": "child",
+      "ref": "three hundred",
+      "int8": "three hundred",
+      "float": "three hundred",
+      "audio_sha256": "915c39b3be9ce2c47e8b834b9d00433ae308b2754881123209d8aa3397171b85"
+    },
+    {
+      "id": "ocsc_7020_00099690_00100960",
+      "corpus": "child",
+      "ref": "cookies",
+      "int8": "cookies",
+      "float": "cookies",
+      "audio_sha256": "8006be4bda017f6b63b2ff5e55fbf66b7ab7e24dc75b620251f179af3cadeee8"
+    },
+    {
+      "id": "ocsc_7020_00687560_00689490",
+      "corpus": "child",
+      "ref": "because it might eat me",
+      "int8": "because it might eat me",
+      "float": "because it might eat me",
+      "audio_sha256": "335395293d28518634940a5232aa371008dba16136d52d9d9e1163a0bfe1a91f"
+    },
+    {
+      "id": "ocsc_7020_01913050_01919010",
+      "corpus": "child",
+      "ref": "i like to paint like the sky",
+      "int8": "i like to pant like the sky",
+      "float": "i like to pant like the sky",
+      "audio_sha256": "93c77f4ab1d155c1590ceee1c47fd71f5883c5219c669abde72940f470379038"
+    },
+    {
+      "id": "ocsc_7020_00438260_00440060",
+      "corpus": "child",
+      "ref": "three equals",
+      "int8": "three equals",
+      "float": "three equals",
+      "audio_sha256": "bf9a7c04a59df2318fe67a4551a35189188bb649f2b4a113040c45f24ce66dc8"
+    },
+    {
+      "id": "ocsc_7020_01474430_01476970",
+      "corpus": "child",
+      "ref": "bab felt very special",
+      "int8": "babs sal verily special",
+      "float": "bab felt verally special",
+      "audio_sha256": "76c71a8104598376bdf0ad1fb37df00eade1329011d659369ce6db1e236f1806"
+    },
+    {
+      "id": "ocsc_7020_01078460_01080430",
+      "corpus": "child",
+      "ref": "or like see what she's doing",
+      "int8": "like see what she's doing",
+      "float": "like see what she's doing",
+      "audio_sha256": "c433698c43c3acf9371c8ebedf87f49f08520f4f5a43dafc4c3c26bd6c5b7cad"
+    },
+    {
+      "id": "ocsc_7020_00861050_00862330",
+      "corpus": "child",
+      "ref": "to be a pilot",
+      "int8": "to be a pilot",
+      "float": "to be a pilot",
+      "audio_sha256": "4cdf0747ed8f21cd0993872b980f241817687fc7cd8d7e40b0a88174bb8210b7"
+    },
+    {
+      "id": "ocsc_7020_01494040_01499920",
+      "corpus": "child",
+      "ref": "she got to sit in the chair in the chair with wheels as the class sang",
+      "int8": "she got to sit in the chair in the tail with wheels as the class saing",
+      "float": "she got to sit in the chair in the chair with wheels of the class sing",
+      "audio_sha256": "fc70d88bcd3591f20c2a04010afc78f63a8021e15b0308b064f604cced7812bf"
+    },
+    {
+      "id": "ocsc_8017_00362060_00364180",
+      "corpus": "child",
+      "ref": "eighty",
+      "int8": "aight",
+      "float": "a",
+      "audio_sha256": "2ab0e622f113b907f3f242cfc4f205df26048fbed40791a8a505f1be62f99237"
+    },
+    {
+      "id": "ocsc_8017_00831890_00832850",
+      "corpus": "child",
+      "ref": "what does that mean",
+      "int8": "what does that mean",
+      "float": "what does that mean",
+      "audio_sha256": "7ea5a8f0ee6d029a72ff3719db9e7b1ed8d8a71b2b540832b864bd81e68f8061"
+    },
+    {
+      "id": "ocsc_8017_00287560_00288620",
+      "corpus": "child",
+      "ref": "one",
+      "int8": "one",
+      "float": "one",
+      "audio_sha256": "e067b96774456cee9a3a60439c7f7078cfb542ec837fa64f6f9588144b11a4d3"
+    },
+    {
+      "id": "ocsc_8017_00119750_00120800",
+      "corpus": "child",
+      "ref": "c cookies",
+      "int8": "c chees",
+      "float": "ey",
+      "audio_sha256": "6769e5e3d513ec0a568c204f13461d852500afc1bbd9c36d144b26b139bbfb82"
+    },
+    {
+      "id": "ocsc_8017_00587330_00588470",
+      "corpus": "child",
+      "ref": "one kell",
+      "int8": "one kell",
+      "float": "one kell",
+      "audio_sha256": "d7ad1ccad532c966167f43154b87231bfb5f0d9ac0949c5499699173a1d78910"
+    },
+    {
+      "id": "ocsc_8017_00382870_00384430",
+      "corpus": "child",
+      "ref": "two thousand",
+      "int8": "thousand",
+      "float": "thousand",
+      "audio_sha256": "c7e1849d189cec52521182eb0e98c70d9defceea78b1c023488028d5bc98c593"
+    },
+    {
+      "id": "ocsc_8017_01237580_01239870",
+      "corpus": "child",
+      "ref": "i don't know",
+      "int8": "i don't know",
+      "float": "i don't know",
+      "audio_sha256": "7f28264af076129a53c36816f79b1bbeb1ce6d195cc481eb39c30104e692ff54"
+    },
+    {
+      "id": "ocsc_8017_00563950_00566120",
+      "corpus": "child",
+      "ref": "two snacks",
+      "int8": "two snacks",
+      "float": "two snacks",
+      "audio_sha256": "bb8aeb289b888b0c4e7bfb7c19275c67cece6ce4963a66e57d36bf2057b5ee4d"
+    },
+    {
+      "id": "ocsc_8018_00589930_00591010",
+      "corpus": "child",
+      "ref": "two slides",
+      "int8": "two slides",
+      "float": "two slides",
+      "audio_sha256": "4f88a21c38da7648b2bfd9136bbab695794223ebed45b54921a161b908fc64d3"
+    },
+    {
+      "id": "ocsc_8018_02358020_02358980",
+      "corpus": "child",
+      "ref": "no",
+      "int8": "no",
+      "float": "no",
+      "audio_sha256": "3f18ee3ee31119de8fdf4712ecd63649a75005c77ff5af2d51c0b59b0d37cc7c"
+    },
+    {
+      "id": "ocsc_8018_00110870_00113290",
+      "corpus": "child",
+      "ref": "d duck",
+      "int8": "d duck",
+      "float": "d duck",
+      "audio_sha256": "64fc04263e08f9482afbe8115c027f3d0efe18536b8c681890fdb35306c343dc"
+    },
+    {
+      "id": "ocsc_8018_02327130_02328380",
+      "corpus": "child",
+      "ref": "ah",
+      "int8": "uh",
+      "float": "uh",
+      "audio_sha256": "8ec447ba1186d72fe75f7f0b9a75bcd5954813fc2df4d505eff8c1361c118993"
+    },
+    {
+      "id": "ocsc_8018_00818760_00819750",
+      "corpus": "child",
+      "ref": "a dresser",
+      "int8": "a dresser",
+      "float": "a dresser",
+      "audio_sha256": "36ff712c46348e70ba4a87bbeb673480514a9427c291eeea0941ac7384166033"
+    },
+    {
+      "id": "ocsc_8018_00456350_00457570",
+      "corpus": "child",
+      "ref": "two shoes",
+      "int8": "two ships",
+      "float": "two ships",
+      "audio_sha256": "ede3592f8b56068dd8d70004cebee30b436c561b7372d776408f9a5fb0581841"
+    },
+    {
+      "id": "ocsc_8018_00248600_00249860",
+      "corpus": "child",
+      "ref": "five",
+      "int8": "five",
+      "float": "five",
+      "audio_sha256": "d63ffbc33c64c06b4237bad1cfd73f2a89a1ea5b4c5cd0b4fc8f7f5684587098"
+    },
+    {
+      "id": "ocsc_8018_01002300_01004590",
+      "corpus": "child",
+      "ref": "laughs",
+      "int8": "wh",
+      "float": "",
+      "audio_sha256": "5ec1ee57e72f26698391f08e9b0b1d888f8b9a02d6b3f11fe29bddc543a16922"
+    },
+    {
+      "id": "ocsc_9018_00219680_00221660",
+      "corpus": "child",
+      "ref": "o",
+      "int8": "oh",
+      "float": "oh",
+      "audio_sha256": "e34d51b0f1b437cd867abcc9159bf7a8eac7238e71ff42bbdbe7a064f7f36e21"
+    },
+    {
+      "id": "ocsc_9018_01619360_01622890",
+      "corpus": "child",
+      "ref": "so",
+      "int8": "so",
+      "float": "so",
+      "audio_sha256": "797bb4a3a51a06fc49e32325608e28f71619e068ecc1b127e4a71950600a8547"
+    },
+    {
+      "id": "ocsc_9018_01915980_01918550",
+      "corpus": "child",
+      "ref": "but it's still gonna get pretty big",
+      "int8": "but so yet pretty big",
+      "float": "but yet pretty big",
+      "audio_sha256": "e6eb908fedcdc8d417e781fb5cbaaecb645f965b0b10dd297d3da0a804c1163a"
+    },
+    {
+      "id": "ocsc_9018_01581980_01588610",
+      "corpus": "child",
+      "ref": "pushing somebody on a swing",
+      "int8": "pushing somebody on a swing",
+      "float": "brushing somebody on a swing",
+      "audio_sha256": "5e4e84daa15e9b34962078fb57958130d40a875bb345a66506f65d0309da0fe7"
+    },
+    {
+      "id": "ocsc_9018_01822700_01824200",
+      "corpus": "child",
+      "ref": "cows are just cool",
+      "int8": "i was just cool",
+      "float": "i wasust cool",
+      "audio_sha256": "e8c1e7081ed94a2b9891fe65bf00210043f9ae2d67a9a1ca300eeb4758e65524"
+    },
+    {
+      "id": "ocsc_9018_00326720_00328250",
+      "corpus": "child",
+      "ref": "i see an xray",
+      "int8": "i see an xray",
+      "float": "i se an xray",
+      "audio_sha256": "1c21daf9643b5e1b720770d89ec7efffec3137e89796aed78762ab82a1e0c0ef"
+    },
+    {
+      "id": "ocsc_9018_00321210_00322410",
+      "corpus": "child",
+      "ref": "i see a watch",
+      "int8": "i see a watch",
+      "float": "i see a watch",
+      "audio_sha256": "3528ab8ec407a682233603880a93c416a3eca23d0647f4b74d251b0042ddd6ce"
+    },
+    {
+      "id": "ocsc_9018_01722200_01724920",
+      "corpus": "child",
+      "ref": "cause he's playing it so hard",
+      "int8": "a he's playing it so hard",
+      "float": "cause he's playing it so hard",
+      "audio_sha256": "6fced94fded1103756eed27ed01bdf6c7f09729ff81ca71202b6b02faaa3e80c"
+    },
+    {
+      "id": "ocsc_9019_01835690_01840970",
+      "corpus": "child",
+      "ref": "this shows two kids sliding down the slide",
+      "int8": "there'two kids sliding down the slide",
+      "float": "there was two kid sliding down the slide",
+      "audio_sha256": "26996a27a0901f47689f9c39584ce7c276645032e428cae0a8eac81759022715"
+    },
+    {
+      "id": "ocsc_9019_01358620_01361110",
+      "corpus": "child",
+      "ref": "she's the best she's a good cook",
+      "int8": "the best she s a good cup",
+      "float": "the best and shese a good cup",
+      "audio_sha256": "899636cc67c3e64f243161bfb56f9b964d3015fc03a48f43e55d4da34b9ca0dc"
+    },
+    {
+      "id": "ocsc_9019_01167040_01169090",
+      "corpus": "child",
+      "ref": "you can do this jana said",
+      "int8": "you can do this jana said",
+      "float": "you can do this jana said",
+      "audio_sha256": "b9fe6bd6ed1579d94de2e5ba684e92d080b2291eaa8d4100b97655e052a9be34"
+    },
+    {
+      "id": "ocsc_9019_01229380_01230380",
+      "corpus": "child",
+      "ref": "oh",
+      "int8": "m",
+      "float": "m",
+      "audio_sha256": "af19b4579a208e35bba57b30c097556e39b5b557292c05688dec92a66cf135d0"
+    },
+    {
+      "id": "ocsc_9019_00651500_00656270",
+      "corpus": "child",
+      "ref": "a boat and some leaves",
+      "int8": "a bo and s leafs",
+      "float": "a boat and some leaves",
+      "audio_sha256": "c53ad1099e35baf350a2378fd4721d149f51fb9198b4258891e081f27e2285b2"
+    },
+    {
+      "id": "ocsc_9019_00812820_00814710",
+      "corpus": "child",
+      "ref": "some clouds out the window",
+      "int8": "som clot to up the window",
+      "float": "som clots up the window",
+      "audio_sha256": "282d7b917e33c6f321427325144bcc4d4f76dd95bf703f1ffe46dbafee7d3381"
+    },
+    {
+      "id": "ocsc_9019_01274740_01276430",
+      "corpus": "child",
+      "ref": "i would be happy to help",
+      "int8": "i would be happy to help this",
+      "float": "i would be happy to help this",
+      "audio_sha256": "6f7550e1c79c55859cbfaf0440b7915db827504466950997576a134909c3d2fc"
+    },
+    {
+      "id": "ocsc_9019_00516990_00518240",
+      "corpus": "child",
+      "ref": "two bells",
+      "int8": "eay",
+      "float": "kay",
+      "audio_sha256": "ae3106595dfaa6089103b3d4004a2e783a32a6568e7baae66e62fadc5620e89f"
+    },
+    {
+      "id": "1272-141231-0006",
+      "corpus": "adult",
+      "ref": "the buzzer's whirr triggered his muscles into complete relaxation",
+      "int8": "the buzzers were triggeardd his muscles into complete relaxation",
+      "float": "the buzzers were triered his muscles into complete relaxation",
+      "audio_sha256": "c3e32102b9faeb6dc3ec5203440d4e2a365cc0ea44fa6aeaefe5e3668a9a8585"
+    },
+    {
+      "id": "1272-141231-0014",
+      "corpus": "adult",
+      "ref": "he must have drawn his gun because the intruder said quickly put that away you're being a fool out",
+      "int8": "he must have drawn his guns because the inttrater said quickly put that away being a fool out",
+      "float": "he must have drawn his gun because the intruder said quickly put that away being a fool out",
+      "audio_sha256": "9a2410edf224fc38005243625b49e18fba5b297867171177906f9ed1f808b714"
+    },
+    {
+      "id": "1272-141231-0017",
+      "corpus": "adult",
+      "ref": "he asked the handler who was kneading his aching muscles",
+      "int8": "he asked the handler who was knedading his aing muscles",
+      "float": "he asked the handler who was knedading his aing muscles",
+      "audio_sha256": "54aac47c491c01ca59b3be862b9f53cf4fd93862e1363b02471d910f76e3b4ac"
+    },
+    {
+      "id": "1272-135031-0017",
+      "corpus": "adult",
+      "ref": "however if we look sharp we may be able to discover one of these secret ways",
+      "int8": "however if we look sharp we may be able to discover one of these secret ways",
+      "float": "however if we look sharp we may be able to discover one of these secret ways",
+      "audio_sha256": "18bf640efb70a8735f674c4289ab2cc9ee42a529e097dca376d0f69a3907e56f"
+    },
+    {
+      "id": "1462-170142-0011",
+      "corpus": "adult",
+      "ref": "he pulled up a window as if the air were heavy",
+      "int8": "he pulled up a window as if the air were heavy",
+      "float": "he pulled up a window as if the air were heavy",
+      "audio_sha256": "b3afd08ac65fbd6f14be75f461e99894482bd8ccf8fc142b8b2b1ebd1c0532bb"
+    },
+    {
+      "id": "1462-170145-0018",
+      "corpus": "adult",
+      "ref": "only i'll do it more completely",
+      "int8": "only i'll do it more completely",
+      "float": "only i'll do it more completely",
+      "audio_sha256": "67f77e4b2c7c97ae877c7df51c8af221df3b581b3d72e229bdc7f86225f353de"
+    },
+    {
+      "id": "1462-170142-0016",
+      "corpus": "adult",
+      "ref": "i am not a man who can live two lives he went on feverishly each life spoils the other",
+      "int8": "i am not a man who can live two lives he went on feverishly each life spoils the other",
+      "float": "i am not a man who can live two lives he went on feverishly each life spoil is the other",
+      "audio_sha256": "3f150dbbcc2eb4f0eb1dbb2a5dcec2bca030d97ed39dd59658556dc6092a6cae"
+    },
+    {
+      "id": "1462-170142-0036",
+      "corpus": "adult",
+      "ref": "you ask me to stay away from you because you want me",
+      "int8": "you ask me to stay away from you because you want me",
+      "float": "you ask me to stay away from you because you want me",
+      "audio_sha256": "520d302342107bd8c38c705a5a82a950aa327264acdfd8f7f57cd054965d209f"
+    },
+    {
+      "id": "174-168635-0005",
+      "corpus": "adult",
+      "ref": "cosette on her side had also unknown to herself become another being poor little thing",
+      "int8": "cosett on her side had also unknown to herself become another being poor little thing",
+      "float": "cosett on her side had also unknown to herself become another being poor little thing",
+      "audio_sha256": "0c5c0ff9231b25fdc3e8c73927a9e8d9c29c491529f66eb28d8a8e5cdf44abf1"
+    },
+    {
+      "id": "174-168635-0013",
+      "corpus": "adult",
+      "ref": "week followed week these two beings led a happy life in that hovel",
+      "int8": "wee followed wee these two beinggs led a happy life in that hovel",
+      "float": "week followed week these two beinggs led a happy life in that hovel",
+      "audio_sha256": "68e79f27b3911ee168e80d120d16fc7b320e11ebf541f88b0a4d0ad3563c4198"
+    },
+    {
+      "id": "174-168635-0000",
+      "corpus": "adult",
+      "ref": "he had never been father lover husband friend",
+      "int8": "he had never been father lover husband friend",
+      "float": "he had never been father lover husband friend",
+      "audio_sha256": "dbb765967c6a51c8e794fb0098240b1e070c6b1bf0594b218570631604aab38f"
+    },
+    {
+      "id": "174-168635-0019",
+      "corpus": "adult",
+      "ref": "who knows whether jean valjean had not been on the eve of growing discouraged and of falling once more",
+      "int8": "who knows whither joann valjonan hads not been on the eve of growing discouraged and of falling once more",
+      "float": "who knows whither joan valjan had not been on the eve of growing discouraged and of falling once more",
+      "audio_sha256": "b22655e8286a9ee86da828a47ea0f908009081512821e1476bb0bbe8ef489445"
+    },
+    {
+      "id": "1988-24833-0021",
+      "corpus": "adult",
+      "ref": "it's the first time hilda has been to our house and tom introduces her around",
+      "int8": "it's the first time hila has been to our house and tom introduces her around",
+      "float": "it's the first time hilda has been to our house and tom introduces her around",
+      "audio_sha256": "8f286e6feb66aff89fbf5b237cbc1a5c5205333058a15a7066e72df0e85d3275"
+    },
+    {
+      "id": "1988-24833-0009",
+      "corpus": "adult",
+      "ref": "sometimes schools do let kids take a lot of soft courses and then they're out on a limb later huh",
+      "int8": "sometimes schools do like kids take a lot of soft courses and then they're out on a lib later hu",
+      "float": "sometimes schools do lit kids take a lot of soft courses and then they're out on a limb later hm",
+      "audio_sha256": "60c2a4766f6845fc9225676bc3ddad8ff7f46dff1cb01ad64dc0359c75db0283"
+    },
+    {
+      "id": "1988-24833-0003",
+      "corpus": "adult",
+      "ref": "when are you getting rid of these cats i'm not fixing to start an annex to kate's cat home",
+      "int8": "when are you getting rid of these cats i'm not fixing the start of annxiccates cat home",
+      "float": "when are you getting rid of these cats i'm not fixing the start of annxcates cat home",
+      "audio_sha256": "f4dbb337cc258b39797f104e68f3ef1c110bf48b06aab6de89bc6958737e4da2"
+    },
+    {
+      "id": "1988-147956-0005",
+      "corpus": "adult",
+      "ref": "very glad very glad she ejaculated",
+      "int8": "very glad very glad she ejaculated",
+      "float": "very glad very glad she ejaculated",
+      "audio_sha256": "66a2b9f460f099e63c735d5915ca58f5df542b9b923972a78e32655326efb452"
+    },
+    {
+      "id": "1993-147964-0002",
+      "corpus": "adult",
+      "ref": "i had wanted to get some picture books for yulka and antonia even yulka was able to read a little now",
+      "int8": "i had wanted to get some picture books for yoga and antonia even yocoa was able to read a little now",
+      "float": "i had wanted to get some picture books for yoga and antonia even yoca was able to read a little now",
+      "audio_sha256": "f5b989660819a077a9766dfa4a446f5149e647d6ab91341b3af8f3d2614d0077"
+    },
+    {
+      "id": "1993-147964-0006",
+      "corpus": "adult",
+      "ref": "i put on my cap and ran out to meet jake",
+      "int8": "i put on my cap and ran out to meet jake",
+      "float": "i put on my cap and ran out to meet jake",
+      "audio_sha256": "aedb0db33276242e6062fa20ea14e9da73158753c021b6211f1ecb6dbedf4072"
+    },
+    {
+      "id": "1993-147964-0007",
+      "corpus": "adult",
+      "ref": "he used to help my father cut christmas trees for me in virginia and he had not forgotten how much i liked them",
+      "int8": "he used to help my father cut christmas trees for me in virginia and he had not forgotten how much i liked them",
+      "float": "he used to help my father cut christmas trees for me in virginia and he had not forgotten how much i liked them",
+      "audio_sha256": "897f956c8cc665315323161c10501c069e67a740999c4abcd79e499f007c2d6d"
+    },
+    {
+      "id": "2035-147961-0006",
+      "corpus": "adult",
+      "ref": "i could not take my eyes off the man in the bed",
+      "int8": "i could not take my eyes off the man in the bed",
+      "float": "i could not take my eyes off the man in the bed",
+      "audio_sha256": "6eefaa5c94ae13845463457deedf0a98445595a71fd1737ec48a441268170b78"
+    },
+    {
+      "id": "2035-152373-0003",
+      "corpus": "adult",
+      "ref": "the poets of succeeding ages have dwelt much in detail on the occurrences of this memorable day",
+      "int8": "the poets of succeeding ages have dweve much in detail on the occurrences of this memorable day",
+      "float": "the poets of succeeding ages have dwelve much in detail on the occurrences of this memorable day",
+      "audio_sha256": "4896823457efff07122314d35c23a583f11f1ff21e2841839bbc08495b03f353"
+    },
+    {
+      "id": "2035-147960-0005",
+      "corpus": "adult",
+      "ref": "i whirled round and there on one of those dry gravel beds was the biggest snake i had ever seen",
+      "int8": "i whirled round and there on one of those dry gravel beds was the biggest snake i had ever seen",
+      "float": "i whirled round and there on one of those dry gravel beds was the biggest snake i had ever seen",
+      "audio_sha256": "fdd16c1fd8d793082899e31eae9566a661351c874a19265937238fbc1a7ab2ae"
+    },
+    {
+      "id": "2035-147960-0016",
+      "corpus": "adult",
+      "ref": "a snake of his size in fighting trim would be more than any boy could handle",
+      "int8": "the snake of his size and fighting trim would be more than ne boy could handle",
+      "float": "the snake of his size in fighting trim would be more than ne boy could handle",
+      "audio_sha256": "f1d321e9d5d37ffee45f933bcdf38d89a433c1c502d58a47573ce3ee6b441b15"
+    },
+    {
+      "id": "2412-153948-0010",
+      "corpus": "adult",
+      "ref": "the country was the grandest that can be imagined",
+      "int8": "the country was the grandest that can be imagined",
+      "float": "the country was the grandest that can be imagined",
+      "audio_sha256": "104d88d3da6bf74171e4882e3352b08b13908b1d6483a643b8bf3c38fb34e90c"
+    },
+    {
+      "id": "2412-153948-0008",
+      "corpus": "adult",
+      "ref": "it is surprising how soon the eye becomes accustomed to missing twenty sheep out of two or three hundred",
+      "int8": "it is therprising how soon the eye becomes accustomed to missing twenty sheep out of two or three hundred",
+      "float": "it is surprising how soon the eye becomes accustomed to missing twenty sheep out of two or three hundred",
+      "audio_sha256": "b556f0da5fc35d0b7f289d806765bad17ef7c8cb2d312fd3d8dabcc41b4c45e6"
+    },
+    {
+      "id": "2412-153948-0005",
+      "corpus": "adult",
+      "ref": "i was delighted with the country and the manner of life",
+      "int8": "i was delighted the country and the manner of life",
+      "float": "i was delighted with the country and the manner of life",
+      "audio_sha256": "5c17b2d973350795504e3a62e1b5db159473e5eade195c497fbfc4d2e5eb4e7a"
+    },
+    {
+      "id": "2428-83699-0013",
+      "corpus": "adult",
+      "ref": "i even bought something for madge i mean missus wilson",
+      "int8": "i even bought something for mada i mean missus wilson",
+      "float": "i even bought something from maa i mean missus wilson",
+      "audio_sha256": "1c08ad2f1d3ce424cc46ee44efd4264e66035bbd5a81fdc03bd51a7bce9368d9"
+    },
+    {
+      "id": "2428-83699-0038",
+      "corpus": "adult",
+      "ref": "who lives here are the people mad",
+      "int8": "who lives here are the people mad",
+      "float": "who lives here are the people mad",
+      "audio_sha256": "93efae72b3ddbc906a6cbb3328526a409fa600cc8706cc87a4059d47512ba012"
+    },
+    {
+      "id": "2428-83699-0026",
+      "corpus": "adult",
+      "ref": "here we be that might be so",
+      "int8": "here we be that might be so",
+      "float": "here we be that might be so",
+      "audio_sha256": "a4298760487545fa3277036186b693ae2340703ca67fe30d98d224925b4ac05e"
+    },
+    {
+      "id": "2428-83699-0001",
+      "corpus": "adult",
+      "ref": "festive yes",
+      "int8": "vestive yes",
+      "float": "vstive yes",
+      "audio_sha256": "9fae10361c9efd93631407f833a5940914ed18906d2a41818ea7dc73f6ea2219"
+    },
+    {
+      "id": "251-136532-0006",
+      "corpus": "adult",
+      "ref": "tony's found the martians",
+      "int8": "todies found the martians",
+      "float": "todies found the martians",
+      "audio_sha256": "68a2e3166c521f57b082a8f59bea144be88ba91c9894cf154a5bcabadb3a72ef"
+    },
+    {
+      "id": "251-136532-0005",
+      "corpus": "adult",
+      "ref": "the daily newscasts from terra showed a corresponding shift in interest at home",
+      "int8": "the daily newscass from tara showed a corresponding shift in interest at home",
+      "float": "the daily newscass from tarra showed a corresponding shift in interest at home",
+      "audio_sha256": "7071a9139da3fae68115349523d97b0b02654fe492e9ec9d95e1f5536e43320c"
+    },
+    {
+      "id": "251-118436-0014",
+      "corpus": "adult",
+      "ref": "on the dais under the golden dome the king cried out again racked by awful paroxysms",
+      "int8": "on the dayus under the golden dome the king cried out again racked by awful paroxyms",
+      "float": "on the daus under the golden dome the king cried out again racked by awful paroxysms",
+      "audio_sha256": "3062d374eb7515f126c0bff5a0a260c9d54ad65c72ffae7907452c24cd1298ea"
+    },
+    {
+      "id": "251-136532-0022",
+      "corpus": "adult",
+      "ref": "lectures",
+      "int8": "lectures",
+      "float": "lectures",
+      "audio_sha256": "05dd269b204a40bf615b92cbb7664fb0c91f02c450944f5fa599b2c7dace0b4b"
+    },
+    {
+      "id": "2803-154320-0005",
+      "corpus": "adult",
+      "ref": "his eyes wandered ceaselessly over the blank horizon",
+      "int8": "his eyes wandered saacessly over the blind corizon",
+      "float": "his eyes wandered ccelessly over the blind horizon",
+      "audio_sha256": "7c16ce88fd6749831de007107dbb9eec29a3fc539c6d875b5f13e445c6428063"
+    },
+    {
+      "id": "2803-154320-0007",
+      "corpus": "adult",
+      "ref": "god keep us from such a meeting why john",
+      "int8": "god keep us from such a meeting why john",
+      "float": "god keep us from such a meeting why john",
+      "audio_sha256": "6053528f084994cc30a59fe03e84a7a9ae55e4e3c7daa14cb95fdbd34d13182b"
+    },
+    {
+      "id": "2803-154320-0008",
+      "corpus": "adult",
+      "ref": "we could not even fly fly john",
+      "int8": "we could not even fly fly john",
+      "float": "we could not even fly fly john",
+      "audio_sha256": "f23ff4b509a2c6888519391df82c885a9a58d9a374f7264d24d266107b6b3b2c"
+    },
+    {
+      "id": "2803-154320-0011",
+      "corpus": "adult",
+      "ref": "think of lady glenarvan think of mary grant",
+      "int8": "think of lady glenarvin think of mary grant",
+      "float": "think of lady glenarvin think of mary grant",
+      "audio_sha256": "d1d6a7e803aa98b146b08e2a2dd0eb9c43fc7935e26cfadf47217118722ac63b"
+    },
+    {
+      "id": "3000-15664-0003",
+      "corpus": "adult",
+      "ref": "go quietly alone no harm will befall you",
+      "int8": "go quietly alone no harm will befall you",
+      "float": "go quietly alone no harm will befall you",
+      "audio_sha256": "8c8c0f6abc527b89e7e39a2deeea4432b325abc2ec41a8f84f7d97efa9215a07"
+    },
+    {
+      "id": "3000-15664-0030",
+      "corpus": "adult",
+      "ref": "then darkness like death",
+      "int8": "then darkness like death",
+      "float": "then darkness like death",
+      "audio_sha256": "3a1b0c23281e33633b5de64265469d7cc98d635ab0e6eba2202bc7b66d2c11f7"
+    },
+    {
+      "id": "3000-15664-0039",
+      "corpus": "adult",
+      "ref": "tracing rivers to their fountains makes the most charming of travels",
+      "int8": "tracing rivers to their fountains makes the most charming of travels",
+      "float": "tracing rivers to their fountains makes the most charming of travels",
+      "audio_sha256": "8bfbd87c1279174988e1004a59d9594b729ed5ec3668a0578f62c7a34e82fd31"
+    },
+    {
+      "id": "3000-15664-0027",
+      "corpus": "adult",
+      "ref": "their long massive ears give them a very striking appearance",
+      "int8": "their long massive ears give them a very striking appearance",
+      "float": "their long massive ears give them a very striking appearance",
+      "audio_sha256": "fc9ee6da5425f794b2e5bf5de50b7c7574ffa9d31917f74a0f7a8cee14c9de8f"
+    },
+    {
+      "id": "3536-23268-0015",
+      "corpus": "adult",
+      "ref": "niece i command you not to stir out of this room this evening",
+      "int8": "neice i command you not to stir out of the room this evening",
+      "float": "nicce i command you not to stir out of the room this evening",
+      "audio_sha256": "adbc91771bf280964d12973eb6483b49432daba1563f7b6eb61ccf6bc734c792"
+    },
+    {
+      "id": "3536-23268-0004",
+      "corpus": "adult",
+      "ref": "i hope miss milner you pass this evening at home",
+      "int8": "i hope miss milner you passed this evening at home",
+      "float": "i hope miss milner you passed this evening at home",
+      "audio_sha256": "68c907adbe4bc94cd5e80aee10af5d91359be0638608bd0c4ddb0e655efd310d"
+    },
+    {
+      "id": "3536-23268-0010",
+      "corpus": "adult",
+      "ref": "and he walked immediately out of the apartment by another door",
+      "int8": "and he walkes immediately out of the apartment by another door",
+      "float": "and he walks immediately out of the apartment by another door",
+      "audio_sha256": "b759576a37d686c3f7cff2633fed86ffc1f07745a291e1949dbe6afe318aed19"
+    },
+    {
+      "id": "3536-23268-0014",
+      "corpus": "adult",
+      "ref": "if you think so madam i see nothing that should prevent me now",
+      "int8": "if you think so madam i see nothing that should prevent me now",
+      "float": "if you think so madam i see nothing that should prevent me now",
+      "audio_sha256": "82248088348f4dcbe80cfb403c845fed8320bee3303ac94df24bca4b1892f1b9"
+    },
+    {
+      "id": "3576-138058-0030",
+      "corpus": "adult",
+      "ref": "sancho said they had but that three kerchiefs that were worth three cities were missing",
+      "int8": "sancho said they had but that three kurchiefs that were worth three cities were missing",
+      "float": "sancho said they had but that three kerchiefs that were worth three cities were missing",
+      "audio_sha256": "49e93daea7228bd1f0398ec30b2eb3fbbd6ac685ba4d7f4c335c7194a6a11a7a"
+    },
+    {
+      "id": "3576-138058-0032",
+      "corpus": "adult",
+      "ref": "said one of the bystanders i have got them and they are not worth three reals",
+      "int8": "said one of the bystanders i have got them and they are not worth three rees",
+      "float": "said one of the bystanders i have got them and they are not worth three reels",
+      "audio_sha256": "69954f515c5a73f6d0612f2c09486041f35845c815bb41d252630b3811cce3ba"
+    },
+    {
+      "id": "3576-138058-0031",
+      "corpus": "adult",
+      "ref": "what are you talking about man",
+      "int8": "what are you talking about the man",
+      "float": "what are you talking about the mann",
+      "audio_sha256": "6babc7b1a76e0693e95d09205a55d6098672d4fc71411f379467ea94481236c0"
+    },
+    {
+      "id": "3576-138058-0003",
+      "corpus": "adult",
+      "ref": "who is touching me and untrussing me",
+      "int8": "who is statching me and i'dtrssing me",
+      "float": "who is tatching me and i'tressing me",
+      "audio_sha256": "e0ae498d17b39bdec6c6eadf7555df715d0d228a47f54653b842c014d48e0ffc"
+    },
+    {
+      "id": "3752-4944-0017",
+      "corpus": "adult",
+      "ref": "there's no fear of him said burgess cheerily if he grows uproarious we'll soon give him a touch of the cat",
+      "int8": "there's no fear of him said burge cheerily if he grows upporus we'll soon give him a touch of the cat",
+      "float": "there's no fear of him said burgesseerily if he grows uproious we'll soon give him a touch of the cat",
+      "audio_sha256": "53a3ba7e7d55b6bd41a263e3ced06030dd73dd90f0b3d6ec93c782e8c27c960b"
+    },
+    {
+      "id": "3752-4944-0056",
+      "corpus": "adult",
+      "ref": "the government may go to and you too roared burgess get out",
+      "int8": "the government may go to and you too roared burgess get out",
+      "float": "the government may go to and you too roared burgess get out",
+      "audio_sha256": "377e28ae15e6179288ef1841e0e359f5b7ef543a5f721fd6b8faeaef491f07d0"
+    },
+    {
+      "id": "3752-4944-0048",
+      "corpus": "adult",
+      "ref": "i am a minister of god sir and i forbid you to commit this crime",
+      "int8": "i am a minister of god sir and i forbid you to commit this crime",
+      "float": "i am a minister of god sir and i forbid you to commit this crime",
+      "audio_sha256": "5f6b33591c6866d3b6134415ae2040e6015f6d23d15a5aba1c0aeb9dbd1510b4"
+    },
+    {
+      "id": "3752-4944-0032",
+      "corpus": "adult",
+      "ref": "mister meekin expressed some alarm but doctor macklewain re assured him",
+      "int8": "mister minkon expressed some alarm but doctor macauwee reassured him",
+      "float": "mister minkon expressed some alarm but doctor macauereayne reassured him",
+      "audio_sha256": "23942011052a0e047a584debc115db78b76dca5987b90b0269ece1d57251f758"
+    },
+    {
+      "id": "5338-284437-0011",
+      "corpus": "adult",
+      "ref": "what is it coralie she asked the woman",
+      "int8": "what is it cor she asked the woman",
+      "float": "what is it corallly she asked the woman",
+      "audio_sha256": "0572f3dcd021dcfeb53f7d06de4580dbe05e85ef357047348c507311ac5a5073"
+    },
+    {
+      "id": "5338-284437-0014",
+      "corpus": "adult",
+      "ref": "are you a giant",
+      "int8": "are you a giant",
+      "float": "are you a giant",
+      "audio_sha256": "0622ec8ba40a435919f69a93681d7f8ea36129f559da26e7b6ebc343fdf9ce55"
+    },
+    {
+      "id": "5338-284437-0010",
+      "corpus": "adult",
+      "ref": "her complexion was not a decided pink but a soft rosy tint not much deeper than that of trot's skin",
+      "int8": "her complexion was not a decided pink but a soft rosy tent not much deeper than that of trot skin",
+      "float": "her complexion was not a decided pink but a soft rosy tent not much deeper than that of trot skin",
+      "audio_sha256": "d6f1e0b4924ea7a4d239b2ba72fc7039057e8438510f7137657a15c2e4ea2e11"
+    },
+    {
+      "id": "5338-284437-0019",
+      "corpus": "adult",
+      "ref": "but surely that is all wrong said tourmaline gravely",
+      "int8": "but surely that is all wrong said tormaline gravely",
+      "float": "but surely that is all wrong said turmaline gravely",
+      "audio_sha256": "72cb9d31091865bfd6907e47947f5def586d875dd85e75f77f17b2c5eb4152b5"
+    },
+    {
+      "id": "5694-64038-0001",
+      "corpus": "adult",
+      "ref": "yank says what you doing johnny",
+      "int8": "yank says what do you do on jonny",
+      "float": "yank says what do you do and johnny",
+      "audio_sha256": "516a135f567b9ea824220da62909ab56b7f4451bd6f3e785503c773f7af0be02"
+    },
+    {
+      "id": "5694-64038-0021",
+      "corpus": "adult",
+      "ref": "you see jim knowed the law",
+      "int8": "you see jim no the la",
+      "float": "you see jim noow the law",
+      "audio_sha256": "12051ce67b00e822588c349ed324e9ab59e42d8c2af2225fb29207a4db3947e7"
+    },
+    {
+      "id": "5694-64038-0020",
+      "corpus": "adult",
+      "ref": "but after awhile jim says gentlemen ay ganny the law",
+      "int8": "but after a while jim says gentlemen i danny the law",
+      "float": "but after a while jim says gentlemen i ganny the law",
+      "audio_sha256": "d5ed715e781d1f52f67a46687ff7fad4123d279cb32c98f1c50d03c3197e8d63"
+    },
+    {
+      "id": "5694-64038-0011",
+      "corpus": "adult",
+      "ref": "but how to get him out was the unsolved problem",
+      "int8": "but how to get him out was the unsolved problem",
+      "float": "but how to get him out was the unsolved problem",
+      "audio_sha256": "d276aafdbede9502f39bfd11f550b234d7bf528b8047b6218ed8b17356bbe299"
+    },
+    {
+      "id": "5895-34629-0012",
+      "corpus": "adult",
+      "ref": "all southwark ran in crowds to admire the laughing man",
+      "int8": "all south work ran in crowds to admired the laughing men",
+      "float": "all southwork ran in crowds to admired the laughing mann",
+      "audio_sha256": "5f9b5d40c86370d51242c158848414bb8394859f155907fdd1ddcfea72d491e8"
+    },
+    {
+      "id": "5895-34615-0006",
+      "corpus": "adult",
+      "ref": "he showed himself on the platform",
+      "int8": "he showed himself on the platform",
+      "float": "he showed himself on the platform",
+      "audio_sha256": "0131ab69f08e16bd8255c70cff481bea83734540b6d78ef55e052f82d837fe24"
+    },
+    {
+      "id": "5895-34629-0001",
+      "corpus": "adult",
+      "ref": "the dome of saint paul's was a delight to ursus",
+      "int8": "the doum of saint pa's was a delight to ursus",
+      "float": "the doom of saint paus's was a delight to ursus",
+      "audio_sha256": "0fb82d9b895bd20a01a81bd6f8d373a656bb600acf7fd84e3a6b490c1ef9b4ff"
+    },
+    {
+      "id": "5895-34615-0017",
+      "corpus": "adult",
+      "ref": "besides this face those who had brought him up had given him the resources of a gymnast and an athlete",
+      "int8": "besides this face those who had brought him up had given him the resources of a jymnist and an athlete",
+      "float": "besides this face those who had brought him up had given him the resources of a gymnast and an athlete",
+      "audio_sha256": "d01d4944c4d463ece1e19e1d6135bdda4a338bcdb33e011593e99a934d28ef4a"
+    },
+    {
+      "id": "6241-61946-0023",
+      "corpus": "adult",
+      "ref": "accustomed as i had been to the steam ferry boats of the elbe i found the long oars of the boatmen but sorry means of locomotion",
+      "int8": "accustomed as i had been to the steam fairy bos of the elb i found the long oours of the boatmen but sorry means of locomotion",
+      "float": "accustomed as i had been to the steam fairy boats of the elb i found the long oars of the boatman but sorry means of locomotion",
+      "audio_sha256": "421515ea4a90535f056ec4c598cde957f0c33e97350b658dca67155e1499ded4"
+    },
+    {
+      "id": "6241-61943-0006",
+      "corpus": "adult",
+      "ref": "no mister hardwigg said the captain no fear of that",
+      "int8": "no misterr hardwig said the captain no fear of that",
+      "float": "no mister hardwig said the captain no fear of that",
+      "audio_sha256": "c3edc961ca08e3744f798d345c33cf46a23c7cfdcf0c47f8234e842c245099bc"
+    },
+    {
+      "id": "6241-61943-0018",
+      "corpus": "adult",
+      "ref": "now harry said my uncle rubbing his hands an goes well the worse difficulty is now over",
+      "int8": "now harry said my uncle rubbing his hands goes well the worse difficulty is now over",
+      "float": "now harry said my uncle rubbing his hands goes well the worst difficulty is now over",
+      "audio_sha256": "5b60caa345cf49a4d479fd71ef9f47715e2147913466bc4f278a35b59ed139ae"
+    },
+    {
+      "id": "6241-61943-0024",
+      "corpus": "adult",
+      "ref": "i have not the slightest doubt that in high winds its red tiles were blown out to the great annoyance of the pastor and congregation",
+      "int8": "i have not the slightest doubt that in high winds its red tiles were blown out to the great annoyce of the pastor in congregation",
+      "float": "i have not the slightest doubt that in high winds its red tiles were blown out to the great annoys of the pastor in congregation",
+      "audio_sha256": "66bdc7312206c45a43a43441ef294743def3c352ced435c503354f250b584000"
+    },
+    {
+      "id": "6295-244435-0022",
+      "corpus": "adult",
+      "ref": "four months had made great changes he bore himself more like a man his manner was much more considered and grave",
+      "int8": "four months had made great changes he bore himself moreal like a man his manner was much more considered and grave",
+      "float": "four months had made great changes he bore himself more like a man his manner was much more considered and grave",
+      "audio_sha256": "a812a423d0b7986d29406d0027016d4fd872a0e3ccac3dec14dcb543b019006f"
+    },
+    {
+      "id": "6295-244435-0013",
+      "corpus": "adult",
+      "ref": "an extraordinary wave of emotion swept over the south carrying everybody with it",
+      "int8": "an extraordinary wave of emotion swept over the south carrying everybody with it",
+      "float": "an extraordinary wave of emotion swept over the south carrying everybody with it",
+      "audio_sha256": "48c4adf5399a40b37b2079552808b5735d02cb27a90e8ac82134f8c1c079364a"
+    },
+    {
+      "id": "6295-244435-0037",
+      "corpus": "adult",
+      "ref": "if you've got pistols just you think once before you shoot said collins",
+      "int8": "if you've got pistols just you think once before you shooed said collins",
+      "float": "if you've got pistols jess you think once before you shoot said collins",
+      "audio_sha256": "d06ce0367c5fbf601ece8116b2a947b7a3370dbd9c66213d72e4607b013f7525"
+    },
+    {
+      "id": "6295-244435-0003",
+      "corpus": "adult",
+      "ref": "boats put out both from the fort and the shore",
+      "int8": "boats put out both from the ford and the shore",
+      "float": "boats put out both from the ford and the shore",
+      "audio_sha256": "2887a536f5879bf1aa28c49720f18f8ad2f6c221496664832c1d241226f7031c"
+    },
+    {
+      "id": "6319-57405-0007",
+      "corpus": "adult",
+      "ref": "is there anything that you wish he asked",
+      "int8": "is there anything that you wish he asked",
+      "float": "is there anything that you wish he asked",
+      "audio_sha256": "b837e1cedaec36b326c86ea791135f95fa1b5f18c3d1f5d92306b86610e0bfac"
+    },
+    {
+      "id": "6319-57405-0011",
+      "corpus": "adult",
+      "ref": "surely i do not know said deucalion",
+      "int8": "surely i do not know said dukeayllian",
+      "float": "surely i do not know said duckeayllon",
+      "audio_sha256": "0ac80278584077380b6621667f252236a8a17f1b763b60b4470d8894746bfaae"
+    },
+    {
+      "id": "777-126732-0043",
+      "corpus": "adult",
+      "ref": "he was not satisfied with his friends",
+      "int8": "he was not satisfied with his friends",
+      "float": "he was not satisfied with his friends",
+      "audio_sha256": "d5c1d81a18479835f676b0fe1ff800fd7ccb1b22c41160ef924e6bedbdcbda97"
+    },
+    {
+      "id": "777-126732-0002",
+      "corpus": "adult",
+      "ref": "at best they can only interpret the mind of the prophet and can have no objective value",
+      "int8": "at best that can only interpret the mind of the prophit and can have no objective value",
+      "float": "at best they can only interpret the mind of the prophet and can have no objective value",
+      "audio_sha256": "810af64e7584b35c6e51c663bebfd139f551168fac60ffc163566941775ed1a0"
+    },
+    {
+      "id": "777-126732-0021",
+      "corpus": "adult",
+      "ref": "for him the criminal is the prisoner simple is it not",
+      "int8": "for him the criminal is the prisoner simple is it not",
+      "float": "for him the criminal is the prisoner simple is it not",
+      "audio_sha256": "ead97d5447352fb83aac6bb5ea38797379ebaf0be8de91b008e5683b0e2d3c4c"
+    },
+    {
+      "id": "777-126732-0029",
+      "corpus": "adult",
+      "ref": "he gave the discussion up with a slight shrug of the shoulders",
+      "int8": "he gave the discussion up with a slight shrug of the shoulders",
+      "float": "he gave the discussion up with a slight shrug of the shoulders",
+      "audio_sha256": "e3a3a875efd20f3cf9bfa0ab58ee6de01b1085645e3fe3d8292c262a21c3f8a3"
+    },
+    {
+      "id": "7850-286674-0012",
+      "corpus": "adult",
+      "ref": "scared dah who's afraid answered he",
+      "int8": "scared dou who's afraid answered he",
+      "float": "scared du who's afraid answered he",
+      "audio_sha256": "0ab3e817ac829f775d8d25725990d1c4902db54c595ee807a9d81730c409b2fd"
+    },
+    {
+      "id": "7850-281318-0013",
+      "corpus": "adult",
+      "ref": "she began to show them how to weave the bits of things together into nests as they should be made",
+      "int8": "she began to show them how to weave the bits of things together into nests as they should be made",
+      "float": "she began to show them how to weave the bits of things together into nests as they should be made",
+      "audio_sha256": "c66c5de7fc246870ab9cecd54d893f7e30025c177da326206a043ee2ebd6a0c7"
+    },
+    {
+      "id": "7850-286674-0008",
+      "corpus": "adult",
+      "ref": "our upper lips are so small they don't matter",
+      "int8": "our upper lps are so small o't matter",
+      "float": "our upper lps are so small if i don't matter",
+      "audio_sha256": "704eee22f84adc901de0c0716ce09ba08d2badb1a6c908f92eb7f07cfc0417ab"
+    },
+    {
+      "id": "7850-281318-0011",
+      "corpus": "adult",
+      "ref": "the magpie said she would teach them if they would be a patient diligent obedient class of little birds",
+      "int8": "the magpie said she would teach them if they would be a patient diligent obedient class of little birds",
+      "float": "the magnpie said she would teach them if they would be a patient diligent obedient class of little birds",
+      "audio_sha256": "15380b4d8c5f0dfdfe72c91b268b84e477d16f2339fe3105f621d729340c1023"
+    },
+    {
+      "id": "7976-110523-0009",
+      "corpus": "adult",
+      "ref": "we are going into the forest to hew wood and in the evening when we are ready we will come and fetch you again",
+      "int8": "we are going into the fest to heww would and in the evening when you are ready we will come and fetch you again",
+      "float": "we are going into the forest to hew wood and in the evening when we are ready we will come and fetch you again",
+      "audio_sha256": "7bac01c753e65f05c574523903f3315dc4d9f4900e601e8f1e37a5ec974ddb0c"
+    },
+    {
+      "id": "7976-110523-0007",
+      "corpus": "adult",
+      "ref": "but her husband felt heavy at heart and thought it were better to share the last crust with the children",
+      "int8": "but her husband felt heavy and heart and thought it were better to share the last crust with the children",
+      "float": "but her husband felt heavy at heart and thought it were better to share the last crust with the children",
+      "audio_sha256": "9671c1e636c6b1c325ee6cff5f651094d9fd5d40cf5cf229c91688bc75abbb24"
+    },
+    {
+      "id": "7976-110523-0004",
+      "corpus": "adult",
+      "ref": "and as soon as their parents had gone to sleep he got up put on his coat and unbarring the back door went out",
+      "int8": "and as soon as their parents had gone to sleep he got up put on his coat and unbaring the back door went out",
+      "float": "and as soon as their parents had gone to sleep he got up put on his coat and unbarring the back door went out",
+      "audio_sha256": "3dcc844205c95a665dd97b0a9bd6ecd05d6d54732787559e032e37173f287637"
+    },
+    {
+      "id": "7976-110523-0019",
+      "corpus": "adult",
+      "ref": "and she got up and put her head into the oven",
+      "int8": "and she got up and put her head into the oven",
+      "float": "and she got up and put her head into the oven",
+      "audio_sha256": "16edfe9e4dab8b603d7b5f0b86752c6a62ca55878793b3898275b67974ce7da3"
+    },
+    {
+      "id": "8297-275156-0004",
+      "corpus": "adult",
+      "ref": "supposing the report had been true",
+      "int8": "supposing the report had been true",
+      "float": "supposing the report had been true",
+      "audio_sha256": "cfb9462b410d8bf4dd78371387b56b0bfb1025d4c227f2874dca3d4aec20dc44"
+    },
+    {
+      "id": "8297-275156-0011",
+      "corpus": "adult",
+      "ref": "shall i say that she may expect an early visit from you when i see her to morrow",
+      "int8": "shall i say that she may expect an early visit from you when i see her to morrow",
+      "float": "shall i say that she may expect an early visit from you when i see her tomorrow",
+      "audio_sha256": "a447a1c8a6a240b7b36caf9f117908d14dce98e3603fc5c065dd62c0def920a2"
+    },
+    {
+      "id": "8297-275156-0002",
+      "corpus": "adult",
+      "ref": "we have both seen the same newspaper of course and you have been the first to clear the thing up that's it isn't it",
+      "int8": "we have both seen the same newspaper of course and you have been the first to clear the thing up that's it isn't it",
+      "float": "we have both seen the same newspaper of course and you have been the first to clear the thing up that's it isn't it",
+      "audio_sha256": "a571b4140b78ade97659aa8293c98a62a23b77fb7eccbba7f90d65f1bcaa2fce"
+    },
+    {
+      "id": "8297-275156-0012",
+      "corpus": "adult",
+      "ref": "he added sydney's address in a postscript and dispatched his letter that evening",
+      "int8": "he added sdney s adress in a poscript and despatched his letter that evening",
+      "float": "he added sydny's address in a poscript and despatched his letter that evening",
+      "audio_sha256": "cc6197a4c8950e975de9ddffd90fda419c3fff0dc3acb01101971a29514bc95c"
+    },
+    {
+      "id": "84-121550-0028",
+      "corpus": "adult",
+      "ref": "ye keep your watch in the eternal day so that nor night nor sleep can steal from you one step the ages make upon their path",
+      "int8": "you keep your watch in the eternal day so that nor night nor sleep can steal from you one step the ages make upon their path",
+      "float": "you keep your watch in the eternal day so that nor night nor sleep can steal from you one step the ages make upon their path",
+      "audio_sha256": "a5fd4e36a6d485af7acdfcedbf7d3f4813da15de709d5d21baf40d0671909466"
+    },
+    {
+      "id": "84-121550-0022",
+      "corpus": "adult",
+      "ref": "as soon as on my vision smote the power sublime that had already pierced me through ere from my boyhood i had yet come forth",
+      "int8": "as soon as on my vision smoote the power sublime that had already pierced me through air from my boyhood i had yet come forth",
+      "float": "as soon as on my visions smoe the power sublime that had already pierced me through air from my boyhood i had yet come forth",
+      "audio_sha256": "e74e14e782498d88ebdd349ead4e41a9e273013eccf07292ad82b3379f1f69fb"
+    },
+    {
+      "id": "8842-304647-0012",
+      "corpus": "adult",
+      "ref": "due to thee their praise of maiden pure of teeming motherhood",
+      "int8": "dou to the their praise of maid and pure of teeming motherhood",
+      "float": "do to thee their praise of maiden pure of teeming motherhood",
+      "audio_sha256": "14ae0bee269a8e0911112d6ef1e536b144af538a75121be0a5b86b4567c47059"
+    }
+  ]
+}

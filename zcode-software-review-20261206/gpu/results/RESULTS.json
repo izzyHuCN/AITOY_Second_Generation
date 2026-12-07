@@ -1,0 +1,210 @@
+{
+  "batch": "zcode-software-review-20261206/gpu",
+  "date": "2026-12-06",
+  "model": "citrinet256_int8_mixed5500.mmrt",
+  "model_bytes": 9776448,
+  "model_sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+  "checkpoint_step": 5500,
+  "training": {
+    "base": "nvidia/stt_en_citrinet_256_ls",
+    "mix": "field=0.6,libri=0.4",
+    "lr": 3e-05,
+    "steps": 6000,
+    "selected_step": 5500,
+    "selected_child_dev_wer": 28.17,
+    "selected_adult_dev_wer": 7.6
+  },
+  "full_dev": {
+    "child_ocsc_3150": {
+      "clips": 3150,
+      "wer": 32.37578288100209
+    },
+    "adult_libri_1089": {
+      "clips": 1089,
+      "wer": 7.091071605919158
+    }
+  },
+  "int8_vs_float_selection": {
+    "child": {
+      "clips": 64,
+      "float": {
+        "wer": 0.28169014084507044,
+        "substitutions": 38,
+        "deletions": 15,
+        "insertions": 7,
+        "hits": 160
+      },
+      "int8": {
+        "wer": 0.3051643192488263,
+        "substitutions": 49,
+        "deletions": 10,
+        "insertions": 6,
+        "hits": 154
+      }
+    },
+    "adult": {
+      "clips": 95,
+      "float": {
+        "wer": 0.07604251839738348,
+        "substitutions": 80,
+        "deletions": 7,
+        "insertions": 6,
+        "hits": 1136
+      },
+      "int8": {
+        "wer": 0.09566639411283728,
+        "substitutions": 103,
+        "deletions": 7,
+        "insertions": 7,
+        "hits": 1113
+      }
+    }
+  },
+  "board_child_11_same_pcm": {
+    "float": {
+      "wer": 0.6491228070175439,
+      "substitutions": 17,
+      "deletions": 19,
+      "insertions": 1,
+      "hits": 21
+    },
+    "int8": {
+      "wer": 0.5614035087719298,
+      "substitutions": 12,
+      "deletions": 17,
+      "insertions": 3,
+      "hits": 28
+    },
+    "old_8000_int8_wer": 0.5789,
+    "current_int4_wer": 0.9649
+  },
+  "board_child_records": [
+    {
+      "index": 1,
+      "speaker": "6017",
+      "age": 6,
+      "reference": "he gonna make put on something else",
+      "old_8000_int8": "but he c make her something",
+      "current_int4": "b may po",
+      "new_float": "we will make ps sohing",
+      "new_int8": "you make purles something",
+      "truncated_by_3s_cap": true
+    },
+    {
+      "index": 2,
+      "speaker": "6017",
+      "age": 6,
+      "reference": "i mean the candies",
+      "old_8000_int8": "iman they're candies",
+      "current_int4": "i he",
+      "new_float": "i mean candy",
+      "new_int8": "i mean the candy",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 3,
+      "speaker": "6018",
+      "age": 6,
+      "reference": "that's all",
+      "old_8000_int8": "that",
+      "current_int4": "and",
+      "new_float": "that",
+      "new_int8": "that",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 4,
+      "speaker": "6018",
+      "age": 6,
+      "reference": "i just wash my hands",
+      "old_8000_int8": "i just brh my hands",
+      "current_int4": "and that lily",
+      "new_float": "i just brush my hand",
+      "new_int8": "i just brush my hands",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 5,
+      "speaker": "7018",
+      "age": 7,
+      "reference": "it's like",
+      "old_8000_int8": "o play",
+      "current_int4": "fou andight",
+      "new_float": "so i play",
+      "new_int8": "so i s play",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 6,
+      "speaker": "7020",
+      "age": 7,
+      "reference": "so it looks like it's hot",
+      "old_8000_int8": "'s like it's hot",
+      "current_int4": "fr of",
+      "new_float": "it looks like it s",
+      "new_int8": "it looks like it's hot",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 7,
+      "speaker": "7020",
+      "age": 7,
+      "reference": "and then on top of those",
+      "old_8000_int8": "and a then top of thosse",
+      "current_int4": "andin the toing blls",
+      "new_float": "and then the top of boss",
+      "new_int8": "and and then at top of boss",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 8,
+      "speaker": "9018",
+      "age": 9,
+      "reference": "probably like the goat",
+      "old_8000_int8": "probably",
+      "current_int4": "probably",
+      "new_float": "probably",
+      "new_int8": "probably",
+      "truncated_by_3s_cap": true
+    },
+    {
+      "index": 9,
+      "speaker": "9018",
+      "age": 9,
+      "reference": "bab's mom helped her",
+      "old_8000_int8": "b mom helpe",
+      "current_int4": "ba m",
+      "new_float": "ba mom helped",
+      "new_int8": "ba mom helped",
+      "truncated_by_3s_cap": false
+    },
+    {
+      "index": 10,
+      "speaker": "9019",
+      "age": 9,
+      "reference": "then how i would do it",
+      "old_8000_int8": "ow i do it",
+      "current_int4": "d",
+      "new_float": "",
+      "new_int8": "we'i do it",
+      "truncated_by_3s_cap": true
+    },
+    {
+      "index": 11,
+      "speaker": "9019",
+      "age": 9,
+      "reference": "i see like posters that i think are like science posters",
+      "old_8000_int8": "i se like posters i think i'like science",
+      "current_int4": "f li fine",
+      "new_float": "he like posters i think like fiees",
+      "new_int8": "like posters i think like fins",
+      "truncated_by_3s_cap": true
+    }
+  ],
+  "limits": [
+    "OCSC is CC BY-NC-SA 4.0, non-commercial research only.",
+    "No Common Voice / accent test was used in this batch; accent universality is not proven.",
+    "No real child live voice; board child set is 11 replayed OCSC clips captured on the 3.1 board.",
+    "int8 9.78MB fits the 10MiB candidate partition, not the current 6MiB partition."
+  ]
+}

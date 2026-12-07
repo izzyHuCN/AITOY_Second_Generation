@@ -1,0 +1,38 @@
+{
+  "status": "pass_archives_and_source_hashes",
+  "source_files": 68,
+  "source_hash_mismatches": [],
+  "archives": {
+    "code-upload.tar.gz": {
+      "bytes": 4106408,
+      "expected_bytes": 4106408,
+      "sha256": "59c4f1ae9a94f5b1f0b67ed401c92958f3aa1a294ba8362c4e9bdbf23b411b17",
+      "expected_sha256": "59c4f1ae9a94f5b1f0b67ed401c92958f3aa1a294ba8362c4e9bdbf23b411b17",
+      "ok": true
+    },
+    "audio-upload.tar.gz": {
+      "bytes": 2501965701,
+      "expected_bytes": 2501965701,
+      "sha256": "b8b4459e15c99c8f97f0f760cf28f1308130184caa48fdc1a9fdb4742fd07fa2",
+      "expected_sha256": "b8b4459e15c99c8f97f0f760cf28f1308130184caa48fdc1a9fdb4742fd07fa2",
+      "ok": true
+    }
+  },
+  "audio_transfer": {
+    "rows": 31857,
+    "bytes": 3011113966,
+    "test_excluded": true,
+    "local_excluded": true,
+    "archive_entries_checked": 31857
+  },
+  "code_archive_files": 68,
+  "findings": [
+    "run_job.sh 6300+900+1500=8700s before upload/bootstrap/download; tight against 3h",
+    "bootstrap.sh pip install lacks constraints and can replace image CUDA torch",
+    "verify_inputs.py uses read_bytes() for every audio; switch to streaming",
+    "WordPiece.encode silently skips unmatched characters; no OOV count",
+    "zero_infinity=True can hide impossible/repeat-target samples; add explicit repeat/CTC check",
+    "export_job.sh only produces int8; 9.78MB research export exceeds 6MiB partition",
+    "no INSTANCE.json/remote owner; no upload or GPU instance"
+  ]
+}

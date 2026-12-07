@@ -1,0 +1,42 @@
+[
+  {
+    "path": "candidate-bank/BANK_MANIFEST.json",
+    "bytes": 455,
+    "sha256": "3b7abd576601f0ae9eaddd53eda67ae82969ffc0640e4f2635b5dbf8cd423aca"
+  },
+  {
+    "path": "candidate-bank/science-bank.jsonl",
+    "bytes": 9236,
+    "sha256": "a7507e99c6d499871f0102fd348ea1b10e5c82ffe59b3b1ba2d7ccc14249b5a4"
+  },
+  {
+    "path": "CAPACITY.json",
+    "bytes": 2746,
+    "sha256": "ef1ecdfd2b2dfdabd3f62fc5a5592276642424fc6afcbdb21803ad738fbf7a52"
+  },
+  {
+    "path": "LIBRARY_FILES.jsonl",
+    "bytes": 261147,
+    "sha256": "39eee1751296feae0b606ca1ce94cd24cb0990eb203bf3bd1669d4c2edcc7d14"
+  },
+  {
+    "path": "PROGRESS.md",
+    "bytes": 408,
+    "sha256": "bd7719341fcd62bda9ae45eb7c399a66fa7abf4f1eaa71847bc8386fda6af48e"
+  },
+  {
+    "path": "PROTOTYPE_RESULTS.json",
+    "bytes": 4364,
+    "sha256": "5dc249c14305824e661df8a019a72f156fc5f0e645cbd7339ca35ce308b518d1"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3269,
+    "sha256": "897aca2ebc7b8689352b362652afdb746251664f00ade07a08ef7463d6c69c9a"
+  },
+  {
+    "path": "stream_bank.py",
+    "bytes": 7714,
+    "sha256": "c56b18a181d4634872a567c027b014be66a8f8f2834cbc44a6139d6cc8b0b041"
+  }
+]

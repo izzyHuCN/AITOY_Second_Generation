@@ -1,0 +1,60 @@
+{
+  "schema": "m31-mmrt-layout-audit-v1",
+  "models": [
+    {
+      "path": "../transition-20261120/gpu-rental/download/citrinet256_int8_8000.mmrt",
+      "bytes": 9776704,
+      "sha256": "9816D267C54434674275472D6AFF7DD243FBC07D90B7E1D68F13D658FD23DE98",
+      "magic_ok": true,
+      "version": 2,
+      "out_valid": 257,
+      "input_exponent": -4,
+      "feature_multiplier": 16,
+      "conv1x1_wfmt_counts": {
+        "0": 165
+      },
+      "fits_6mib_partition": false,
+      "over_partition_bytes": 3485248,
+      "cb4_packed": false,
+      "quantization_claim": "int8",
+      "header_hex": "4d4d525402000000720100007101000000000000710100004000000010060000702e0000d0ff9400010100000000000000000000000000000000000000000000"
+    },
+    {
+      "path": "../transition-20261120/gpu-rental/download/citrinet256_int4_8000.mmrt",
+      "bytes": 9776704,
+      "sha256": "DF39A642BF655454E23A7C023D7917AEAB1BFE6EDCA4D0B9CBEF4981B881E087",
+      "magic_ok": true,
+      "version": 2,
+      "out_valid": 257,
+      "input_exponent": -4,
+      "feature_multiplier": 16,
+      "conv1x1_wfmt_counts": {
+        "0": 165
+      },
+      "fits_6mib_partition": false,
+      "over_partition_bytes": 3485248,
+      "cb4_packed": false,
+      "quantization_claim": "int8",
+      "header_hex": "4d4d525402000000720100007101000000000000710100004000000010060000702e0000d0ff9400010100000000000000000000000000000000000000000000"
+    },
+    {
+      "path": "../english/models/citrinet256_int4.mmrt",
+      "bytes": 5991232,
+      "sha256": "BDB6BE064984B86AF7C7EAD182B2852420EDAAE252733264CD76F81BAD0F8D47",
+      "magic_ok": true,
+      "version": 2,
+      "out_valid": 257,
+      "input_exponent": -5,
+      "feature_multiplier": 32,
+      "conv1x1_wfmt_counts": {
+        "0": 19,
+        "1": 146
+      },
+      "fits_6mib_partition": true,
+      "over_partition_bytes": 0,
+      "cb4_packed": true,
+      "quantization_claim": "cb4_claim",
+      "header_hex": "4d4d525402000000720100007101000000000000710100004000000010060000702e0000d03c5b00010100000000000000000000000000000000000000000000"
+    }
+  ]
+}

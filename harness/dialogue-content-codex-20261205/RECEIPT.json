@@ -1,0 +1,15 @@
+{
+  "scope": "host prototype only",
+  "topics": 3,
+  "followups": 7,
+  "p01": [
+    "SCI-01",
+    "SCI-01.F1",
+    "SCI-01.F2",
+    null,
+    null
+  ],
+  "package_hashes_checked": 12,
+  "baseline_hashes_checked": 3,
+  "overlay_sha256": "87774D26098D2E532C040430531864DA639E22DD1B9E2A9F979A928E65070A7E"
+}

@@ -1,3 +1,5 @@
+**2026-12-05 最新交接。** 二代研发以 [产品总纲](PRODUCT_CONSTRAINTS.md) 为准。本日新候选仅完成构建和主机回归，板端实测仍待完成。当前 Harness 批次由用户转发，范围是只读对照与测试素材，目录为 `harness/interaction-parity-20261205`。
+
 2026-11-18 正文最新状态。005真实回执已独核，938篇提取通过。S197原选是分组导言，从同一菲律宾选本的候补 The Tree with the Agate Beads 补位并校正文。千篇正文索引、边界和审查数据在 transition-20261118/en-world-classics-review-005。现役61与新增939草稿，未接卡；见STATUS。
 
 2026-11-18 最新扩库：正式千篇下载目录在 transition-20261118/en-world-classics-1000/catalog-1000-final，现役61篇和拟下载939篇，60个版本来源。新005任务已冻结75项输入，待用户转给既有二代 Harness。旧004不再发。见 STATUS。

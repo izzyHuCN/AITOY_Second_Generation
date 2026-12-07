@@ -1,0 +1,54 @@
+{
+  "models": {
+    "old_int8_8000": {
+      "path": "transition-20261120/gpu-rental/download/citrinet256_int8_8000.mmrt",
+      "bytes": 9776704,
+      "sha256": "9816d267c54434674275472d6aff7dd243fbc07d90b7e1d68f13d658fd23de98",
+      "partition_6mib": 6291456,
+      "over_partition_bytes": 3485248,
+      "fits_6mib": false,
+      "no_flash_receipt": true,
+      "input_exponent": -4,
+      "feature_multiplier": 16,
+      "conv1x1_wfmt_counts": {
+        "0": 165
+      },
+      "cb4_packed": false,
+      "quantization_claim": "int8"
+    },
+    "old_int4_8000": {
+      "path": "transition-20261120/gpu-rental/download/citrinet256_int4_8000.mmrt",
+      "bytes": 9776704,
+      "sha256": "df39a642bf655454e23a7c023d7917aeab1bfe6edca4d0b9cbef4981b881e087",
+      "same_size_as_int8": true,
+      "actual_int4": false,
+      "note": "same byte count as int8; do not call it CB4/int4 without real packing",
+      "input_exponent": -4,
+      "feature_multiplier": 16,
+      "conv1x1_wfmt_counts": {
+        "0": 165
+      },
+      "cb4_packed": false,
+      "quantization_claim": "int8"
+    },
+    "old_float_8000": {
+      "path": "transition-20261120/gpu-rental/download/model_8000.pt",
+      "bytes": 39562823,
+      "sha256": "7cf0869cafe0016dcafb7287b4e45a71b7a8d5a7958eade348ac3001c5b07296"
+    },
+    "current_board_model": {
+      "path": "english/models/citrinet256_int4.mmrt",
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+      "input_exponent": -5,
+      "feature_multiplier": 32,
+      "conv1x1_wfmt_counts": {
+        "0": 19,
+        "1": 146
+      },
+      "cb4_packed": true,
+      "quantization_claim": "cb4_claim"
+    }
+  },
+  "audit_note": "old int8/int4 are same-size all-wfmt0 int8; current 5.99MB model is actual CB4 (wfmt 1) with input exponent -5"
+}

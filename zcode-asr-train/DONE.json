@@ -1,0 +1,91 @@
+{
+  "batch": "zcode-asr-train",
+  "date": "2026-12-06",
+  "status": "standby_audit_complete_gpu_blocked_no_training",
+  "scope": "read-only audit of existing deployment/data and standby scripts; no GPU, upload, training, serial, COM, TF or board write",
+  "findings": {
+    "deployment": {
+      "code_archive_sha256": "59C4F1AE9A94F5B1F0B67ED401C92958F3AA1A294BA8362C4E9BDBF23B411B17",
+      "audio_archive_sha256": "B8B4459E15C99C8F97F0F760CF28F1308130184CAA48FDC1A9FDB4742FD07FA2",
+      "audio_archive_gzip": "OK",
+      "audio_entries": 31857,
+      "test_entries": 0,
+      "local_capture_entries": 0,
+      "source_files": 68,
+      "source_hash_mismatches": 0
+    },
+    "data": {
+      "ocsc_train": {"clips": 26099, "bytes": 2263595274, "hours": 19.639296, "speakers": 63},
+      "ocsc_dev": {"clips": 3150, "bytes": 268216738, "speakers": 8},
+      "ocsc_test": {"clips": 2713, "bytes": 245792400, "speakers": 8},
+      "new_libri_unique_bytes": 479301954,
+      "new_libri_with_archives_bytes": 938302609,
+      "cap_bytes": 1000000000,
+      "under_cap": true,
+      "headroom_bytes": 61697391,
+      "test_excluded_from_upload": true,
+      "local_captures_excluded": true,
+      "ocsc_license": "CC-BY-NC-SA-4.0 noncommercial research",
+      "libri_license": "CC-BY-4.0"
+    },
+    "models": {
+      "old_int8_8000": {
+        "bytes": 9776704,
+        "sha256": "9816D267C54434674275472D6AFF7DD243FBC07D90B7E1D68F13D658FD23DE98",
+        "fits_6mib": false,
+        "over_partition_bytes": 3485248,
+        "input_exponent": -4,
+        "wfmt": {"0": 165},
+        "cb4": false,
+        "flash_receipt": false
+      },
+      "old_int4_8000": {
+        "same_size_as_int8": true,
+        "actual_cb4": false
+      },
+      "current_board_model": {
+        "bytes": 5991232,
+        "sha256": "BDB6BE064984B86AF7C7EAD182B2852420EDAAE252733264CD76F81BAD0F8D47",
+        "fits_6mib": true,
+        "input_exponent": -5,
+        "wfmt": {"0": 19, "1": 146},
+        "cb4": true
+      }
+    }
+  },
+  "scripts": [
+    "scripts/audit_standby.py",
+    "scripts/gate_check.py",
+    "scripts/inspect_mmrt.py",
+    "scripts/check_smoke500.py",
+    "scripts/export_checks.py",
+    "scripts/make_hashes.py"
+  ],
+  "gate": {
+    "status": "BLOCKED",
+    "signal_present": false,
+    "instance_present": false,
+    "gpu_instance_created": false,
+    "upload_started": false,
+    "training_started": false
+  },
+  "blocking": [
+    "Codex explicit GATE_SIGNAL and INSTANCE.json absent",
+    "old 8000 int8 exceeds 6 MiB ASR partition; no flash receipt",
+    "deployment run_job.sh time budget/ bootstrap torch replacement/OOV/repeat checks need fixes before execution",
+    "test and local-only data must remain excluded",
+    "real board ASR acceptance remains for Codex/user"
+  ],
+  "boundaries": {
+    "writes_only": "zcode-asr-train",
+    "asr_overnight_modified": false,
+    "english_modified": false,
+    "gpu_created": false,
+    "remote_connected": false,
+    "data_uploaded": false,
+    "serial_opened": false,
+    "tf_written": false,
+    "board_flashed": false
+  },
+  "artifacts": "HASHES.json"
+}

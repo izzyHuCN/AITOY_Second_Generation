@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "text": "Why is the sky blue?",
+      "active_topic": null,
+      "expected_id": "C01",
+      "actual": {
+        "decision": "retrieval.match",
+        "id": "C01",
+        "topic": "C01",
+        "answer": "Sunlight looks white, but it is made of many colors. Air scatters blue light more than red light. That scattered blue light reaches your eyes from all over the sky.",
+        "sources": [
+          "https://spaceplace.nasa.gov/blue-sky/en/"
+        ],
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "What makes the sky blue?",
+      "active_topic": null,
+      "expected_id": "C01",
+      "actual": {
+        "decision": "retrieval.match",
+        "id": "C01",
+        "topic": "C01",
+        "answer": "Sunlight looks white, but it is made of many colors. Air scatters blue light more than red light. That scattered blue light reaches your eyes from all over the sky.",
+        "sources": [
+          "https://spaceplace.nasa.gov/blue-sky/en/"
+        ],
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "Why is the bluebird blue?",
+      "active_topic": null,
+      "expected_id": null,
+      "actual": {
+        "decision": "retrieval.missing",
+        "id": null,
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "I have a blue shirt.",
+      "active_topic": null,
+      "expected_id": null,
+      "actual": {
+        "decision": "retrieval.missing",
+        "id": null,
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "Why is Bluey blue?",
+      "active_topic": null,
+      "expected_id": null,
+      "actual": {
+        "decision": "retrieval.missing",
+        "id": null,
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "Why is space dark?",
+      "active_topic": "C01",
+      "expected_id": "C01.F2",
+      "actual": {
+        "decision": "retrieval.match",
+        "id": "C01.F2",
+        "topic": "C01",
+        "answer": "Space has almost no air to scatter sunlight. Without air, there is no blue glow between you and the stars.",
+        "sources": [
+          "https://science.nasa.gov/missions/hubble/dark-sky-bright-sun/"
+        ],
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "Why is space dark?",
+      "active_topic": null,
+      "expected_id": null,
+      "actual": {
+        "decision": "retrieval.missing",
+        "id": null,
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "sunset",
+      "active_topic": "C01",
+      "expected_id": "C01.F1",
+      "actual": {
+        "decision": "retrieval.match",
+        "id": "C01.F1",
+        "topic": "C01",
+        "answer": "At sunset, sunlight travels through more air. Much of the blue light is scattered away, so more red and orange light reaches your eyes.",
+        "sources": [
+          "https://spaceplace.nasa.gov/blue-sky/en/"
+        ],
+        "scanned": 27
+      },
+      "ok": true
+    },
+    {
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "active_topic": null,
+      "expected_id": null,
+      "actual": {
+        "decision": "query.too_long",
+        "id": null
+      },
+      "ok": true
+    }
+  ],
+  "entries_unchanged": true,
+  "manifest": {
+    "format": "m31-science-stream-candidate-v1",
+    "entries": 27,
+    "topics": 8,
+    "bytes": 9236,
+    "sha256": "a7507e99c6d499871f0102fd348ea1b10e5c82ffe59b3b1ba2d7ccc14249b5a4",
+    "source_sha256": "408B771D434D2BFBDA482922EA6E9554ED9EA309F0117A43093006ACB4E32513",
+    "source": "C:\\AITOY_NEW\\Second_Generation\\harness\\harness-content-r3-20261205",
+    "limits": {
+      "entries": 8192,
+      "record_bytes": 4096,
+      "query_bytes": 512
+    }
+  }
+}

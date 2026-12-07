@@ -1,0 +1,248 @@
+{
+  "dll": {
+    "path": "C:\\AITOY_NEW\\Second_Generation\\english\\build\\babytalk_host.dll",
+    "sha256": "f3233c48ac72a04aeb26933df6d78e74bda98fc158ca11057b84d3eafd3b716c"
+  },
+  "models": {
+    "mixed5500_int8": {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\zcode-legacy-board\\artifacts\\citrinet256_int8_mixed5500.mmrt",
+      "bytes": 9776448,
+      "sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+      "summary": {
+        "clips": 11,
+        "ref_words": 57,
+        "errors": 32,
+        "wer_pct": 56.14,
+        "exact": 0
+      },
+      "items": [
+        {
+          "index": 1,
+          "reference": "he gonna make put on something else",
+          "hyp": "you make purles something",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 2,
+          "reference": "i mean the candies",
+          "hyp": "i mean the candy",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 3,
+          "reference": "that's all",
+          "hyp": "that",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 4,
+          "reference": "i just wash my hands",
+          "hyp": "i just brush my hands",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 5,
+          "reference": "it's like",
+          "hyp": "so i s play",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 6,
+          "reference": "so it looks like it's hot",
+          "hyp": "it looks like it's hot",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 7,
+          "reference": "and then on top of those",
+          "hyp": "and and then at top of boss",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 8,
+          "reference": "probably like the goat",
+          "hyp": "probably",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 9,
+          "reference": "bab's mom helped her",
+          "hyp": "ba mom helped",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 10,
+          "reference": "then how i would do it",
+          "hyp": "we'i do it",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 11,
+          "reference": "i see like posters that i think are like science posters",
+          "hyp": "like posters i think like fins",
+          "truncated_by_3s_cap": true
+        }
+      ]
+    },
+    "old8000_int8": {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\transition-20261120\\gpu-rental\\download\\citrinet256_int8_8000.mmrt",
+      "bytes": 9776704,
+      "sha256": "9816d267c54434674275472d6aff7dd243fbc07d90b7e1d68f13d658fd23de98",
+      "summary": {
+        "clips": 11,
+        "ref_words": 57,
+        "errors": 33,
+        "wer_pct": 57.89,
+        "exact": 0
+      },
+      "items": [
+        {
+          "index": 1,
+          "reference": "he gonna make put on something else",
+          "hyp": "but he c make her something",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 2,
+          "reference": "i mean the candies",
+          "hyp": "iman they're candies",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 3,
+          "reference": "that's all",
+          "hyp": "that",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 4,
+          "reference": "i just wash my hands",
+          "hyp": "i just brh my hands",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 5,
+          "reference": "it's like",
+          "hyp": "o play",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 6,
+          "reference": "so it looks like it's hot",
+          "hyp": "'s like it's hot",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 7,
+          "reference": "and then on top of those",
+          "hyp": "and a then top of thosse",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 8,
+          "reference": "probably like the goat",
+          "hyp": "probably",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 9,
+          "reference": "bab's mom helped her",
+          "hyp": "b mom helpe",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 10,
+          "reference": "then how i would do it",
+          "hyp": "ow i do it",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 11,
+          "reference": "i see like posters that i think are like science posters",
+          "hyp": "i se like posters i think i'like science",
+          "truncated_by_3s_cap": true
+        }
+      ]
+    },
+    "current_int4": {
+      "path": "C:\\AITOY_NEW\\Second_Generation\\english\\models\\citrinet256_int4.mmrt",
+      "bytes": 5991232,
+      "sha256": "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47",
+      "summary": {
+        "clips": 11,
+        "ref_words": 57,
+        "errors": 55,
+        "wer_pct": 96.49,
+        "exact": 0
+      },
+      "items": [
+        {
+          "index": 1,
+          "reference": "he gonna make put on something else",
+          "hyp": "b may po",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 2,
+          "reference": "i mean the candies",
+          "hyp": "i he",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 3,
+          "reference": "that's all",
+          "hyp": "and",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 4,
+          "reference": "i just wash my hands",
+          "hyp": "and that lily",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 5,
+          "reference": "it's like",
+          "hyp": "fou andight",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 6,
+          "reference": "so it looks like it's hot",
+          "hyp": "fr of",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 7,
+          "reference": "and then on top of those",
+          "hyp": "andin the toing blls",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 8,
+          "reference": "probably like the goat",
+          "hyp": "probably",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 9,
+          "reference": "bab's mom helped her",
+          "hyp": "ba m",
+          "truncated_by_3s_cap": false
+        },
+        {
+          "index": 10,
+          "reference": "then how i would do it",
+          "hyp": "d",
+          "truncated_by_3s_cap": true
+        },
+        {
+          "index": 11,
+          "reference": "i see like posters that i think are like science posters",
+          "hyp": "f li fine",
+          "truncated_by_3s_cap": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+P01	social.greeting	1	0	Hello! I am ready to chat.
+P02	social.capabilities	1	0	I can tell stories, play music, and talk about Christmas and Halloween.
+P03	companion.emotion	1	0	That sounds hard. Thank you for telling me. Would you like to tell me about it, or take a slow breath?
+P04	companion.emotion	1	0	That sounds scary. You can stay near a grown-up you trust. Would you like to tell me about it, or take a slow breath?
+P05	fallback.knowledge	1	0	I do not know that yet. We can try a holiday question.
+P06	expansion.halloween.qa.hwd-q04-pumpkin-lantern	1	0	Long ago, people in Ireland carved turnips and put a light inside. When people moved to North America, pumpkins were easier to find. Now many people carve a pumpkin instead.
+P07	expansion.christmas.game.CH-G2	1	0	Here is a winter riddle. I am white and light. I fall from the sky when it is cold. You can catch me on your mitten. What am I?
+P08	expansion.christmas.game.CH-G2	1	0	Rain falls too, but rain is wet. This one is soft and white, and it stays on your mitten for a moment.
+P09	expansion.christmas.game.CH-G2	1	0	Rain falls too, but rain is wet. This one is soft and white, and it stays on your mitten for a moment.
+P10	media.title_choices	5	0	First choice.|The Tortoise and the Hare|Second choice.|The talkative tortoise|Please say first or second.
+P11	media.exact	2	85	
+P12	media.author_choice	5	0	Which one? Say a number, or random.
+P13	media.number_confirmation	1	0	The Tortoise and the Hare|Please say yes or no.
+P14	media.music	2	1	
+P15	confirmation.declined	1	0	Okay.
+P16	knowledge.local_topic	1	0	Many owls hunt at night. They use their sharp hearing and good night vision to find food.
+P17	expansion.christmas.qa.CH-Q01	1	0	Christmas Day is on December twenty-fifth. Many families also celebrate on Christmas Eve, the day before. The date is the same each year.
+P18	expansion.christmas.scenario.CH-S06	1	0	Waiting can feel very long when you are excited. Would you like to make a paper countdown, or pick one small thing to do today?
+P19	light.command	6	0	
+P20	playback	0	-	-
+N02	media.number_out_of_range	1	0	That is outside my small library. You can choose a story instead.
+N03	media.number_out_of_range	1	0	That is outside my small library. You can choose a story instead.

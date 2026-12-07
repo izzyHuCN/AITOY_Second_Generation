@@ -7,10 +7,12 @@ from engines import Engines,ROOT,read_wav
 from bounded_tts import BoundedTTS,SLOT_BYTES,SynthesisCancelled
 from holiday_controls import ButtonDebouncer,Controller
 from button_settings import LONG_PRESS_MS
-from holiday_dialogue import HolidayDialogue,FALLBACKS
+from holiday_dialogue import HolidayDialogue,FALLBACKS,social_reply
+from router import normalize
 from holiday_cards import validate_card
 from content_preflight import sentence_segments,preflight_story
-from speech_pipeline import SpeechPipeline,SilentTimingSink
+from speech_pipeline import SpeechPipeline,SilentTimingSink,ResumeStorySegments
+from holiday_runtime import HolidayRuntime
 REPORT_DIR=Path(os.environ.get('AITOY_VERIFY_OUTPUT',str(ROOT/'reports'))).resolve()
 REPORT_DIR.mkdir(parents=True,exist_ok=True)
 
@@ -19,6 +21,17 @@ class ChecksumSink:
     def play(self,slot,n,cancel):
         if not cancel.is_set():self.count+=1;self.hashes.append(hashlib.sha256(memoryview(slot).cast('B')[:n*2]).hexdigest())
     def flush(self):self.flushed+=1
+
+class ControlledSink:
+    """A sink that blocks inside play() so a bookmark can be read mid-buffer."""
+    def __init__(self):
+        self.position=0;self.started=threading.Event();self.release=threading.Event();self.flushes=0
+    def play(self,slot,n,cancel):
+        self.started.set()
+        while not self.release.wait(.01):
+            if cancel.is_set():return
+    def flush(self):
+        self.flushes+=1;self.release.set()
 
 class HolidayChecks(unittest.TestCase):
     @classmethod
@@ -89,6 +102,52 @@ class HolidayChecks(unittest.TestCase):
         same=H.rescue(d,base,weak,request_frame(weak)[0],fake,38)
         self.assertEqual(same['decision'],'fallback.unclear')
         self.assertFalse(same.get('acoustic_rescue',False))
+    def test_02e_damaged_story_request_asks_one_holiday_confirmation(self):
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',rng=random.Random(13))
+        for raw in ('tell me a creesman story','beaecreasa story','tell me a crest mast story',
+                    'tell me a creeseman story','tell me a creesman story'):
+            d.clear();answer=d.route(raw,0,input_mode='asr_final')
+            self.assertEqual(answer['decision'],'stories.asr_confirmation')
+            self.assertEqual(answer['action'],'speak')
+            self.assertTrue(answer.get('requires_confirmation'))
+            self.assertIn('Would you like a Christmas story?',answer['text'])
+            self.assertNotEqual(answer['action'],'story')
+            confirmed=d.route('yes',50,input_mode='asr_final')
+            self.assertEqual(confirmed['action'],'story')
+            self.assertIn(confirmed['story_id'],[row['story_id'] for row in d.catalog])
+        for raw in ('tell me a crema story','tell me a crime story','tell me a cross story'):
+            d.clear();short=d.route(raw,0,input_mode='asr_final')
+            self.assertNotEqual(short.get('decision'),'stories.asr_confirmation')
+        d.clear();clean=d.route('tell me a story',0,input_mode='asr_final')
+        self.assertEqual(clean['action'],'story')
+        d.clear();answer=d.route('tell me a creesman story',0,input_mode='asr_final')
+        refused=d.route('no',30,input_mode='asr_final')
+        self.assertNotEqual(refused['action'],'story')
+        self.assertNotEqual(refused.get('decision'),'stories.asr_confirmation')
+    def test_02f_control_near_miss_guard_and_finite_forms(self):
+        from bargein import command_from_text
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',rng=random.Random(14))
+        for raw in ('coneu','contigu'):
+            d.clear();answer=d.route(raw,0,input_mode='asr_final')
+            self.assertNotEqual(answer.get('decision'),'media.name_confirmation')
+            self.assertNotEqual(answer.get('action'),'story')
+            self.assertNotEqual(answer.get('action'),'music')
+        for raw in ('stock','do','dog','contain','content','country','can you'):
+            d.clear();answer=d.route(raw,0,input_mode='asr_final')
+            self.assertNotIn(answer.get('action'),('stop','goodbye','story','music'))
+            self.assertFalse(str(answer.get('decision','')).startswith('control.'))
+        for raw,action in (('stopb','stop'),('by bye r','goodbye')):
+            d.clear();answer=d.route(raw,0,input_mode='asr_final')
+            self.assertEqual(answer['action'],action)
+        for raw,command in (('stopb','Stop'),('coneu','Continue'),('comtenu','Continue'),('bybyer','Goodbye')):
+            self.assertEqual(command_from_text(raw),command)
+        for raw in ('stock','do','dog','contain','content','country','can you'):
+            self.assertIsNone(command_from_text(raw))
+        d.clear();star=d.route('starry to',0,input_mode='asr_final')
+        self.assertEqual(star['decision'],'media.number_confirmation')
+        self.assertTrue(star.get('requires_confirmation'))
+        self.assertEqual([(row['kind'],row['id']) for row in star['proposed_media']],[('story','S002')])
+        self.assertEqual(d.route('yes',20,input_mode='asr_final')['story_id'],'S002')
     def test_03_sentence_integrity_and_empty_rejection(self):
         self.assertEqual([s['text'] for s in sentence_segments('The road is 1.5 miles long. We stop here.')],['The road is 1.5 miles long.','We stop here.'])
         for value in ['', '...', 'Dr. Fox is here.','Mr. Green smiles.']:
@@ -167,7 +226,11 @@ class HolidayChecks(unittest.TestCase):
         d=HolidayDialogue()
         for entry in d.common.entries:
             for question in entry['questions']:
-                result=d.route(question,0);self.assertEqual(result.get('decision'),entry['answer_id'])
+                # This bounded capability reply intentionally shadows the older
+                # everyday.help answer for these two direct questions; the 030
+                # verifier already checks social.capabilities.
+                expected='social.capabilities' if question=='What can you do?' else ('social.greeting' if social_reply(normalize(question)) else entry['answer_id'])
+                result=d.route(question,0);self.assertEqual(result.get('decision'),expected)
     def test_14_event_log_concurrency_and_bounded_callback_status(self):
         from event_log import EventLog
         from concurrent.futures import ThreadPoolExecutor
@@ -209,6 +272,269 @@ class HolidayChecks(unittest.TestCase):
                 result=HolidayDialogue().route(q,0,input_mode='asr_final')
                 self.assertEqual(result['decision'],'social.greeting');self.assertEqual(result['action'],'speak')
         self.assertNotEqual(HolidayDialogue().route('hello, tell me a story',0).get('decision'),'social.greeting')
+    def test_18_story_resume_source_segment_and_trim(self):
+        source=[{'text':'one','number':0},{'text':'two','number':1},{'text':'three','number':2}]
+        resumed=ResumeStorySegments(source,1,120)
+        self.assertEqual(len(resumed),2)
+        rows=list(resumed)
+        self.assertEqual([row['text'] for row in rows],['two','three'])
+        self.assertEqual([row['number'] for row in rows],[1,2])
+        self.assertEqual(rows[0]['trim_start_samples'],120)
+        self.assertNotIn('trim_start_samples',rows[1])
+        self.assertEqual(len(ResumeStorySegments(source,3,0)),0)
+
+    def test_19_pipeline_bookmark_is_independent_of_the_buffer(self):
+        sink=ControlledSink()
+        pipeline=SpeechPipeline(self.engine,sink)
+        pipeline.start([{'text':'Hello there.'},{'text':'Second sentence.'}],1)
+        self.assertTrue(sink.started.wait(30),'speech playback did not start')
+        with pipeline.position_lock:current=dict(pipeline.current) if pipeline.current else None
+        self.assertIsNotNone(current)
+        offset=max(1,min(current['samples']//4,current['samples']-1))
+        sink.position=offset*2
+        bookmark=pipeline.bookmark()
+        self.assertEqual((bookmark['segment'],bookmark['offset_samples']),(0,offset))
+        self.assertFalse(bookmark['music'])
+        pipeline.cancel();self.assertTrue(pipeline.join(10))
+        wav=ROOT.parent/'production_library/user-test-011/common/music/M001.wav'
+        sink=ControlledSink();pipeline=SpeechPipeline(self.engine,sink)
+        pipeline.start([],2,music=wav,music_start_sample=24000)
+        self.assertTrue(sink.started.wait(30),'music playback did not start')
+        with pipeline.position_lock:current=dict(pipeline.current) if pipeline.current else None
+        self.assertEqual(current.get('start_sample'),24000)
+        sink.position=4800
+        bookmark=pipeline.bookmark()
+        self.assertEqual(bookmark['sample_offset'],26400)
+        self.assertTrue(bookmark['music'])
+        pipeline.cancel();self.assertTrue(pipeline.join(10))
+        source=[{'text':'one','number':0},{'text':'two','number':1}]
+        sink=ControlledSink();pipeline=SpeechPipeline(self.engine,sink)
+        pipeline.start(ResumeStorySegments(source,1,240),3)
+        self.assertTrue(sink.started.wait(30),'resumed speech playback did not start')
+        with pipeline.position_lock:current=dict(pipeline.current) if pipeline.current else None
+        self.assertEqual(current['number'],1)
+        self.assertGreater(current['samples'],2400)
+        sink.position=4800
+        bookmark=pipeline.bookmark()
+        self.assertEqual((bookmark['segment'],bookmark['offset_samples']),(1,240+2400))
+        pipeline.cancel();self.assertTrue(pipeline.join(10))
+        sink=ControlledSink();pipeline=SpeechPipeline(self.engine,sink)
+        pipeline.start([],4,music=wav,music_start_sample=240000)
+        self.assertTrue(sink.started.wait(30),'resumed music playback did not start')
+        with pipeline.position_lock:current=dict(pipeline.current) if pipeline.current else None
+        self.assertEqual(current['start_sample'],240000)
+        sink.position=current['samples']*2
+        bookmark=pipeline.bookmark()
+        self.assertEqual((bookmark['segment'],bookmark['sample_offset']),(current['number']+1,current['start_sample']+current['samples']))
+        pipeline.cancel();self.assertTrue(pipeline.join(10))
+
+    def test_20_voice_stop_freezes_a_bookmark_without_pausing_the_sink(self):
+        class FakePipeline:
+            def __init__(self):self.cancelled=0
+            def is_alive(self):return True
+            def bookmark(self):return {'segment':2,'offset_samples':480,'sample_offset':40480,'samples':24000,'music':False}
+            def cancel(self):self.cancelled+=1
+        class FakeSink:
+            def __init__(self):self.flushed=0
+            def flush(self):self.flushed+=1
+        events=[];pipeline=FakePipeline();sink=FakeSink()
+        runtime=object.__new__(HolidayRuntime)
+        runtime.state_lock=threading.RLock();runtime.closed=False;runtime.bargein=None
+        runtime.controller=Controller();runtime.controller.generation=7;runtime.controller.mode='speaking';runtime.controller.talk=True
+        runtime.pipeline=pipeline;runtime.sink=sink;runtime.active_play={'kind':'story','story_id':'S002','segments':[]};runtime.paused_bookmark=None
+        runtime.emit=lambda *a,**k:events.append((a,k))
+        runtime._voice_command(7,'Stop','stop')
+        self.assertEqual(runtime.controller.mode,'paused')
+        self.assertTrue(runtime.controller.talk)
+        self.assertEqual(runtime.paused_bookmark['position']['offset_samples'],480)
+        self.assertEqual(pipeline.cancelled,1);self.assertEqual(sink.flushed,1)
+        event=events[-1][1];self.assertEqual(event['effect'],'paused_with_bookmark');self.assertEqual(event['bookmark']['segment'],2)
+
+    def test_21_resume_playback_uses_saved_segment_and_sample(self):
+        class FakePipeline:
+            def __init__(self):self.starts=[]
+            def start(self,segments,generation):self.starts.append((segments,generation))
+            def is_alive(self):return False
+            def join(self,*args):return True
+            def cancel(self):pass
+        def make():
+            runtime=object.__new__(HolidayRuntime)
+            runtime.state_lock=threading.RLock();runtime.closed=False;runtime.bargein=None;runtime.pipeline=FakePipeline()
+            runtime.controller=Controller();runtime.controller.generation=3;runtime.controller.talk=True;runtime.controller.mode='paused'
+            runtime.active_play=None;runtime.paused_bookmark=None;runtime.mic_cancel=threading.Event();runtime.listened=False
+            runtime.dialogue=type('D',(),{'last_time':0.0})()
+            runtime.emit=lambda *a,**k:None
+            runtime._wait_pipeline=lambda g,drain=True:None
+            runtime._start_bargein=lambda g:None
+            runtime._stop_bargein=lambda *a:None
+            runtime._listen=lambda g:setattr(runtime,'listened',True)
+            return runtime
+        runtime=make();segments=[{'text':'a'},{'text':'b'}]
+        runtime.paused_bookmark={'play':{'kind':'story','story_id':'S002','segments':segments},'position':{'segment':1,'offset_samples':240,'sample_offset':24240}}
+        self.assertTrue(runtime._resume_playback(3))
+        wrapped,generation=runtime.pipeline.starts[0]
+        self.assertEqual(generation,3);self.assertIsInstance(wrapped,ResumeStorySegments)
+        rows=list(wrapped);self.assertEqual([row['text'] for row in rows],['b']);self.assertEqual(rows[0]['trim_start_samples'],240)
+        self.assertIsNone(runtime.paused_bookmark);self.assertTrue(runtime.listened)
+        runtime=make();runtime.controller.generation=3;runtime.controller.talk=True
+        runtime.paused_bookmark={'play':{'kind':'music','track':4,'file':'M005.wav','title':'x'},'position':{'sample_offset':12345}}
+        seen=[]
+        runtime._play_music=lambda g,start_track=None,start_sample=0:seen.append((g,start_track,start_sample))
+        self.assertTrue(runtime._resume_playback(3))
+        self.assertEqual(seen,[(3,4,12345)]);self.assertTrue(runtime.listened)
+
+    def test_22_closing_talk_long_press_clears_the_paused_bookmark(self):
+        import queue
+        class FakePipeline:
+            def __init__(self):self.cancelled=0
+            def cancel(self):self.cancelled+=1
+        class FakeSink:
+            def __init__(self):self.flushed=0
+            def flush(self):self.flushed+=1
+        runtime=object.__new__(HolidayRuntime)
+        runtime.state_lock=threading.RLock();runtime.controller=Controller()
+        runtime.controller.generation=7;runtime.controller.talk=True;runtime.controller.mode='paused'
+        runtime.active_play={'kind':'story','story_id':'S002','segments':[]}
+        runtime.paused_bookmark={'play':{'kind':'story'},'position':{'segment':1,'offset_samples':0}}
+        runtime.pipeline=FakePipeline();runtime.sink=FakeSink();runtime.bargein=None
+        runtime.mic_cancel=threading.Event();runtime.mic_submit=threading.Event();runtime.commands=queue.Queue()
+        runtime.emit=lambda *a,**k:None
+        runtime.handle('TalkLong')
+        self.assertFalse(runtime.controller.talk)
+        self.assertIsNone(runtime.active_play)
+        self.assertIsNone(runtime.paused_bookmark)
+        generation,intent,reset=runtime.commands.get_nowait()
+        self.assertEqual((intent,reset),('close_talk',True))
+        self.assertEqual(runtime.pipeline.cancelled,1);self.assertEqual(runtime.sink.flushed,1)
+
+    def test_23_acoustic_continue_is_bounded_and_conservative(self):
+        from bargein import acoustic_continue_decision
+        for scores in (
+            {'continue':-1.21875,'stop':-3.5,'good bye':-3.357143,'bye bye':-4.625,'yes':-3.75,'no':-2.625},
+            {'continue':-0.4375,'stop':-3.0625,'good bye':-3.321429,'bye bye':-3.791667,'yes':-3.083333,'no':-2.375},
+            {'continue':-1.125,'stop':-2.625,'good bye':-3.285714,'bye bye':-4.166667,'yes':-3.416667,'no':-1.875},
+            {'continue':-1.15625,'stop':-4.9375,'good bye':-5.142857,'bye bye':-5.791667,'yes':-4.833333,'no':-1.625},
+        ):
+            evidence=acoustic_continue_decision(scores)
+            self.assertIsNotNone(evidence)
+            self.assertEqual(evidence['best'],'continue')
+            self.assertGreaterEqual(evidence['margin'],0.4)
+        for scores in (
+            {'continue':-2.34375,'stop':-3.0625,'good bye':-3.535714,'bye bye':-3.75,'yes':-2.5,'no':-2.625},
+            {'continue':-1.4375,'stop':-1.8125,'good bye':-1.785714,'bye bye':-1.583333,'yes':-1.25,'no':-1.375},
+            {'continue':-3.97,'stop':-4.5,'good bye':-4.2,'bye bye':-4.6,'yes':-3.8,'no':-3.9},
+        ):
+            self.assertIsNone(acoustic_continue_decision(scores))
+        self.assertIsNone(acoustic_continue_decision({'continue':-0.5,'stop':-0.89}))
+        self.assertIsNone(acoustic_continue_decision({'continue':-0.5,'stop':-0.49}))
+
+    def test_24_acoustic_continue_gate_requires_paused_fallback(self):
+        class FakeEngine:
+            def score_phrase(self, phrase):
+                values={'continue':-1.21875,'stop':-3.5,'good bye':-3.357143,'bye bye':-4.625,'yes':-3.75,'no':-2.625}
+                return (values[phrase]*len(phrase.replace(' ','')),0,0)
+        events=[];resumed=[]
+        runtime=object.__new__(HolidayRuntime)
+        runtime.paused_bookmark={'play':{},'position':{}}
+        runtime.engine=FakeEngine()
+        runtime.emit=lambda *a,**k:events.append((a,k))
+        runtime._resume_playback=lambda g:resumed.append(g) or True
+        self.assertTrue(runtime._acoustic_continue(9,'cantiu',{'decision':'fallback.unclear'}))
+        self.assertEqual(resumed,[9])
+        self.assertEqual(events[-1][1]['best'],'continue')
+        self.assertGreaterEqual(events[-1][1]['margin'],0.4)
+        self.assertFalse(runtime._acoustic_continue(9,'cantiu',{'decision':'fallback.knowledge'}))
+        runtime.paused_bookmark=None
+        self.assertFalse(runtime._acoustic_continue(9,'cantiu',{'decision':'fallback.unclear'}))
+
+    def test_25_dialogue_expansion_and_confirmation_state(self):
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',rng=random.Random(35))
+        self.assertEqual(len(d.common.entries),60)
+        self.assertEqual(sum(len(e['questions']) for e in d.common.entries),183)
+        for raw,expected in (
+            ('was your name','identity.name'),
+            ('was the weather today','everyday.weather'),
+            ('introduce yourself','identity.introduce'),
+            ('i am hungry','everyday.hungry'),
+            ('can you talk with me','everyday.talk'),
+        ):
+            d.clear();self.assertEqual(d.route(raw,0).get('decision'),expected)
+        for raw in ('play a gain','play a game with me','play view it forty six','play hon ta'):
+            d.clear();answer=d.route(raw,0,input_mode='asr_final')
+            self.assertNotEqual(answer.get('decision'),'stories.asr_confirmation')
+            self.assertNotEqual(answer.get('action'),'story')
+        d.clear();partial=d.route('tia hallowe story',0,input_mode='asr_final')
+        self.assertEqual(partial.get('decision'),'stories.asr_confirmation')
+        self.assertEqual(partial.get('proposed_holiday'),'halloween')
+        d.clear();first=d.route('tell me a creesman story',0,input_mode='asr_final')
+        self.assertEqual(first.get('decision'),'stories.asr_confirmation')
+        damaged=d.route('yes the',1,input_mode='asr_final')
+        self.assertEqual(damaged.get('decision'),'fallback.unclear')
+        self.assertEqual(d.state.get('topic'),'story_confirm')
+        confirmed=d.route('yes',2,input_mode='asr_final')
+        self.assertEqual(confirmed.get('action'),'story')
+        self.assertIn(confirmed.get('story_id'),[row['story_id'] for row in d.catalog])
+
+    def test_26_acoustic_continue_blocks_ordinary_words(self):
+        from bargein import acoustic_continue_blocked
+        for raw in ('contain','content','country','can you','cannot'):
+            self.assertTrue(acoustic_continue_blocked(raw))
+        for raw in ('cantiu','conini','contenu','containue'):
+            self.assertFalse(acoustic_continue_blocked(raw))
+        class FakeEngine:
+            def score_phrase(self, phrase):
+                values={'continue':-1.21875,'stop':-3.5,'good bye':-3.357143,'bye bye':-4.625,'yes':-3.75,'no':-2.625}
+                return (values[phrase]*len(phrase.replace(' ','')),0,0)
+        events=[];resumed=[]
+        runtime=object.__new__(HolidayRuntime)
+        runtime.paused_bookmark={'play':{},'position':{}}
+        runtime.engine=FakeEngine()
+        runtime.emit=lambda *a,**k:events.append((a,k))
+        runtime._resume_playback=lambda g:resumed.append(g) or True
+        self.assertFalse(runtime._acoustic_continue(9,'contain',{'decision':'fallback.unclear'}))
+        self.assertEqual(resumed,[])
+        self.assertEqual(events[-1][1].get('reason'),'ordinary_word_guard')
+        self.assertTrue(runtime._acoustic_continue(9,'cantiu',{'decision':'fallback.unclear'}))
+        self.assertEqual(resumed,[9])
+
+    def test_27_acoustic_intent_rescue_is_bounded(self):
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',rng=random.Random(36))
+        class FakeEngine:
+            def score_phrase(self,phrase):
+                values={'weather today':-1.02,'what day is it':-2.66,'tell me about whales':-4.6,'play a game':-0.25}
+                return (values.get(phrase,-10.0)*len(phrase.replace(' ','')),0,0)
+        engine=FakeEngine()
+        d.clear();rescued=d.acoustic_answer(engine,'was the wedd light to day')
+        self.assertEqual(rescued.get('decision'),'everyday.weather')
+        self.assertEqual(rescued['acoustic_intent_rescue']['best'],'everyday.weather')
+        self.assertGreaterEqual(rescued['acoustic_intent_rescue']['score'],-1.35)
+        for raw in ('play again','play music','contain','play view it forty six'):
+            d.clear();self.assertIsNone(d.acoustic_answer(engine,raw))
+        d.clear();d.state['topic']='story_confirm'
+        self.assertIsNone(d.acoustic_answer(engine,'was the wedd light to day'))
+
+    def test_28_real_acoustic_intent_rescue_and_negative(self):
+        root=ROOT/'output/asr-captures/04bb87abb72444528d529c5a7c310d2c'
+        positive=root/'utterance_0014_generation_4.wav';negative=root/'utterance_0021_generation_4.wav'
+        if not positive.is_file() or not negative.is_file():self.skipTest('16:28 ASR samples are not installed')
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',rng=random.Random(37))
+        text,_=self.engine.asr(read_wav(positive))
+        self.assertEqual(d.route(text,input_mode='asr_final').get('decision'),'fallback.unclear')
+        rescued=d.acoustic_answer(self.engine,text)
+        self.assertIsNotNone(rescued)
+        self.assertEqual(rescued.get('decision'),'everyday.weather')
+        self.assertGreaterEqual(rescued['acoustic_intent_rescue']['score'],-1.35)
+        text,_=self.engine.asr(read_wav(negative))
+        d.clear();self.assertIsNone(d.acoustic_answer(self.engine,text))
+
+    def test_29_holiday_music_request_is_playable(self):
+        d=HolidayDialogue(ROOT.parent/'production_library/user-test-011',holiday='christmas')
+        for raw in ('play christmas music','play some christmas music'):
+            d.clear();answer=d.route(raw,input_mode='asr_final')
+            self.assertEqual(answer.get('action'),'music')
+            self.assertEqual(answer.get('decision'),'music.holiday_request')
+            self.assertEqual(answer.get('music_id'),'M001')
+
     def test_16_single_overlay_package_is_independently_usable(self):
         import zipfile
         for holiday in ['christmas','halloween']:

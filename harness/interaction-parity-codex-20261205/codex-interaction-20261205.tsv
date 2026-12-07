@@ -1,0 +1,22 @@
+P01	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P02	fallback.knowledge	1	0	I do not know that yet. We can try a holiday question.
+P03	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P04	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P05	fallback.knowledge	1	0	I do not know that yet. We can try a holiday question.
+P06	expansion.halloween.qa.hwd-q04-pumpkin-lantern	1	0	Long ago, people in Ireland carved turnips and put a light inside. When people moved to North America, pumpkins were easier to find. Now many people carve a pumpkin instead.
+P07	expansion.christmas.game.CH-G2	1	0	Here is a winter riddle. I am white and light. I fall from the sky when it is cold. You can catch me on your mitten. What am I?
+P08	expansion.christmas.game.CH-G2	1	0	Rain falls too, but rain is wet. This one is soft and white, and it stays on your mitten for a moment.
+P09	expansion.christmas.game.CH-G2	1	0	Rain falls too, but rain is wet. This one is soft and white, and it stays on your mitten for a moment.
+P10	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P11	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P12	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P13	media.number_confirmation	1	0	The Tortoise and the Hare|Please say yes or no.
+P14	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P15	confirmation.declined	1	0	Okay.
+P16	expansion.halloween.qa.hwd-q10-owls	1	0	Owls appear in many Halloween pictures. An owl is a bird that hunts at night. Its hoot is a call, not a scary spell.
+P17	expansion.christmas.qa.CH-Q01	1	0	Christmas Day is on December twenty-fifth. Many families also celebrate on Christmas Eve, the day before. The date is the same each year.
+P18	fallback.unclear	1	0	Sorry, I missed that. Could you say it again?
+P19	light.command	6	0	
+P20	playback	0	-	-
+N02	media.number_out_of_range	1	0	That is outside my small library. You can choose a story instead.
+N03	media.number_out_of_range	1	0	That is outside my small library. You can choose a story instead.

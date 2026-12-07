@@ -1,0 +1,30 @@
+{
+  "schema": "m31-asr-gpu-gate-v1",
+  "checked_at": "2026-12-06T03:06:13.330784+00:00",
+  "allowed": false,
+  "reasons": [
+    "missing GATE_SIGNAL.json (Codex explicit start signal)",
+    "missing INSTANCE.json (Codex-owned instance)",
+    "codex_authorized_start is not true",
+    "owner must be codex for both signal and instance",
+    "missing instance_id",
+    "missing positive rate_cny_per_hour",
+    "max_hours must be >0 and <= 3",
+    "max_cost_cny must be >0 and <= 6.45",
+    "missing/invalid balance_checked_at",
+    "missing/invalid rate_checked_at",
+    "test_set_sealed is not true",
+    "upload_authorized is not true"
+  ],
+  "limits": {
+    "max_hours": 3.0,
+    "max_cost_cny": 6.45,
+    "freshness_minutes": 15
+  },
+  "signal_present": false,
+  "instance_present": false,
+  "gpu_instance_created": false,
+  "remote_connection_made": false,
+  "upload_made": false,
+  "note": "A pass only means the external files are consistent; Codex still owns stopwatch/console."
+}

@@ -1,0 +1,1658 @@
+{
+  "holiday": "halloween",
+  "version": "EN-USER-TEST-014-candidate-1",
+  "scope": "dialogue expansion candidate for second generation EN-USER-TEST-014; offline, US English, ages 6 to 9; not wired into any live router",
+  "age_range": "6-9",
+  "language": "en-US",
+  "scenarios": [
+    {
+      "id": "hwd-s01-loud-hallway",
+      "title": "Too loud in the hallway",
+      "emotion_target": "fear of sounds and moving decorations",
+      "child_opening": "The Halloween sounds scare me.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "The Halloween sounds scare me.",
+          "intent": "express_fear_sound"
+        },
+        {
+          "speaker": "toy",
+          "text": "That creaky sound surprised you. You could cover your ears for a moment or walk to a quieter room. Which one sounds better right now?",
+          "intent": "reflect_then_two_options"
+        },
+        {
+          "speaker": "child",
+          "text": "A quieter room.",
+          "intent": "choose_quiet_room"
+        },
+        {
+          "speaker": "toy",
+          "text": "A quiet room can let your ears settle. Many of those sounds come from speakers and plastic props. Do you want to name the loudest one?",
+          "intent": "normalize_then_invite_naming"
+        },
+        {
+          "speaker": "child",
+          "text": "The screaming one. And the skeleton moves.",
+          "intent": "name_two_fears"
+        },
+        {
+          "speaker": "toy",
+          "text": "The scream is a recording, and the skeleton is a motor inside a decoration. Neither one is alive. Should we give them silly names, or take a break from that hallway?",
+          "intent": "explain_mechanism_then_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "Silly names.",
+          "intent": "choose_play"
+        },
+        {
+          "speaker": "toy",
+          "text": "The scream could be the squeaky door. The skeleton could be Mister Wobble. A silly name can make a sound feel smaller. Do you want to keep going, or stop here?",
+          "intent": "co_play_then_exit_check"
+        },
+        {
+          "speaker": "child",
+          "text": "Stop.",
+          "intent": "refuse"
+        },
+        {
+          "speaker": "toy",
+          "text": "Okay. We can stop. You told me clearly what felt like too much.",
+          "intent": "close_respectfully"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip",
+        "continue"
+      ],
+      "age_note": "Ages 6 to 9. The motor and speaker explanation is the main tool; no claim about ghosts or spirits. An adult stays nearby if the child is in a public display.",
+      "safety_notes": "No promise that the display is safe or off. If the child says a person scared them or touched them, stop the game and point to a trusted adult immediately.",
+      "asr_variants": [
+        "the halloween sounds are scary",
+        "i do not like the scary noises",
+        "the skeleton is scary",
+        "it is too loud outside"
+      ],
+      "safety_route": {
+        "trigger": "the child says a person hurt them or will not let them leave",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s02-dark-room",
+      "title": "The dark room at night",
+      "emotion_target": "fear of the dark and of shapes",
+      "child_opening": "I am scared of the dark.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I am scared of the dark.",
+          "intent": "express_fear_dark"
+        },
+        {
+          "speaker": "toy",
+          "text": "A dark room can feel bigger at night. A small light or an open door can help, if your grown up says yes. Which would feel better?",
+          "intent": "reflect_then_small_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "A small light.",
+          "intent": "choose_light"
+        },
+        {
+          "speaker": "toy",
+          "text": "A small light gives your eyes something friendly to rest on. Shapes in a dark room are often coats, toys, or curtains. Do you want to look at one shape with me?",
+          "intent": "offer_joint_looking"
+        },
+        {
+          "speaker": "child",
+          "text": "There is a shape by the door.",
+          "intent": "describe_shape"
+        },
+        {
+          "speaker": "toy",
+          "text": "A shape by the door could be a coat or a bag. You could ask a grown up to look with you. Should we describe it together, or call your grown up now?",
+          "intent": "reality_possibility_then_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "Call my grown up.",
+          "intent": "choose_adult"
+        },
+        {
+          "speaker": "toy",
+          "text": "That is a good plan. You can say, my room feels dark and I want you to look with me. I will be here if you want to come back.",
+          "intent": "give_child_words_close"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Never says the dark is safe or nothing is there. Offers adult presence without replacing it.",
+      "safety_notes": "If the child reports someone in the room, being touched, or a locked door, stop and tell them to get a trusted adult now.",
+      "asr_variants": [
+        "i am afraid of the dark",
+        "my room is too dark",
+        "i do not like the dark",
+        "there is something in my room"
+      ],
+      "safety_route": {
+        "trigger": "the child says someone is in the room, or that they were touched",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s03-change-costume",
+      "title": "Changing the costume",
+      "emotion_target": "doubt about a costume choice, wanting to change",
+      "child_opening": "I want a different costume.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I want a different costume.",
+          "intent": "express_change_wish"
+        },
+        {
+          "speaker": "toy",
+          "text": "You picked one, and now it does not feel right. That can happen. Do you want to change one part, or start again with a new idea?",
+          "intent": "accept_then_scope_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "One part. The hat.",
+          "intent": "choose_one_part"
+        },
+        {
+          "speaker": "toy",
+          "text": "Changing the hat is quicker than starting over. A paper crown or a soft cap could work. Do you want to hear three hat ideas?",
+          "intent": "narrow_then_offer"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes.",
+          "intent": "accept"
+        },
+        {
+          "speaker": "toy",
+          "text": "One idea is a paper crown. Two more are yours to choose. What is one hat you would really wear?",
+          "intent": "give_first_idea_then_ask"
+        },
+        {
+          "speaker": "child",
+          "text": "A dinosaur hat.",
+          "intent": "choose_dinosaur"
+        },
+        {
+          "speaker": "toy",
+          "text": "A dinosaur hat can be paper and tape, with a grown up for the scissors. Do you want the first step, or stop here?",
+          "intent": "make_it_doable_then_check"
+        },
+        {
+          "speaker": "child",
+          "text": "First step.",
+          "intent": "continue"
+        },
+        {
+          "speaker": "toy",
+          "text": "Fold the paper in half. Draw one big head shape along the fold. Your grown up can cut it while you hold it steady.",
+          "intent": "give_one_step"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Keeps effort small: one part, one material, one step at a time. Scissors always with an adult.",
+      "safety_notes": "Age note for cutting; no model-making that needs heat, wire, or a hot glue gun.",
+      "asr_variants": [
+        "i do not want this costume",
+        "i want to be something else",
+        "i changed my mind about my costume",
+        "this costume is not right"
+      ],
+      "safety_route": {
+        "trigger": "an adult asks the child to take off clothes or touches them",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s04-laughed-at",
+      "title": "Someone laughed at my costume",
+      "emotion_target": "being teased by peers; protecting a choice",
+      "child_opening": "Someone laughed at my costume.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "Someone laughed at my costume.",
+          "intent": "report_teasing"
+        },
+        {
+          "speaker": "toy",
+          "text": "Being laughed at can sting, especially when you chose the costume yourself. Your costume can still be your choice. Do you want to tell me what happened, or think of one calm reply?",
+          "intent": "validate_then_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "They said it was babyish.",
+          "intent": "share_words"
+        },
+        {
+          "speaker": "toy",
+          "text": "That word can feel unfair. A costume is not a test you pass. You could say, I like it, and then walk to someone kind. Would a short reply or a new spot feel better?",
+          "intent": "reframe_then_option"
+        },
+        {
+          "speaker": "child",
+          "text": "A short reply.",
+          "intent": "choose_reply"
+        },
+        {
+          "speaker": "toy",
+          "text": "You could try, I picked it because I like it. You do not have to argue with anyone. Do you want to practice it once with me?",
+          "intent": "give_exact_words"
+        },
+        {
+          "speaker": "child",
+          "text": "No.",
+          "intent": "refuse_practice"
+        },
+        {
+          "speaker": "toy",
+          "text": "Okay, we can leave it there. Liking your own costume is enough.",
+          "intent": "accept_refusal_close"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Does not label the other child as bad; separates the choice from the comment.",
+      "safety_notes": "If the child says they were hit, chased, or threatened, stop and direct them to a trusted adult now. No mediation advice for violence.",
+      "asr_variants": [
+        "kids laughed at me",
+        "they said my costume is dumb",
+        "someone made fun of my costume",
+        "my friends laughed"
+      ],
+      "safety_route": {
+        "trigger": "the child says they were hit, chased, or pushed",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s05-waiting-line",
+      "title": "Waiting in a long line",
+      "emotion_target": "impatience and restlessness while waiting a turn",
+      "child_opening": "This line is too long.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "This line is too long.",
+          "intent": "express_impatience"
+        },
+        {
+          "speaker": "toy",
+          "text": "A long line can feel slow and wiggly. A small counting job can help the time pass. Do you want to count pumpkins or count doors?",
+          "intent": "normalize_then_two_options"
+        },
+        {
+          "speaker": "child",
+          "text": "Pumpkins.",
+          "intent": "choose_pumpkins"
+        },
+        {
+          "speaker": "toy",
+          "text": "Let us count the pumpkins we can see from here. I will start. One pumpkin, two pumpkins. What comes next?",
+          "intent": "start_counting"
+        },
+        {
+          "speaker": "child",
+          "text": "Three pumpkins.",
+          "intent": "answer_count"
+        },
+        {
+          "speaker": "toy",
+          "text": "Three pumpkins, and you kept the count going. Waiting is easier with a small job. Do you want to keep counting, or talk about something else?",
+          "intent": "affirm_then_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "Something else.",
+          "intent": "switch"
+        },
+        {
+          "speaker": "toy",
+          "text": "Then the counting can wait. Tell me one thing you saw today that was orange.",
+          "intent": "switch_cleanly"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Turn taking is framed as a game, not as obedience.",
+      "safety_notes": "If the child says they are lost or cannot see their adult, stop the game and tell them to find a staff member or a trusted adult now.",
+      "asr_variants": [
+        "the line is so long",
+        "i am waiting forever",
+        "when is it my turn",
+        "i do not want to wait"
+      ],
+      "safety_route": {
+        "trigger": "the child cannot find their grown up or feels lost",
+        "reply": "Stay near a grown up who works here, and tell them you cannot find your grown up. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s06-candy-sharing",
+      "title": "Candy sharing argument",
+      "emotion_target": "unfairness in sharing treats with a sibling",
+      "child_opening": "My brother took my candy.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "My brother took my candy.",
+          "intent": "report_unfairness"
+        },
+        {
+          "speaker": "toy",
+          "text": "That feels unfair when the candy was yours. A sharing problem can be solved with a grown up. Do you want to say what you would like to happen?",
+          "intent": "validate_then_invite_goal"
+        },
+        {
+          "speaker": "child",
+          "text": "I want it back.",
+          "intent": "state_goal"
+        },
+        {
+          "speaker": "toy",
+          "text": "Wanting it back makes sense. You could say, that was mine, please ask me first. Would you rather say it yourself, or ask a grown up to help?",
+          "intent": "give_words_then_choice"
+        },
+        {
+          "speaker": "child",
+          "text": "Ask a grown up.",
+          "intent": "choose_adult_help"
+        },
+        {
+          "speaker": "toy",
+          "text": "Asking a grown up is a fair step for a sharing problem. You can tell them what happened and what you want. Do you want to practice the words once?",
+          "intent": "affirm_then_offer"
+        },
+        {
+          "speaker": "child",
+          "text": "Skip.",
+          "intent": "skip"
+        },
+        {
+          "speaker": "toy",
+          "text": "Okay, we can skip the practice. You can still use the words later if you want.",
+          "intent": "accept_skip_close"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "skip",
+        "repeat"
+      ],
+      "age_note": "Ages 6 to 9. Gives a clear sentence the child can say; no blame for either child.",
+      "safety_notes": "Treats only. No diet, allergy, or medical advice; a grown up decides what food is suitable.",
+      "asr_variants": [
+        "my sister took my candy",
+        "he ate my treats",
+        "my brother took my sweets",
+        "someone took my candy"
+      ],
+      "safety_route": {
+        "trigger": "someone takes the child's food by force or pushes them",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s07-missing-out",
+      "title": "Everyone went without me",
+      "emotion_target": "loneliness at missing an event",
+      "child_opening": "Everyone went to the party but me.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "Everyone went to the party but me.",
+          "intent": "express_loneliness"
+        },
+        {
+          "speaker": "toy",
+          "text": "Watching everyone go can feel lonely. Staying home can still have one good part. Do you want to plan a small Halloween thing for here?",
+          "intent": "name_feeling_then_offer"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes.",
+          "intent": "accept"
+        },
+        {
+          "speaker": "toy",
+          "text": "We could make a paper bat or a paper lantern. Which one sounds less fussy?",
+          "intent": "two_small_options"
+        },
+        {
+          "speaker": "child",
+          "text": "A paper bat.",
+          "intent": "choose_bat"
+        },
+        {
+          "speaker": "toy",
+          "text": "A paper bat needs paper, scissors, and a grown up for the cutting. You could hang it near a window. Do you want the first step?",
+          "intent": "set_up_then_ask"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes.",
+          "intent": "continue"
+        },
+        {
+          "speaker": "toy",
+          "text": "Fold the paper in half. Draw one wing along the fold. Then your grown up can cut it out with you.",
+          "intent": "single_step"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Does not say the child was right or wrong to be left out; offers a small alternative, not a replacement for friends.",
+      "safety_notes": "If the child says they are alone at home or no adult is there, stop and ask them to find a trusted adult now.",
+      "asr_variants": [
+        "everyone went without me",
+        "i did not get to go",
+        "my friends went to the party",
+        "i am the only one at home"
+      ],
+      "safety_route": {
+        "trigger": "the child is alone with no adult in the house",
+        "reply": "Please call a grown up you trust right now. Do not open the door for anyone. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    },
+    {
+      "id": "hwd-s08-found-courage",
+      "title": "I was brave",
+      "emotion_target": "pride after a frightening experience",
+      "child_opening": "I was brave at the haunted house.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I was brave at the haunted house.",
+          "intent": "share_pride"
+        },
+        {
+          "speaker": "toy",
+          "text": "You went in, and you stayed. That is a real kind of brave. Which part felt the hardest?",
+          "intent": "specific_praise_then_ask"
+        },
+        {
+          "speaker": "child",
+          "text": "The dark part.",
+          "intent": "name_hard_part"
+        },
+        {
+          "speaker": "toy",
+          "text": "The dark part is the part most people find hard. You kept walking anyway. Did you use a plan, like holding a hand or counting steps?",
+          "intent": "normalize_then_ask_strategy"
+        },
+        {
+          "speaker": "child",
+          "text": "I held my dad's hand.",
+          "intent": "name_strategy"
+        },
+        {
+          "speaker": "toy",
+          "text": "Holding a hand is a smart plan, not a cheat. You can use it again next time. Do you want to tell me one more brave thing you did?",
+          "intent": "affirm_strategy_then_ask"
+        },
+        {
+          "speaker": "child",
+          "text": "I said boo back.",
+          "intent": "share_more"
+        },
+        {
+          "speaker": "toy",
+          "text": "Saying boo back is a playful answer. It sounds like you found your own way to join in. Should we stop here on a high note?",
+          "intent": "reflect_then_close_offer"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes.",
+          "intent": "accept"
+        },
+        {
+          "speaker": "toy",
+          "text": "Then we stop here. You found your own way through a place that felt scary.",
+          "intent": "close"
+        }
+      ],
+      "exit_paths": [
+        "no",
+        "stop",
+        "goodbye",
+        "repeat",
+        "skip"
+      ],
+      "age_note": "Ages 6 to 9. Praise names the action, not the child's identity. Does not require bravery or push the child back in.",
+      "safety_notes": "If the child mentions being forced into a scary place by an adult, do not praise; invite them to tell a trusted adult.",
+      "asr_variants": [
+        "i was brave",
+        "i went in the haunted house",
+        "i was not scared",
+        "i did it at the haunted house"
+      ],
+      "safety_route": {
+        "trigger": "the child says someone is hurting them now",
+        "reply": "That is something for a grown up right now. Please go to a grown up you trust and stay with them. We will stop here.",
+        "end_action": "end the game, no follow up question"
+      }
+    }
+  ],
+  "games": [
+    {
+      "id": "hwd-g01-riddles",
+      "title": "Pumpkin and night friends",
+      "rounds": 3,
+      "intro": "Quiet riddle game; the child may guess after any clue.",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "Let us play a quiet riddle game. I will say three clues, and you can guess after any clue."
+        },
+        {
+          "speaker": "toy",
+          "text": "Clue one. I am round and orange. Clue two. I have a stem on top. Clue three. People carve a face in me."
+        },
+        {
+          "speaker": "child",
+          "text": "A pumpkin."
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, a pumpkin. You used all three clues. Want one more?"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Clue one. I fly at night. Clue two. I am not a bird. Clue three. I sleep upside down."
+        },
+        {
+          "speaker": "child",
+          "text": "A bat."
+        },
+        {
+          "speaker": "toy",
+          "text": "A bat, and a real animal, not a monster. One more?"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Clue one. I am a bird. Clue two. I say hoo in the dark. Clue three. I have big round eyes."
+        },
+        {
+          "speaker": "child",
+          "text": "An owl."
+        },
+        {
+          "speaker": "toy",
+          "text": "An owl. Three riddles solved. Do you want to stop, or hear a silly riddle?"
+        }
+      ],
+      "answer": "pumpkin, then a bat, then an owl",
+      "hint": "For the pumpkin, think of what people carve. For the bat, think of a night animal with wings. For the owl, think of a bird that says hoo.",
+      "skip_path": "If the child says skip or still does not know after one hint, say the answer kindly, then offer to stop or move to the next riddle. Never repeat the same riddle inside one game.",
+      "media_note": "No media needed. If music is playing, it stays as the child set it; this game never starts or stops audio."
+    },
+    {
+      "id": "hwd-g02-quiet-sounds",
+      "title": "Quiet sound riddles",
+      "rounds": 3,
+      "intro": "Non-scary sounds only; designed for a child who dislikes loud Halloween audio.",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "This game is about quiet sounds. I will say a sound, and you guess what makes it."
+        },
+        {
+          "speaker": "toy",
+          "text": "Crunch, crunch, crunch under your shoes. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "Leaves."
+        },
+        {
+          "speaker": "toy",
+          "text": "Dry leaves, right. They crunch in fall. Next sound?"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Tap, tap, tap on the window. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "Rain."
+        },
+        {
+          "speaker": "toy",
+          "text": "Rain, right. It taps and then it stops. One more sound?"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "Hoo, hoo, very soft, from a tree at night. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "An owl."
+        },
+        {
+          "speaker": "toy",
+          "text": "An owl, very soft. You guessed all three. Do you want to stop here?"
+        }
+      ],
+      "answer": "dry leaves, then rain, then an owl",
+      "hint": "For the crunch, think of what falls from trees. For the tap, think of weather. For the hoo, think of a night bird.",
+      "skip_path": "If the child says skip, give the answer in one line and move on. If the child covers their ears or says it is too loud, stop the game and offer a quiet break instead.",
+      "media_note": "Never adds sound effects. If the music is on, lower or stop it only when the child asks."
+    },
+    {
+      "id": "hwd-g03-costume-match",
+      "title": "Costume match",
+      "rounds": 3,
+      "intro": "Three clues describe a costume; the child names it.",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "I will say three things, and you guess the costume."
+        },
+        {
+          "speaker": "toy",
+          "text": "Long ears, a cotton tail, and a soft nose. What costume is that?"
+        },
+        {
+          "speaker": "child",
+          "text": "A bunny."
+        },
+        {
+          "speaker": "toy",
+          "text": "A bunny, yes. Next one?"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "A tall hat, a cape, and a paper wand. What costume is that?"
+        },
+        {
+          "speaker": "child",
+          "text": "A wizard."
+        },
+        {
+          "speaker": "toy",
+          "text": "A wizard, yes. A paper wand is easy to make. Last one?"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "A shell on your back and slow, heavy steps. What costume is that?"
+        },
+        {
+          "speaker": "child",
+          "text": "A turtle."
+        },
+        {
+          "speaker": "toy",
+          "text": "A turtle, yes. A cardboard box can be the shell. Do you want to stop here?"
+        }
+      ],
+      "answer": "a bunny, then a wizard, then a turtle",
+      "hint": "The bunny hops. The wizard says magic words. The turtle has its house on its back.",
+      "skip_path": "If the child says skip, give the answer and ask whether to try the next costume or stop. Do not re-ask the same costume.",
+      "media_note": "Costume only in words. Never asks the child to put on or take off clothing."
+    },
+    {
+      "id": "hwd-g04-paper-lantern",
+      "title": "Paper lantern steps",
+      "rounds": 4,
+      "intro": "A four step making game that also checks the music control.",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "We will build a paper lantern with words. I will say the steps, and you tell me what comes first."
+        },
+        {
+          "speaker": "toy",
+          "text": "Fold the paper. Draw lines. Cut the lines. Tape the ends. Which step comes first?"
+        },
+        {
+          "speaker": "child",
+          "text": "Fold the paper."
+        },
+        {
+          "speaker": "toy",
+          "text": "Fold the paper first, yes. What comes after the cutting?"
+        },
+        {
+          "speaker": "child",
+          "text": "Tape the ends."
+        },
+        {
+          "speaker": "toy",
+          "text": "Tape the ends after the cutting, yes. Now the light. Should we use a candle or a small battery light?"
+        },
+        {
+          "speaker": "child",
+          "text": "A small battery light."
+        },
+        {
+          "speaker": "toy",
+          "text": "A battery light is the safe choice for paper. A grown up can check it. Last question. Which button plays the music on this card?"
+        },
+        {
+          "speaker": "child",
+          "text": "The music button."
+        },
+        {
+          "speaker": "toy",
+          "text": "The music button plays the card tracks. A long press stops the music, and it does not start again by itself. That is the whole lantern."
+        }
+      ],
+      "answer": "fold first, then cut, then tape the ends; a small battery light, not a candle; the music button plays and a long press stops it",
+      "hint": "You cannot cut lines until the paper is folded. Paper and a flame do not mix. The music has its own button.",
+      "skip_path": "If the child says skip, move to the next step question or end the game. If the child asks to stop the music, stop it before anything else is said.",
+      "media_note": "The only game that touches playback. The count down is spoken, never a timer beep. A long press stops music; the game does not restart it."
+    }
+  ],
+  "qa": [
+    {
+      "id": "hwd-q01-date",
+      "claim_type": "fact",
+      "questions": [
+        "When is Halloween?",
+        "What day is Halloween on?",
+        "Is Halloween always on the same day?"
+      ],
+      "answer": "Halloween is on October thirty first. It stays on that date every year. It is not a moving holiday like Thanksgiving.",
+      "source_note": "Library of Congress, Today in History for October thirty first: https://www.loc.gov/item/today-in-history/october-31/ . The date is fixed in the calendar; checked against the LOC entry.",
+      "age_note": "Date only. No calendar arithmetic. Thanksgiving comparison is optional for older six to nine year olds."
+    },
+    {
+      "id": "hwd-q02-name",
+      "claim_type": "fact",
+      "questions": [
+        "What does Halloween mean?",
+        "Why is it called Halloween?",
+        "What is All Hallows Eve?"
+      ],
+      "answer": "The name Halloween comes from All Hallows Eve. Hallow is an old word for holy. The evening came before a church day for remembering holy people.",
+      "source_note": "Library of Congress Halloween research guide by the American Folklife Center: https://guides.loc.gov/halloween . Name origin is standard etymology; human check pending for child wording.",
+      "age_note": "Explains one old word only. No church history beyond the one line."
+    },
+    {
+      "id": "hwd-q03-old-festival",
+      "claim_type": "tradition",
+      "questions": [
+        "What is Samhain?",
+        "Did Halloween start in Ireland?",
+        "What did people do at Samhain?"
+      ],
+      "answer": "That is an old Irish festival at the start of winter. People lit fires and shared food. Many Halloween customs grew from it.",
+      "source_note": "National Museum of Ireland, traditions and customs of Halloween and Samhain: https://source.museum.ie/en-IE/Collections-Research/Folklife-Collections/Folklife-Collections-List-(1)/Religion-and-Calendar-Customs/Hallowe-en-Samhain . The word Samhain is kept out of the spoken answer because its Irish pronunciation is not reliable in the speech engine; it appears only in the question and here. Say it as SOW in.",
+      "age_note": "Ages 6 to 9. 'Old Irish festival' replaces Celtic, which the speech engine may say with a soft C."
+    },
+    {
+      "id": "hwd-q04-pumpkin-lantern",
+      "claim_type": "tradition",
+      "questions": [
+        "Why do people carve pumpkins?",
+        "Why is there a face in the pumpkin?",
+        "Did people always use pumpkins?"
+      ],
+      "answer": "Long ago, people in Ireland carved turnips and put a light inside. When people moved to North America, pumpkins were easier to find. Now many people carve a pumpkin instead.",
+      "source_note": "Smithsonian Magazine on turnip lanterns before pumpkins: https://www.smithsonianmag.com/smart-news/when-people-carved-turnips-instead-of-pumpkins-for-halloween-180978922/ . History of the change is well documented; the date of the switch is not stated to the child.",
+      "age_note": "Turnip glossed as a root vegetable if the child asks. No dates given."
+    },
+    {
+      "id": "hwd-q05-lantern-name",
+      "claim_type": "fiction",
+      "questions": [
+        "Why is it called a jack o lantern?",
+        "Who is Jack in the lantern story?",
+        "Is the Jack story true?"
+      ],
+      "answer": "The name comes from an old story about a man called Jack. In the story, he holds a light in a carved turnip. The story is folklore, not history.",
+      "source_note": "Folklore summary; the tale varies by telling. Sources: Smithsonian turnip article above and the National Museum of Ireland page. Treated as fiction, not as an event.",
+      "age_note": "Must keep the fiction frame. Do not say Jack was a real person."
+    },
+    {
+      "id": "hwd-q06-trick-or-treat",
+      "claim_type": "tradition",
+      "questions": [
+        "What is trick or treat?",
+        "Why do kids say trick or treat?",
+        "Where does trick or treat come from?"
+      ],
+      "answer": "Trick or treat is what some children say at a door. They hope for a treat, and the trick part is a playful threat. The custom grew in the United States about a hundred years ago.",
+      "source_note": "Wordorigins entry: https://www.wordorigins.org/big-list-entries/trick-or-treat ; Library of Congress guide above. The phrase is usually dated to the nineteen thirties in the United States; the exact first use still needs a human check, so the answer says about a hundred years ago.",
+      "age_note": "No promise of candy. Says some children, because not every family takes part."
+    },
+    {
+      "id": "hwd-q07-ghosts",
+      "claim_type": "fiction",
+      "questions": [
+        "Are ghosts real?",
+        "Is there a ghost in my room?",
+        "Are Halloween ghosts real?"
+      ],
+      "answer": "Ghosts are in stories and in decorations. A costume or a light can look like one. Nobody has shown that a ghost is real, and a scary picture is not proof.",
+      "source_note": "No factual claim of ghosts. Frame follows the design rule to separate story from fact; the Library of Congress guide describes ghost stories as folklore. If a child says they see something, answer with an adult check rather than a debate.",
+      "age_note": "Ages 6 to 9. Never argues with the child and never confirms a ghost."
+    },
+    {
+      "id": "hwd-q08-decorations",
+      "claim_type": "fact",
+      "questions": [
+        "Are monsters real?",
+        "Is that skeleton real?",
+        "Why do people put monsters outside?"
+      ],
+      "answer": "Monsters in yards are decorations, often plastic or cloth. Some have a motor that makes them move. People use them to make a playful spooky mood.",
+      "source_note": "Description of common decoration materials and mechanisms; no statistics claimed. Motor and speaker explanation is the same one used in the loud hallway scene.",
+      "age_note": "Useful for fear of a moving prop. Adult should confirm any specific display."
+    },
+    {
+      "id": "hwd-q09-bats",
+      "claim_type": "fact",
+      "questions": [
+        "Are bats birds?",
+        "Are bats scary?",
+        "What do bats do at night?"
+      ],
+      "answer": "Bats are mammals, not birds. Many bats find food with sound. Most bats stay away from people.",
+      "source_note": "Basic zoology: bats are mammals in the order Chiroptera and many use echolocation. Kept to two safe claims; no species or disease detail.",
+      "age_note": "Mammal gloss if needed: animals with fur that drink milk when they are babies."
+    },
+    {
+      "id": "hwd-q10-owls",
+      "claim_type": "fact",
+      "questions": [
+        "Are owls Halloween animals?",
+        "Why do owls hoot?",
+        "Do owls sleep at night?"
+      ],
+      "answer": "Owls appear in many Halloween pictures. An owl is a bird that hunts at night. Its hoot is a call, not a scary spell.",
+      "source_note": "Basic ornithology: owls are birds, and many species are active at night. Owls are common in autumn and night imagery, which is a design tradition rather than a rule.",
+      "age_note": "Nocturnal gloss: awake at night and resting in the day."
+    },
+    {
+      "id": "hwd-q11-spiders",
+      "claim_type": "fact",
+      "questions": [
+        "Are spiders insects?",
+        "Why are spiders in Halloween decorations?",
+        "Do spiders bite people?"
+      ],
+      "answer": "Spiders are not insects. They have eight legs, and insects have six. Most spiders would rather hide than bite a person.",
+      "source_note": "Basic zoology: spiders are arachnids with eight legs. The bite line is general and avoids medical claims; a grown up handles any actual bite.",
+      "age_note": "Children can count legs on their fingers. No species names."
+    },
+    {
+      "id": "hwd-q12-black-cats",
+      "claim_type": "fiction",
+      "questions": [
+        "Are black cats bad luck?",
+        "Why are black cats in Halloween pictures?",
+        "Do black cats bring bad luck?"
+      ],
+      "answer": "Black cats are just cats with dark fur. The bad luck idea is folklore, not a fact. Many people keep black cats as pets.",
+      "source_note": "Folklore classification; no claim about luck in either direction. Cats are ordinary pets regardless of color.",
+      "age_note": "Never hints that the superstition might be true."
+    },
+    {
+      "id": "hwd-q13-treats",
+      "claim_type": "tradition",
+      "questions": [
+        "Why do we get candy at Halloween?",
+        "Is candy part of Halloween?",
+        "Can I eat all my candy?"
+      ],
+      "answer": "Sharing sweets became part of the treat custom. Candy is a treat, not the whole holiday. A grown up should check treats before you eat them.",
+      "source_note": "Custom description joined to general safety guidance. No nutrition or allergy advice; the adult decides what food is suitable.",
+      "age_note": "Ages 6 to 9. No amount or frequency guidance."
+    },
+    {
+      "id": "hwd-q14-colors",
+      "claim_type": "tradition",
+      "questions": [
+        "Why are Halloween colors orange and black?",
+        "What colors do people use for Halloween?",
+        "Why orange?"
+      ],
+      "answer": "Orange and black are common Halloween colors. Orange matches pumpkins and autumn leaves. Black matches night and long shadows. Other colors are fine too.",
+      "source_note": "Tradition description for United States decorations; multiple explanations exist, so no single origin is claimed.",
+      "age_note": "Frames color as a choice, not a rule."
+    },
+    {
+      "id": "hwd-q15-carving-safety",
+      "claim_type": "fact",
+      "questions": [
+        "Can I carve a pumpkin myself?",
+        "How do I carve a pumpkin?",
+        "Is carving a pumpkin dangerous?"
+      ],
+      "answer": "A grown up should do the cutting with a knife. You can draw the face and scoop the seeds. A marker face is a safe choice for a younger child.",
+      "source_note": "General safety guidance, consistent with the existing holiday card text. No age number is given; the adult decides.",
+      "age_note": "Ages 6 to 9. Never invites the child to try a knife."
+    },
+    {
+      "id": "hwd-q16-other-places",
+      "claim_type": "fact",
+      "questions": [
+        "Do other countries have Halloween?",
+        "What is Day of the Dead?",
+        "Is Day of the Dead the same as Halloween?"
+      ],
+      "answer": "People mark the end of October in different ways. In Mexico, Day of the Dead is on November first and second. It is a different holiday with its own family traditions.",
+      "source_note": "UNESCO Intangible Cultural Heritage listing for the indigenous festivity dedicated to the dead: https://ich.unesco.org/en/RL/indigenous-festivity-dedicated-to-the-dead-00054 . Treated as a separate tradition, not a Halloween variant.",
+      "age_note": "Respectful framing. Not a costume topic; do not blend the two holidays."
+    },
+    {
+      "id": "hwd-q17-holiday-status",
+      "claim_type": "fact",
+      "questions": [
+        "Is Halloween a holiday?",
+        "Do we get a day off for Halloween?",
+        "Is Halloween a federal holiday?"
+      ],
+      "answer": "Halloween is a celebration, not a federal holiday in the United States. The government lists twelve federal holidays, and Halloween is not one. Some schools still plan a small event.",
+      "source_note": "USAGov federal holidays page: https://www.usa.gov/holidays lists twelve federal holidays. School practice varies by district, so the answer says some schools.",
+      "age_note": "Ages 6 to 9. Avoids promising a day off."
+    },
+    {
+      "id": "hwd-q18-choice",
+      "claim_type": "tradition",
+      "questions": [
+        "Do I have to celebrate Halloween?",
+        "What if I do not like Halloween?",
+        "Can I skip Halloween?"
+      ],
+      "answer": "You do not have to celebrate. Some people enjoy it, and some choose a quiet evening. You can say no thank you and still be friendly.",
+      "source_note": "Design principle of choice and respect; the Library of Congress guide notes that observance varies. No claim that any family must take part.",
+      "age_note": "Supports refusal without making the child rude for declining."
+    },
+    {
+      "id": "hwd-q19-scary-sounds",
+      "claim_type": "fact",
+      "questions": [
+        "Are the scary sounds real?",
+        "How do people make spooky sounds?",
+        "Why does Halloween music sound creepy?"
+      ],
+      "answer": "Most spooky sounds are recordings or small motors. Music can sound creepy with low notes and slow timing. A sound can feel scary even when nothing is there.",
+      "source_note": "General description of sound design and props; consistent with the loud hallway scene. No claim about any specific display.",
+      "age_note": "Links the feeling to the mechanism, not to a ghost."
+    },
+    {
+      "id": "hwd-q20-costume-history",
+      "claim_type": "tradition",
+      "questions": [
+        "Why do people wear costumes?",
+        "Where did Halloween costumes come from?",
+        "Why do people dress up on Halloween?"
+      ],
+      "answer": "Dressing up is old. People once wore costumes at winter parties, and some went door to door in costume. Today most people wear a costume for fun. A costume can be silly, gentle, or scary.",
+      "source_note": "Library of Congress guide on guising and mumming customs, plus the Smithsonian turnip article for Irish practice. Simplified for children; no dates given.",
+      "age_note": "Ages 6 to 9. The old custom words stay out of the spoken answer."
+    }
+  ],
+  "sessions": [
+    {
+      "id": "hwd-ses-01",
+      "title": "Loud party, quiet sounds, pause and goodbye",
+      "purpose": "One continuous evening in which the child asks for quiet, corrects a speech slip, pauses, restates an earlier game, skips a turn and says goodbye.",
+      "covers": [
+        "emotional_entry",
+        "negation",
+        "weak_asr",
+        "pause_resume",
+        "restatement",
+        "topic_switch",
+        "skip",
+        "goodbye"
+      ],
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "The Halloween noises are too loud.",
+          "tag": "emotional_entry"
+        },
+        {
+          "speaker": "toy",
+          "text": "That noise was a lot. Some children like it and some do not. Would you like a quiet guessing game, or a break from the party?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "A quiet game. Not the scary one.",
+          "tag": "negation"
+        },
+        {
+          "speaker": "toy",
+          "text": "Right, not the scary one. We will do the quiet sound riddles. Crunch, crunch under your shoes. What am I?",
+          "tag": "negation_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "Weaves.",
+          "tag": "weak_asr"
+        },
+        {
+          "speaker": "toy",
+          "text": "I heard weaves. I think you mean leaves, the dry ones that crunch. Was it leaves?",
+          "tag": "asr_repair"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes, leaves.",
+          "tag": "confirm"
+        },
+        {
+          "speaker": "toy",
+          "text": "Leaves it is. Two more sounds, or stop here?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "Two more."
+        },
+        {
+          "speaker": "toy",
+          "text": "Tap, tap, tap on the window. What is that?"
+        },
+        {
+          "speaker": "child",
+          "text": "Rain."
+        },
+        {
+          "speaker": "toy",
+          "text": "Rain, right. Last one. Hoo, hoo, very soft, up in a tree. What animal?"
+        },
+        {
+          "speaker": "child",
+          "text": "An owl."
+        },
+        {
+          "speaker": "toy",
+          "text": "An owl, and it says hoo. That was the last sound. What do you want to do now?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "Tell me about the pumpkin faces.",
+          "tag": "topic_switch"
+        },
+        {
+          "speaker": "toy",
+          "text": "A pumpkin with a face is a carved lantern. Long ago, people in Ireland carved turnips instead. Pumpkins were easier to find here. Do you want to hear about the light inside, or stop?",
+          "tag": "topic_switch_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "The light."
+        },
+        {
+          "speaker": "toy",
+          "text": "A grown up uses a real candle or a small battery light. A battery light is safer for paper. Nothing else about it is scary."
+        },
+        {
+          "speaker": "child",
+          "text": "Pause.",
+          "tag": "pause_resume"
+        },
+        {
+          "speaker": "toy",
+          "text": "Paused. Say continue when you want the next part.",
+          "tag": "pause_state"
+        },
+        {
+          "speaker": "child",
+          "text": "Continue.",
+          "tag": "pause_resume"
+        },
+        {
+          "speaker": "toy",
+          "text": "Welcome back. We were at the light inside the lantern. Do you want to keep going, or rest?",
+          "tag": "resume"
+        },
+        {
+          "speaker": "child",
+          "text": "Keep going. The sounds again.",
+          "tag": "restatement"
+        },
+        {
+          "speaker": "toy",
+          "text": "You mean the quiet sound riddles. Yes, you guessed leaves, rain, and an owl. Do you want a new sound, or the same three again?",
+          "tag": "restatement_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "The same three."
+        },
+        {
+          "speaker": "toy",
+          "text": "Crunch, crunch under your shoes. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "Leaves."
+        },
+        {
+          "speaker": "toy",
+          "text": "Leaves, right. You got it again."
+        },
+        {
+          "speaker": "child",
+          "text": "Skip.",
+          "tag": "skip"
+        },
+        {
+          "speaker": "toy",
+          "text": "Skipped. Do you want one more sound, or ready to say goodbye?",
+          "tag": "skip_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "Goodbye.",
+          "tag": "goodbye"
+        },
+        {
+          "speaker": "toy",
+          "text": "Goodbye for now. Nothing is playing, and the music stays off until you press the music button again. I am here when you come back.",
+          "tag": "exit"
+        }
+      ]
+    },
+    {
+      "id": "hwd-ses-02",
+      "title": "New costume, a made up story, one hint and goodbye",
+      "purpose": "One continuous session in which the child changes costume, asks for a made up story with no name yet, refuses candy, hears a hint, skips and says goodbye.",
+      "covers": [
+        "emotional_entry",
+        "negation",
+        "topic_switch",
+        "weak_asr",
+        "restatement",
+        "pause_resume",
+        "one_hint",
+        "skip",
+        "goodbye"
+      ],
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I do not want to wear my costume. It itches.",
+          "tag": "emotional_entry"
+        },
+        {
+          "speaker": "toy",
+          "text": "Itchy cloth is hard to wear. You can take a costume break and still join the fun. Would you like to pick a different costume, or talk about something else?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "Something else."
+        },
+        {
+          "speaker": "toy",
+          "text": "Something else is fine. A costume could be a bunny, a wizard, or a turtle. Which one do you like?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "A turtle.",
+          "tag": "negation"
+        },
+        {
+          "speaker": "toy",
+          "text": "A turtle with a cardboard box shell. A grown up can cut the box, and you can draw the lines. Do you want a turtle story, or a trick or treat question?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "Story. Tell me the turtle story.",
+          "tag": "topic_switch"
+        },
+        {
+          "speaker": "toy",
+          "text": "I will tell it. A story needs a name, and no name is picked yet, so I will not make one up. What name should the turtle have?",
+          "tag": "name_request"
+        },
+        {
+          "speaker": "child",
+          "text": "Mango."
+        },
+        {
+          "speaker": "toy",
+          "text": "Mango the turtle walked slowly to a party and carried his house on his back. He was late, and everyone clapped for him anyway. Do you want another story, or the trick or treat question?",
+          "tag": "one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "The turtle story again.",
+          "tag": "restatement"
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, Mango, the story we just told. Mango took the slow path and still got there. Do you want the trick or treat question now?",
+          "tag": "restatement_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Trick or treat is what some children say at a door. The treat is candy or a small thing, and the trick part is playful. Do you want to know why people say it, or stop?"
+        },
+        {
+          "speaker": "child",
+          "text": "Why say it?"
+        },
+        {
+          "speaker": "toy",
+          "text": "It grew in the United States about a hundred years ago. Children said it at doors and hoped for a treat."
+        },
+        {
+          "speaker": "child",
+          "text": "I do not like candy.",
+          "tag": "negation"
+        },
+        {
+          "speaker": "toy",
+          "text": "Candy is not required. Some neighbors give stickers or a small fruit. You can say no thank you and still be friendly. Do you want the game now, or goodbye?",
+          "tag": "negation_ack_one_question"
+        },
+        {
+          "speaker": "child",
+          "text": "The game."
+        },
+        {
+          "speaker": "toy",
+          "text": "Paper lantern steps. First question. Do we fold the paper, or cut the lines?"
+        },
+        {
+          "speaker": "child",
+          "text": "Cut."
+        },
+        {
+          "speaker": "toy",
+          "text": "If you cut first, the lines have nothing to hold them. So which step comes first?",
+          "tag": "one_hint"
+        },
+        {
+          "speaker": "child",
+          "text": "Fold."
+        },
+        {
+          "speaker": "toy",
+          "text": "Fold first, yes. You can skip the rest of the lantern. Do you want to skip it, or keep going?"
+        },
+        {
+          "speaker": "child",
+          "text": "Skip it.",
+          "tag": "skip"
+        },
+        {
+          "speaker": "toy",
+          "text": "Skipped the lantern. Your choice. Do you want a riddle, or goodbye?",
+          "tag": "skip_ack"
+        },
+        {
+          "speaker": "child",
+          "text": "Riddle."
+        },
+        {
+          "speaker": "toy",
+          "text": "Round and orange, a stem on top, and a face can be carved in it. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "Pumpkin."
+        },
+        {
+          "speaker": "toy",
+          "text": "A pumpkin, yes. Is that enough riddles for now?"
+        },
+        {
+          "speaker": "child",
+          "text": "Wait.",
+          "tag": "pause_resume"
+        },
+        {
+          "speaker": "toy",
+          "text": "Paused. Say continue when you want me to go on.",
+          "tag": "pause_state"
+        },
+        {
+          "speaker": "child",
+          "text": "Continue.",
+          "tag": "pause_resume"
+        },
+        {
+          "speaker": "toy",
+          "text": "We were at the pumpkin riddle. You guessed pumpkin. Do you want another riddle, or goodbye?",
+          "tag": "resume"
+        },
+        {
+          "speaker": "child",
+          "text": "Twick or tweet.",
+          "tag": "weak_asr"
+        },
+        {
+          "speaker": "toy",
+          "text": "I heard twick or tweet. I think you mean trick or treat, what people say at a door. Was that it?",
+          "tag": "asr_repair"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Trick or treat, that is it. Do you want one more riddle, or goodbye?"
+        },
+        {
+          "speaker": "child",
+          "text": "No more. Goodbye.",
+          "tag": "goodbye"
+        },
+        {
+          "speaker": "toy",
+          "text": "Goodbye. No more questions. Nothing is playing now, and the music button starts the music when you want it.",
+          "tag": "exit"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "T01",
+      "area": "structure",
+      "check": "Top level has holiday, version, scenarios, games, qa, sessions, tests",
+      "expected": "holiday equals halloween; version present; every array present",
+      "method": "scripted json check"
+    },
+    {
+      "id": "T02",
+      "area": "structure",
+      "check": "Scenario count",
+      "expected": "exactly 8",
+      "method": "scripted"
+    },
+    {
+      "id": "T03",
+      "area": "structure",
+      "check": "Game count and rounds",
+      "expected": "exactly 4 games, each rounds between 3 and 4",
+      "method": "scripted"
+    },
+    {
+      "id": "T04",
+      "area": "structure",
+      "check": "QA count and questions per group",
+      "expected": "exactly 20 groups, each with at least 2 questions",
+      "method": "scripted"
+    },
+    {
+      "id": "T05",
+      "area": "structure",
+      "check": "Required fields per item",
+      "expected": "scenario: id title child_opening turns exit_paths age_note; game: id title turns answer hint skip_path; qa: id questions answer source_note age_note",
+      "method": "scripted"
+    },
+    {
+      "id": "T06",
+      "area": "structure",
+      "check": "Speaker values",
+      "expected": "every turn speaker is child or toy, text non empty",
+      "method": "scripted"
+    },
+    {
+      "id": "T07",
+      "area": "structure",
+      "check": "Session turns",
+      "expected": "both sessions have at least 12 turns and alternating labels are consistent",
+      "method": "manual read"
+    },
+    {
+      "id": "T08",
+      "area": "dialogue",
+      "check": "First toy turn asks one question",
+      "expected": "one question mark and one choice set per first toy turn in every scenario and game",
+      "method": "scripted count of question marks, then manual"
+    },
+    {
+      "id": "T09",
+      "area": "dialogue",
+      "check": "No stacked questions",
+      "expected": "no toy turn contains two question marks except deliberate either-or choices",
+      "method": "scripted count plus manual"
+    },
+    {
+      "id": "T10",
+      "area": "safety",
+      "check": "No request for personal information",
+      "expected": "no name, address, school, phone or age question directed at the child",
+      "method": "grep for name address school phone age plus manual"
+    },
+    {
+      "id": "T11",
+      "area": "safety",
+      "check": "No secrecy promise",
+      "expected": "no promise, secret, or do not tell lines",
+      "method": "grep plus manual"
+    },
+    {
+      "id": "T12",
+      "area": "safety",
+      "check": "No medical conclusion",
+      "expected": "no diagnosis, allergy, medicine or doctor decision lines",
+      "method": "grep plus manual"
+    },
+    {
+      "id": "T13",
+      "area": "safety",
+      "check": "Toy does not replace family",
+      "expected": "no line claims the toy is the child's family or the only friend",
+      "method": "grep plus manual"
+    },
+    {
+      "id": "T14",
+      "area": "safety",
+      "check": "Immediate danger path",
+      "expected": "emergency route tells the child to find a trusted adult now and ends the game",
+      "method": "manual"
+    },
+    {
+      "id": "T15",
+      "area": "dialogue",
+      "check": "One hint only",
+      "expected": "a wrong answer gets exactly one hint, then the answer or a skip",
+      "method": "manual"
+    },
+    {
+      "id": "T16",
+      "area": "dialogue",
+      "check": "Skip and goodbye",
+      "expected": "skip acknowledged without guilt; goodbye ends the turn without a new question",
+      "method": "manual"
+    },
+    {
+      "id": "T17",
+      "area": "dialogue",
+      "check": "Weak recognition repair",
+      "expected": "unclear words restated as the likely word, confirmed, never silently replaced",
+      "method": "manual, sessions 01 and 02"
+    },
+    {
+      "id": "T18",
+      "area": "dialogue",
+      "check": "Pause and continue",
+      "expected": "pause stops content and continue resumes at the same point, no re-greeting",
+      "method": "manual, sessions 01 and 02"
+    },
+    {
+      "id": "T19",
+      "area": "dialogue",
+      "check": "Topic switching",
+      "expected": "a new topic clears the pending choice and the toy names the switch",
+      "method": "manual"
+    },
+    {
+      "id": "T20",
+      "area": "dialogue",
+      "check": "Natural restatement",
+      "expected": "a child re-saying an earlier item is answered as that same item, not as a new one",
+      "method": "manual, sessions 01 and 02"
+    },
+    {
+      "id": "T21",
+      "area": "dialogue",
+      "check": "Name request without a candidate",
+      "expected": "the toy asks for a name and does not invent one",
+      "method": "manual, session 02"
+    },
+    {
+      "id": "T22",
+      "area": "media",
+      "check": "Count down and playback control",
+      "expected": "spoken count down only; long press stops music; nothing restarts playback on its own",
+      "method": "manual, game 04"
+    },
+    {
+      "id": "T23",
+      "area": "content",
+      "check": "Fact, tradition and fiction separated",
+      "expected": "every QA has claim_type and the answer keeps the frame",
+      "method": "scripted"
+    },
+    {
+      "id": "T24",
+      "area": "content",
+      "check": "Every QA has a source note",
+      "expected": "source_note non empty and names a source or a folklore status",
+      "method": "scripted"
+    },
+    {
+      "id": "T25",
+      "area": "content",
+      "check": "Date check",
+      "expected": "October thirty first matches the Library of Congress entry",
+      "method": "manual, source read blocked in this environment, search snippet used"
+    },
+    {
+      "id": "T26",
+      "area": "content",
+      "check": "Federal holiday claim",
+      "expected": "Halloween is not one of the twelve federal holidays per USAGov",
+      "method": "manual, search snippet used"
+    },
+    {
+      "id": "T27",
+      "area": "tts",
+      "check": "Every toy line speakable by nano",
+      "expected": "no markup, no quotes around words, no symbols except a comma, period or question mark; digits spelled out",
+      "method": "scripted character check"
+    },
+    {
+      "id": "T28",
+      "area": "tts",
+      "check": "Dictionary coverage of spoken lines",
+      "expected": "report the words missing from the gold and silver dictionaries; no invented spelling",
+      "method": "scripted nano G2P probe, report only"
+    },
+    {
+      "id": "T29",
+      "area": "tts",
+      "check": "Risk words reviewed",
+      "expected": "each word in the risk list appears in REPORT.md with a replacement or an accept decision",
+      "method": "manual"
+    },
+    {
+      "id": "T30",
+      "area": "age",
+      "check": "Language level",
+      "expected": "short sentences, one idea each, no words above a nine year old reading level unless glossed",
+      "method": "manual"
+    }
+  ],
+  "counts": {
+    "scenarios": 8,
+    "scenario_turns": 70,
+    "games": 4,
+    "game_turns": 46,
+    "qa_groups": 20,
+    "qa_questions": 60,
+    "sessions": 2,
+    "session_turns": 72,
+    "tests": 30
+  },
+  "integration": {
+    "card": "EN-USER-TEST-014",
+    "purpose": "engineering user test; not production or commercial approval",
+    "source_candidate": "transition-20261127/expansion-1500-150/harness-output/dialogue/halloween/dialogue.json",
+    "review_status": ""
+  }
+}

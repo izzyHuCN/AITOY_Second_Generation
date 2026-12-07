@@ -1,0 +1,83 @@
+media entries=1650
+I m31_holiday: PACK christmas scenarios=8 games=4 qa=20
+I m31_holiday: PACK halloween scenarios=8 games=4 qa=20
+PASS hello                              -> social.greeting                                act=1 media=-0 speak=Hello! I am ready to chat.
+PASS caps what                          -> social.capabilities                            act=1 media=-0 speak=I can tell stories, play music, and talk about Christmas and Halloween.
+PASS caps help                          -> social.capabilities                            act=1 media=-0 speak=I can tell stories, play music, and talk about Christmas and Halloween.
+PASS dad christmas                      -> expansion.christmas.scenario.CH-S01            act=1 media=-0 speak=Missing your dad can feel especially hard today. Would you like to think of a little message you could share with a grown-up?
+PASS halloween scare                    -> expansion.halloween.scenario.hwd-s01-loud-hallway act=1 media=-0 speak=That creaky sound surprised you. You could cover your ears for a moment or walk to a quieter room. Which one sounds better right now?
+PASS back to christmas                  -> expansion.christmas.scenario.CH-S01            act=1 media=-0 speak=Missing your dad can feel especially hard today. Would you like to think of a little message you could share with a grown-up?
+PASS scenario exit                      -> expansion.christmas.scenario.exit              act=1 media=-0 speak=Okay. We can stop here. Your grown-up is nearby if you want to talk more.
+PASS clean riddle                       -> expansion.christmas.game.CH-G1                 act=1 media=-0 speak=Let us play a gift riddle. I am soft, I come in pairs, and I keep your feet warm. What am I?
+PASS riddle hint                        -> expansion.christmas.game.CH-G1                 act=1 media=-0 speak=A hat is warm too. Here is a hint. This gift comes in pairs, and it goes on your feet.
+PASS riddle answer                      -> expansion.christmas.game.CH-G1                 act=1 media=-0 speak=Yes, socks. You found it. Would you like another riddle or a different game?
+PASS twelve days                        -> holiday.narrow_confirm                         act=1 media=-0 speak=Are you asking about the twelve days of Christmas?
+PASS twelve yes                         -> expansion.christmas.qa.CH-Q12                  act=1 media=-0 speak=The twelve days run from Christmas Day to January fifth. The next day, January sixth, is Epiphany. The song about the twelve days first appeared in print in seventeen eighty.
+PASS damaged story                      -> media.number_confirmation                      act=1 media=-0 speak=The Monkey and the Weaver-bird edition 1138|Please say yes or no.
+PASS story yes                          -> media.confirmed                                act=2 media=S1138 speak=
+PASS damaged music                      -> media.number_confirmation                      act=1 media=-0 speak=Rockin' Around the Christmas Tree|Please say yes or no.
+PASS music yes                          -> media.confirmed                                act=2 media=M150 speak=
+PASS decline riddle                     -> expansion.narrow_confirm                       act=1 media=-0 speak=Would you like to play a riddle? Please say yes or no.
+PASS decline no                         -> expansion.game_declined                        act=1 media=-0 speak=Okay.
+PASS pending again                      -> expansion.narrow_confirm                       act=1 media=-0 speak=Would you like to play a riddle? Please say yes or no.
+PASS new request                        -> media.number_confirmation                      act=1 media=-0 speak=Rockin' Around the Christmas Tree|Please say yes or no.
+PASS new request yes                    -> media.confirmed                                act=2 media=M150 speak=
+FAIL story 1500                         -> media.number_confirmation                      act=1 media=-0 speak=The Sea King and the Magic Jewels|Please say yes or no.
+FAIL music 150                          -> media.number_confirmation                      act=1 media=-0 speak=Rockin' Around the Christmas Tree|Please say yes or no.
+PASS exact title                        -> media.exact                                    act=2 media=M43 speak=
+PASS negation                           -> boundary.negation                              act=1 media=-0 speak=Okay.
+PASS unrelated question                 -> fallback.knowledge                             act=1 media=-0 speak=I do not know that yet. We can try a holiday question.
+PASS light red                          -> light kind=4 c1=1 c2=0 fx=0
+PASS light green                        -> light kind=4 c1=2 c2=0 fx=0
+PASS light blue                         -> light kind=4 c1=3 c2=0 fx=0
+PASS light yellow                       -> light kind=4 c1=4 c2=0 fx=0
+PASS light purple                       -> light kind=4 c1=5 c2=0 fx=0
+PASS light white                        -> light kind=4 c1=6 c2=0 fx=0
+PASS light warm white                   -> light kind=4 c1=7 c2=0 fx=0
+PASS light orange                       -> light kind=4 c1=8 c2=0 fx=0
+PASS light pink                         -> light kind=4 c1=9 c2=0 fx=0
+PASS light cyan                         -> light kind=4 c1=10 c2=0 fx=0
+PASS light amber                        -> light kind=4 c1=11 c2=0 fx=0
+PASS light off                          -> light kind=1 c1=0 c2=0 fx=0
+PASS lights out                         -> light kind=1 c1=0 c2=0 fx=0
+PASS lightoff                           -> light kind=1 c1=0 c2=0 fx=0
+PASS lighton                            -> light kind=2 c1=0 c2=0 fx=0
+PASS lightson                           -> light kind=2 c1=0 c2=0 fx=0
+PASS light on                           -> light kind=2 c1=0 c2=0 fx=0
+PASS lights on                          -> light kind=2 c1=0 c2=0 fx=0
+PASS warm lights                        -> light kind=4 c1=7 c2=0 fx=0
+PASS automatic                          -> light kind=3 c1=0 c2=0 fx=0
+PASS normal lights                      -> light kind=3 c1=0 c2=0 fx=0
+PASS brighter                           -> light kind=6 c1=0 c2=0 fx=0
+PASS dimmer                             -> light kind=7 c1=0 c2=0 fx=0
+PASS faster                             -> light kind=8 c1=0 c2=0 fx=0
+PASS slower                             -> light kind=9 c1=0 c2=0 fx=0
+PASS chasing                            -> light kind=5 c1=0 c2=0 fx=3
+PASS chacing                            -> light kind=5 c1=0 c2=0 fx=3
+PASS two color                          -> light kind=5 c1=0 c2=0 fx=5
+PASS rainbow                            -> light kind=5 c1=0 c2=0 fx=2
+PASS breathing                          -> light kind=5 c1=0 c2=0 fx=1
+PASS chase                              -> light kind=5 c1=0 c2=0 fx=3
+PASS reverse chase                      -> light kind=5 c1=0 c2=0 fx=4
+PASS red blue alternate                 -> light kind=4 c1=1 c2=3 fx=5
+PASS split red blue                     -> light kind=5 c1=1 c2=3 fx=6
+PASS gren lights                        -> light kind=4 c1=2 c2=0 fx=0
+PASS blew lights                        -> light kind=4 c1=3 c2=0 fx=0
+PASS yello lights                       -> light kind=4 c1=4 c2=0 fx=0
+PASS purpel lights                      -> light kind=4 c1=5 c2=0 fx=0
+PASS wite lights                        -> light kind=4 c1=6 c2=0 fx=0
+PASS orenge lights                      -> light kind=4 c1=8 c2=0 fx=0
+PASS sian lights                        -> light kind=4 c1=10 c2=0 fx=0
+PASS ambar lights                       -> light kind=4 c1=11 c2=0 fx=0
+PASS don t turn off                     -> boundary.negation                              act=1
+PASS don t make red                     -> boundary.negation                              act=1
+PASS read light                         -> light kind=4 c1=1 c2=0 fx=0
+PASS read lights                        -> light kind=4 c1=1 c2=0 fx=0
+PASS blue light story                   -> media.exact                                    act=2
+PASS read blue light                    -> media.exact                                    act=2
+PASS green willow                       -> media.exact                                    act=2
+PASS color question                     -> fallback.knowledge                             act=1
+PASS like blue lights                   -> fallback.unclear                               act=1
+PASS bare red                           -> fallback.unclear                               act=1
+FAIL music request                      -> media.number_confirmation                      act=1
+CHECKS=79 FAILS=3

@@ -1,0 +1,47 @@
+{
+  "board": {
+    "mac": "a4:cb:8f:ee:25:d8",
+    "chip": "ESP32-S3 QFN56 rev v0.2",
+    "psram": "8MB embedded",
+    "flash": "16MB, quad, 3.3V",
+    "port": "COM11",
+    "state_before_flash": "blank flash, ROM boot loop invalid header 0xffffffff (TG0WDT_SYS_RST, boot 0xa)"
+  },
+  "image": {
+    "bootloader": {
+      "path": "zcode-legacy-board/m31-full/harness/candidate-mixed-5500/build-candidate/bootloader/bootloader.bin",
+      "offset": "0x0",
+      "bytes": 19712,
+      "sha256": "2a6f407f1b50046997ff371edbc670adba32a65be969d43c19e2caa3491b26ca"
+    },
+    "partition_table": {
+      "path": "zcode-legacy-board/m31-full/harness/candidate-mixed-5500/build-candidate/partition_table/partition-table.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "c52529069a1cda51ee4b70b7feabe65d030f2dc0ddda0fe4614e5cfbf74d50fc"
+    },
+    "app": {
+      "path": "zcode-legacy-board/artifacts/m31_full_mixed5500_dialogue_qa_common.bin",
+      "offset": "0x10000",
+      "bytes": 2923920,
+      "sha256": "69fa3d6beacd4b495b96af1b353bca2a2af5db892c760d8087e00d70c66e4a6e"
+    },
+    "model": {
+      "path": "zcode-legacy-board/artifacts/citrinet256_int8_mixed5500.mmrt",
+      "offset": "0x310000",
+      "bytes": 9776448,
+      "sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1"
+    }
+  },
+  "card": {
+    "drive_at_copy": "E:",
+    "receipt": "CARD_RECEIPT.json",
+    "note": "card must be inserted into the board after the PC reader is ejected"
+  },
+  "expected_boot": [
+    "MODEL_BYTES 9776448",
+    "ASR HASH 99557ef7...",
+    "mmrt_open ok",
+    "SD_MOUNT ok"
+  ]
+}

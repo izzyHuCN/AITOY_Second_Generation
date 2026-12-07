@@ -1,0 +1,15 @@
+{
+  "state": "STANDBY_NO_GPU",
+  "gpu_instance_created": false,
+  "gpu_training_started": false,
+  "upload_started": false,
+  "serial_opened": false,
+  "board_flashed": false,
+  "old_int8_is_board_candidate": true,
+  "old_int8_fits_6mib": false,
+  "new_data_under_cap": true,
+  "new_data_total_bytes": 938302609,
+  "deployment_archive_ok": true,
+  "source_hashes_ok": true,
+  "gate": "wait_for_codex_signal_and_live_balance_rate_check"
+}

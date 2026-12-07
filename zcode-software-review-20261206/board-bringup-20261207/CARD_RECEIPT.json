@@ -1,0 +1,64 @@
+{
+  "card": {
+    "drive": "E:",
+    "filesystem": "FAT32",
+    "capacity_bytes": 4018143232,
+    "reader": "DD-TEK READER (USB, MBR)",
+    "status": "ready, do not format"
+  },
+  "source": {
+    "path": "production_library/user-test-014",
+    "files": 4751,
+    "bytes": 2188474340
+  },
+  "destination": {
+    "path": "E:/",
+    "files": 4751,
+    "bytes": 2188485579,
+    "note": "11,239 bytes larger than the source because common/qa/index.json is the 3-turn QA overlay"
+  },
+  "qa_overlay": {
+    "path": "common/qa/index.json",
+    "bytes": 26036,
+    "sha256": "28a6a42b722ba51f6d643f24b9f2f0885c220edaed68556aeadde485ca6e0f14",
+    "original_014_backup": "qa_index_014_original.json",
+    "effect": "63 topics / 195 questions; 16 existing topics plus weather clothing, breath cloud and firefly glow have 3 turns"
+  },
+  "verification": {
+    "report": "CARD_COPY_VERIFY.json",
+    "ok": true,
+    "missing": [],
+    "extra": [],
+    "size_bad": [],
+    "hash_bad": [],
+    "all_non_overlay_files_sha256_match": true,
+    "overlay_sha256_match": true
+  },
+  "copy": {
+    "method": "robocopy /E /COPY:DAT /R:2 /W:2",
+    "directories_copied": 17,
+    "files_copied": 4751,
+    "bytes_copied": 2188474340,
+    "failures": 0,
+    "elapsed": "0:07:03"
+  },
+  "board_compatibility": {
+    "app": "zcode-legacy-board/artifacts/m31_full_mixed5500_dialogue_qa_common.bin",
+    "app_sha256": "69fa3d6beacd4b495b96af1b353bca2a2af5db892c760d8087e00d70c66e4a6e",
+    "model": "zcode-legacy-board/artifacts/citrinet256_int8_mixed5500.mmrt",
+    "model_sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+    "required_card_paths": [
+      "christmas/dialogue.json",
+      "halloween/dialogue.json",
+      "common/qa/index.json",
+      "common/holiday_expansion/christmas.json",
+      "common/holiday_expansion/halloween.json"
+    ],
+    "paths_present": true
+  },
+  "notes": [
+    "The card is a copy of 014 plus the QA overlay; the source 014 package is unchanged.",
+    "Do not add other files to the card root unless the content batch says so.",
+    "The new board still needs its own boot/model/TF/mic/PA acceptance; this receipt is not a board acceptance."
+  ]
+}

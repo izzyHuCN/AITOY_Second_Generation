@@ -1,0 +1,35 @@
+{
+  "task": "TASK_CODEX_001_OLD_MODEL_EVAL",
+  "status": "candidate_retained_adult_board_observation_unpaired",
+  "voice_source": "成人替代（用户确认）",
+  "automatic_rollback": false,
+  "checks": {
+    "partition_sha256": "c52529069a1cda51ee4b70b7feabe65d030f2dc0ddda0fe4614e5cfbf74d50fc",
+    "normal_app_sha256": "de6cbf9057d301d3b8519a65f9127ca1fe6c4d7e70a27d9b4299deb5dbef9ec3",
+    "model_sha256": "9816d267c54434674275472d6aff7dd243fbc07d90b7e1d68f13d658fd23de98",
+    "model_bytes": 9776704,
+    "all_three_hashes_match": true,
+    "partition_layout_valid": true,
+    "partition_end": "0xd10000",
+    "flash_capacity": 16777216,
+    "offline_app_image_checksum_valid": true,
+    "offline_app_image_validation_hash_valid": true
+  },
+  "sandbox_probe": {
+    "port": "COM11",
+    "enumeration": "USB-SERIAL CH340; USB VID:PID=1A86:7523",
+    "open_result": "PermissionError(13, access denied, None, 5)",
+    "board_bytes_received": 0,
+    "reset": false,
+    "flash_write": false,
+    "owner_determined": false
+  },
+  "stages": {
+    "baseline": "complete_29_adult_live_utterances_outside_sandbox",
+    "flash": "verified_three_sections_correct_mac_16MiB",
+    "candidate_boot": "ready_and_model_header_verified",
+    "candidate_eval": "all_29_reported_spoken_out_of_order_21_normal_transcripts_reference_mapping_unavailable"
+  },
+  "rollback_policy": "旧模型留板；仅用户明确结束评估/恢复演示或硬故障；停止条件先记录并通知，不自行改目标。"
+}
+

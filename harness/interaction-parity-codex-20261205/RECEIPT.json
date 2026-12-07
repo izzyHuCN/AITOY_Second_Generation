@@ -1,0 +1,13 @@
+{
+  "status": "rebuilt_host_verified_not_flashed",
+  "app": "transition-20261130/m31-full/harness/codex-interaction-20261205/baseline-dialogue-parity/m31_full.bin",
+  "bytes": 2893632,
+  "sha256": "A5D6DBB66F1BA953BF0E25D918CD91D50B6E4C43E13CC45FC16009D43867EB50",
+  "partition_sha256": "D62B9F25D858925AFF8992C0C63909A12A84005F711890169D876D9825029D1D",
+  "previous_candidate_sha256": "3E73748E6175735D8A0BC8B1F6EA300254DCD0C4D682683E606C450929E0918E",
+  "reminder_minutes": 2,
+  "sleep_minutes": 5,
+  "scripted_router_replay": "20+2",
+  "verified_catalog_number_readbacks": 1650,
+  "field_acceptance": "pending"
+}

@@ -1,0 +1,80 @@
+{
+  "status": "pass_with_known_license_and_label_limits",
+  "source_ready": "C:\\AITOY_NEW\\Second_Generation\\transition-20261206\\asr-overnight\\data\\DATA_READY.json",
+  "old_ocsc": {
+    "train": {
+      "clips": 26099,
+      "bytes": 2263595274,
+      "speakers": 63,
+      "license": "Counter({'CC-BY-NC-SA-4.0': 26099})"
+    },
+    "dev": {
+      "clips": 3150,
+      "bytes": 268216738,
+      "speakers": 8
+    },
+    "test": {
+      "clips": 2713,
+      "bytes": 245792400,
+      "speakers": 8
+    },
+    "speaker_overlap": 0,
+    "cross_split_exact_audio_overlap": 0
+  },
+  "new_libri": {
+    "train": {
+      "clips": 1519,
+      "bytes": 344648212,
+      "speakers": 28
+    },
+    "dev": {
+      "clips": 1089,
+      "bytes": 134653742,
+      "speakers": 26
+    },
+    "license": "CC-BY-4.0",
+    "archives_bytes": 459000655,
+    "unique_extracted_bytes": 479301954,
+    "total_with_archives_bytes": 938302609,
+    "cap_bytes": 1000000000,
+    "under_cap": true,
+    "headroom_bytes": 61697391
+  },
+  "transfer": {
+    "rows": 31857,
+    "bytes": 3011113966,
+    "ocsc_rows": 29249,
+    "libri_rows": 2608,
+    "test_entries": 0,
+    "local_capture_entries": 0,
+    "test_excluded": true,
+    "local_captures_excluded": true
+  },
+  "labels": {
+    "unlabelled_local_captures": {
+      "count": 1052,
+      "training_used": 0,
+      "local_only": 1052
+    },
+    "legacy_pilot": {
+      "clips": 119,
+      "speaker_in_train": 103,
+      "exact_train_audio_duplicates": 103
+    },
+    "human_audio_audited_this_batch": false,
+    "label_origin": "published_STM_cleaned_legacy_rules"
+  },
+  "oov": {
+    "wordpiece_vocab_size": 256,
+    "skipped_characters": 0,
+    "rows_with_skips": 0,
+    "examples": [],
+    "note": "training WordPiece.encode silently skips unmatched characters; must count/filter before training"
+  },
+  "known_limits": [
+    "OCSC is CC-BY-NC-SA-4.0 noncommercial research; commercial path not cleared",
+    "1052 local captures have no reliable reference and are local_only",
+    "OCSC test 2713 is sealed and absent from AUDIO_TRANSFER",
+    "legacy pilot 119 has speaker/audio leakage and is historical only"
+  ]
+}

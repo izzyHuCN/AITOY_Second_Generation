@@ -1,3 +1,87 @@
+# ZCode 指挥任务 001：工作 ASR 实板 A/B（2026-12-06）
+
+当前唯一主线为 `zcode-command-20261206/TASK_CODEX_001_OLD_MODEL_EVAL.md`。三份指定文件完整 SHA-256、候选分区布局及普通 app 离线镜像校验通过。先采现役基线，再只写指定三段，旧 8000 模型作为工作 ASR 留板等用户/ZCode 裁决，不测完自动回滚。32 条同 PCM 儿童离线 WER 为现役 76.47%、旧模型 33.33%；成人回退单独记录，不用成人单句否决。
+
+用户确认本轮成人代读，儿童实板结论待验。沙箱外 COM11 已采集现役 SHA/READY 和 29 条完整轮次转写。确认 MAC 和 16 MiB Flash 后只写指定三段，esptool 三段校验通过。普通候选已启动，旧模型 `9816…de98`、10 MiB 分区、模型尺寸/输入指数/输出维度以及 READY 均已核实。候选用户报告全句集乱序朗读，实际仅 21 条正常监听转写，句序不可恢复，故不报候选 WER 或儿童板测结论。串口采集已退出，两轮原始日志和结果见 `zcode-command-20261206/asr-board-ab/`。旧模型仍在板上等待裁决，未回滚。
+
+---
+
+# COM11状态更正（2026-12-06，历史；当前已在沙箱外打开）
+
+四条伙伴回执均声明未占用串口。此前将esptool的PermissionError 13描述为“COM11被占用”不准确，该错误仅证明当前执行环境无法打开端口，不能指认持有者。旧Codex监视会话已不在活动命令列表；本机PowerShell只能列出隔离shell，CIM/Task Manager枚举不可用，Desktop Commander无连接设备。当前未写Flash，未再按RESET。见 transition-20261206/asr-overnight/BOARD_MAINLINE_PROGRESS.json。
+
+---
+# 2026-12-06 四线自动追踪状态
+
+自动跟进已创建并验证：automation id c7472cb8-6494-4403-a84e-9c21a3f6e2e5，当前会话内每20分钟检查四个指定输出目录与主线进度；有新进展时形成由用户转发的补充任务，不直接联系Harness/Zcode。
+
+当前Harness-B完成，Codex复跑79 checks/0 failed；新增LibriSpeech候选344,648,212B，quota合规且上传/训练被门控。Harness-A、Zcode-A、Zcode-B指定目录暂未出现回执/DONE/产物。外部UI本轮不可访问，故在线运行状态未验证。明细见 transition-20261206/asr-overnight/FOUR_LINE_TRACKING_20261206.md。
+
+---
+# 2026-12-06 旧模型固定音频主机预检
+
+复用固件既有 `asr_check.raw`（44,580 samples，SHA f15c60ec…0cf70e71）经host DLL同一输入比较：当前模型 `go forward ten meters`，旧8000 int8模型 `go forw ten meters`。旧模型在这个成人固定回归句上存在文本损失；仍按用户要求继续核对儿童同源PCM和实板能力，不能把该句改成通过。该记录仍是主机测试。
+
+---
+# 2026-12-06 旧Harness ASR模型板测进展
+
+主线已明确为先测旧8000步模型。离线隔离候选位于 `transition-20261130/m31-full/harness/codex-legacy-board-test-20261206`，保留factory 3MiB，候选ASR 10MiB，固定旧模型SHA/长度。模型header输入指数-4、输出valid257，固件使用同一BabyTalk 256词表。
+
+当前阻塞在ESP-IDF宿主工具启动：编译前Windows报错623“Invalid system DLL relocation”。没有开始应用编译、没有写旧稳定构建目录、没有烧板、没有开串口或创建GPU实例。修复/正常工具环境后继续离线build，再经回滚核对后请用户让旧板进下载模式。详细见 candidate/BUILD_BLOCKER.md 和 candidate/candidate.json。
+
+---
+# 2026-12-06 最新主线：旧Harness ASR模型先做旧板实测
+
+用户将优先级改为：首先把已有Harness 8000步训练模型在旧3.1板跑通。若成功且达到需求，可以不启动新增数据训练。新建1GB语音数据只能作为独立补充集，旧OCSC 26,099句/19.64h训练集必须复用。GPU租机当前待命，不创建实例。
+
+证据已确认旧int8 9,776,704 B、SHA 9816D267…DE98；当前旧板ASR分区6MiB，不能直接容纳。16MiB Flash上有扩展候选空间，但必须独立重建/读回分区、逐项核对无覆盖和回滚镜像后再写。旧模型此前只有PC评测，未发现已烧上板的证据。旧板应用SHA 0978EAA…59965保持故事演示回滚基线。完整次序见 transition-20261206/asr-overnight/LEGACY_BOARD_TEST_MAINLINE.md 与下方R&D纲要执行主线。
+
+Harness两个独立任务分别审计旧模型/数据实板历史与新增<=1GB候选语料。Zcode两个独立任务分别准备旧模型板端隔离候选与新训练待命脚本。Codex独占旧板串口、最终构建/烧录和平台控制台。每个任务见同目录 TASK_HARNESS_OLD_AUDIT.md、TASK_HARNESS_NEW_DATA.md、TASK_ZCODE_LEGACY_BOARD.md、TASK_ZCODE_ASR_TRAIN.md。
+
+TF卡目前无需拔出。若最终确定把内容包写入TF，才由用户接读卡器，先镜像备份并读取实际FAT空闲。TF对话库预算和ASR新增训练语料额度分开统计。
+
+---
+# 2026-12-06 关机与明早续接
+
+用户最新要求保存Codex/Harness/Zcode三方计划、退出Clash Verge并关机，明早继续。续接第一入口为 transition-20261206/asr-overnight/RESUME_PLAN_20261206.md。新增对话预算1GB。GPU具体费用已确认最多3小时/6.45元，网页当前2.09元/小时，尚未提交部署、未启动新训练。deployment代理已中断，音频归档未验收，明早先检查完整性。三方任务单已保存待转发。关机实际回执见同目录SHUTDOWN_RECEIPT.json。
+
+---
+# 2026-12-06 旧板 ASR 失败与整夜训练推进
+
+用户已确认故事有声、无卡顿，本批记录17段后手动转对话。旧板装着咪头。真实 sky 问句多次错写为 white the sky blew / why is the sky gw 等，动态问答与多轮尚未通过。停止要求用户重复原句，当前保持可回滚整合镜像。
+
+用户授权整夜并行数据、训练、解码核查及必要单卡GPU租用。对话扩充预算最新定为1,000,000,000字节。014共4,751文件、2,188,474,340字节，卡报容量4,060,086,272字节，名义余1,871,611,932字节，实际FAT空闲待板端查询。
+
+工作目录为 transition-20261206/asr-overnight。current与旧8000步int8/int4已用11段同crop同gain板录音独立进程回放，current逐条与历史板转写相同，旧候选未显示可直接替换的系统收益。数据支线发现历史119 pilot测试与训练存在说话人与片段重叠，正恢复63/8/8独立说话人划分。旧训练模型的所谓int4文件全部1x1 wfmt实际为INT8，历史评测脚本固定特征乘32与模型输入指数-4存在口径疑点，保留证据继续查证。尚未启动新的云训练实例，旧SSH端点已关闭，资源入口恢复中。未据历史WER直接换板模型。
+
+---
+
+# 旧板整合候选实板进度
+
+2026-12-06，用户已接回旧板并授权烧录本批整合功能。
+
+- 工程基于 codex-interaction-20261205，科普 8 主题/19 追问与 C13–C16 四角色情绪社交编入固件。
+- Santa/Claus 通用词级发音已核对 62 符号空间，接入动态 G2P。普通回答沿用已有三槽流水，并接入播放中控制及书签恢复。
+- 维持编号读回确认，符合当前 PRODUCT_CONSTRAINTS.md 的编号条款。静态内容采用已审核 R3 答案。
+- 模块主机检查为内容 63、发音 26、回答控制 18。整合路由和原 1650 编号读回/作者/灯控回归通过。已检查新旧知识追问衔接。
+- 旧板 MAC a4:cb:8f:ee:26:50，COM11。分区读回与基线一致，仅写 0x10000 应用，esptool 写后哈希校验成功。
+- app 2,916,288 B，SHA-256 0978EAA2663ECF2CD33237A5B655AD2C0B6AFD489580881154F2CF6021C59965。
+- 用户复位后 READY、SD_MOUNT、1650 目录、ES8311、PSRAM 均成功，提示语预热 24/24 完成。串口唯一 owner 为主会话 monitor_oldboard.py，实时记录 oldboard-integrated-live.log。
+
+当前待验为真实声音、动态回答、ASR、多轮控制、连续故事。跨 owner 两次拒绝仍有缺口，DMA 书签采用提交样本/排空估计，E07 独立。主机通过与本次实板启动通过分别记录。新板暂停。
+
+---
+
+# 2026-12-05 当前续接
+
+- [Harness 内容增补复核](harness/dialogue-content-codex-20261205/REVIEW.md) 已完成首轮。3 个科学主题与 7 个追问的独立覆盖包及 P01 主机回归已准备，未写 TF 或接固件。E07／N04 保留作人工审查用例。
+- 当前旧板已校验烧录 [对话修订候选](transition-20261130/m31-full/harness/codex-interaction-20261205/dialogue-delivery/RECEIPT.json)，沿用原 014。主机复跑情绪承接、圣诞场景、六轮万圣谜语和知识转场。实板已走通一次情绪首句和动态发音，第二轮仍因转写与会话窗口未通过。回放见 [DIALOGUE_REPLAY.tsv](harness/interaction-parity-codex-20261205/DIALOGUE_REPLAY.tsv)。
+- 以 [二代产品总纲](PRODUCT_CONSTRAINTS.md) 为任务和验收基线。
+- [交互候选历史回执](transition-20261130/m31-full/harness/codex-interaction-20261205/INTERACTION_RECEIPT.json) 保存上轮构建和主机回归。两套按键、候选确认和 2／5 分钟时序仍待完整实板验收。
+- Harness 的 [只读交付](harness/interaction-parity-20261205/README.md) 已收到并完成 [独立复核](harness/interaction-parity-codex-20261205/REVIEW.md)。拍摄版 5／10 分钟，未上板候选 2／5 分钟。用未见句定位并修复了怕黑误关灯、拒绝当道谢、越界编号误猜和谜语子串误判。真人多轮和播放中控制仍待验收。
+
+以下为历史状态。
+
 # 2026-11-17 已继续：全库整合、英文名字点播与响度统一
 
 **2026-11-18 千篇英文正文已备齐。** 收到005正式回执后，Codex独立验三份回执SHA、75项冻结、1349个输出文件及938篇原典SHA。原005结果938篇正文与S197分组前言，历史回执保持 partial。用已存档Cole菲律宾民间故事选本中的具名候补《The Tree with the Agate Beads》补S197，绑定源锚点和8段正文边界。复核去标题正文精确判重，补位与既有999篇的8-gram交集为0。最新1000篇正文索引和复核报告见 `transition-20261118/en-world-classics-review-005`，合计61篇现役和939篇新增草稿。内容、适龄、权益和TTS仍待审，运行卡未改。本段取代后文005待转发状态。
@@ -141,3 +225,17 @@ EN-CLASSICS-COMPLETION-003回执已独核：273输出17,366,123B／88冻结输�
 当前文件transition-20261116/en-library-002/第二批扩充清单.md与Harness任务单。来源/适龄/版本/语义和最终验收由Codex负责，机械批次由用户代转Harness执行。
 
 最新复核：三包输出清单分别18/6/6文件哈希一致，002输入11/11不变，源文13/13哈希与来源复用计划相符；48行元数据18定位/12歧义/16未找到/2不可用，不等权利通过。两旧故事补源已定位正文，两新故事异名已识别；茶釜/阿里巴巴在原指定本确缺，Codex另捕获PG13015/37679作候选版，仍需版本/适龄审核。周杰伦四首对应我很忙/十一月的蕭邦两张，依然范特西为额外查阅；方玩樂仅确认合辑收录；M035网页序号不当作具体CD轨号。合并表production_library/review-20261116-002，所有入卡/权利仍pending，旧冻结和Harness文件不改。
+
+
+
+
+
+## 2026-12-06 最新状态补充
+
+四条Harness/Zcode工作均已收到回执。Harness A审计确认旧8000模型未曾上旧板；Harness B新增语料79检查后更新为92检查全部通过；Zcode A保持GPU门禁阻止状态、无租用训练；Zcode B完成旧模型候选普通/自测app及10MiB分区，MANIFEST 23/23匹配。固定成人PCM仍有旧模型漏词回归。详见 `transition-20261206/asr-overnight/FOUR_LINE_TRACKING_20261206.md`。
+
+COM11识别命令现返回PermissionError 13。用户已确认关闭占用者，但重试仍busy。尚未读取MAC、Flash ID或当前分区，也未烧录。下一步先释放COM11并以旧板MAC、原6MiB分区读回校验，再执行候选写入。
+
+---
+
+

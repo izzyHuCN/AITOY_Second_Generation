@@ -1,0 +1,10 @@
+{
+  "log_sha256": "bf658f29b7fc38f446bbe4bfd1d22214cc2e5dd76d50db513bd41882f6c902c6",
+  "verified_blank_dialogue_turns": 13,
+  "verified_playback_intervals": 18,
+  "playback_endpoints": 74,
+  "playback_asr": 51,
+  "playback_empty_asr": 24,
+  "accepted": 0,
+  "natural_end": 0
+}

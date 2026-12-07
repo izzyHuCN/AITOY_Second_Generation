@@ -1,0 +1,18 @@
+{
+  "status": "compiled_host_verified_not_flashed",
+  "app": "baseline-before-parity/m31_full.bin",
+  "app_sha256": "3E73748E6175735D8A0BC8B1F6EA300254DCD0C4D682683E606C450929E0918E",
+  "bytes": 2893536,
+  "partition_sha256": "D62B9F25D858925AFF8992C0C63909A12A84005F711890169D876D9825029D1D",
+  "app_offset": "0x10000",
+  "preceding_demo_app_sha256": "1591FAA36155AB1B4CF004A3C68ECE0137BCF1F31F2F570EAE434794FBD8B854",
+  "presleep_reminder_minutes": 2,
+  "sleep_minutes": 5,
+  "tts_runtime": "gold_lexicon_PSram",
+  "phoneme_entries": 1889,
+  "fixed_titles": 1650,
+  "native_novel_text_tests": 4,
+  "button_test": "pass",
+  "music_story_catalog_checks": "1650/1650",
+  "field_acceptance": "pending"
+}

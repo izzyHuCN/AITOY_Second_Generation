@@ -1,0 +1,22 @@
+{
+  "schema": "m31-asr-archive-audit-v1",
+  "checked_at": "2026-12-06",
+  "audio-upload.tar.gz": {
+    "bytes": 2501965701,
+    "sha256": "B8B4459E15C99C8F97F0F760CF28F1308130184CAA48FDC1A9FDB4742FD07FA2",
+    "metadata_sha256_match": true,
+    "gzip_integrity": "AUDIO_GZIP_OK",
+    "entries": 31857,
+    "test_entries": 0,
+    "local_capture_entries": 0,
+    "matches_audio_transfer_rows": 31857
+  },
+  "code-upload.tar.gz": {
+    "bytes": 4106408,
+    "sha256": "59C4F1AE9A94F5B1F0B67ED401C92958F3AA1A294BA8362C4E9BDBF23B411B17",
+    "metadata_sha256_match": true,
+    "entries": 68,
+    "source_manifest_files": 68
+  },
+  "scope": "local read-only integrity audit; no upload, no extraction to production paths"
+}

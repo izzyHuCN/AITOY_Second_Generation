@@ -1,0 +1,228 @@
+{
+  "schema": "aitoy-harness-audit/hashes-v1",
+  "generated_at": "2026-12-06T22:10:00+08:00",
+  "auditor": "Harness dialogue-audit subagent (dialogue-audit)",
+  "mode": "只读静态审计：未接串口、未烧录、未写 TF、未采集儿童音频、未上传/下载/训练",
+  "root": "C:\\AITOY_NEW\\Second_Generation",
+  "board_candidate": {
+    "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main (与 zcode-legacy-board/m31-full/harness/candidate-legacy-8000/main 同哈希)",
+    "note": "本审计以 candidate-ui-fix 为板端现役候选；两目录对应文件 SHA-256 相同，已在审计中抽查 m31_router.c 等"
+  },
+  "outputs": [
+    {
+      "file": "GAP_REPORT.md",
+      "bytes": 16323,
+      "sha256": "c1d2aad857a1d0c2b80c36d3f272ad866d1483819d131df272d5569fa8d59816"
+    },
+    {
+      "file": "INTENT_MATRIX.md",
+      "bytes": 10886,
+      "sha256": "dde925a06afdbc83e7b7e6e8b5f4442c6d5d608cae8e399615f64a21d63bfd4a"
+    },
+    {
+      "file": "DIALOGUE_SCRIPTS.md",
+      "bytes": 10179,
+      "sha256": "337576bcdc2059f5c5203a8aa85c90298df9a0eb6b674f8a5a2728acdab3a878"
+    },
+    {
+      "file": "PARAPHRASES.md",
+      "bytes": 7108,
+      "sha256": "6e2f607d452581cefe2a342d8ee7206a08a30212955d4ab06e9b7be5f1ae1416"
+    },
+    {
+      "file": "NEGATIVE_CASES.md",
+      "bytes": 6493,
+      "sha256": "3cdcd2fb180aac1e984fa4cc6ac75d1bcafbe3245d78fa65ba88ccc3bd403437"
+    },
+    {
+      "file": "ACCEPTANCE.md",
+      "bytes": 6929,
+      "sha256": "65e06c5920b1a11697814ee9a2d032391ae7c9075535e062e5652da5991ebde4"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "task",
+      "path": "zcode-software-review-20261206/TASK_HARNESS_DIALOGUE_AUDIT.md",
+      "bytes": 2625,
+      "sha256": "9c77fe28a45243c528fcaf8eca634fcc4312fd79c9b3827491b8fed2ab989388"
+    },
+    {
+      "id": "spec",
+      "path": "zcode-legacy-board/PRODUCT_EXPERIENCE_SPEC.md",
+      "bytes": 24269,
+      "sha256": "4dc0aff215ea717e09893b8bc51c356f49282579186aacf1be1f3371188af09e"
+    },
+    {
+      "id": "constraints",
+      "path": "PRODUCT_CONSTRAINTS.md",
+      "bytes": 6938,
+      "sha256": "9ac56e5a2e32bf3c58ab20ee53211af12fc844bfd1c3db274e41ce1ec819ebdc"
+    },
+    {
+      "id": "pc_dialogue",
+      "path": "english/holiday_dialogue.py",
+      "bytes": 62174,
+      "sha256": "8050d9fded640664857ff22af92471acbc736055576315aa4802369f83dee3c5"
+    },
+    {
+      "id": "pc_runtime",
+      "path": "english/holiday_runtime.py",
+      "bytes": 27111,
+      "sha256": "60b6352d3c75d70400a0b4ddeff86128b0ef0d690194b6b730b01fc924a0c7ec"
+    },
+    {
+      "id": "pc_expansion",
+      "path": "english/holiday_expansion.py",
+      "bytes": 12571,
+      "sha256": "30406a69856d9c4ba1e8dd29290f8ccf6847616af544048eb733aba68bbae531"
+    },
+    {
+      "id": "pc_media_names",
+      "path": "english/media_names.py",
+      "bytes": 19608,
+      "sha256": "2c7361702c939c0332af7f292d9a62e859b85b5e3cfbe7e2f92fe6fbd25f8568"
+    },
+    {
+      "id": "pc_router",
+      "path": "english/router.py",
+      "bytes": 9832,
+      "sha256": "cfe1e9bda64c3bbd34dcaf0e1b373e75e41742a4a9738ae875db2e31c8cae5fa"
+    },
+    {
+      "id": "board_app_main_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/app_main.c",
+      "bytes": 102342,
+      "sha256": "8a0a5519e69b9e6b75f5b38b617f2cde74ddb8c6b3586c547ff9a70ee24943e1"
+    },
+    {
+      "id": "board_router_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_router.c",
+      "bytes": 62155,
+      "sha256": "87c4c2a215fc950fc7e33d487473c5171ae77339577fe84a7be89219f8535f94"
+    },
+    {
+      "id": "board_router_h",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_router.h",
+      "bytes": 2389,
+      "sha256": "113de03855a49f7ce0c5c54a8fe08b1902edc18dc441927aa3ae13e447cb0835"
+    },
+    {
+      "id": "board_holiday_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_holiday.c",
+      "bytes": 21307,
+      "sha256": "92bb6c4bb4c714ccd87fa8e4c9cd7a3d228f6d2e57adbdc3a7e831ebfaec17da"
+    },
+    {
+      "id": "board_content_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_content.c",
+      "bytes": 26746,
+      "sha256": "dc82fe6cc65ad383b32d31f1c124611efdc2c24af68855455b0affb617eb84bf"
+    },
+    {
+      "id": "board_knowledge_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_knowledge.c",
+      "bytes": 4012,
+      "sha256": "f4897edd533f83276feb547cc22011adb828137827aa04936dd8b38a7f1c889a"
+    },
+    {
+      "id": "board_companion_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_companion.c",
+      "bytes": 3850,
+      "sha256": "68103959d42f9472dcbfcc1aa4291752d62e2a533b51ca9624d4c4dc04e6000b"
+    },
+    {
+      "id": "board_light_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_light.c",
+      "bytes": 17604,
+      "sha256": "dd10ec65c5c8a46595b6276706fb7963797fa9e6709ba67aeac041ec1b8d77d4"
+    },
+    {
+      "id": "board_media_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_media.c",
+      "bytes": 16869,
+      "sha256": "efb1b6c1f36eae069bcdb4253f89b7ada802f557e831fab060043a0bb15de2ba"
+    },
+    {
+      "id": "board_tts_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_tts.c",
+      "bytes": 25207,
+      "sha256": "bca118737f5754f374ac24440d6514ff230f526a96d3a04f96083d60f3ed532a"
+    },
+    {
+      "id": "board_asr_client_c",
+      "path": "zcode-command-20261206/m31-full/harness/candidate-ui-fix/main/m31_asr_client.c",
+      "bytes": 19626,
+      "sha256": "81f9931eee763ca9b1b1d027e5769d6f48447894a453d47283f3b093c852e56d"
+    },
+    {
+      "id": "catalog",
+      "path": "production_library/user-test-014/common/catalog.json",
+      "bytes": 1092081,
+      "sha256": "9e6cf2ace27f430c11a3f7c09133f8c1b61d745378e446ec147c4e845ea42f96"
+    },
+    {
+      "id": "christmas_dialogue",
+      "path": "production_library/user-test-014/christmas/dialogue.json",
+      "bytes": 8008,
+      "sha256": "e869b4d87e752d3a3855b3850a5f20213653fbfa948f7ce99366f80ab1db5957"
+    },
+    {
+      "id": "halloween_dialogue",
+      "path": "production_library/user-test-014/halloween/dialogue.json",
+      "bytes": 7211,
+      "sha256": "7c1db43a7dd8ad477c261e4e17b06f9639499e2c274cf33b85ac4555a1d773d4"
+    },
+    {
+      "id": "exp_christmas",
+      "path": "production_library/user-test-014/common/holiday_expansion/christmas.json",
+      "bytes": 70266,
+      "sha256": "89f1814e601b19f0a3cab576eb1677a3b1a6541d6266e7435da4ba82a96479f2"
+    },
+    {
+      "id": "exp_halloween",
+      "path": "production_library/user-test-014/common/holiday_expansion/halloween.json",
+      "bytes": 64081,
+      "sha256": "2ae18729860dfaa12c1634a1d1dfd49410938a13ef90b9e800a11b01bda6a28c"
+    },
+    {
+      "id": "qa_index",
+      "path": "production_library/user-test-014/common/qa/index.json",
+      "bytes": 14797,
+      "sha256": "630f992f885ca46006a0bb28d46c81273aebcfdca779cbf29114b7f38daaffe6"
+    },
+    {
+      "id": "qa_questions",
+      "path": "production_library/user-test-014/common/qa/questions.json",
+      "bytes": 6682,
+      "sha256": "a6a5f3f4b771e483b7ea6f6d225a44c35bca41f8b158c78ea9cd0cfab08f1a10"
+    },
+    {
+      "id": "media_names",
+      "path": "production_library/user-test-014/common/system/media_names.json",
+      "bytes": 332098,
+      "sha256": "189842a258bd9c527008984360d79d70d5f390c22add23876d9aa52e965e1594"
+    },
+    {
+      "id": "compiled_responses",
+      "path": "production_library/user-test-014/common/system/compiled_responses.json",
+      "bytes": 885896,
+      "sha256": "e208735297fbea4c26be0cd51d23339fd7bd1e93e387cc0c41edd9c861c6fc90"
+    },
+    {
+      "id": "talk_prompts",
+      "path": "production_library/user-test-014/common/system/talk_prompts.json",
+      "bytes": 2043,
+      "sha256": "856707bad9e4e1d62c4dafcb2b9aa19da7341803d244424e1b6ed8b9bfad3630"
+    }
+  ],
+  "notes": [
+    "outputs 为本次交付的 6 份 Markdown 的 SHA-256；HASHES.json 自身不列入。",
+    "inputs 为审计所依据的规格、PC 对话代码、板端 C 源码、014 内容包关键 JSON；未逐文件枚举 014 的 1500 篇故事与 150 首音乐（按任务收敛要求只做目录/索引抽样）。",
+    "所有结论为静态代码/内容判读；凡涉及实机行为、声学距离、儿童听感者，均在 GAP_REPORT.md 与 ACCEPTANCE.md 标为“未实测/未能证实”。",
+    "014 christmas/dialogue.json 与 halloween/dialogue.json 的 human_child_listening 字段均为 pending，未因本次审计改变。",
+    "rev2 只改 6 份 Markdown 的表述与统计，未改任何 input、源码或内容包；HASHES.json 的 outputs 已按 rev2 重算。",
+    "rev3 只改 2 份 Markdown（GAP_REPORT.md 的 B8 数量、DIALOGUE_SCRIPTS.md 的 Stop 判定），未改任何 input、源码或内容包；outputs 已按 rev3 重算。"
+  ],
+  "revision": "rev3：补 GAP-B8 第 4 条 ASR 变体、修正 DIALOGUE_SCRIPTS 组6 Stop 自然变体过强判定，并重算 outputs"
+}

@@ -1,0 +1,12 @@
+index	speaker	age	reference	old_8000_int8	current_int4	new_float	new_int8	truncated_by_3s_cap
+1	6017	6	he gonna make put on something else	but he c make her something	b may po	we will make ps sohing	you make purles something	True
+2	6017	6	i mean the candies	iman they're candies	i he	i mean candy	i mean the candy	False
+3	6018	6	that's all	that	and	that	that	False
+4	6018	6	i just wash my hands	i just brh my hands	and that lily	i just brush my hand	i just brush my hands	False
+5	7018	7	it's like	o play	fou andight	so i play	so i s play	False
+6	7020	7	so it looks like it's hot	's like it's hot	fr of	it looks like it s	it looks like it's hot	False
+7	7020	7	and then on top of those	and a then top of thosse	andin the toing blls	and then the top of boss	and and then at top of boss	False
+8	9018	9	probably like the goat	probably	probably	probably	probably	True
+9	9018	9	bab's mom helped her	b mom helpe	ba m	ba mom helped	ba mom helped	False
+10	9019	9	then how i would do it	ow i do it	d		we'i do it	True
+11	9019	9	i see like posters that i think are like science posters	i se like posters i think i'like science	f li fine	he like posters i think like fiees	like posters i think like fins	True

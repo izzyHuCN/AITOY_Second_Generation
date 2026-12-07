@@ -1,0 +1,109 @@
+{
+  "batch": "zcode-software-review-20261206/gpu",
+  "files": {
+    "BASE.json": {
+      "bytes": 245,
+      "sha256": "2594dd7364156073cd858d5945ce38e9d78386a30ce8f1d8f344312612dc4855"
+    },
+    "BASE_VOCAB.json": {
+      "bytes": 2992,
+      "sha256": "649f6991d6615c59944ce8293bbae21411a18155cc034521568cb500fbf05125"
+    },
+    "best.json": {
+      "bytes": 108,
+      "sha256": "b75d8f039e82860de4ffef33c2438aa3f19d036e645cdbc81080e68710c2ea38"
+    },
+    "best_balanced2_step4500.json": {
+      "bytes": 89,
+      "sha256": "2d54cf87ee0aa26549859d8cee63bc4e91fb204434746189e73c8379f4d760e0"
+    },
+    "board_child_compare.tsv": {
+      "bytes": 1207,
+      "sha256": "47f5a558104f7e13412dca3381112baa44f3dc5e97eb41c738a19dd8b6ecf817"
+    },
+    "citrinet256_int8.info": {
+      "bytes": 59004488,
+      "sha256": "6d879e6daaf643f5d55a3876aa9bc1cde74d5b7b78b39bcce79fb3eb950776c3"
+    },
+    "citrinet256_int8.json": {
+      "bytes": 894751,
+      "sha256": "c28d37824254001a243799fbbd6e62b4285e063e06837b2729faf8b68bd450e7"
+    },
+    "citrinet256_int8.mmrt": {
+      "bytes": 9776448,
+      "sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1"
+    },
+    "config.json": {
+      "bytes": 262,
+      "sha256": "9f63084209ac96bbe00c44f00f50444eec70768600cb041ef564870f8aa8e7a7"
+    },
+    "export-balanced.log": {
+      "bytes": 37302,
+      "sha256": "ae828fb6a6afe5a2748e5677827e69b607a62358ea21d15f6daa79c1e0150ad3"
+    },
+    "full-dev-balanced2-4500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "FULL_DEV.json": {
+      "bytes": 134,
+      "sha256": "8e1844200a6da0f325c6f5b7dc3fa704a45f467524ea2b7bf85c21d806fe69e2"
+    },
+    "FULL_DEV_4500.json": {
+      "bytes": 135,
+      "sha256": "cd04d883676e1e6f1bd8437f9446ff5315362708eb776094c8e95f53b372a0ae"
+    },
+    "INPUTS_VERIFIED.json": {
+      "bytes": 41,
+      "sha256": "8767d9c08ab2554be730b693ce802b806cdac61f49c984fcbf64dafdd3d1f8c0"
+    },
+    "log.jsonl": {
+      "bytes": 6248,
+      "sha256": "ee409cf5e700837b2fd2d522c1b318a71877c1be2742ec9bd5ed523c125f87fa"
+    },
+    "MODEL_LAYOUT.json": {
+      "bytes": 324,
+      "sha256": "18dd544e01cf449edeb459542057aecad5701637faa3dc854cc9e7170e213219"
+    },
+    "model_step_05500.pt": {
+      "bytes": 39623858,
+      "sha256": "8de8f6b39a88b9f511c6fc9fe21f0c5862c41e0efbea504f9a1a13e81b98423d"
+    },
+    "PC_CONTENT_PROBE.json": {
+      "bytes": 13841,
+      "sha256": "64d81c05caa8e4d2c6083b71303a4f36f514185076240ca20e5e2d84f37493ff"
+    },
+    "PC_DIALOGUE_PROBE.json": {
+      "bytes": 6330,
+      "sha256": "99abeabf0b327436cf3e835d4c2ddd1cd65de9b18e7cfd70769f15611884baa8"
+    },
+    "PC_HOST_COMPARISON.json": {
+      "bytes": 7207,
+      "sha256": "3f59a51d201ea3de1be05d3cf45412ca6525fec0a8969d03b33aa334b9a935db"
+    },
+    "PC_TTS_QA_AUDIT.json": {
+      "bytes": 17633,
+      "sha256": "d838cdefbc722c3a6642d3292d38a56c711f80f8a2b8dea6bb0dab815e6d02cc"
+    },
+    "QUANT_COMPARISON_board.json": {
+      "bytes": 42495,
+      "sha256": "86c46664683a9dcc10fa71985a4391c53debb459602bf19b630f570d73cf8fdd"
+    },
+    "QUANT_COMPARISON_selection.json": {
+      "bytes": 56643,
+      "sha256": "95502935f932de7b53e918668f0f32cc69d0fb13f1366cabac66f68958a8aa2d"
+    },
+    "RESULTS.json": {
+      "bytes": 5825,
+      "sha256": "077f6ae4f43d1e26da32b9d16a28a52c424eec240bca5836cb99ede9eee4f7e9"
+    },
+    "train_balanced.log": {
+      "bytes": 9354,
+      "sha256": "a6520eeeff0d730af60632805ffc12b4433476a022e5622eedf654934e25d488"
+    },
+    "train_balanced2.log": {
+      "bytes": 9371,
+      "sha256": "ccb87c6a79cc1eebeb4a2c3f54212302ecadd60e0f920a0ea0385fac7426fe2f"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "m31-asr-export-checks-v1",
+  "partition_bytes": 6291456,
+  "float": {
+    "bytes": 39562823,
+    "sha256": "7CF0869CAFE0016DCAFB7287B4E45A71B7A8D5A7958EADE348AC3001C5B07296",
+    "nonempty": true
+  },
+  "int8": {
+    "bytes": 5991232,
+    "sha256": "BDB6BE064984B86AF7C7EAD182B2852420EDAAE252733264CD76F81BAD0F8D47",
+    "magic_ok": true,
+    "out_valid": 257,
+    "input_exponent": -5,
+    "feature_multiplier": 32,
+    "wfmt_counts": {
+      "0": 19,
+      "1": 146
+    },
+    "cb4_packed": true,
+    "fits_6mib": true,
+    "over_partition_bytes": 0,
+    "research_only": false
+  },
+  "reasons": [],
+  "passed": true
+}

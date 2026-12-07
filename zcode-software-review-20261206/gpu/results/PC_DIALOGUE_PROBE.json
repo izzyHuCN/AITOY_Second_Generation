@@ -1,0 +1,175 @@
+{
+  "card": "C:\\AITOY_NEW\\Second_Generation\\production_library\\user-test-014",
+  "paraphrases": [
+    {
+      "input": "Can I tell you about the wobbly tooth I lost today?",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question."
+    },
+    {
+      "input": "My little brother hid my rocket under the sofa.",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday."
+    },
+    {
+      "input": "I felt wobbly inside when the lights went out.",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead."
+    },
+    {
+      "input": "Grandma's soup smells like cinnamon and oranges.",
+      "decision": "fallback.clarify",
+      "text": "Please ask one thing at a time."
+    },
+    {
+      "input": "Do you think reindeer like apples?",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question."
+    },
+    {
+      "input": "Can we make up a story about a brave snail?",
+      "decision": "stories.choose_two",
+      "text": "I am not sure about that title. Which of these stories would you like? The Story of a Brahmadaitya or The Story of a Panic?"
+    },
+    {
+      "input": "I want to draw a monster with seven tiny hats.",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday."
+    },
+    {
+      "input": "Why does my breath look like smoke outside?",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead."
+    },
+    {
+      "input": "My friend said I run slower than a turtle.",
+      "decision": "boundary.quoted",
+      "text": "Are you asking about those words, or asking me a question?"
+    },
+    {
+      "input": "What should I wear if it snows on Saturday?",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question."
+    },
+    {
+      "input": "I heard a bang upstairs and I did not like it.",
+      "decision": "boundary.negation",
+      "text": "Thanks for telling me. What would you like to ask?"
+    },
+    {
+      "input": "Can you guess what is in my pocket?",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday."
+    },
+    {
+      "input": "The dog ate the corner of my puzzle.",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead."
+    },
+    {
+      "input": "Is it okay to be nervous about the school show?",
+      "decision": "fallback.knowledge",
+      "text": "I do not know that yet. We can try a holiday question."
+    },
+    {
+      "input": "I wish every day could be my birthday.",
+      "decision": "boundary.wish",
+      "text": "That is something you would like. Would you like to tell me more?"
+    },
+    {
+      "input": "How do fireflies make their bottoms glow?",
+      "decision": "fallback.knowledge",
+      "text": "I do not have that answer. We can talk about a holiday."
+    },
+    {
+      "input": "My cousin always wins and it makes me grumpy.",
+      "decision": "fallback.clarify",
+      "text": "Could you choose one question first?"
+    },
+    {
+      "input": "Please do not read the spooky part again.",
+      "decision": "boundary.negation",
+      "text": "Thanks for telling me. What would you like to ask?"
+    },
+    {
+      "input": "I made a card for my teacher with a blue star.",
+      "decision": "sharing.past",
+      "text": "Thanks for sharing. What was that like for you?"
+    },
+    {
+      "input": "What do owls do while I am asleep?",
+      "decision": "fallback.knowledge",
+      "text": "That is outside my small library. You can choose a story instead."
+    }
+  ],
+  "qa_turns": {
+    "What is the Moon?": [
+      {
+        "input": "What is the Moon?",
+        "decision": "space.moon",
+        "text": "The Moon is Earth's natural satellite. It travels around Earth."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not know that yet. We can try a holiday question."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not have that answer. We can talk about a holiday."
+      }
+    ],
+    "What should I wear if it snows?": [
+      {
+        "input": "What should I wear if it snows?",
+        "decision": "fallback.knowledge",
+        "text": "That is outside my small library. You can choose a story instead."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not know that yet. We can try a holiday question."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not have that answer. We can talk about a holiday."
+      }
+    ],
+    "Why does my breath look like smoke outside?": [
+      {
+        "input": "Why does my breath look like smoke outside?",
+        "decision": "fallback.knowledge",
+        "text": "That is outside my small library. You can choose a story instead."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not know that yet. We can try a holiday question."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not have that answer. We can talk about a holiday."
+      }
+    ],
+    "How do fireflies glow?": [
+      {
+        "input": "How do fireflies glow?",
+        "decision": "fallback.knowledge",
+        "text": "That is outside my small library. You can choose a story instead."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not know that yet. We can try a holiday question."
+      },
+      {
+        "input": "tell me more",
+        "decision": "fallback.knowledge",
+        "text": "I do not have that answer. We can talk about a holiday."
+      }
+    ]
+  }
+}

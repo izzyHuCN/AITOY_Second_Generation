@@ -1,0 +1,28 @@
+--- transition-20261130/m31-full/harness/codex-integrated-20261206/main/m31_asr_client.c	2026-12-04 23:00:11.070391300 +0800
++++ zcode-legacy-board/m31-full/harness/candidate-legacy-8000/main/m31_asr_client.c	2026-12-06 11:04:52.305363700 +0800
+@@ -15,10 +15,10 @@
+ #include "m31_kws_b3.h"
+ #include "stt_core.h"
+ 
+-#define MODEL_BYTES 5991232
++#define MODEL_BYTES 9776704
+ #define OUT_VALID (VOCAB_N + 1)  // model out_valid/channels row stride: 257
+ static const char *TAG = "m31_asr";
+-static const char HASH[] = "bdb6be064984b86af7c7ead182b2852420edaae252733264cd76f81bad0f8d47";
++static const char HASH[] = "9816d267c54434674275472d6aff7dd243fbc07d90b7e1d68f13d658fd23de98";
+ static mmrt_model_t g_model;
+ static int g_last_input_peak;   /* post-gain peak of the last utterance */
+ 
+@@ -274,7 +274,11 @@
+     }
+     mmrt_s3_cores = 1;
+     if (mmrt_s3_init() != 0) { ESP_LOGE(TAG, "ASR_S3_INIT_FAIL"); mmrt_close(&g_model, heap_caps_free); esp_partition_munmap(g_handle); g_handle = 0; return false; }
+-    ESP_LOGI(TAG, "ASR_MODEL SHA256=%s", HASH);
++    ESP_LOGI(TAG, "ASR_MODEL SHA256=%s bytes=%d partition_bytes=%u input_exp=%d out_valid=%d out_channels=%d",
++             HASH, (int)MODEL_BYTES, (unsigned)part->size,
++             (int)g_model.tensors[g_model.hdr->input].exp,
++             (int)g_model.hdr->out_valid,
++             (int)g_model.tensors[g_model.hdr->output].channels);
+     kws_setup();
+ #ifdef M31_MEDIA_CANDIDATE
+     m31_kws_b3_init();

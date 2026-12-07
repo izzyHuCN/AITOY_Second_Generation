@@ -1,0 +1,14 @@
+{
+  "format": "m31-science-stream-candidate-v1",
+  "entries": 27,
+  "topics": 8,
+  "bytes": 9236,
+  "sha256": "a7507e99c6d499871f0102fd348ea1b10e5c82ffe59b3b1ba2d7ccc14249b5a4",
+  "source_sha256": "408B771D434D2BFBDA482922EA6E9554ED9EA309F0117A43093006ACB4E32513",
+  "source": "C:\\AITOY_NEW\\Second_Generation\\harness\\harness-content-r3-20261205",
+  "limits": {
+    "entries": 8192,
+    "record_bytes": 4096,
+    "query_bytes": 512
+  }
+}

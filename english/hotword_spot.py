@@ -15,7 +15,7 @@ Guard rails, in order:
     close to the greedy transcript and cover the speech region.
 """
 import difflib,re
-from media_names import CARDINALS,TENS,score_title
+from media_names import CARDINALS,MAX_CATALOG_NUMBER,TENS,control_like,score_title
 
 FAILED_DECISIONS=('fallback.unclear','music.name_unknown')
 BLOCKED=re.compile(r"\b(?:not|never|don't|dont|cannot|can't|said|says|told|was|were|"
@@ -38,17 +38,19 @@ ACOUSTIC_NUMBER_MIN_PER_FRAME=-.30
 ACOUSTIC_NUMBER_MIN_GAP=8.0
 ACOUSTIC_NUMBER_MAX_BODY=5
 ACOUSTIC_NUMBER_MAX_CANDIDATES=256
+NUMBER_CANDIDATE_LIMIT=24
 TITLE_CANDIDATE_LIMIT=48
 TITLE_PREFILTER_MIN_TEXT=.35
 COVER_SLACK=8
 
 def number_word(n):
-    if not 1<=n<=1000:raise ValueError('catalog number out of range')
+    if not 1<=n<=MAX_CATALOG_NUMBER:raise ValueError('catalog number out of range')
     if n<20:return CARDINALS[n]
     if n<100:
         tens,one=divmod(n,10)
         return TENS[tens*10] if one==0 else TENS[tens*10]+' '+CARDINALS[one]
-    if n==1000:return 'one thousand'
+    if n>=1000:
+        return 'one thousand' + (' '+number_word(n-1000) if n>1000 else '')
     hundreds,rest=divmod(n,100)
     return CARDINALS[hundreds]+' hundred'+(' '+number_word(rest) if rest else '')
 
@@ -134,15 +136,20 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
     # candidate, so the caller passes the decode's real output frame count.
     frames=max(1,int(frames)) if frames is not None else max(1,gend+1)
     title=request(core)
-    numbered=number_frame(raw)
-    if numbered and not title:
+    numeric_request=raw.removeprefix(_prefix(raw)).removeprefix('the ')
+    numbered=number_frame(numeric_request)
+    if numbered:
         kind,head=numbered
-        body=_number_body(raw)
+        body=_number_body(numeric_request)
         rows=[]
-        for index,ident in enumerate(order[kind],1):
-            phrase=_phrase(head+' '+number_word(index))
+        plausible=[]
+        for index,ident in enumerate(order[kind][:MAX_CATALOG_NUMBER],1):
             text_score=_body_similarity(body,number_word(index))
-            if text_score<NUMBER_MIN_BODY:continue
+            if text_score>=NUMBER_MIN_BODY:
+                plausible.append((text_score,index,ident))
+        plausible.sort(key=lambda row:row[0],reverse=True)
+        for text_score,index,ident in plausible[:NUMBER_CANDIDATE_LIMIT]:
+            phrase=_phrase(head+' '+number_word(index))
             scored=score_phrase(phrase)
             if scored:
                 rows.append(dict(identity=f'{kind}:{ident}',kind=kind,id=ident,mode='number',
@@ -150,6 +157,7 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
                                  text_score=round(text_score,3),
                                  call_name=media_names.by_id[(kind,ident)]['call_name']))
         if not rows:
+            if title:return None
             if len(body.replace(' ',''))>ACOUSTIC_NUMBER_MAX_BODY:return None
             acoustic=[]
             limit=min(len(order[kind]),ACOUSTIC_NUMBER_MAX_CANDIDATES)
@@ -180,6 +188,10 @@ def propose(media_names,order,raw,core,score_phrase,frames=None):
         return dict(best,margin=round(margin,3),per_frame=round(per_frame,3))
     if not title:return None
     kind_hint,body=title
+    # A damaged control word inside a media frame (for example 'tell me a
+    # coneu story') must not be rescued into a title.  Exact titles never reach
+    # rescue; this guard only affects the fallback path.
+    if any(control_like(word) for word in body.split()):return None
     prefix=_prefix(raw)
     # Text plausibility is cheap; acoustic scoring is not.  Score only the
     # bounded text-plausible candidates, so a 1000-title card stays usable on

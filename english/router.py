@@ -21,8 +21,8 @@ class Decision:
 
 NUMBERS={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
 OPERATORS={'plus':'+','added to':'+','minus':'-','times':'*','multiplied by':'*','divided by':'/'}
-STOPS={'stop','stop talking','be quiet','cancel','please stop','please be quiet'}
-SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','byebye','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
+STOPS={'stop','stopb','stop talking','be quiet','cancel','please stop','please be quiet'}
+SLEEP={'goodbye','good bye','good by','goodby','bye','by','bye bye','bye-bye','byebye','by bye r','see you','see you later','good night','goodnight','night night','good nite','go to sleep','sleep','please go to sleep'}
 HELPERS=set('what is are a an the do does can could would you me tell about please how many explain number of'.split())
 SYNONYMS={'spiders':'spider','whales':'whale','penguins':'penguin','bees':'bee','flowers':'flower','humans':'human','numbers':'number','legs':'leg','able':'can'}
 def tokens(text):
@@ -44,6 +44,8 @@ class Router:
         self.entries=json.loads(path.read_text(encoding='utf-8'))['entries']
         self.exact={normalize(q):e for e in self.entries for q in e['questions']}
         self.variants=[(tokens(q),e) for e in self.entries for q in e['questions']]
+    def get(self,answer_id):
+        return next((e for e in self.entries if e['answer_id']==answer_id),None)
     def answer(self,e,score):
         path=(self.root/e['path']).resolve()
         if not path.is_relative_to(self.root.resolve()):raise RuntimeError('Invalid answer path outside logical TF directory')

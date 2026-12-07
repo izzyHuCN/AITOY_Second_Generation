@@ -1,0 +1,16 @@
+{
+ "steps": 6000,
+ "batch": 24,
+ "lr": 3e-05,
+ "weights": "field=0.6,libri=0.4",
+ "eval_every": 500,
+ "workers": 8,
+ "seed": 20261206,
+ "ckpt_every": 500,
+ "resume": "data/train/runs/balanced",
+ "device": "cuda",
+ "data": {
+  "libri": 1519,
+  "field": 26099
+ }
+}

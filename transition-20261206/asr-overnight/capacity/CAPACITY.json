@@ -1,0 +1,91 @@
+{
+  "root": "C:\\AITOY_NEW\\Second_Generation\\production_library\\user-test-014",
+  "files": 4751,
+  "logical_bytes": 2188474340,
+  "card_reported_total_bytes": 4060086272,
+  "nominal_remainder_bytes": 1871611932,
+  "actual_card_free_bytes": null,
+  "reason": "TF card is mounted on board, no direct host filesystem free-space measurement",
+  "cluster_estimates": {
+    "4096": {
+      "file_allocation_bytes": 2198347776,
+      "file_slack_bytes": 9873436,
+      "remainder_before_filesystem_metadata": 1861738496
+    },
+    "16384": {
+      "file_allocation_bytes": 2233188352,
+      "file_slack_bytes": 44714012,
+      "remainder_before_filesystem_metadata": 1826897920
+    },
+    "32768": {
+      "file_allocation_bytes": 2288287744,
+      "file_slack_bytes": 99813404,
+      "remainder_before_filesystem_metadata": 1771798528
+    },
+    "65536": {
+      "file_allocation_bytes": 2413559808,
+      "file_slack_bytes": 225085468,
+      "remainder_before_filesystem_metadata": 1646526464
+    }
+  },
+  "groups": {
+    "christmas/dialogue.json": {
+      "files": 1,
+      "bytes": 8008
+    },
+    "christmas/manifest.json": {
+      "files": 1,
+      "bytes": 471389
+    },
+    "common/catalog.json": {
+      "files": 1,
+      "bytes": 1092081
+    },
+    "common/holiday_expansion": {
+      "files": 2,
+      "bytes": 134347
+    },
+    "common/music": {
+      "files": 152,
+      "bytes": 1982243610
+    },
+    "common/qa": {
+      "files": 62,
+      "bytes": 25528
+    },
+    "common/sources": {
+      "files": 25,
+      "bytes": 493711
+    },
+    "common/stories": {
+      "files": 4500,
+      "bytes": 202305775
+    },
+    "common/system": {
+      "files": 5,
+      "bytes": 1221291
+    },
+    "halloween/dialogue.json": {
+      "files": 1,
+      "bytes": 7211
+    },
+    "halloween/manifest.json": {
+      "files": 1,
+      "bytes": 471389
+    }
+  },
+  "inventory_sha256": "39eee1751296feae0b606ca1ce94cd24cb0990eb203bf3bd1669d4c2edcc7d14",
+  "candidate_bank": {
+    "entries": 27,
+    "topics": 8,
+    "bytes": 9236,
+    "mean_entry_bytes": 342.0740740740741,
+    "nominal_remaining_equivalent_entries": 5471364,
+    "equivalent_warning": "Arithmetic only. Source availability, cue collisions, review effort and lookup latency determine usable size."
+  },
+  "storage_domains": {
+    "tf": "content/audio/index files; does not automatically enlarge flash partitions or PSRAM",
+    "flash": "current ASR partition 6291456 bytes per root board evidence; existing int8_8000 model9776704 bytes needs separate deployment plan",
+    "psram": "8388608 bytes physical, shared with inference and PCM buffers; large banks need streamed/sharded retrieval"
+  }
+}

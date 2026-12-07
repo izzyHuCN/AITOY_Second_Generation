@@ -1,0 +1,3 @@
+I m31_holiday: PACK christmas scenarios=8 games=4 qa=20
+I m31_holiday: PACK halloween scenarios=8 games=4 qa=20
+DIALOGUE_SEQUENCES_OK emotion, repair turns, scenario exits, six-turn Halloween riddle and local knowledge

@@ -1,0 +1,13 @@
+{
+  "status": "delivered_host_candidate_pending_card_free_and_integration",
+  "library_files": 4751,
+  "logical_bytes": 2188474340,
+  "nominal_remainder_bytes": 1871611932,
+  "actual_free_bytes": null,
+  "prototype_cases_passed": 9,
+  "prototype_cases_total": 9,
+  "bank_entries": 27,
+  "bank_bytes": 9236,
+  "hash_manifest_sha256": "b2b45830c2d9c7a581c17d27ddb441a707f44d8d8a03eb7253e048b601c50c86",
+  "scope": "only capacity directory written; no production, COM, firmware, build or TF access"
+}

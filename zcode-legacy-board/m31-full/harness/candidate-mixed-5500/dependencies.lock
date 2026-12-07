@@ -1,0 +1,17 @@
+dependencies:
+  espressif/esp_codec_dev:
+    dependencies: []
+    source:
+      path: C:\AITOY_NEW\Second_Generation\transition-20261130\m31-full\harness\codex-dialogue-rescue\managed_components\espressif__esp_codec_dev
+      type: local
+    version: 1.5.4
+  idf:
+    source:
+      type: idf
+    version: 5.5.5
+direct_dependencies:
+- espressif/esp_codec_dev
+- idf
+manifest_hash: 476322b642e4cc71b50d2764be2b847c6d9d05818563ad0016f856fb40564ff1
+target: esp32s3
+version: 2.0.0

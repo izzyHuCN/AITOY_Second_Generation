@@ -27,13 +27,55 @@ _COMMANDS={
 # deliberately a finite allow-list, not an open-ended fuzzy match: 'contain'
 # must not resume playback, even though it is close to 'continue'.
 _EXTRA={
- 'Stop':{'stopck'},
- 'Continue':{'continu','contiu','contenu','ctiiu','containu','contanu','containyou','cantanio','canu','comiu','conani','canio'},
- 'Goodbye':{'bybye','byby','bbay','babay','tobye','goodby','byebye','bybyay','byeby','bubay','goodbyy','goodbyye'},
+ # 'stub' is the observed 2026-11-29 live decode of four repeated 'stop'
+ # attempts during music playback; it is kept as one finite form only.
+ 'Stop':{'stopck','stopb','stub'},
+ 'Continue':{'continu','contiu','contenu','ctiiu','containu','contanu','containyou','cantanio','canu','comiu','conani','canio','coneu','comtenu'},
+ # 'thy b by' and 'e by' are the observed 2026-11-29 decodes of repeated
+ # 'bye bye' while a story was playing; both are kept finite, never fuzzy.
+ 'Goodbye':{'bybye','byby','bbay','babay','tobye','goodby','byebye','bybyay','byeby','bubay','goodbyy','goodbyye','bybyer','thybby','eby'},
 }
 
 def _compact(text):
     return re.sub(r'[^a-z]','',normalize(text))
+
+# EN-A1-034: a bounded second opinion for Continue while a paused bookmark is
+# waiting.  Scores are CTC phrase scores from the current int4 decode, divided
+# by the candidate's compact character count.  These thresholds come from the
+# 267 historical live-path slices; every rescue is logged by the runtime and
+# this path is never used for a normal (unpaused) request.
+ACOUSTIC_CONTINUE_CANDIDATES=('continue','stop','good bye','bye bye','yes','no')
+ACOUSTIC_CONTINUE_MIN_SCORE=-1.35
+ACOUSTIC_CONTINUE_MIN_MARGIN=0.4
+
+def acoustic_continue_scores(engine):
+    scores={}
+    for phrase in ACOUSTIC_CONTINUE_CANDIDATES:
+        try:scored=engine.score_phrase(phrase)
+        except Exception:return None
+        if scored is None:return None
+        compact=_compact(phrase)
+        if not compact:return None
+        scores[phrase]=float(scored[0])/len(compact)
+    return scores
+
+def acoustic_continue_decision(scores):
+    if not scores or 'continue' not in scores:return None
+    ranked=sorted(scores.items(),key=lambda row:row[1],reverse=True)
+    if len(ranked)<2:return None
+    best,best_score=ranked[0];margin=best_score-ranked[1][1]
+    if best!='continue' or best_score<ACOUSTIC_CONTINUE_MIN_SCORE or margin<ACOUSTIC_CONTINUE_MIN_MARGIN:return None
+    return {'scores':{key:round(float(value),6) for key,value in scores.items()},'best':best,'score':round(float(best_score),6),'margin':round(float(margin),6),'min_score':ACOUSTIC_CONTINUE_MIN_SCORE,'min_margin':ACOUSTIC_CONTINUE_MIN_MARGIN}
+
+ACOUSTIC_CONTINUE_BLOCKED=re.compile(r'\b(?:contain|contains|content|contents|country|count|counts|counting|cannot|can not)\b|\bcan you\b')
+
+def acoustic_continue_blocked(text):
+    """Do not let a near-miss ordinary word become a playback command."""
+    return bool(ACOUSTIC_CONTINUE_BLOCKED.search(normalize(text)))
+
+def acoustic_continue_evidence(engine):
+    scores=acoustic_continue_scores(engine)
+    return acoustic_continue_decision(scores) if scores else None
 
 def command_from_text(text):
     n=normalize(text)
@@ -65,8 +107,10 @@ def _resample_24_to_16(pcm):
 
 class BargeInMonitor:
     """One bounded monitor; the runtime owns lifecycle and command semantics."""
-    def __init__(self,sink,engine,on_command,emit=lambda *a,**k:None,threshold=450,device=None,generation=None,asr_samples=None):
-        self.sink=sink;self.engine=engine;self.on_command=on_command;self.emit=emit;self.threshold=threshold;self.device=device;self.generation=generation;self.asr_samples=asr_samples
+    def __init__(self,sink,engine,on_command,emit=lambda *a,**k:None,threshold=450,device=None,generation=None,asr_samples=None,pre_roll_ms=240):
+        if not 20<=pre_roll_ms<=400:raise ValueError('Barge-in pre-roll must be 20-400 ms')
+        self.sink=sink;self.engine=engine;self.on_command=on_command;self.emit=emit;self.threshold=threshold;self.device=device;self.generation=generation;self.asr_samples=asr_samples;self.pre_roll_ms=pre_roll_ms
+        self.pre_frames=max(1,int(round(pre_roll_ms/20)))
         self.thread=None;self.stop_event=threading.Event();self.queue=queue.Queue(maxsize=32)
         self.aec=None;self.pre=[];self.buf=[];self.speaking=False;self.silence=0;self.spoken=0;self.cooldown=0
         self.last_text='';self.started_at=None
@@ -90,7 +134,7 @@ class BargeInMonitor:
                 try:self.aec=Aec(320,2048,16000)
                 except Exception as exc:self.emit('bargein_aec_unavailable',message=str(exc))
             self.started_at=time.monotonic()
-            self.emit('bargein_started',sample_rate=16000,frame_samples=320,aec_available=self.aec is not None,asr_diagnostics=self.asr_samples is not None and getattr(self.asr_samples,'directory',None) is not None,commands=sorted(_COMMANDS))
+            self.emit('bargein_started',sample_rate=16000,frame_samples=320,aec_available=self.aec is not None,asr_diagnostics=self.asr_samples is not None and getattr(self.asr_samples,'directory',None) is not None,threshold=self.threshold,pre_roll_ms=self.pre_roll_ms,pre_frames=self.pre_frames,commands=sorted(_COMMANDS))
             with sd.RawInputStream(samplerate=16000,channels=1,dtype='int16',blocksize=320,device=self.device,callback=self._input):
                 while not self.stop_event.is_set():
                     try:raw=self.queue.get(timeout=.1)
@@ -127,7 +171,7 @@ class BargeInMonitor:
         frame=(np.asarray(mic,dtype=np.int16).reshape(-1).copy(),clean16,None if reference is None else np.asarray(reference,dtype=np.int16).reshape(-1).copy())
         if not self.speaking:
             self.pre.append(frame)
-            self.pre=self.pre[-4:]
+            self.pre=self.pre[-self.pre_frames:]
             if rms>=self.threshold:
                 self.speaking=True;self.buf=[(a.copy(),b.copy(),None if c is None else c.copy()) for a,b,c in self.pre]
                 self.pre=[];self.silence=0;self.spoken=sum(len(b) for _,b,_ in self.buf)

@@ -1,0 +1,283 @@
+{
+  "qa_entries": 63,
+  "dialogue_groups": 23,
+  "qa_turns": {
+    "What is the Moon?": {
+      "entry": "space.moon",
+      "turns": [
+        "The Moon is Earth's natural satellite. It travels around Earth.",
+        "The Moon does not make its own light. It reflects the Sun.",
+        "The Moon looks different on different nights."
+      ]
+    },
+    "What should I wear if it snows?": {
+      "entry": "everyday.clothing",
+      "turns": [
+        "I cannot check the weather outside. A grown up can help you pick clothes for the day.",
+        "If it is cold or snowy, a warm coat, a hat, and boots can help.",
+        "What is the weather like where you are?"
+      ]
+    },
+    "Why does my breath look like smoke outside?": {
+      "entry": "science.breath",
+      "turns": [
+        "When you breathe out, warm air meets cold air and makes tiny water drops. That looks like a little cloud.",
+        "You can see it more on a cold day.",
+        "It is the same water that is in the air around us."
+      ]
+    },
+    "How do fireflies glow?": {
+      "entry": "animals.firefly",
+      "turns": [
+        "Fireflies make a tiny light inside their body. It is called bioluminescence.",
+        "They use the light to find and talk to other fireflies.",
+        "Fireflies are insects, not flies."
+      ]
+    }
+  },
+  "dialogue_turns": {
+    "christmas.meaning": [
+      "Christmas is a holiday on December 25. People celebrate in different ways.",
+      "Many Christians remember the birth of Jesus. Other families enjoy their own winter customs.",
+      "Some people share food or music or time together. Some people do not celebrate Christmas.",
+      "You can ask a family about their own customs. Listening helps us learn about each other."
+    ],
+    "christmas.tree": [
+      "Some families decorate a tree for Christmas. Each tree can look different.",
+      "People may use paper shapes or little lights. A grown up should help with the lights.",
+      "You could draw a tree with your own decorations. A drawing can be a decoration too.",
+      "There is no single perfect Christmas tree. Different families make different choices."
+    ],
+    "christmas.gifts": [
+      "A gift can show that someone is thinking of you. It does not have to cost money.",
+      "A drawing or a kind note can be a gift. You can ask what someone would enjoy.",
+      "People can choose whether to exchange gifts. A kind greeting is welcome too.",
+      "You can thank someone for their thought and effort. Time together can matter as well."
+    ],
+    "christmas.santa": [
+      "Santa is a character in Christmas stories. Different families tell those stories in different ways.",
+      "In many stories, Santa lives at the North Pole. That is a setting in a story, not a place I can visit.",
+      "A story can be fun without being a real event. You can ask your family about their tradition.",
+      "We can enjoy stories and still ask questions. You can also make up your own winter character."
+    ],
+    "christmas.kindness": [
+      "You could ask someone if they would like help. Listen to their answer first.",
+      "A kind action can be small and useful. You might help tidy a shared table.",
+      "People can want different kinds of help. Ask before touching their things.",
+      "You can be kind on other days too. You do not need a special holiday."
+    ],
+    "christmas.music": [
+      "Some families enjoy songs during the Christmas season. People can like different kinds of music.",
+      "You could tap a gentle beat while listening. Leave room for someone who prefers quiet.",
+      "The music button plays the tracks on this card. Pressing it leaves conversation mode.",
+      "You can stop the music with a long music press. Music does not restart by itself."
+    ],
+    "christmas.food": [
+      "Some families share a special meal at Christmas. The food depends on the family and where they live.",
+      "There is no single meal that everyone eats. You could ask your family about a food they enjoy.",
+      "I do not know what your family will eat. A grown up at home can help you find out.",
+      "Helping set the table can be one way to join in. Ask what help would be useful."
+    ],
+    "christmas.activities": [
+      "Some people decorate, listen to music, share food, or spend time together. Families can choose different activities.",
+      "You could draw a card or make a paper decoration. Ask your grown up before using tools.",
+      "A quiet story can be an activity too. You do not have to enjoy a noisy celebration.",
+      "Not everyone celebrates Christmas. You can be kind and respectful of different choices."
+    ],
+    "christmas.greeting": [
+      "Merry Christmas! If you celebrate, I hope you enjoy your day. A kind greeting can help someone feel welcome.",
+      "You can say Merry Christmas to someone who celebrates. Happy holidays is another friendly greeting.",
+      "Different people may prefer different greetings. Listening to them is a kind choice.",
+      "You could write a short greeting in a card. It can be simple and thoughtful."
+    ],
+    "christmas.plans": [
+      "I do not know your family plans. You can ask a grown up what is planned.",
+      "You might choose one thing you would enjoy. A story or some music can be a quiet option.",
+      "Other people may have different ideas. You can listen and help make a plan together.",
+      "Plans can change. Ask your family if you are not sure what comes next."
+    ],
+    "christmas.weather": [
+      "Christmas is not snowy everywhere. Weather and seasons are different around the world.",
+      "Some places have warm weather in December. A snowy Christmas picture does not describe every place.",
+      "I do not have a weather report for your home. A grown up can help you check the local weather.",
+      "You can enjoy a winter story even if there is no snow outside. Stories and real weather are different."
+    ],
+    "christmas.feelings": [
+      "That sounds exciting. We can talk about gifts, food, or music.",
+      "People can look forward to different things. You could ask your family about one activity you enjoy.",
+      "A story, some music, or time together can be part of a celebration. Different families make different choices.",
+      "You do not have to feel excited all the time. You can tell a trusted grown up how you feel."
+    ],
+    "halloween.meaning": [
+      "Halloween is on October 31. People mark the day in different ways.",
+      "Some families enjoy costumes or carved pumpkins. Some people choose not to celebrate.",
+      "A friendly greeting can help a visitor feel welcome. Nobody has to enjoy a scary surprise.",
+      "You can choose a gentle way to join in. Ask your grown up about your family plans."
+    ],
+    "halloween.costume": [
+      "A costume lets someone dress as a character or idea. It can be simple or detailed.",
+      "You could imagine an animal or a favorite color. You do not need to buy something new.",
+      "Ask a grown up to check that you can see clearly. Clothes should let you walk safely.",
+      "You can enjoy Halloween without wearing a costume. Different choices can all be welcome."
+    ],
+    "halloween.pumpkin": [
+      "Some people decorate pumpkins for Halloween. A painted pumpkin can be fun too.",
+      "A grown up should handle sharp tools. You can help choose a face or pattern.",
+      "A battery light can brighten a decorated pumpkin. Ask a grown up to set it up.",
+      "A pumpkin face can look silly or gentle. It does not have to look frightening."
+    ],
+    "halloween.treats": [
+      "Some children visit homes with their grown ups. They may ask for treats at welcome doors.",
+      "Stay with your trusted grown up. Follow the plan you make together.",
+      "Ask your grown up to check treats before eating. Do not share food without checking first.",
+      "A polite thank you is a good way to finish. You can also choose a different activity."
+    ],
+    "halloween.feelings": [
+      "You can choose a quieter activity instead. Tell a trusted grown up what feels scary.",
+      "A costume is something a person is wearing. You can keep your distance if you want.",
+      "You do not need to prove that you are brave. Your grown up can help you make a plan.",
+      "A gentle story or a drawing can be another choice. Different people enjoy different things."
+    ],
+    "halloween.animals": [
+      "Owls and bats appear in many Halloween pictures. Real animals have their own needs.",
+      "Owls are birds and bats are mammals. Both can be interesting to learn about.",
+      "Watch wild animals from a safe distance. A grown up can help you learn more.",
+      "We can enjoy animals in stories and learn about real animals too. Real animals are not decorations or toys."
+    ],
+    "halloween.activities": [
+      "Some people wear costumes, decorate pumpkins, or share stories. Other people choose not to celebrate.",
+      "You could draw a gentle pumpkin face or read a story. Ask your grown up about your family plans.",
+      "A costume or decoration can be silly instead of scary. You can choose what feels comfortable.",
+      "You do not have to join every activity. It is fine to ask for a quieter choice."
+    ],
+    "halloween.music": [
+      "Some people use music to make a Halloween mood. Music can sound playful, gentle, or mysterious.",
+      "Different people like different sounds. You can choose quiet music if a sound feels too scary.",
+      "The music button plays the tracks on this card. Pressing it leaves conversation mode.",
+      "A long music press stops the music. It does not start again by itself."
+    ],
+    "halloween.greeting": [
+      "Happy Halloween! If you celebrate, I hope you find an activity you enjoy.",
+      "You can say Happy Halloween as a friendly greeting. Not everyone chooses to celebrate.",
+      "If someone gives you a treat, a polite thank you is a good reply.",
+      "You can be friendly without a scary surprise. Respect someone who prefers a quiet day."
+    ],
+    "halloween.ghosts": [
+      "Ghosts and monsters are characters in many Halloween stories. A costume or decoration can look like one.",
+      "A frightening picture is not proof that something is in your room. You can ask a trusted grown up to stay with you.",
+      "You do not have to watch a scary story. A gentle story is another choice.",
+      "We can talk about how a story is made. Stories can use sound and pictures to create a mood."
+    ],
+    "halloween.food": [
+      "Some people give out sweets or other treats at Halloween. Different families make different choices about food.",
+      "Ask your grown up to check a treat before you eat it. They know what foods are suitable for you.",
+      "You can enjoy a story or a drawing instead of collecting treats. There is more than one way to join in.",
+      "A polite thank you is a kind reply. You do not have to eat a treat to be polite."
+    ]
+  },
+  "paraphrases": [
+    {
+      "text": "Can I tell you about the wobbly tooth I lost today?",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "My little brother hid my rocket under the sofa.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "I felt wobbly inside when the lights went out.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Grandma's soup smells like cinnamon and oranges.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Do you think reindeer like apples?",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Can we make up a story about a brave snail?",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "I want to draw a monster with seven tiny hats.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Why does my breath look like smoke outside?",
+      "qa_entry": "science.breath",
+      "dialogue": null
+    },
+    {
+      "text": "My friend said I run slower than a turtle.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "What should I wear if it snows on Saturday?",
+      "qa_entry": "everyday.clothing",
+      "dialogue": null
+    },
+    {
+      "text": "I heard a bang upstairs and I did not like it.",
+      "qa_entry": "everyday.school",
+      "dialogue": null
+    },
+    {
+      "text": "Can you guess what is in my pocket?",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "The dog ate the corner of my puzzle.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Is it okay to be nervous about the school show?",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "I wish every day could be my birthday.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "How do fireflies make their bottoms glow?",
+      "qa_entry": "animals.firefly",
+      "dialogue": null
+    },
+    {
+      "text": "My cousin always wins and it makes me grumpy.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "Please do not read the spooky part again.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "I made a card for my teacher with a blue star.",
+      "qa_entry": null,
+      "dialogue": null
+    },
+    {
+      "text": "What do owls do while I am asleep?",
+      "qa_entry": null,
+      "dialogue": null
+    }
+  ],
+  "expanded_entries": 19,
+  "expanded_with_3_turns": 19,
+  "dialogue_groups_with_4_turns": 23
+}

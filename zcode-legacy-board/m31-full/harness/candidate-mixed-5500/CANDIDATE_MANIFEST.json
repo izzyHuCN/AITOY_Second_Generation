@@ -1,0 +1,127 @@
+{
+  "batch": "candidate-mixed-5500",
+  "created": "2026-12-06",
+  "status": "built, not flashed, hardware paused",
+  "model": {
+    "path": "zcode-legacy-board/artifacts/citrinet256_int8_mixed5500.mmrt",
+    "bytes": 9776448,
+    "sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+    "offset": "0x310000",
+    "partition": "asr_model 10M @0x310000-0xD10000",
+    "out_valid": 257,
+    "input_exponent": -4,
+    "format": "MMRT v2 int8, 369 ops, 370 tensors"
+  },
+  "app": {
+    "path": "zcode-legacy-board/artifacts/m31_full_mixed5500_dialogue_qa_common.bin",
+    "bytes": 2923920,
+    "sha256": "69fa3d6beacd4b495b96af1b353bca2a2af5db892c760d8087e00d70c66e4a6e",
+    "offset": "0x10000",
+    "factory_partition_bytes": 3145728,
+    "dialogue_fixes": [
+      "loads /christmas/dialogue.json and /halloween/dialogue.json from the 014 card (previously only holiday_expansion was loaded)",
+      "4-turn holiday dialogue groups with trigger matching and more/why/what-else advance",
+      "loads common/qa/index.json and reads the matching answer file on demand",
+      "16 high-value common/qa topics carry 3 turns; tell me more / more please / another fact advances; requires the qa-expansion overlay index on the card",
+      "qa overlay adds weather clothing, breath cloud and firefly glow (63 topics / 195 questions total; 3 new entries carry their own turns)",
+      "pending confirmation window raised from 30s to 120s (PENDING_MS)",
+      "companion talk entry is checked before the blanket negation guard",
+      "natural pause variants: stop for a moment/second/minute, hold on, wait a moment/second, just a moment, one moment",
+      "natural resume variants: keep playing, go ahead",
+      "negation with a media/control verb anywhere in the sentence (e.g. please do not read the spooky part)",
+      "emotion vocabulary expanded: wobbly, uneasy, bang, left out, grumpy, annoyed, glad, cheerful",
+      "personal-share branch: can I tell you... and first-person/my/the statements get a follow-up instead of fallback",
+      "sensory share: smells like / tastes like / feels like gets a remind-me follow-up",
+      "wish branch: I wish... gets a playful perfect-day prompt",
+      "do you think... answers epistemically: I am not sure. What do you think?",
+      "make-up-a-story request gets an honest boundary instead of pretending to generate",
+      "minimal 3-stage guess game: soft/hard -> big/small -> guess, with stop/bye clear",
+      "unified session record (topic/turns/entity, 120s TTL) notes every speak/play and drives a session-aware follow-up fallback instead of I did not catch that",
+      "session recall: what were we talking about? returns a child-friendly label (the Moon, fireflies, what to wear, how you feel, ...)"
+    ],
+    "not_yet_done": [
+      "the session record has child-friendly labels for key topics, but module-level states still own per-topic turns; there is no cross-module 3-6 turn planner",
+      "dialogue trigger matching is exact plus a unique two-token overlap; unseen paraphrases can still miss",
+      "the common/qa matcher is exact plus a unique two-token overlap; it is not a general semantic matcher"
+    ]
+  },
+  "sd1bit_app": {
+    "path": "zcode-legacy-board/artifacts/m31_full_mixed5500_sd1bit.bin",
+    "bytes": 2923920,
+    "sha256": "70315ce8931c65054c4392e62ec1a641eb8b99b08cab706bf0bb35b2877dddf0",
+    "note": "DAT0-only at 10 MHz; use only when the 4-bit TF mount fails on the new board"
+  },
+  "qa_overlay": {
+    "path": "zcode-software-review-20261206/qa-expansion/common/qa/index.json",
+    "bytes": 26036,
+    "sha256": "28a6a42b722ba51f6d643f24b9f2f0885c220edaed68556aeadde485ca6e0f14",
+    "apply": "backup the 014 card's common/qa/index.json, then copy this overlay index over it; the original answers/*.txt files stay in place and the 3 new entries carry their turns inline"
+  },
+  "prior_apps": [
+    {
+      "path": "zcode-legacy-board/artifacts/m31_full_mixed5500_dialogue_qa.bin",
+      "bytes": 2917776,
+      "sha256": "55a5b28f0240f6c8f36f69f52d99c100a76a065b4e622c8cf51dffac06fcf4fc",
+      "note": "dialogue.json loader + companion/Stop fixes, before common/qa"
+    },
+    {
+      "path": "zcode-legacy-board/artifacts/m31_full_mixed5500_dialoguefix.bin",
+      "bytes": 2916736,
+      "sha256": "e46948927fc78adf0948d841277f2188ebbba508c455c816ff48ccafa4adedbe",
+      "note": "companion entry + natural pause/resume only"
+    },
+    {
+      "path": "zcode-legacy-board/artifacts/m31_full_mixed5500.bin",
+      "bytes": 2916432,
+      "sha256": "d4733db8801fa3ab93ec8296ef4953c161ad7ef074cf8e0b28619c07dbe7e1ec",
+      "note": "model-only baseline before dialogue fixes"
+    }
+  ],
+  "partition_table": {
+    "path": "candidate-mixed-5500/build-candidate/partition_table/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "c52529069a1cda51ee4b70b7feabe65d030f2dc0ddda0fe4614e5cfbf74d50fc",
+    "offset": "0x8000"
+  },
+  "bootloader": {
+    "path": "candidate-mixed-5500/build-candidate/bootloader/bootloader.bin",
+    "bytes": 19712,
+    "sha256": "2a6f407f1b50046997ff371edbc670adba32a65be969d43c19e2caa3491b26ca",
+    "offset": "0x0",
+    "note": "do not flash on the old 3.1 board unless the partition table or bootloader is being changed deliberately; rollback bootloader hash is 46943646acbb99453f2118ae26560395ad7a58b92a4af858f24f14010c1d9b3d"
+  },
+  "source_constants": {
+    "file": "main/m31_asr_client.c",
+    "MODEL_BYTES": 9776448,
+    "MODEL_SHA256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1"
+  },
+  "training": {
+    "base": "nvidia/stt_en_citrinet_256_ls",
+    "mix": "field=0.6,libri=0.4",
+    "lr": 3e-05,
+    "steps": 6000,
+    "selected_step": 5500,
+    "full_dev_child_ocsc_3150_wer_pct": 32.38,
+    "full_dev_adult_libri_1089_wer_pct": 7.09,
+    "int8_selection_child_wer_pct": 30.52,
+    "int8_selection_adult_wer_pct": 9.57,
+    "board_child_11_same_pcm_int8_wer_pct": 56.14,
+    "old_8000_board_child_same_pcm_wer_pct": 57.89,
+    "current_int4_board_child_same_pcm_wer_pct": 96.49
+  },
+  "flash_order": [
+    "partition-table.bin @0x8000 (only if the board still has the old 6MiB asr_model layout)",
+    "m31_full_mixed5500_dialogue_qa_common.bin @0x10000",
+    "citrinet256_int8_mixed5500.mmrt @0x310000 (9,776,448 bytes, exactly; do not write 10MiB of padding over the model)"
+  ],
+  "verification": [
+    "esptool read back the model partition prefix and compare SHA-256 to 99557ef7...",
+    "boot log must print the new HASH and MODEL_BYTES 9776448, and mmrt_open must pass",
+    "run the fixed-PCM ASR self-test and the 11-clip board child set before calling the model accepted"
+  ],
+  "limits": [
+    "OCSC is CC BY-NC-SA 4.0, non-commercial research only; commercial release needs replacement data.",
+    "No Common Voice or accent test in this batch; accent universality is not proven.",
+    "This is a host/board-PCM candidate, not a real child live-voice acceptance."
+  ]
+}

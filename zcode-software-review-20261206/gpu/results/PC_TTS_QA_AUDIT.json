@@ -1,0 +1,708 @@
+{
+  "texts": 100,
+  "ok": 100,
+  "failed": 0,
+  "failures": [],
+  "rows": [
+    {
+      "text": "You can call me Buddy. I am a toy companion.",
+      "ok": true,
+      "samples": 82944,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I like talking with you. You can give me a nickname if you want.",
+      "ok": true,
+      "samples": 97280,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What would you like to call me?",
+      "ok": true,
+      "samples": 44288,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am a toy, so I do not have a human body or a human life.",
+      "ok": true,
+      "samples": 110336,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I can talk and play, but I do not eat or sleep.",
+      "ok": true,
+      "samples": 87296,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "A real person can give you a hug. I am here to keep you company.",
+      "ok": true,
+      "samples": 107520,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You are welcome. I am glad to help.",
+      "ok": true,
+      "samples": 67840,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Hello! It is nice to talk with you.",
+      "ok": true,
+      "samples": 68096,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "We can talk about animals, space, feelings, and simple math.",
+      "ok": true,
+      "samples": 109056,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am ready to chat. How are you feeling today?",
+      "ok": true,
+      "samples": 83712,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I like it when we talk or read a story.",
+      "ok": true,
+      "samples": 65280,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What was the best part of your day?",
+      "ok": true,
+      "samples": 53504,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not know what you ate. You can tell me about it.",
+      "ok": true,
+      "samples": 86272,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I cannot check the weather outside. You could look out of a window with a grown up.",
+      "ok": true,
+      "samples": 118528,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Is it sunny or rainy where you are?",
+      "ok": true,
+      "samples": 62464,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Weather can change. A grown up can help you pick a coat.",
+      "ok": true,
+      "samples": 91136,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am sorry you feel sad. You can tell a trusted grown up how you feel.",
+      "ok": true,
+      "samples": 112640,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "It is okay to feel sad sometimes.",
+      "ok": true,
+      "samples": 66048,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Would you like to tell me what happened, or take a slow breath?",
+      "ok": true,
+      "samples": 90112,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "It is okay to feel angry. Try a slow breath and give yourself some space.",
+      "ok": true,
+      "samples": 124416,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can stay near a trusted grown up. Tell them what is making you feel scared.",
+      "ok": true,
+      "samples": 114944,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You are safe here with me.",
+      "ok": true,
+      "samples": 45568,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Would you like to tell me about it?",
+      "ok": true,
+      "samples": 54528,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "That sounds lovely. What made you smile?",
+      "ok": true,
+      "samples": 76544,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I like hearing what makes you happy.",
+      "ok": true,
+      "samples": 56832,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What was the best part?",
+      "ok": true,
+      "samples": 40960,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "The Sun is a star. Its light and heat help life on Earth.",
+      "ok": true,
+      "samples": 101376,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "The Sun is very far away, but its light reaches us.",
+      "ok": true,
+      "samples": 86272,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Do not look at the Sun. It can hurt your eyes.",
+      "ok": true,
+      "samples": 75008,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "The Moon is Earth's natural satellite. It travels around Earth.",
+      "ok": true,
+      "samples": 104192,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "The Moon does not make its own light. It reflects the Sun.",
+      "ok": true,
+      "samples": 95488,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "The Moon looks different on different nights.",
+      "ok": true,
+      "samples": 61696,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Rust in the dust on Mars makes the planet look red.",
+      "ok": true,
+      "samples": 76288,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Mars is smaller than Earth.",
+      "ok": true,
+      "samples": 51968,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "People send robots to study Mars.",
+      "ok": true,
+      "samples": 64768,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "We live on Earth. Earth has land, water, and air.",
+      "ok": true,
+      "samples": 100608,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Penguins cannot fly through the air. Their wings help them swim.",
+      "ok": true,
+      "samples": 104960,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "They are good swimmers.",
+      "ok": true,
+      "samples": 40960,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Penguins live in cold places near the sea.",
+      "ok": true,
+      "samples": 77056,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Whales are mammals. They breathe air and feed milk to their babies.",
+      "ok": true,
+      "samples": 102656,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "A spider has eight legs. Spiders are not insects.",
+      "ok": true,
+      "samples": 96768,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Bees collect nectar and pollen from flowers. They also help many plants make seeds.",
+      "ok": true,
+      "samples": 140288,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Bees live in a hive with many other bees.",
+      "ok": true,
+      "samples": 71936,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Bees can sting if they feel scared, so watch from a safe distance.",
+      "ok": true,
+      "samples": 106496,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Zero means none of something. It is also a number.",
+      "ok": true,
+      "samples": 91136,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "An even number can be split into two equal whole number groups. Two, four, and six are even numbers.",
+      "ok": true,
+      "samples": 162048,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Addition means putting amounts together. Two plus three equals five.",
+      "ok": true,
+      "samples": 113920,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Multiplication can count equal groups. Three groups of two make six.",
+      "ok": true,
+      "samples": 118016,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am Buddy, a toy friend. I like stories, songs, and holiday questions.",
+      "ok": true,
+      "samples": 139008,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am a toy friend, so I do not have an age or a birthday like you.",
+      "ok": true,
+      "samples": 115712,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am a toy friend with a computer inside. I like to talk, read stories, and play songs.",
+      "ok": true,
+      "samples": 158720,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not have wheels. I stay here and talk with you.",
+      "ok": true,
+      "samples": 89088,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Do you like robots?",
+      "ok": true,
+      "samples": 43008,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I like bright colors, gentle stories, and songs. What do you like?",
+      "ok": true,
+      "samples": 122368,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I live in this toy with you. I like being your toy friend.",
+      "ok": true,
+      "samples": 92672,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "This is my home when I am with you.",
+      "ok": true,
+      "samples": 59136,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Where is your favorite place at home?",
+      "ok": true,
+      "samples": 55040,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not sleep or dream like you. I rest when you turn me off.",
+      "ok": true,
+      "samples": 105216,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can tell a grown up you are hungry. A snack and some water might help.",
+      "ok": true,
+      "samples": 116224,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can ask a grown up for some water.",
+      "ok": true,
+      "samples": 64768,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can tell a grown up you feel cold. They can help you get warm.",
+      "ok": true,
+      "samples": 105728,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Please tell a grown up right away. If it is an emergency, they can call for help.",
+      "ok": true,
+      "samples": 132352,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Stay where you are if it is safe, and tell a grown up you are lost.",
+      "ok": true,
+      "samples": 100096,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "School can feel like a lot. You can tell a grown up how you feel. What part of school is hard?",
+      "ok": true,
+      "samples": 150528,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can tell me one thing you learned today.",
+      "ok": true,
+      "samples": 64768,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What was your favorite part of school?",
+      "ok": true,
+      "samples": 56832,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I cannot run or move, but we can play a talking game. You can ask me a question.",
+      "ok": true,
+      "samples": 134656,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "We can play a riddle or a story game.",
+      "ok": true,
+      "samples": 66560,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What game do you like best?",
+      "ok": true,
+      "samples": 51456,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Yes. I am listening. You can tell me about your day or ask a short question.",
+      "ok": true,
+      "samples": 132864,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Maybe it is time to rest. You can ask for a quiet story or tell a grown up you are tired.",
+      "ok": true,
+      "samples": 147968,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "That can feel hard. You can tell a trusted grown up. Would you like to talk about it?",
+      "ok": true,
+      "samples": 134656,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "It is okay to feel worried. A slow breath can help. You can tell a grown up what is worrying you.",
+      "ok": true,
+      "samples": 151808,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "That is wonderful. What did you do?",
+      "ok": true,
+      "samples": 63488,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Some days feel grumpy. Would you like a quiet story or a song?",
+      "ok": true,
+      "samples": 111872,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I am here with you. I like talking, stories, and songs.",
+      "ok": true,
+      "samples": 104192,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I can follow your words and choose a reply. I cannot think like a person.",
+      "ok": true,
+      "samples": 120320,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not learn new things by myself. I use the words and stories on my card.",
+      "ok": true,
+      "samples": 131072,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "This toy is my body. I cannot walk or use hands like you.",
+      "ok": true,
+      "samples": 107264,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Yes. When you press Talk, I listen. I am listening now.",
+      "ok": true,
+      "samples": 110848,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Here is something fun: a group of flamingos is called a flamboyance. Would you like a story?",
+      "ok": true,
+      "samples": 144896,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Yes. Please ask one short question.",
+      "ok": true,
+      "samples": 74752,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not eat. You can tell me what you like to eat.",
+      "ok": true,
+      "samples": 84224,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I like funny and gentle stories. You can ask for a story.",
+      "ok": true,
+      "samples": 101632,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not know a joke yet, but I can tell you a funny story. You can ask for a story.",
+      "ok": true,
+      "samples": 140032,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I cannot dance, but I can play music. You can ask for a song.",
+      "ok": true,
+      "samples": 114432,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I can play a talking game. You ask me a question, and I will answer.",
+      "ok": true,
+      "samples": 116480,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not keep secrets from grown ups. You can tell me how you feel, and a grown up can help.",
+      "ok": true,
+      "samples": 142848,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I cannot sing, but I can play a song. You can ask for a song.",
+      "ok": true,
+      "samples": 112128,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I do not dream like you. I rest when you turn me off.",
+      "ok": true,
+      "samples": 91392,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can tell a grown up you need the bathroom. They can show you where it is.",
+      "ok": true,
+      "samples": 111360,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "I cannot check the weather outside. A grown up can help you pick clothes for the day.",
+      "ok": true,
+      "samples": 130304,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "If it is cold or snowy, a warm coat, a hat, and boots can help.",
+      "ok": true,
+      "samples": 119296,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "What is the weather like where you are?",
+      "ok": true,
+      "samples": 53248,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "When you breathe out, warm air meets cold air and makes tiny water drops. That looks like a little cloud.",
+      "ok": true,
+      "samples": 163328,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "You can see it more on a cold day.",
+      "ok": true,
+      "samples": 60928,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "It is the same water that is in the air around us.",
+      "ok": true,
+      "samples": 78080,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Fireflies make a tiny light inside their body. It is called bioluminescence.",
+      "ok": true,
+      "samples": 127744,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "They use the light to find and talk to other fireflies.",
+      "ok": true,
+      "samples": 87040,
+      "oov": 0,
+      "dropped": null
+    },
+    {
+      "text": "Fireflies are insects, not flies.",
+      "ok": true,
+      "samples": 73472,
+      "oov": 0,
+      "dropped": null
+    }
+  ]
+}

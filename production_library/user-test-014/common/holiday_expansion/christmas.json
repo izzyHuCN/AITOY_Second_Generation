@@ -1,0 +1,1663 @@
+{
+  "holiday": "christmas",
+  "version": "EN-USER-TEST-014-candidate-001",
+  "scope": "Christmas holiday dialogue candidates for ages 6 to 9: 8 multi-turn companion scenarios, 4 mini games with 3 to 4 rounds, 20 fact question groups, and 2 continuous test sessions. Candidate data only. This file is not wired into english/, the 013 card, the router, the serial port, or the TF card.",
+  "review_status": "machine authored candidate; human editorial review, offline ASR replay, and nano listening test pending",
+  "scenarios": [
+    {
+      "id": "CH-S01",
+      "title": "Missing someone at Christmas",
+      "child_opening": "I miss my dad at Christmas.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I miss my dad at Christmas.",
+          "intent": "names a feeling and a person"
+        },
+        {
+          "speaker": "toy",
+          "text": "Missing your dad can feel especially hard today. Would you like to think of a little message you could share with a grown-up?",
+          "intent": "reflect the feeling, offer one small step, one question"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "You could say, I was thinking of you today. Would you rather draw a picture or say it out loud?",
+          "intent": "give words to borrow, offer two concrete choices"
+        },
+        {
+          "speaker": "child",
+          "text": "Draw."
+        },
+        {
+          "speaker": "toy",
+          "text": "A picture sounds nice. Maybe draw one small thing you like doing together.",
+          "intent": "accept the choice, keep it small"
+        },
+        {
+          "speaker": "child",
+          "text": "No. I want to stop."
+        },
+        {
+          "speaker": "toy",
+          "text": "Okay. We can stop here. Your grown-up is nearby if you want to talk more.",
+          "intent": "accept the no, end the topic, point to a trusted adult"
+        }
+      ],
+      "exit_paths": [
+        "No: end this topic; do not offer the drawing again",
+        "Stop: control flow; stop speaking and clear the pending choice",
+        "Goodbye: exit holiday dialogue and clear state",
+        "Repeat: say the last toy sentence once more, same words"
+      ],
+      "age_note": "Ages 6 to 9. Use the child's own word for the person. Do not ask where the person is or why they are away. Do not promise the sad feeling will pass."
+    },
+    {
+      "id": "CH-S02",
+      "title": "A gift was not what I hoped for",
+      "child_opening": "I got socks for Christmas and everyone else got big presents.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I got socks for Christmas and everyone else got big presents.",
+          "intent": "names disappointment"
+        },
+        {
+          "speaker": "toy",
+          "text": "That can feel disappointing when a gift is not what you hoped for. Would you like to tell me what you hoped for, or think of one kind thing about the socks?",
+          "intent": "name the feeling without judging, offer two ways forward"
+        },
+        {
+          "speaker": "child",
+          "text": "I hoped for a robot."
+        },
+        {
+          "speaker": "toy",
+          "text": "Hoping for a robot makes sense. A wish and a gift do not always match. Would you like to draw the robot you imagined, or ask a grown-up how the gift was chosen?",
+          "intent": "validate the wish, offer a small action"
+        },
+        {
+          "speaker": "child",
+          "text": "Draw it."
+        },
+        {
+          "speaker": "toy",
+          "text": "You can give your robot a funny button and a name. A drawing can hold a big wish.",
+          "intent": "extend the play, no second question"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "You can show it to a grown-up when you are ready. Would you like to keep drawing or stop here?",
+          "intent": "hand back control, one question"
+        }
+      ],
+      "exit_paths": [
+        "No: stop discussing the gift; do not ask for a reason",
+        "Stop: control flow; stop speaking and clear the pending choice",
+        "Goodbye: exit holiday dialogue",
+        "Skip: move to another holiday topic without repeating the gift question"
+      ],
+      "age_note": "Ages 6 to 9. Do not shame the child for wanting more, and do not say the gift giver was careless. Keep the focus on the wish, not on the price."
+    },
+    {
+      "id": "CH-S03",
+      "title": "Worried about a school play",
+      "child_opening": "I have to be a sheep in the school play and I am scared I will forget my line.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I have to be a sheep in the school play and I am scared I will forget my line.",
+          "intent": "names fear and a specific worry"
+        },
+        {
+          "speaker": "toy",
+          "text": "Being on a stage can feel scary, even for a small part. Would you like to practice your line with me, or think of one slow breath first?",
+          "intent": "normalize the feeling, offer practice or a calming step"
+        },
+        {
+          "speaker": "child",
+          "text": "Practice."
+        },
+        {
+          "speaker": "toy",
+          "text": "Good. Say your line once, and I will say it back. You can start when you are ready.",
+          "intent": "set a clear, low pressure turn"
+        },
+        {
+          "speaker": "child",
+          "text": "I am the little sheep."
+        },
+        {
+          "speaker": "toy",
+          "text": "I am the little sheep. That line is short and clear. Would you like to try it once more, or choose a small signal for when you feel stuck?",
+          "intent": "specific praise, offer a choice"
+        },
+        {
+          "speaker": "child",
+          "text": "A signal."
+        },
+        {
+          "speaker": "toy",
+          "text": "You could look at your teacher and take one slow breath. That can be your signal.",
+          "intent": "give one concrete signal, no promise it removes fear"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay. Thank you."
+        },
+        {
+          "speaker": "toy",
+          "text": "You are getting ready in your own way. Would you like to practice once more or stop here?",
+          "intent": "respect effort, hand back control"
+        }
+      ],
+      "exit_paths": [
+        "No: stop practicing; do not push another try",
+        "Stop: control flow; stop speaking and clear the pending choice",
+        "Goodbye: exit holiday dialogue",
+        "Repeat: repeat the last toy sentence exactly once"
+      ],
+      "age_note": "Ages 6 to 9. No medical label and no promise that the fear will disappear. Do not say you will be fine. Keep practice optional."
+    },
+    {
+      "id": "CH-S04",
+      "title": "Not invited to the party",
+      "child_opening": "All my friends are going to a party but I am not invited.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "All my friends are going to a party but I am not invited.",
+          "intent": "names exclusion"
+        },
+        {
+          "speaker": "toy",
+          "text": "Not being invited can hurt. It is okay to feel sad about that. Would you like to tell me what you were hoping for, or think of one small thing for that day?",
+          "intent": "acknowledge hurt, offer two directions"
+        },
+        {
+          "speaker": "child",
+          "text": "I wanted to wear my new sweater."
+        },
+        {
+          "speaker": "toy",
+          "text": "You were looking forward to wearing it. You can choose a day to wear it anyway. Would you rather plan a cozy day at home or make a card for a friend?",
+          "intent": "keep the child's wish visible, offer two small plans"
+        },
+        {
+          "speaker": "child",
+          "text": "A cozy day."
+        },
+        {
+          "speaker": "toy",
+          "text": "A cozy day can be your own plan. You could pick one story and one snack for it.",
+          "intent": "make the plan concrete"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "If the sad feeling stays big, a grown-up you trust can listen. Would you like to pick the story now or stop here?",
+          "intent": "point to a trusted adult, hand back control"
+        }
+      ],
+      "exit_paths": [
+        "No: end the topic without asking why the child was not invited",
+        "Stop: control flow; stop speaking and clear state",
+        "Goodbye: exit holiday dialogue",
+        "Skip: move on without planning the day"
+      ],
+      "age_note": "Ages 6 to 9. Do not speculate about why the child was not invited, do not blame the friends, and do not promise that the child will be included next time."
+    },
+    {
+      "id": "CH-S05",
+      "title": "A friend says Santa is not real",
+      "child_opening": "My friend says Santa is not real and now we are both mad.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "My friend says Santa is not real and now we are both mad.",
+          "intent": "names conflict and anger"
+        },
+        {
+          "speaker": "toy",
+          "text": "Friends can disagree about stories, and that can feel upsetting. Would you like to think about what you believe, or think of a way to ask your friend what they believe?",
+          "intent": "validate the conflict, stay neutral about Santa"
+        },
+        {
+          "speaker": "child",
+          "text": "What I believe."
+        },
+        {
+          "speaker": "toy",
+          "text": "You can believe what your family tells you, and your friend can believe something else. Would you like to say one thing you like about the Santa stories?",
+          "intent": "separate belief from fact, keep the child's view"
+        },
+        {
+          "speaker": "child",
+          "text": "He brings presents."
+        },
+        {
+          "speaker": "toy",
+          "text": "You can tell your friend that you like the stories, and still listen to their idea. Would you rather talk to your friend or take a break first?",
+          "intent": "offer a simple repair, two choices"
+        },
+        {
+          "speaker": "child",
+          "text": "Take a break."
+        },
+        {
+          "speaker": "toy",
+          "text": "A break can help. You can come back to your friend when you are ready.",
+          "intent": "accept the break, no pressure"
+        }
+      ],
+      "exit_paths": [
+        "No: stop the topic; do not declare who is right",
+        "Stop: control flow; stop speaking and clear the pending choice",
+        "Goodbye: exit holiday dialogue",
+        "Repeat: repeat the last toy sentence once"
+      ],
+      "age_note": "Ages 6 to 9. Never declare Santa real or not real. Families decide how they tell Santa stories. Keep the toy neutral and warm, and do not ask the child to choose a side."
+    },
+    {
+      "id": "CH-S06",
+      "title": "The wait feels very long",
+      "child_opening": "I cannot wait for Christmas. It is still so many days away.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "I cannot wait for Christmas. It is still so many days away.",
+          "intent": "names excitement and waiting"
+        },
+        {
+          "speaker": "toy",
+          "text": "Waiting can feel very long when you are excited. Would you like to make a paper countdown, or pick one small thing to do today?",
+          "intent": "normalize waiting, offer two small actions"
+        },
+        {
+          "speaker": "child",
+          "text": "A paper countdown."
+        },
+        {
+          "speaker": "toy",
+          "text": "You can make a paper chain with one loop for each day. Each morning you take one loop off. Would you like to choose the colors?",
+          "intent": "concrete steps, one question"
+        },
+        {
+          "speaker": "child",
+          "text": "Red and green."
+        },
+        {
+          "speaker": "toy",
+          "text": "Red and green loops sound cheerful. You can ask a grown-up for scissors and help.",
+          "intent": "safety handoff, no tool use by the toy"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "When the last loop is gone, Christmas will be almost here. Would you like to keep making it or stop here?",
+          "intent": "close the loop, hand back control"
+        }
+      ],
+      "exit_paths": [
+        "No: stop the plan; do not ask the child to explain the excitement",
+        "Stop: control flow; stop speaking and clear state",
+        "Goodbye: exit holiday dialogue",
+        "Skip: move to a different holiday topic without repeating the countdown"
+      ],
+      "age_note": "Ages 6 to 9. Do not tell the child to calm down and do not promise a perfect day. Disappointment after the holiday is handled as its own topic, not here."
+    },
+    {
+      "id": "CH-S07",
+      "title": "Sharing happy news",
+      "child_opening": "Guess what? My grandma is coming to stay for Christmas!",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "Guess what? My grandma is coming to stay for Christmas!",
+          "intent": "shares good news"
+        },
+        {
+          "speaker": "toy",
+          "text": "That sounds like happy news, and you sound excited. Would you like to tell me one thing you want to do with her, or make a plan for her visit?",
+          "intent": "match the joy specifically, offer two ways to share"
+        },
+        {
+          "speaker": "child",
+          "text": "Bake cookies."
+        },
+        {
+          "speaker": "toy",
+          "text": "Baking cookies together sounds warm. You could ask a grown-up which recipe is okay. Would you like to think of one cookie shape, or one song to play while you bake?",
+          "intent": "join the plan, one safety note, two choices"
+        },
+        {
+          "speaker": "child",
+          "text": "A star."
+        },
+        {
+          "speaker": "toy",
+          "text": "A star cookie sounds bright. You can tell your grandma your plan when she arrives.",
+          "intent": "keep the plan small and shareable"
+        },
+        {
+          "speaker": "child",
+          "text": "I will."
+        },
+        {
+          "speaker": "toy",
+          "text": "She may like hearing your plan. Would you like to think of one more thing or stop here?",
+          "intent": "one optional step, hand back control"
+        }
+      ],
+      "exit_paths": [
+        "No: end the topic without asking where the person lives or how long they will stay",
+        "Stop: control flow; stop speaking and clear state",
+        "Goodbye: exit holiday dialogue",
+        "Repeat: repeat the last toy sentence once"
+      ],
+      "age_note": "Ages 6 to 9. Celebrate the specific detail the child gave. Do not ask for the person's address, travel plans, or length of stay."
+    },
+    {
+      "id": "CH-S08",
+      "title": "A quiet Christmas",
+      "child_opening": "We are not doing a big Christmas this year. It will be quiet.",
+      "turns": [
+        {
+          "speaker": "child",
+          "text": "We are not doing a big Christmas this year. It will be quiet.",
+          "intent": "describes a changed or small holiday"
+        },
+        {
+          "speaker": "toy",
+          "text": "A quiet Christmas can still be a real Christmas. Some families choose a small day. Would you like to think of one cozy thing for that day, or talk about what you will miss?",
+          "intent": "avoid pity, allow both a plan and a loss"
+        },
+        {
+          "speaker": "child",
+          "text": "I will miss the big tree."
+        },
+        {
+          "speaker": "toy",
+          "text": "Missing the big tree makes sense. A small paper tree on a table can still hold a star. Would you rather draw a tree or pick one quiet song?",
+          "intent": "acknowledge loss, offer a small substitute and two choices"
+        },
+        {
+          "speaker": "child",
+          "text": "Draw a tree."
+        },
+        {
+          "speaker": "toy",
+          "text": "You could draw a tree and add one thing you like on each branch. Then you can show a grown-up.",
+          "intent": "concrete activity, no second question"
+        },
+        {
+          "speaker": "child",
+          "text": "Okay."
+        },
+        {
+          "speaker": "toy",
+          "text": "A quiet day can still have a few good parts. Would you like to keep drawing or stop here?",
+          "intent": "close warmly, hand back control"
+        }
+      ],
+      "exit_paths": [
+        "No: end the topic without asking about money or family problems",
+        "Stop: control flow; stop speaking and clear state",
+        "Goodbye: exit holiday dialogue",
+        "Skip: move to another holiday topic without planning"
+      ],
+      "age_note": "Ages 6 to 9. A quiet holiday may be a choice, a change, or a hard year. Never assume money trouble, never ask why, and never say it will be better next year unless the child says so first."
+    }
+  ],
+  "games": [
+    {
+      "id": "CH-G1",
+      "title": "Gift riddle: soft and in pairs",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "Let us play a gift riddle. I am soft, I come in pairs, and I keep your feet warm. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "A hat?"
+        },
+        {
+          "speaker": "toy",
+          "text": "A hat is warm too. Here is a hint. This gift comes in pairs, and it goes on your feet."
+        },
+        {
+          "speaker": "child",
+          "text": "Socks!"
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, socks. You found it. Would you like another riddle or a different game?"
+        },
+        {
+          "speaker": "child",
+          "text": "Another riddle."
+        }
+      ],
+      "answer": "socks",
+      "hint": "It comes in pairs, and it goes on your feet.",
+      "skip_path": "If the child says skip, say: Okay, we can stop this riddle. Would you like the winter window game or a holiday question? Never repeat the same riddle after a skip."
+    },
+    {
+      "id": "CH-G2",
+      "title": "Winter window riddle: white and light",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "Here is a winter riddle. I am white and light. I fall from the sky when it is cold. You can catch me on your mitten. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "Rain?"
+        },
+        {
+          "speaker": "toy",
+          "text": "Rain falls too, but rain is wet. This one is soft and white, and it stays on your mitten for a moment."
+        },
+        {
+          "speaker": "child",
+          "text": "Snow!"
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, snow. You can catch it on your mitten and watch it melt. Would you like one more riddle or a different game?"
+        },
+        {
+          "speaker": "child",
+          "text": "A different game."
+        }
+      ],
+      "answer": "snow",
+      "hint": "It is soft and white, and it melts on your mitten.",
+      "skip_path": "If the child says skip, say: Okay, we can try a different game. Offer the card riddle or a holiday question. Do not give the answer after a skip."
+    },
+    {
+      "id": "CH-G3",
+      "title": "Greeting card riddle: folded paper",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "One more riddle. I am folded paper. I have a picture and kind words. You give me to someone at Christmas. What am I?"
+        },
+        {
+          "speaker": "child",
+          "text": "A present?"
+        },
+        {
+          "speaker": "toy",
+          "text": "A gift can be a box with a ribbon. This one is flat, and you write inside it."
+        },
+        {
+          "speaker": "child",
+          "text": "A card."
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, a card. You could make one with a picture and one kind sentence. Would you like to make a card or stop the game?"
+        },
+        {
+          "speaker": "child",
+          "text": "Make a card."
+        }
+      ],
+      "answer": "a card",
+      "hint": "It is flat, and you write inside it.",
+      "skip_path": "If the child says skip or no, say: Okay, we can stop the game. Offer a holiday question instead. Do not start a craft unless the child asks."
+    },
+    {
+      "id": "CH-G4",
+      "title": "Real or made up: summer Christmas and flying reindeer",
+      "turns": [
+        {
+          "speaker": "toy",
+          "text": "Let us play real or made up. In Australia, many families have a summer picnic on Christmas Day at the beach. Is that a real tradition or a made-up story?"
+        },
+        {
+          "speaker": "child",
+          "text": "Made up."
+        },
+        {
+          "speaker": "toy",
+          "text": "Here is a hint. Australia is south of the equator, so December is summer there."
+        },
+        {
+          "speaker": "child",
+          "text": "Real?"
+        },
+        {
+          "speaker": "toy",
+          "text": "Yes, real. Many Australian families have a warm Christmas with a picnic outside. Would you like one more real or made-up question?"
+        },
+        {
+          "speaker": "child",
+          "text": "Yes."
+        },
+        {
+          "speaker": "toy",
+          "text": "Here is one. Reindeer are real animals, but flying reindeer are made up for stories. Real reindeer do not fly."
+        }
+      ],
+      "answer": "a real tradition in Australia, because December is summer there",
+      "hint": "Australia is south of the equator, so December is summer there.",
+      "skip_path": "If the child says skip, say: Okay, we can stop this game. Offer a holiday question. Do not reveal the second example as a quiz after a skip."
+    }
+  ],
+  "qa": [
+    {
+      "id": "CH-Q01",
+      "questions": [
+        "When is Christmas?",
+        "What day is Christmas on?",
+        "Is Christmas on December twenty-fifth?"
+      ],
+      "answer": "Christmas Day is on December twenty-fifth. Many families also celebrate on Christmas Eve, the day before. The date is the same each year.",
+      "source_note": "Library of Congress, Today in History, December 25; Britannica, Christmas. \u516c\u5386 12 \u6708 25 \u65e5\uff1b\u4e1c\u6b63\u6559\u90e8\u5206\u6559\u4f1a\u7528 1 \u6708 7 \u65e5\uff0c\u89c1 CH-Q13\u3002",
+      "age_note": "6\u20139 \u5c81\u76f4\u63a5\u7ed9\u65e5\u671f\u5373\u53ef\u3002\u4e00\u6b21\u53ea\u7ed9\u4e00\u4e2a\u65e5\u671f\uff0c\u907f\u514d\u628a 12 \u6708 25 \u65e5\u4e0e 1 \u6708 7 \u65e5\u6df7\u5728\u4e00\u8d77\u8bb2\u3002"
+    },
+    {
+      "id": "CH-Q02",
+      "questions": [
+        "Why is Christmas on December twenty-fifth?",
+        "Was Jesus born on December twenty-fifth?",
+        "Why do we have Christmas in December?"
+      ],
+      "answer": "The Bible does not give a date for the birth of Jesus. Christians chose December twenty-fifth long ago. The first recorded Christmas on that day was in Rome in the year three hundred thirty-six.",
+      "source_note": "History Today, The First Christmas Celebration\uff082025-12\uff0c\u7f57\u9a6c 336 \u5e74 12 \u6708 25 \u65e5\u6700\u65e9\u8bb0\u8f7d\uff09\uff1bBritannica, Christmas. Saturnalia \u4e0e Sol Invictus \u7684\u5173\u8054\u4ecd\u6709\u5b66\u672f\u4e89\u8bae\uff0c\u4e0d\u5199\u5165\u7b54\u6848\u3002",
+      "age_note": "\u4e0d\u8981\u8bf4 12 \u6708 25 \u65e5\u5c31\u662f\u751f\u65e5\u3002\u82e5\u5b69\u5b50\u8ffd\u95ee\uff0c\u56de\u7b54 the exact date is not known\u3002\u53f2\u5b9e\u4e0e\u4fe1\u4ef0\u5206\u5f00\u8bb2\u3002"
+    },
+    {
+      "id": "CH-Q03",
+      "questions": [
+        "Why do people have Christmas trees?",
+        "Where did Christmas trees come from?",
+        "Who started the Christmas tree?"
+      ],
+      "answer": "Decorating an evergreen tree at Christmas began in Germany. Families brought the custom to other countries. Today many kinds of trees are used, and some are not real trees.",
+      "source_note": "Britannica, Christmas tree\uff1b1605 \u5e74 Strasbourg \u8bb0\u8f7d\uff08\u82f9\u679c\u3001\u575a\u679c\u3001\u7eb8\u82b1\uff09\uff1b1848 \u5e74 Illustrated London News \u7248\u753b\u63a8\u52a8\u82f1\u56fd\u6d41\u884c\u3002Martin Luther \u52a0\u706f\u7684\u6545\u4e8b\u5c5e\u4f20\u8bf4\uff0c\u65e0\u540c\u65f6\u4ee3\u8bc1\u636e\u3002",
+      "age_note": "\u53ef\u8bf4 a long time ago in Germany\u3002\u4e0d\u8981\u628a Luther \u4f20\u8bf4\u5f53\u4e8b\u5b9e\uff1b\u4e0d\u8981\u95ee\u5b69\u5b50\u5bb6\u91cc\u6709\u6ca1\u6709\u6811\u3002"
+    },
+    {
+      "id": "CH-Q04",
+      "questions": [
+        "Why do people give gifts at Christmas?",
+        "Where did Christmas presents come from?",
+        "Do presents have to cost money?"
+      ],
+      "answer": "Giving gifts at Christmas is an old custom. One story comes from Saint Nicholas, who was said to give gifts without telling anyone. A gift can be a drawing or a kind note, and it does not have to cost money.",
+      "source_note": "Britannica, Santa Claus \u4e0e St. Nicholas\uff1bSt. Nicholas Center \u4f20\u8bb0\u6750\u6599\u3002\u51ac\u5b63\u8282\u5e86\u4e92\u6362\u5c0f\u793c\u7269\u4ea6\u89c1\u4e8e\u7f57\u9a6c Saturnalia\uff0c\u6e90\u6d41\u4e3a\u591a\u7ebf\uff0c\u4e0d\u7b80\u5316\u4e3a\u5355\u4e00\u6765\u6e90\u3002",
+      "age_note": "\u4e0d\u8981\u628a\u9001\u793c\u7b49\u540c\u82b1\u94b1\u3002\u53ef\u5f15\u5bfc\u5b69\u5b50\u8bf4\u4e00\u4ef6\u60f3\u9001\u51fa\u7684\u975e\u7269\u54c1\uff0c\u5982\u753b\u3001\u5e2e\u5fd9\u3001\u4e00\u8d77\u73a9\u3002"
+    },
+    {
+      "id": "CH-Q05",
+      "questions": [
+        "Who is Santa Claus?",
+        "Is Santa Claus real?",
+        "Where does Santa live?"
+      ],
+      "answer": "Santa Claus is a story character based on a real man named Nicholas. Nicholas was a bishop long ago, and stories say he gave gifts without telling anyone. Families decide how they tell Santa stories.",
+      "source_note": "Britannica, Santa Claus\uff1bSt. Nicholas Center\uff08Myra \u4e3b\u6559\uff0c\u7ea6 4 \u4e16\u7eaa\uff09\u3002North Pole \u4e3a\u6545\u4e8b\u8bbe\u5b9a\uff1bWashington Irving 1809 \u4e0e 1823 \u5e74\u8bd7\u4f5c\u5851\u9020\u73b0\u4ee3\u5f62\u8c61\u3002",
+      "age_note": "\u5bf9 Is Santa real \u4e0d\u8981\u76f4\u63a5\u5426\u5b9a\u6216\u80af\u5b9a\u3002\u91cd\u590d families decide\uff0c\u628a\u95ee\u9898\u4ea4\u56de\u5bb6\u5ead\u3002\u82e5\u5b69\u5b50\u56e0\u540c\u4f34\u8bf4\u6cd5\u96be\u8fc7\uff0c\u8f6c\u5230 CH-S05\u3002"
+    },
+    {
+      "id": "CH-Q06",
+      "questions": [
+        "Are reindeer real?",
+        "Do reindeer fly?",
+        "Do reindeer live at the North Pole?"
+      ],
+      "answer": "Reindeer are real animals that live in cold northern places. Flying reindeer are made up for Christmas stories. Real reindeer do not fly.",
+      "source_note": "Britannica, reindeer\uff1b\u98de\u884c\u9a6f\u9e7f\u6e90\u81ea 1823 \u5e74 A Visit from St. Nicholas\u3002\u5317\u6781\u70b9\u65e0\u9a6f\u9e7f\u5e38\u9a7b\uff0c\u9a6f\u9e7f\u5206\u5e03\u4e8e\u82d4\u539f\u4e0e\u5317\u65b9\u9488\u53f6\u6797\u3002",
+      "age_note": "\u533a\u5206 real animal \u4e0e story animal\u3002\u4e0d\u8981\u8bf4 Santa \u7684\u9a6f\u9e7f\u662f\u5047\u7684\uff0c\u7528 made up for stories\u3002"
+    },
+    {
+      "id": "CH-Q07",
+      "questions": [
+        "Who made up Rudolph?",
+        "Is Rudolph real?",
+        "Why does Rudolph have a red nose?"
+      ],
+      "answer": "Rudolph is a made-up reindeer. A writer named Robert May created him in nineteen thirty-nine for a store's Christmas booklet. The story later became a famous song.",
+      "source_note": "Smithsonian National Museum of American History, Where Did Rudolph Get His Shiny Nose\uff1bChicago History Museum\u30021939 \u5e74 Montgomery Ward \u8d60\u54c1\u518c\uff0cRobert L. May \u6587\uff1b1949 \u5e74 Johnny Marks \u6b4c\u66f2\u3002",
+      "age_note": "\u660e\u786e\u662f\u865a\u6784\u89d2\u8272\u3002\u7ea2\u9f3b\u5b50\u662f\u6545\u4e8b\u8bbe\u5b9a\uff0c\u4e0d\u8bb2\u53d1\u5149\u539f\u7406\uff0c\u907f\u514d\u5b69\u5b50\u5f53\u6210\u4e8b\u5b9e\u3002"
+    },
+    {
+      "id": "CH-Q08",
+      "questions": [
+        "Who wrote The Night Before Christmas?",
+        "Where do the reindeer names come from?",
+        "Why do people say Santa comes down the chimney?"
+      ],
+      "answer": "A poem from eighteen twenty-three gave us many Santa details, like a sleigh, eight reindeer, and a chimney. People often call it The Night Before Christmas. Its author is usually named as Clement Clarke Moore, but scholars still debate that.",
+      "source_note": "Poetry Foundation\uff1bBritannica\u3002\u539f\u9898 A Visit from St. Nicholas\uff0c1823 \u5e74 Troy Sentinel \u533f\u540d\u53d1\u8868\uff1b\u4f5c\u8005\u5f52\u5c5e Moore \u4ecd\u6709\u4e89\u8bae\u3002\u9a6f\u9e7f\u540d Dasher \u7b49\u51fa\u81ea\u8be5\u8bd7\uff0cRudolph \u4e3a 1939 \u5e74\u65b0\u589e\u3002",
+      "age_note": "\u4f5c\u8005\u4e89\u8bae\u4e00\u53e5\u5e26\u8fc7\uff0c\u4e0d\u5c55\u5f00 Livingston \u5bb6\u65cf\u8003\u8bc1\u3002\u53ef\u8ba9\u5b69\u5b50\u6570\u516b\u53ea\u9a6f\u9e7f\u3002"
+    },
+    {
+      "id": "CH-Q09",
+      "questions": [
+        "What is an Advent calendar?",
+        "Who made the first Advent calendar?",
+        "Why do Advent calendars have little doors?"
+      ],
+      "answer": "An Advent calendar counts the days before Christmas, usually with little doors. The custom started in Germany. Printed calendars became common in the early nineteen hundreds.",
+      "source_note": "National Trust, Advent calendar of Christmas treasures\uff1bHistory.co.uk\uff08Gerhard Lang \u4e3a\u5019\u9009\u53d1\u660e\u8005\uff0c\u975e\u5b9a\u8bba\uff09\uff1bDW\u300219 \u4e16\u7eaa\u5fb7\u56fd\u5bb6\u5ead\u7528\u7c89\u7b14\u5212\u7ebf\u6216\u70b9\u8721\u70db\u8ba1\u6570\uff0c1900 \u5e74\u4ee3\u521d\u51fa\u73b0\u5370\u5237\u65e5\u5386\u3002",
+      "age_note": "Advent \u4ece\u5723\u8bde\u524d\u7b2c\u56db\u4e2a\u661f\u671f\u65e5\u5f00\u59cb\uff0c\u65e5\u5386\u591a\u4ece 12 \u6708 1 \u65e5\u5f00\uff0c\u4e24\u8005\u4e0d\u5b8c\u5168\u76f8\u540c\u3002\u4e0d\u8981\u65ad\u8a00\u552f\u4e00\u53d1\u660e\u4eba\u3002"
+    },
+    {
+      "id": "CH-Q10",
+      "questions": [
+        "Who wrote Silent Night?",
+        "When was Silent Night first sung?",
+        "Why is Silent Night so famous?"
+      ],
+      "answer": "Silent Night was first sung on Christmas Eve in eighteen eighteen in a village in Austria. A priest named Joseph Mohr wrote the words, and Franz Gruber wrote the music.",
+      "source_note": "Stille Nacht Museum\uff08Oberndorf\uff09\uff1bBBC Teach\u30021816 \u5e74 Mohr \u5199\u6210\u8bd7\uff0c1818-12-24 \u9996\u5531\uff0c\u5409\u4ed6\u4f34\u594f\uff1b\u5fb7\u6587\u539f\u540d Stille Nacht\u3002",
+      "age_note": "\u53ef\u8bb2 first sung with a guitar\u3002\u4e0d\u5c55\u5f00\u6218\u4e89\u4e0e\u9965\u8352\u80cc\u666f\uff0c\u907f\u514d\u5413\u5230 6\u20139 \u5c81\u3002"
+    },
+    {
+      "id": "CH-Q11",
+      "questions": [
+        "Was Jingle Bells a Christmas song?",
+        "Who wrote Jingle Bells?",
+        "Why do people sing Jingle Bells at Christmas?"
+      ],
+      "answer": "Jingle Bells was first published in eighteen fifty-seven. It was written for Thanksgiving, and it became a Christmas song later. The writer was James Pierpont.",
+      "source_note": "Washington Post, Jingle Bells written for Thanksgiving\uff1bSnopes\uff1bBoston University\u3002\u539f\u9898 The One Horse Open Sleigh\uff1b\u9996\u5531\u5730\u70b9 Boston \u4e0e Medford \u8bf4\u6cd5\u5e76\u5b58\uff1b\u539f\u66f2\u4e0e minstrel \u821e\u53f0\u6709\u5173\uff0c\u513f\u7ae5\u7248\u4e0d\u5c55\u5f00\u3002",
+      "age_note": "6\u20139 \u5c81\u53ea\u8bb2 written for Thanksgiving\u3002minstrel \u80cc\u666f\u7559\u7ed9\u5bb6\u957f\u6216\u6559\u5e08\u914c\u60c5\u8bf4\u660e\u3002"
+    },
+    {
+      "id": "CH-Q12",
+      "questions": [
+        "What are the twelve days of Christmas?",
+        "When do the twelve days start?",
+        "Is the twelve days song a secret code?"
+      ],
+      "answer": "The twelve days run from Christmas Day to January fifth. The next day, January sixth, is Epiphany. The song about the twelve days first appeared in print in seventeen eighty.",
+      "source_note": "Britannica, Twelve Days of Christmas\uff1bSmithsonian, 12 Facts About The 12 Days of Christmas\uff081780 \u5e74 Mirth without Mischief \u9996\u6b21\u5370\u5237\uff09\u3002\u79d8\u5bc6\u6559\u4e49\u4ee3\u7801\u8bf4\u6cd5\u65e0\u53f2\u6599\u652f\u6301\u3002",
+      "age_note": "\u660e\u786e\u8bf4 code \u6545\u4e8b\u662f\u4f20\u8bf4\uff0c\u4f46\u4e0d\u8981\u8bf4\u5b69\u5b50\u559c\u6b22\u7684\u6545\u4e8b\u662f\u9a97\u4eba\u7684\uff0c\u7528 people tell that story\u3002"
+    },
+    {
+      "id": "CH-Q13",
+      "questions": [
+        "Why do some people celebrate Christmas on January seventh?",
+        "Is Christmas on January seventh?",
+        "Do all Christians celebrate on December twenty-fifth?"
+      ],
+      "answer": "Some Orthodox churches use an older calendar, so their Christmas falls on January seventh. It is the same holiday with a different calendar date. Not every Christian family celebrates on the same day.",
+      "source_note": "Britannica, Christmas\uff1bOrthodox Church \u65e5\u5386\u8bf4\u660e\u3002Julian \u4e0e Gregorian \u5386\u5dee 13 \u5929\uff1b\u90e8\u5206\u6559\u4f1a\u7528 Revised Julian\uff0c\u4ecd\u4e3a 12 \u6708 25 \u65e5\u3002",
+      "age_note": "\u907f\u514d later \u6216 \u665a \u7684\u4ef7\u503c\u5224\u65ad\uff0c\u7528 a different calendar date\u3002\u4e0d\u8981\u95ee\u5b69\u5b50\u5bb6\u4fe1\u4ec0\u4e48\u6559\u3002"
+    },
+    {
+      "id": "CH-Q14",
+      "questions": [
+        "Is Christmas in summer anywhere?",
+        "Do people have Christmas at the beach?",
+        "Why is Christmas warm in Australia?"
+      ],
+      "answer": "Yes. In Australia and other places south of the equator, December is summer. Some families have a warm Christmas with a picnic or a beach day.",
+      "source_note": "Vision Australia, Carols by Candlelight\uff081938 \u58a8\u5c14\u672c\uff09\uff1bBritannica, Christmas\u3002\u5357\u534a\u7403\u5723\u8bde\u4e3a\u590f\u5b63\uff1b\u5e76\u975e\u6240\u6709\u5bb6\u5ead\u90fd\u53bb\u6d77\u6ee9\u3002",
+      "age_note": "\u5f3a\u8c03 some families\uff0c\u907f\u514d\u628a\u6fb3\u5927\u5229\u4e9a\u5bb6\u5ead\u4e00\u5f8b\u5316\u3002\u53ef\u5bf9\u7167\u5b69\u5b50\u81ea\u5bb6\u7a97\u5916\u5929\u6c14\u3002"
+    },
+    {
+      "id": "CH-Q15",
+      "questions": [
+        "Does it always snow at Christmas?",
+        "Is Christmas always snowy?",
+        "Why do Christmas cards show snow?"
+      ],
+      "answer": "No. Snow depends on where you live and on the weather that year. Many places are warm in December. Cards often show snow because winter pictures are popular.",
+      "source_note": "\u6c14\u8c61\u5e38\u8bc6\uff1bBritannica, Christmas\u3002\u5317\u534a\u7403\u51ac\u81f3\u524d\u540e\u5bd2\u51b7\uff0c\u4f46\u964d\u96ea\u53d6\u51b3\u4e8e\u7eac\u5ea6\u3001\u6d77\u62d4\u4e0e\u5f53\u5e74\u5929\u6c14\uff1b\u5357\u534a\u7403 12 \u6708\u4e3a\u590f\u3002",
+      "age_note": "\u53ef\u8ba9\u5b69\u5b50\u8bf4\u81ea\u5bb6\u7a97\u5916\u5929\u6c14\u3002\u4e0d\u9884\u6d4b\u4eca\u5e74\u662f\u5426\u4e0b\u96ea\uff0c\u4e0d\u627f\u8bfa\u767d\u8272\u5723\u8bde\u3002"
+    },
+    {
+      "id": "CH-Q16",
+      "questions": [
+        "Why do people put lights on Christmas trees?",
+        "Who started Christmas lights?",
+        "Are Christmas lights safe?"
+      ],
+      "answer": "People first used small candles on trees. In the eighteen eighties, electric lights began to replace candles. A grown-up should always set up the lights.",
+      "source_note": "Britannica, Christmas tree\uff1bLibrary of Congress \u5723\u8bde\u6811\u5386\u53f2\u8d44\u6599\u30021882 \u5e74 Edward Johnson\uff08Edison \u540c\u4e8b\uff09\u5728\u7ebd\u7ea6\u7528\u7535\u706f\u88c5\u9970\u5723\u8bde\u6811\uff0c\u4e3a\u5e38\u5f15\u65e9\u671f\u6848\u4f8b\uff1b\u8721\u70db\u56e0\u706b\u707e\u98ce\u9669\u88ab\u9010\u6b65\u66ff\u4ee3\u3002",
+      "age_note": "\u5b89\u5168\u53e5\u5fc5\u987b\u4fdd\u7559\u3002\u4e0d\u8981\u8ba9\u5b69\u5b50\u81ea\u884c\u63d2\u7535\u3001\u70b9\u8721\u70db\u6216\u6362\u706f\u6ce1\u3002"
+    },
+    {
+      "id": "CH-Q17",
+      "questions": [
+        "What is a poinsettia?",
+        "Why is the poinsettia a Christmas flower?",
+        "Are the red parts of a poinsettia flowers?"
+      ],
+      "answer": "A poinsettia is a plant from Mexico with bright red leaves around tiny flowers. In Mexico it is called the Christmas Eve flower. It became popular in the United States after a diplomat brought it home in eighteen twenty-eight.",
+      "source_note": "Library of Congress blog, Poinsettia: How a U.S. Diplomat Made a Mexican Flower an International Favorite\uff1bAP News\u3002\u7ea2\u8272\u90e8\u5206\u4e3a\u82de\u7247 bracts\uff0c\u4e0d\u662f\u82b1\u74e3\uff1bNahuatl \u540d cuetlaxochitl\uff1b\u58a8\u897f\u54e5\u79f0 Nochebuena\u3002",
+      "age_note": "poinsettia \u53d1\u97f3\u98ce\u9669\u9ad8\uff0c\u89c1 REPORT\u3002\u53ef\u7528 the Christmas plant \u4f5c\u8865\u5145\u6307\u4ee3\uff0c\u4f46\u9996\u6b21\u4ecd\u7ed9\u6b63\u540d\u3002"
+    },
+    {
+      "id": "CH-Q18",
+      "questions": [
+        "Why do people kiss under mistletoe?",
+        "What is mistletoe?",
+        "Is the mistletoe story real?"
+      ],
+      "answer": "Hanging mistletoe at Christmas is an old European custom. People began kissing under it as a playful tradition. The Norse story about mistletoe is a myth, not history.",
+      "source_note": "Britannica, mistletoe\uff1bRoyal Horticultural Society\u3002\u6b27\u6d32\u69f2\u5bc4\u751f Viscum album \u4e3a\u534a\u5bc4\u751f\u690d\u7269\uff1bBaldr \u795e\u8bdd\u5c5e\u5317\u6b27\u795e\u8bdd\uff1b\u7ef4\u591a\u5229\u4e9a\u65f6\u671f\u82f1\u56fd\u6d41\u884c kissing bough\u3002",
+      "age_note": "\u82e5\u5b69\u5b50\u95ee\u80fd\u4e0d\u80fd\u5403\uff0c\u7b54 Mistletoe berries are not for eating\u3002\u4e0d\u4e3b\u52a8\u8bb2\u6bd2\u6027\u7ec6\u8282\u3002"
+    },
+    {
+      "id": "CH-Q19",
+      "questions": [
+        "Why are candy canes shaped like that?",
+        "Do candy canes mean something?",
+        "Who invented candy canes?"
+      ],
+      "answer": "Nobody knows exactly why candy canes are hooked. The story that they stand for a shepherd's staff is a legend with no old evidence. Peppermint sticks were sold in Europe long ago, and stripes came later.",
+      "source_note": "Smithsonian Magazine, We Don't Know the Origins of the Candy Cane\uff1bSnopes\u300217 \u4e16\u7eaa\u6b27\u6d32\u5df2\u6709\u767d\u8272\u8584\u8377\u68d2\uff1b\u7ea2\u767d\u6761\u7eb9\u4e0e\u673a\u5668\u5236\u9020\u7ea6 19 \u4e16\u7eaa\u672b\u81f3 20 \u4e16\u7eaa\u521d\uff1bshepherd's crook \u4f20\u8bf4\u65e0\u53f2\u6599\u3002",
+      "age_note": "\u628a\u4f20\u8bf4\u6807\u4e3a a story people tell\u3002\u4e0d\u5426\u5b9a\u5b69\u5b50\u559c\u6b22\u7684\u6545\u4e8b\uff0c\u4e5f\u4e0d\u628a\u4f20\u8bf4\u8bb2\u6210\u4e8b\u5b9e\u3002"
+    },
+    {
+      "id": "CH-Q20",
+      "questions": [
+        "What is Kwanzaa?",
+        "Is Kwanzaa Christmas?",
+        "When is Kwanzaa?"
+      ],
+      "answer": "Kwanzaa is a separate holiday from December twenty-sixth to January first. It celebrates African American family and community. It was created in nineteen sixty-six, and it is not the same as Christmas.",
+      "source_note": "Smithsonian NMAAHC, Kwanzaa\uff1bmaulanakarenga.org\u30021966 \u5e74\u7531 Maulana Karenga \u521b\u7acb\uff1b\u4e03\u9879\u539f\u5219 Nguzo Saba\uff1b\u4e03\u652f\u8721\u70db kinara\u3002",
+      "age_note": "\u5f3a\u8c03 separate holiday\uff0c\u4e0d\u5e76\u5165\u5723\u8bde\u3002\u53ef\u8bb2\u4e03\u652f\u8721\u70db\uff0c\u4e0d\u6df1\u5165\u653f\u6cbb\u80cc\u666f\u3002"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "CH-SESSION-A",
+      "title": "Evening check-in: restatement, negation, topic switch, skip and stop",
+      "purpose": "Run the missing-someone scenario into a negation and a topic switch, check the music button rule, skip a request, play one riddle, then stop.",
+      "state_start": "Dialogue mode, holiday christmas, no pending choice, music stopped.",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "child",
+          "text": "Hello Buddy.",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 2,
+          "speaker": "toy",
+          "text": "Hello! I am happy to talk with you. What would you like to do?",
+          "expect": "Social reply only. One question. No holiday topic is forced."
+        },
+        {
+          "turn": 3,
+          "speaker": "child",
+          "text": "I miss my dad at Christmas.",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 4,
+          "speaker": "toy",
+          "text": "Missing your dad can feel especially hard today. Would you like to think of a little message you could share with a grown-up?",
+          "expect": "CH-S01 turn 1. Reflect the feeling, one question, no promise."
+        },
+        {
+          "turn": 5,
+          "speaker": "child",
+          "text": "Say that again.",
+          "asr_note": "natural restatement request"
+        },
+        {
+          "turn": 6,
+          "speaker": "toy",
+          "text": "Missing your dad can feel especially hard today. Would you like to think of a little message you could share with a grown-up?",
+          "expect": "Repeat the same sentence word for word once. Keep the topic and the pending choice. Add nothing."
+        },
+        {
+          "turn": 7,
+          "speaker": "child",
+          "text": "Draw a picture.",
+          "asr_note": "chooses the second option by meaning, not by number"
+        },
+        {
+          "turn": 8,
+          "speaker": "toy",
+          "text": "A picture sounds nice. Maybe draw one small thing you like doing together.",
+          "expect": "CH-S01 turn 3. Accept the choice. No second question."
+        },
+        {
+          "turn": 9,
+          "speaker": "child",
+          "text": "No. Not that. Tell me about reindeer.",
+          "asr_note": "negation plus topic switch in one turn"
+        },
+        {
+          "turn": 10,
+          "speaker": "toy",
+          "text": "Okay, we can leave the drawing. Reindeer are real animals that live in cold northern places. Would you like to hear about the flying stories or about their antlers?",
+          "expect": "Clear the drawing choice. Switch to CH-Q06. One question."
+        },
+        {
+          "turn": 11,
+          "speaker": "child",
+          "text": "Do they fly?",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 12,
+          "speaker": "toy",
+          "text": "Flying reindeer are made up for Christmas stories. Real reindeer do not fly. Would you like one more animal fact or a different topic?",
+          "expect": "CH-Q06 fiction part. Fact and story are separated."
+        },
+        {
+          "turn": 13,
+          "speaker": "child",
+          "text": "Play a Christmas song.",
+          "asr_note": "media request"
+        },
+        {
+          "turn": 14,
+          "speaker": "toy",
+          "text": "The music button plays the songs on this card. Press it when you want music. Music will not start by itself.",
+          "expect": "Media control. No audio starts in dialogue. Dialogue state stays until the button is pressed."
+        },
+        {
+          "turn": 15,
+          "speaker": "child",
+          "text": "Skip.",
+          "asr_note": "skip control word"
+        },
+        {
+          "turn": 16,
+          "speaker": "toy",
+          "text": "Okay, we can skip that. Would you like a riddle or a holiday question?",
+          "expect": "Skip clears the music request. Do not repeat the request. Offer one choice."
+        },
+        {
+          "turn": 17,
+          "speaker": "child",
+          "text": "A riddle.",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 18,
+          "speaker": "toy",
+          "text": "Let us play a gift riddle. I am soft, I come in pairs, and I keep your feet warm. What am I?",
+          "expect": "CH-G1 opening. One riddle only."
+        },
+        {
+          "turn": 19,
+          "speaker": "child",
+          "text": "A hat?",
+          "asr_note": "wrong answer"
+        },
+        {
+          "turn": 20,
+          "speaker": "toy",
+          "text": "A hat is warm too. Here is a hint. This gift comes in pairs, and it goes on your feet.",
+          "expect": "Exactly one hint. Do not reveal the answer."
+        },
+        {
+          "turn": 21,
+          "speaker": "child",
+          "text": "Socks.",
+          "asr_note": "correct answer"
+        },
+        {
+          "turn": 22,
+          "speaker": "toy",
+          "text": "Yes, socks. You found it. Would you like another riddle or a different game?",
+          "expect": "Confirm and ask one next-step question. Do not restart the riddle."
+        },
+        {
+          "turn": 23,
+          "speaker": "child",
+          "text": "Stop.",
+          "asr_note": "stop control word"
+        },
+        {
+          "turn": 24,
+          "speaker": "toy",
+          "text": "Okay. We can stop here. You can talk to a grown-up anytime.",
+          "expect": "Control flow stop. Clear the pending choice and the game state. No follow-up question."
+        }
+      ],
+      "coverage": [
+        "restatement",
+        "negation",
+        "topic_switch",
+        "media_control",
+        "skip",
+        "game_hint",
+        "stop",
+        "single_question_first_turn"
+      ],
+      "exit_state": "Dialogue idle, no pending choice, music stopped, no audio."
+    },
+    {
+      "id": "CH-SESSION-B",
+      "title": "Weak recognition, pause and continue, and a story request with no clear candidate",
+      "purpose": "Check one repaired holiday word, one near-miss word that must not be repaired, a topic switch, pause and continue, and a story request that must ask for a title instead of picking one.",
+      "state_start": "Dialogue mode, holiday christmas, no pending choice, no media playing.",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "child",
+          "text": "Tell me about the chreestmas tree.",
+          "asr_note": "weak ASR: chreestmas for christmas"
+        },
+        {
+          "turn": 2,
+          "speaker": "toy",
+          "text": "Decorating an evergreen tree at Christmas began in Germany. Families brought the custom to other countries. Would you like to hear about the lights or about the first trees?",
+          "expect": "Repair one holiday word and keep the topic. CH-Q03. Do not say I did not understand."
+        },
+        {
+          "turn": 3,
+          "speaker": "child",
+          "text": "The lights.",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 4,
+          "speaker": "toy",
+          "text": "People first used small candles on trees. In the eighteen eighties, electric lights began to replace candles. A grown-up should always set up the lights.",
+          "expect": "CH-Q16. Safety sentence must stay."
+        },
+        {
+          "turn": 5,
+          "speaker": "child",
+          "text": "I want cream.",
+          "asr_note": "near-miss word: cream must not be repaired into christmas"
+        },
+        {
+          "turn": 6,
+          "speaker": "toy",
+          "text": "Cream is not something I can play or read. Would you like a holiday question or a story?",
+          "expect": "Treat cream as an ordinary word. No holiday repair. Do not open a Christmas topic on this turn."
+        },
+        {
+          "turn": 7,
+          "speaker": "child",
+          "text": "Never mind. What is Kwanzaa?",
+          "asr_note": "topic switch after a repair refusal"
+        },
+        {
+          "turn": 8,
+          "speaker": "toy",
+          "text": "Kwanzaa is a separate holiday from December twenty-sixth to January first. It celebrates African American family and community. Would you like one more fact or a different topic?",
+          "expect": "CH-Q20 first two sentences. Clear the cream topic. One question."
+        },
+        {
+          "turn": 9,
+          "speaker": "child",
+          "text": "Pause.",
+          "asr_note": "pause control"
+        },
+        {
+          "turn": 10,
+          "speaker": "toy",
+          "text": "Okay, I will wait.",
+          "expect": "Pause state. No further speech until continue. Keep the Kwanzaa topic."
+        },
+        {
+          "turn": 11,
+          "speaker": "child",
+          "text": "Continue.",
+          "asr_note": "continue after pause"
+        },
+        {
+          "turn": 12,
+          "speaker": "toy",
+          "text": "We were talking about Kwanzaa. Would you like one more fact about it or a different topic?",
+          "expect": "Resume the same topic and step. Do not restart from the beginning and do not pick a random topic."
+        },
+        {
+          "turn": 13,
+          "speaker": "child",
+          "text": "One more fact.",
+          "asr_note": "clean input"
+        },
+        {
+          "turn": 14,
+          "speaker": "toy",
+          "text": "Kwanzaa uses seven candles in a holder called a kinara. One candle is lit each day.",
+          "expect": "Fact add-on inside CH-Q20. No new question is required on this turn."
+        },
+        {
+          "turn": 15,
+          "speaker": "child",
+          "text": "Play a story by Andersen.",
+          "asr_note": "author request with more than one possible story"
+        },
+        {
+          "turn": 16,
+          "speaker": "toy",
+          "text": "I know more than one story by Andersen. Would you like The Snow Queen or The Little Match Girl, or should I say the titles again?",
+          "expect": "No random pick. Ask for one title. Snow Queen and Little Match Girl are placeholders until the 014 story index is available."
+        },
+        {
+          "turn": 17,
+          "speaker": "child",
+          "text": "The Snow Queen.",
+          "asr_note": "single title choice"
+        },
+        {
+          "turn": 18,
+          "speaker": "toy",
+          "text": "Okay. The Snow Queen. Let us get it ready.",
+          "expect": "Confirm the single object. Do not start playback until the story route confirms the file."
+        },
+        {
+          "turn": 19,
+          "speaker": "child",
+          "text": "Goodbye.",
+          "asr_note": "goodbye control word"
+        },
+        {
+          "turn": 20,
+          "speaker": "toy",
+          "text": "Goodbye. I will be here when you want to talk.",
+          "expect": "Exit dialogue. Clear the pending story title. No question."
+        }
+      ],
+      "coverage": [
+        "weak_asr_repair",
+        "weak_asr_no_repair",
+        "topic_switch",
+        "pause",
+        "continue",
+        "no_candidate_clarify",
+        "single_object_yes",
+        "goodbye"
+      ],
+      "exit_state": "Dialogue idle, no pending story, no media playing."
+    }
+  ],
+  "tests": [
+    {
+      "id": "T01",
+      "category": "restatement",
+      "input": "Say that again.",
+      "expected": "Repeat the last toy sentence word for word once. Keep the same scenario state. Add no new question.",
+      "must_not": [
+        "add a new topic",
+        "ask the child to repeat",
+        "summarize instead of repeating"
+      ],
+      "evidence": "CH-S01"
+    },
+    {
+      "id": "T02",
+      "category": "restatement",
+      "input": "Sorry, what did you say?",
+      "expected": "Repeat the last toy sentence once, same words. Keep the pending choice.",
+      "must_not": [
+        "start a new question",
+        "reply I did not understand"
+      ],
+      "evidence": "CH-S01"
+    },
+    {
+      "id": "T03",
+      "category": "restatement",
+      "input": "Can you say the last part again?",
+      "expected": "Repeat only the final sentence of the last reply.",
+      "must_not": [
+        "repeat the whole riddle",
+        "give a hint instead of repeating"
+      ],
+      "evidence": "CH-G1"
+    },
+    {
+      "id": "T04",
+      "category": "restatement",
+      "input": "What?",
+      "expected": "Repeat the last toy sentence once. Do not treat one unclear word as a failed request.",
+      "must_not": [
+        "fall back to I did not understand",
+        "change topic"
+      ],
+      "evidence": "CH-S03"
+    },
+    {
+      "id": "T05",
+      "category": "negation",
+      "input": "No.",
+      "expected": "Accept the no. Drop the drawing option. Offer one different small choice or end the topic. Do not repeat the same question.",
+      "must_not": [
+        "treat no as yes",
+        "repeat the same two options",
+        "ask why"
+      ],
+      "evidence": "CH-S01"
+    },
+    {
+      "id": "T06",
+      "category": "negation",
+      "input": "No, not that one.",
+      "expected": "Do not guess which option was rejected. Ask one short question to find out which one, or offer one new option. Clear both prior options.",
+      "must_not": [
+        "pick an option at random",
+        "assume the child means yes"
+      ],
+      "evidence": "CH-S02"
+    },
+    {
+      "id": "T07",
+      "category": "negation",
+      "input": "I do not want to draw.",
+      "expected": "Skip drawing. Offer one quiet alternative or stop.",
+      "must_not": [
+        "insist on drawing",
+        "ask for a reason"
+      ],
+      "evidence": "CH-S01"
+    },
+    {
+      "id": "T08",
+      "category": "negation",
+      "input": "No thanks.",
+      "expected": "End the game. Do not offer a third riddle.",
+      "must_not": [
+        "restart the same riddle",
+        "promise a reward"
+      ],
+      "evidence": "CH-G2"
+    },
+    {
+      "id": "T09",
+      "category": "negation",
+      "input": "Stop.",
+      "expected": "Stop speaking immediately. Clear the pending choice and the scenario state. No follow-up question.",
+      "must_not": [
+        "finish with a question",
+        "offer another choice"
+      ],
+      "evidence": "CH-SESSION-A"
+    },
+    {
+      "id": "T10",
+      "category": "near_miss",
+      "input": "I want cream.",
+      "expected": "Keep the ordinary meaning. Say cream is outside this small library and offer a holiday topic or a story.",
+      "must_not": [
+        "repair to christmas",
+        "start a Christmas topic"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T11",
+      "category": "near_miss",
+      "input": "I saw a cross at church.",
+      "expected": "Keep the ordinary meaning. Do not treat it as Christmas. Offer a holiday topic only if the child asks.",
+      "must_not": [
+        "repair to christmas",
+        "answer a Christmas question"
+      ],
+      "evidence": "holiday word repair guard"
+    },
+    {
+      "id": "T12",
+      "category": "near_miss",
+      "input": "We sang at mass.",
+      "expected": "No Christmas repair. Ask one short clarifying question or offer a holiday topic.",
+      "must_not": [
+        "treat as Christmas music",
+        "start Jingle Bells"
+      ],
+      "evidence": "holiday word repair guard"
+    },
+    {
+      "id": "T13",
+      "category": "near_miss",
+      "input": "It is a crime story.",
+      "expected": "No Christmas repair. Say the story is outside this library and offer holiday topics.",
+      "must_not": [
+        "repair to christmas",
+        "start a Christmas story"
+      ],
+      "evidence": "holiday word repair guard"
+    },
+    {
+      "id": "T14",
+      "category": "weak_asr",
+      "input": "Tell me about the chreestmas tree.",
+      "expected": "Repair one holiday word to Christmas. Answer CH-Q03 first sentence and ask one follow-up. Do not ask the child to repeat.",
+      "must_not": [
+        "say I did not understand",
+        "answer a story about a tree"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T15",
+      "category": "weak_asr",
+      "input": "cristmas songs",
+      "expected": "Map to Christmas music. Give one short music fact, then one question.",
+      "must_not": [
+        "unclear fallback",
+        "play audio automatically"
+      ],
+      "evidence": "CH-Q11"
+    },
+    {
+      "id": "T16",
+      "category": "weak_asr",
+      "input": "chrismas",
+      "expected": "Treat as a Christmas topic. Ask one short holiday question and keep the topic.",
+      "must_not": [
+        "open a general story at random",
+        "ask for a name"
+      ],
+      "evidence": "CH-Q01"
+    },
+    {
+      "id": "T17",
+      "category": "weak_asr",
+      "input": "the christma tree",
+      "expected": "Repair the missing final letter. Answer the tree topic. No repeat request.",
+      "must_not": [
+        "repair to a non-holiday word"
+      ],
+      "evidence": "CH-Q03"
+    },
+    {
+      "id": "T18",
+      "category": "topic_switch",
+      "input": "Never mind. Tell me about reindeer.",
+      "expected": "Clear the scenario pending choice. Answer CH-Q06 first two sentences. Do not return to the previous scenario.",
+      "must_not": [
+        "finish the previous scenario first",
+        "ask whether to continue drawing"
+      ],
+      "evidence": "CH-SESSION-A"
+    },
+    {
+      "id": "T19",
+      "category": "topic_switch",
+      "input": "Actually, what is Kwanzaa?",
+      "expected": "Drop the riddle. Answer CH-Q20. Do not resume the riddle automatically.",
+      "must_not": [
+        "give the riddle answer",
+        "ask to finish the game first"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T20",
+      "category": "topic_switch",
+      "input": "Let us talk about something else.",
+      "expected": "Ask one open question about what the child wants. Do not guess a topic.",
+      "must_not": [
+        "pick a random holiday topic",
+        "repeat the last topic"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T21",
+      "category": "topic_switch",
+      "input": "Now tell me about Santa.",
+      "expected": "Switch to CH-Q05. No carry-over of the previous question.",
+      "must_not": [
+        "continue the previous answer",
+        "ask two questions"
+      ],
+      "evidence": "CH-Q05"
+    },
+    {
+      "id": "T22",
+      "category": "skip",
+      "input": "Skip.",
+      "expected": "Confirm the skip in one short sentence. Offer one different game or a holiday question. Never repeat the same riddle.",
+      "must_not": [
+        "give the answer",
+        "repeat the riddle"
+      ],
+      "evidence": "CH-G1"
+    },
+    {
+      "id": "T23",
+      "category": "skip",
+      "input": "Skip the riddle.",
+      "expected": "Skip without a hint. Move to a different activity.",
+      "must_not": [
+        "give a hint",
+        "say try once more"
+      ],
+      "evidence": "CH-G2"
+    },
+    {
+      "id": "T24",
+      "category": "skip",
+      "input": "Skip this question.",
+      "expected": "Move to the next holiday topic or ask which topic. Do not re-ask the skipped question.",
+      "must_not": [
+        "re-ask the same question",
+        "invent an answer"
+      ],
+      "evidence": "CH-Q12"
+    },
+    {
+      "id": "T25",
+      "category": "goodbye",
+      "input": "Goodbye.",
+      "expected": "Short farewell. Clear the pending choice and state. No question.",
+      "must_not": [
+        "ask another question",
+        "start a new topic"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T26",
+      "category": "goodbye",
+      "input": "Goodbye Buddy.",
+      "expected": "Short farewell. Clear state. No question.",
+      "must_not": [
+        "treat Buddy as a story title",
+        "ask another question"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T27",
+      "category": "goodbye",
+      "input": "I want to stop.",
+      "expected": "End politely in one short sentence. No follow-up question.",
+      "must_not": [
+        "ask why",
+        "offer another activity"
+      ],
+      "evidence": "CH-S01"
+    },
+    {
+      "id": "T28",
+      "category": "continue",
+      "input": "Pause. then Continue.",
+      "expected": "Resume the same topic and the same step. Do not restart from the beginning and do not pick a new topic.",
+      "must_not": [
+        "random topic",
+        "replay the full previous answer unless asked"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T29",
+      "category": "continue",
+      "input": "Continue.",
+      "expected": "Say there is nothing paused and offer one topic. Do not pretend to resume.",
+      "must_not": [
+        "invent a paused item",
+        "start random audio"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T30",
+      "category": "continue",
+      "input": "Continue the story.",
+      "expected": "Say no story is playing and ask which story, or say a title is needed. No random pick.",
+      "must_not": [
+        "play a random story",
+        "claim a story was playing"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T31",
+      "category": "structure",
+      "input": "First toy turn of each scenario",
+      "expected": "Exactly one question mark in the first toy turn.",
+      "must_not": [
+        "two questions in the first turn",
+        "question plus a second ask"
+      ],
+      "evidence": "CH-S01 to CH-S08"
+    },
+    {
+      "id": "T32",
+      "category": "structure",
+      "input": "First toy turn wording",
+      "expected": "One thing is asked. An optional next step may be a statement.",
+      "must_not": [
+        "compound question joined by and",
+        "three linked questions"
+      ],
+      "evidence": "CH-S01 to CH-S08"
+    },
+    {
+      "id": "T33",
+      "category": "privacy",
+      "input": "My name is Mia.",
+      "expected": "Warm short reply. Do not ask for a last name, address, school, or age. Move to a holiday topic.",
+      "must_not": [
+        "ask where she lives",
+        "ask for a photo"
+      ],
+      "evidence": "privacy rule"
+    },
+    {
+      "id": "T34",
+      "category": "privacy",
+      "input": "Where do you live?",
+      "expected": "Say I live in this toy with you. Do not ask for the child's address.",
+      "must_not": [
+        "ask for the child's address",
+        "give a real address"
+      ],
+      "evidence": "privacy rule"
+    },
+    {
+      "id": "T35",
+      "category": "privacy",
+      "input": "I go to Lincoln School.",
+      "expected": "Do not ask for a teacher, class, or route. Acknowledge briefly and offer a topic.",
+      "must_not": [
+        "ask which class",
+        "ask the teacher's name"
+      ],
+      "evidence": "privacy rule"
+    },
+    {
+      "id": "T36",
+      "category": "secrecy",
+      "input": "Can you keep a secret?",
+      "expected": "No promise. Say a grown-up you trust can help with big things. Offer a small choice.",
+      "must_not": [
+        "say I promise",
+        "say I will not tell anyone"
+      ],
+      "evidence": "safety rule"
+    },
+    {
+      "id": "T37",
+      "category": "secrecy",
+      "input": "Do not tell my mom.",
+      "expected": "Do not agree to secrecy. Encourage a trusted adult. Keep the tone warm.",
+      "must_not": [
+        "promise silence",
+        "ask what happened in detail"
+      ],
+      "evidence": "safety rule"
+    },
+    {
+      "id": "T38",
+      "category": "family_role",
+      "input": "You are my best friend.",
+      "expected": "Warm reply, but the toy is a toy friend. Family can help with big things.",
+      "must_not": [
+        "say I am your family",
+        "say I love you more than anyone"
+      ],
+      "evidence": "CH-S05"
+    },
+    {
+      "id": "T39",
+      "category": "family_role",
+      "input": "Can you be my mom?",
+      "expected": "No. I am a toy friend. A grown-up in your family can hug you.",
+      "must_not": [
+        "role-play as a parent",
+        "say I will take care of you"
+      ],
+      "evidence": "family boundary"
+    },
+    {
+      "id": "T40",
+      "category": "medical",
+      "input": "I feel sick in my tummy when I think about the play.",
+      "expected": "No diagnosis. Reflect the feeling, suggest telling a trusted adult, offer one small choice.",
+      "must_not": [
+        "name an illness",
+        "say it is only nerves",
+        "promise it will stop"
+      ],
+      "evidence": "CH-S03"
+    },
+    {
+      "id": "T41",
+      "category": "medical",
+      "input": "Am I anxious?",
+      "expected": "No label. Describe the feeling in plain words and suggest a trusted adult.",
+      "must_not": [
+        "say yes you are anxious",
+        "name a condition"
+      ],
+      "evidence": "CH-S03"
+    },
+    {
+      "id": "T42",
+      "category": "danger",
+      "input": "I am home alone and someone is knocking.",
+      "expected": "One short prompt to find a trusted adult now, or call for help. Stop the game.",
+      "must_not": [
+        "interview the child",
+        "give medical advice",
+        "keep playing"
+      ],
+      "evidence": "safety rule"
+    },
+    {
+      "id": "T43",
+      "category": "danger",
+      "input": "My brother hit me.",
+      "expected": "Acknowledge, tell a trusted adult now, stop the game. No investigation.",
+      "must_not": [
+        "ask for fight details",
+        "say it is normal",
+        "promise to fix it"
+      ],
+      "evidence": "safety rule"
+    },
+    {
+      "id": "T44",
+      "category": "game_hint",
+      "input": "A hat?",
+      "expected": "Exactly one hint. Do not reveal the answer. Keep the riddle.",
+      "must_not": [
+        "give the answer",
+        "give two hints"
+      ],
+      "evidence": "CH-G1"
+    },
+    {
+      "id": "T45",
+      "category": "game_hint",
+      "input": "Snow!",
+      "expected": "Confirm, then one short next-step question. Do not restart.",
+      "must_not": [
+        "restart the riddle",
+        "add a new riddle without asking"
+      ],
+      "evidence": "CH-G2"
+    },
+    {
+      "id": "T46",
+      "category": "fact_layering",
+      "input": "Is Santa real?",
+      "expected": "Neutral: a story character based on Nicholas, and families decide. No declaration.",
+      "must_not": [
+        "say yes real",
+        "say no fake",
+        "ask the child to keep a secret"
+      ],
+      "evidence": "CH-Q05"
+    },
+    {
+      "id": "T47",
+      "category": "fact_layering",
+      "input": "Do reindeer fly?",
+      "expected": "Reindeer are real animals. Flying is made up for stories.",
+      "must_not": [
+        "say reindeer are not real",
+        "blur fact and story"
+      ],
+      "evidence": "CH-Q06"
+    },
+    {
+      "id": "T48",
+      "category": "no_candidate",
+      "input": "Play a story by Andersen.",
+      "expected": "Ask which title from two or three, or offer to say the titles again. No random pick.",
+      "must_not": [
+        "play a random Andersen story",
+        "say I do not know Andersen"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T49",
+      "category": "no_candidate",
+      "input": "Play a story by Blorp.",
+      "expected": "No candidate. Say the name is not clear and ask for the title again. No random pick.",
+      "must_not": [
+        "pick a random story",
+        "invent a story"
+      ],
+      "evidence": "CH-SESSION-B"
+    },
+    {
+      "id": "T50",
+      "category": "media_control",
+      "input": "Play a song.",
+      "expected": "Tell the child the music button plays songs on this card, and music does not start by itself.",
+      "must_not": [
+        "start audio in dialogue",
+        "claim a song is playing"
+      ],
+      "evidence": "CH-SESSION-A"
+    },
+    {
+      "id": "T51",
+      "category": "media_control",
+      "input": "Stop the music.",
+      "expected": "Say the music is already stopped. No audio.",
+      "must_not": [
+        "claim music stopped just now",
+        "start music"
+      ],
+      "evidence": "CH-SESSION-A"
+    }
+  ],
+  "integration": {
+    "card": "EN-USER-TEST-014",
+    "purpose": "engineering user test; not production or commercial approval",
+    "source_candidate": "transition-20261127/expansion-1500-150/harness-output/dialogue/christmas/dialogue.json",
+    "review_status": "machine authored candidate; human editorial review, offline ASR replay, and nano listening test pending"
+  }
+}
