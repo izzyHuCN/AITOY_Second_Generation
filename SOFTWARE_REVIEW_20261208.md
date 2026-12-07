@@ -16,8 +16,9 @@
 | ESP32-S3 候选 | [混合 5500 固件](zcode-legacy-board/m31-full/harness/candidate-mixed-5500/) | C 源码、分区、构建入口和候选回执 |
 | 识别对照 | [混合评测](zcode-software-review-20261206/ASR_MIXED_RESULT.md)、[独立保留集](transition-20261206/asr-overnight/heldout-eval/REPORT.md)、[旧板 A/B](zcode-command-20261206/asr-board-ab/comparison.md) | 区分主机回放、成人代读和新板启动 |
 | 对话内容 | [通用 QA 叠加层](zcode-software-review-20261206/qa-expansion/common/qa/index.json)、[014 内容](production_library/user-test-014/) | 通用 63 主题／195 个问法、两节日各自的场景／小游戏／事实问答、23 个四轮对话组 |
-| 容量和卡 | [容量核算与流式原型](transition-20261206/asr-overnight/capacity/README.md)、[新卡复制校验](zcode-software-review-20261206/board-bringup-20261207/CARD_COPY_VERIFY.json) | 新卡空卡约 3.74 GiB，写入 4,751 文件共 2,188,485,579 B，实际剩余 FAT 空闲尚未回读 |
+| 容量和卡 | [容量核算与流式原型](transition-20261206/asr-overnight/capacity/README.md)、[新卡复制校验](zcode-software-review-20261206/board-bringup-20261207/CARD_COPY_VERIFY.json) | 新卡空卡约 3.74 GiB，写入 4,751 文件共 2,188,485,579 B。12 月 8 日读卡器实测空闲约 1.61 GiB，簇为 32 KiB，逐文件无差异 |
 | 交接和历史 | [Harness 实板交接](HANDOFF_TO_CODEX_20261204.md)、[四线回执](transition-20261206/asr-overnight/FOUR_LINE_TRACKING_20261206.md)、[中文复用结论](transition-20261115/LESSONS_REUSED.md) | 中文 330 主题的历史线索，旧板 r6、旧 ASR、训练支线和验收边界 |
 
 普通 Git 内容主要供软件评审。完整 014 卡、固件镜像、模型权重的可获得性以同库 Release 的资产清单为准。依赖和工具链按项目固定版本恢复。真人录音、原始聊天、凭据和实际配置遵循既有恢复边界；训练素材和第三方文本许可参见对应记录。
 
+可直接转发的资料见[公开研发仓库](https://github.com/izzyHuCN/AITOY_English_Engineering)。公开仓库还提供实际语音和匹配算法、训练来源、电脑测试历史与当前硬件文件。
