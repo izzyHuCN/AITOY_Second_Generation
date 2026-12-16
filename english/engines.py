@@ -55,6 +55,10 @@ class Engines:
         """
         try:encoded=text.encode('ascii')
         except UnicodeEncodeError:return None
+        # The native spelling enumerator is recursive (40-piece depth).
+        # Long titles can require a large search before that cap is reached.
+        letters=sum(65<=byte<=90 or 97<=byte<=122 for byte in encoded)
+        if not 1<=letters<=32:return None
         out=(C.c_double*3)()
         with self.lock:
             code=self.dll.host_score_phrase(encoded,out)

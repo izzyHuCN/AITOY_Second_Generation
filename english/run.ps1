@@ -2,12 +2,15 @@ param(
     [int]$InputDevice = -1,
     [int]$OutputDevice = -1,
     [double]$Threshold = 450,
-    [ValidateSet('christmas','halloween')][string]$Holiday = 'christmas',
+    [double]$BargeInThreshold = 350,
+    [ValidateRange(20,400)][int]$BargeInPrerollMs = 240,
+    [ValidateSet('christmas','halloween','both')][string]$Holiday = 'both',
     [switch]$Devices,
     [switch]$Log,
     [switch]$Log20Turns,
     [switch]$Check,
     [switch]$SaveASRSamples,
+    [switch]$AsrCompare,
     [string]$CardRoot = ''
 )
 $ErrorActionPreference = 'Stop'
@@ -15,9 +18,15 @@ $demoRoot = $PSScriptRoot
 $demoPython = Join-Path $demoRoot '.venv\Scripts\python.exe'
 if (-not (Test-Path -LiteralPath $demoPython)) { throw 'Missing independent Python environment. See README.md.' }
 $env:PYTHONUTF8 = '1'
+if ($AsrCompare) {
+    $compareArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261208\en-asr-target\asr_compare.py'))
+    if ($InputDevice -ge 0) { $compareArgs += @('--input-device',"$InputDevice") }
+    & $demoPython @compareArgs
+    exit $LASTEXITCODE
+}
 if ($Check) {
-    $checkOutput = Join-Path $demoRoot ('reports\en-a1-030-' + [guid]::NewGuid().ToString('N'))
-    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261121\en-a1-030\verification-tools\verify_runtime_030.py'),'--output-dir',$checkOutput)
+    $checkOutput = Join-Path $demoRoot ('reports\en-a1-038-' + [guid]::NewGuid().ToString('N'))
+    $checkArgs = @('-B','-X','utf8',(Join-Path $demoRoot '..\transition-20261127\en-a1-038\verification-tools\verify_runtime_038.py'),'--output-dir',$checkOutput)
     if ($CardRoot) { $checkArgs += @('--card-root',$CardRoot) }
     Write-Output ('Check report: ' + $checkOutput)
     & $demoPython @checkArgs
@@ -37,7 +46,7 @@ $demoArgs = @('-B','-X','utf8',(Join-Path $demoRoot 'holiday_app.py'),'--holiday
 if ($CardRoot) { $demoArgs += @('--card-root',$CardRoot) }
 if ($InputDevice -ge 0) { $demoArgs += @('--input-device',"$InputDevice") }
 if ($OutputDevice -ge 0) { $demoArgs += @('--output-device',"$OutputDevice") }
-$demoArgs += @('--threshold',"$Threshold")
+$demoArgs += @('--threshold',"$Threshold",'--bargein-threshold',"$BargeInThreshold",'--bargein-preroll-ms',"$BargeInPrerollMs")
 if ($SaveASRSamples) { $demoArgs += @('--save-asr-samples') }
 if ($Log -or $Log20Turns) { $demoArgs += @('--log',(Join-Path $demoRoot 'output\holiday-live-events.jsonl')) }
 & $demoPython @demoArgs

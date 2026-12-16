@@ -2,10 +2,12 @@
 from pathlib import Path
 from collections import deque
 import difflib,json,random,re,time,hashlib,copy
+import acoustic_intent
 from router import Router,normalize
 from content_preflight import sentence_segments
 from holiday_cards import validate_card,ABI_BY_PROFILE
-from media_names import MediaNames,YES as MEDIA_YES,NO as MEDIA_NO,CHOICE_REPLIES,catalog_number,catalog_number_repair
+from holiday_expansion import HolidayExpansion
+from media_names import MediaNames,YES as MEDIA_YES,NO as MEDIA_NO,CHOICE_REPLIES,catalog_number,catalog_number_repair,catalog_number_repair_candidates
 FALLBACKS={
  'unclear':['I did not understand that. Please try one short question.','Please say that another way. One short question can help.','I am not sure what you mean. Could you try again?'],
  'knowledge':['I do not know that yet. We can try a holiday question.','That is outside my small library. You can choose a story instead.','I do not have that answer. We can talk about a holiday.'],
@@ -17,6 +19,36 @@ _HOLIDAY_NOISE={'mean','means','about','exactly','please','again','then','now','
 _GOODNIGHT={'good night','goodnight','night night','good nite'}
 def _squash_phon(key):
     return re.sub(r'(.)\1+',r'\1',key)
+_PARTIAL_HOLIDAY={'christma':'christmas','christm':'christmas','hallow':'halloween','hallowe':'halloween','hallowee':'halloween','quessmans':'christmas'}
+_PLAY_LEAD_RE=re.compile(r'^(?:las|clay|claye|clayee|clayeer|klay|pray|plays|playa|playaer|paly)\b')
+_PLAY_WORDS={'play','plays','playa','playaer','paly','pray','clay','claye','clayee','clayeer','klay','pley','asplay','las'}
+_RIDDLE_WORDS={'riddle','rido','riddo','reado','reader','reido','ridle','riddel','ritle','ridel','game','gaim','gme','ryo','rydo'}
+
+def repair_leading_play(n):
+    """Restore a damaged lead action only when a clear target follows."""
+    match=_PLAY_LEAD_RE.match(n)
+    if not match:return n
+    rest=n[match.end():].lstrip()
+    if not re.search(r'\b(?:music|songs?|tracks?|stor(?:y|ies)|riddle|game|christmas|halloween)\b',rest):return n
+    return ('play '+rest).strip()
+
+def looks_like_damaged_riddle_request(n):
+    """Return True for the bounded riddle paraphrases seen in the live test.
+
+    This only feeds the existing yes/no confirmation.  It never starts a game
+    directly, and it rejects story/music/read requests plus the known
+    'play again' negative.
+    """
+    if len(n.split())>7:return False
+    if re.search(r'\b(?:story|stories|song|songs|music|track|tracks|read|tell|book)\b',n):return False
+    words=re.findall(r"[a-z]+",n)
+    if not words:return False
+    play_like=any(w in _PLAY_WORDS for w in words)
+    target_like=any(w in _RIDDLE_WORDS for w in words)
+    compact=''.join(words)
+    special=bool(re.search(r'(?:play|clay|pray|klay)[a-z]{0,4}(?:riddle|rido|iddo|ido|reado|reido|reader)',compact))
+    return bool((play_like and target_like) or special)
+
 def holiday_word_repair(n,allow_missing_final_s=False):
     """Repair one phonetically damaged holiday name for matching only; never rewrites ASR.
 
@@ -31,8 +63,13 @@ def holiday_word_repair(n,allow_missing_final_s=False):
     opening ordinary short words such as 'cross' (krs, only 3 characters).
     """
     if re.search(r'\b(?:christmas|halloween)\b',n):return None
-    from media_names import _phon_key
     tokens=n.split()
+    for i,token in enumerate(tokens):
+        holiday=_PARTIAL_HOLIDAY.get(token)
+        if holiday:
+            fixed=list(tokens);fixed[i]=holiday
+            return holiday,' '.join(fixed)
+    from media_names import _phon_key
     keep=[i for i,w in enumerate(tokens) if w not in _HOLIDAY_NOISE]
     best=None
     for start in range(len(keep)):
@@ -146,19 +183,30 @@ class StreamedStorySegments:
                 if row.get('number')!=number:raise RuntimeError('Story stream order mismatch')
                 yield row
 class HolidayDialogue:
-    def __init__(self,card_root=None,rng=None,holiday='christmas'):
-        if holiday not in ('christmas','halloween'):raise RuntimeError('Selected holiday card is missing or unknown')
+    def __init__(self,card_root=None,rng=None,holiday='both'):
         self.root=Path(card_root) if card_root else Path(__file__).resolve().parent/'tf-card'
-        header=self.root/holiday/'manifest.json'
-        if not header.is_file():raise RuntimeError('Selected holiday card is missing or unknown')
+        available=[h for h in ('christmas','halloween') if (self.root/h/'manifest.json').is_file()]
+        if not available:raise RuntimeError('Selected holiday card is missing or unknown')
+        if holiday=='both':
+            selected=None
+        elif holiday in available:
+            selected=holiday
+        else:
+            raise RuntimeError('Selected holiday card is missing or unknown')
+        self.requested_holiday=holiday
+        self.active_card=selected or ('christmas' if 'christmas' in available else available[0])
+        header=self.root/self.active_card/'manifest.json'
         self.engine_profile=json.loads(header.read_text(encoding='utf8')).get('engine_profile','legacy')
         if self.engine_profile not in ABI_BY_PROFILE:raise RuntimeError('Unknown card engine profile')
-        self.cards={h:validate_card(self.root,h,engine_abi=ABI_BY_PROFILE[self.engine_profile]) for h in ['christmas','halloween'] if (self.root/h/'manifest.json').is_file()}
+        self.cards={h:validate_card(self.root,h,engine_abi=ABI_BY_PROFILE[self.engine_profile]) for h in available}
         self.catalog=json.loads((self.root/'common/catalog.json').read_text())['stories']
         self.media_order={'story':[item['story_id'] for item in self.catalog],'music':[]}
         for item in self.catalog:item['aliases']=list(dict.fromkeys(normalize(a) for a in item['aliases'] if normalize(a)))
         self.groups={h:json.loads((self.root/h/'dialogue.json').read_text())['groups'] for h in self.cards}
-        if holiday not in self.cards:raise RuntimeError('Selected holiday card is missing or unknown')
+        self.expansions={}
+        for h in self.cards:
+            expansion_path=self.root/'common/holiday_expansion'/(h+'.json')
+            if expansion_path.is_file():self.expansions[h]=HolidayExpansion(expansion_path)
         self.prepared_speech={}
         prepared=self.root/'common/system/compiled_responses.json'
         if self.engine_profile=='compiled_e12_v1':
@@ -172,23 +220,151 @@ class HolidayDialogue:
             music=json.loads((self.root/'common/music/SCORES_AND_SOURCES.json').read_text(encoding='utf8'))
             self.media_order['music']=[item['music_id'] for item in music]
             self.media_names=MediaNames(json.loads(names.read_text(encoding='utf8')),{x['story_id'] for x in self.catalog},{x['music_id'] for x in music})
-        self.active_card=holiday;self.common=Router(self.root/'common/qa');self.rng=rng or random.Random();self.recent=deque(maxlen=2);self.used=set();self.fallback_recent={k:deque(maxlen=2) for k in FALLBACKS};self.clear()
-    def clear(self):self.state={'holiday':None,'topic':None,'facet':0,'pending_choice':None,'last_story':None};self.turns=0;self.last_time=None;self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None;self.context_retry_deadline=None
+        self.common=Router(self.root/'common/qa');self.rng=rng or random.Random();self.recent=deque(maxlen=2);self.used=set();self.fallback_recent={k:deque(maxlen=2) for k in FALLBACKS};self.clear()
+    def clear(self):
+        self.state={'holiday':None,'topic':None,'facet':0,'pending_choice':None,'last_story':None};self.turns=0;self.last_time=None;self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None;self.pending_expansion_qa=None;self.pending_expansion_game=None;self.context_retry_deadline=None
+        for expansion in getattr(self,'expansions',{}).values():expansion.clear()
+    def _clear_expansions(self):
+        for expansion in getattr(self,'expansions',{}).values():expansion.clear()
+    def _expansion_started(self,holiday,text,repaired=None,topic_only=False):
+        """Start a scenario/QA from one pack, or advance the active script.
+
+        A cross-holiday topic is checked before the active scenario's next
+        answer.  That is what lets "The Halloween sounds scare me" leave a
+        Christmas riddle instead of being scored as a wrong riddle guess.
+        """
+        expansion=self.expansions[holiday]
+        if isinstance(repaired,tuple):
+            repaired=repaired[1] if len(repaired)>1 else None
+        sid=expansion.match_scenario(text,repaired)
+        if sid:
+            self._clear_expansions()
+            reply=expansion.start_scenario(sid)
+            if reply:
+                self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None
+                self.pending_expansion_qa=None;self.pending_expansion_game=None
+                self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                return self._result('speak',reply,decision=expansion.last_decision)
+        qa_id=expansion.match_qa(text)
+        if qa_id:
+            self._clear_expansions()
+            reply=expansion.start_qa(qa_id)
+            if reply:
+                self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None
+                self.pending_expansion_qa=None;self.pending_expansion_game=None
+                self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                return self._result('speak',reply,decision=expansion.last_decision)
+        if topic_only:
+            return None
+        reply=expansion.route(text)
+        if reply:
+            self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None
+            self.pending_expansion_qa=None;self.pending_expansion_game=None
+            self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+            return self._result('speak',reply,decision=expansion.last_decision)
+        return None
+
+    def _expansion_topic(self,text,n,repaired=None):
+        """Cross-pack scenario/QA topics only; no games and no follow-up advance."""
+        if not self.expansions:
+            return None
+        order=[]
+        explicit=next((h for h in self.expansions if re.search(r'\b'+h+r'\b',n)),None)
+        current=self.state.get('holiday') if self.state.get('holiday') in self.expansions else None
+        for holiday in (explicit,current,self.active_card,'christmas','halloween'):
+            if holiday in self.expansions and holiday not in order:
+                order.append(holiday)
+        for holiday in order:
+            result=self._expansion_started(holiday,text,repaired,topic_only=True)
+            if result is not None:
+                return result
+        return None
+
+    def _expansion_reply(self,text,n,core,story_request,repaired=None):
+        """Route the reviewed scenario/game/QA pack before the legacy groups.
+
+        The pack is optional: cards without it keep the original four-turn
+        behaviour.  A scripted scenario may only advance while it is active;
+        a new explicit story or music request always leaves the scenario.
+        """
+        if not self.expansions:return None
+        active=next((h for h,e in self.expansions.items() if e.active),None)
+        if active:
+            if story_request or (re.search(r'\b(?:play|start)\b',n) and re.search(r'\b(?:music|song|songs|track|tracks)\b',n)):
+                self._clear_expansions();return None
+            # A clear topic from either holiday outranks the current scripted
+            # answer.  This is a single-window conversation, not two apps.
+            for holiday in self.expansions:
+                if holiday==active:
+                    continue
+                result=self._expansion_started(holiday,text,repaired,topic_only=True)
+                if result is not None:
+                    return result
+            result=self._expansion_started(active,text,repaired,topic_only=True)
+            if result is not None:
+                return result
+            expansion=self.expansions[active]
+            reply=expansion.route(text)
+            if reply:
+                self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None
+                self.pending_expansion_qa=None;self.pending_expansion_game=None
+                self.state.update(holiday=active,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                return self._result('speak',reply,decision=expansion.last_decision)
+            # The expanded flow has ended, or a QA answer was already delivered.
+            # Release the state so the ordinary router can answer the next turn.
+            self._clear_expansions()
+            self.state.update(holiday=None,topic=None,facet=0,pending_choice=None,last_story=None)
+            return None
+        explicit=next((h for h in self.expansions if re.search(r'\b'+h+r'\b',n)),None)
+        current=self.state.get('holiday') if self.state.get('holiday') in self.expansions else None
+        candidates=[]
+        for holiday in (explicit,current,self.active_card,'christmas','halloween'):
+            if holiday in self.expansions and holiday not in candidates:
+                candidates.append(holiday)
+        # Scenario openings and exact QA questions are unambiguous even
+        # without the holiday word, so try both packs before a generic game.
+        for holiday in candidates:
+            result=self._expansion_started(holiday,text,repaired,topic_only=True)
+            if result is not None:
+                return result
+        for holiday in candidates:
+            expansion=self.expansions[holiday]
+            reply=expansion.route(text)
+            if reply:
+                self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None
+                self.pending_expansion_qa=None;self.pending_expansion_game=None
+                self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                return self._result('speak',reply,decision=expansion.last_decision)
+        return None
     def _speech_segments(self,text):
         prepared=self.prepared_speech.get(text)
         return [dict(s) for s in prepared] if prepared is not None else sentence_segments(text) if text else []
     def _result(self,action,text='',**extra):
         segments=extra.pop('segments',None)
         return {'action':action,'text':text,'segments':self._speech_segments(text) if segments is None else segments,'state':dict(self.state),**extra}
+    def acoustic_answer(self,engine,text):
+        """Bounded second opinion for a damaged ordinary question.
+
+        This never runs while a yes/no clarification is pending.  It only
+        answers from the existing QA library; it cannot start a story or song.
+        """
+        if self.state.get('topic') in ('story_confirm','holiday_confirm') or self.pending_media or self.pending_story_id or self.pending_holiday_intent:return None
+        rescued=acoustic_intent.answer_from_acoustics(engine,self.common,text)
+        if not rescued:return None
+        decision,evidence=rescued
+        self.state.update(topic='common',facet=0,pending_choice=None,last_story=None)
+        return self._result('speak',decision.text,decision=decision.answer_id,acoustic_intent_rescue=evidence)
     def fallback(self,kind):
         choices=[x for x in FALLBACKS[kind] if x not in self.fallback_recent[kind]]
         text=self.rng.choice(choices);self.fallback_recent[kind].append(text)
         return self._result('speak',text,decision='fallback.'+kind)
     def _holiday_start(self,holiday,group,facet=1):
         if not 1<=facet<=len(group['turns']):raise RuntimeError('Holiday facet outside registered topic')
+        self._clear_expansions()
         self.pending_holiday_intent=None;self.pending_story_id=None;self.pending_media=None;self.state.update(holiday=holiday,topic=group['topic'],facet=facet,pending_choice=None,last_story=None);self.turns=1
         return self._result('speak',group['turns'][facet-1]['text'],decision=holiday+'.'+group['topic']+'.'+str(facet))
     def _story(self,item,explicit=False):
+        self._clear_expansions()
         self.pending_story_id=None;self.pending_media=None
         self.state.update(holiday=item['holiday'] if item['holiday'] in self.cards else None,topic='story',last_story=item['story_id'],pending_choice=None,facet=0)
         self.recent.append(item['story_id']);self.used.add(item['story_id'])
@@ -206,6 +382,7 @@ class HolidayDialogue:
         else:segments=document['segments']
         return {'action':'story','text':item['title'],'story_id':item['story_id'],'segments':segments,'state':dict(self.state),'source':item['text'],'explicit_title':explicit}
     def _media_play(self,item,confirmed=False):
+        self._clear_expansions()
         self.pending_media=None;self.pending_holiday_intent=None;self.pending_story_id=None
         if item['kind']=='story':
             result=self._story(next(x for x in self.catalog if x['story_id']==item['id']),True)
@@ -213,12 +390,27 @@ class HolidayDialogue:
             return result
         self.state.update(holiday=None,topic='music',facet=0,pending_choice=None,last_story=None)
         return self._result('music',segments=[],music_id=item['id'],media_call_name=item['call_name'],decision='media.confirmed' if confirmed else 'media.exact')
-    def _media_question(self,selection,original):
+    def _media_question(self,selection,original,catalog_number=None,catalog_numbers=None,intro=None):
         rows=selection['entries'];self.pending_media=[(e['kind'],e['id']) for e in rows]
         self.pending_holiday_intent=None;self.pending_story_id=None;self.state.update(holiday=None,topic='media_confirm',facet=0,pending_choice=None,last_story=None)
         if len(rows)==1:
             phrases=['Did you mean this song?' if rows[0]['kind']=='music' else 'Did you mean this story?',rows[0]['call_name']+'.','Please say yes or no.']
-        else:phrases=['Which one do you mean?','First choice.',rows[0]['call_name']+'.','Second choice.',rows[1]['call_name']+'.','Please say first or second.']
+            if catalog_number is not None:
+                from hotword_spot import number_word
+                noun = 'Story' if rows[0]['kind']=='story' else 'Track'
+                phrases.insert(1, f'{noun} number {number_word(catalog_number)}.')
+            if intro:phrases.insert(0,intro)
+        else:
+            phrases=['Which one do you mean?']
+            if catalog_numbers and len(catalog_numbers)==len(rows):
+                from hotword_spot import number_word
+                for index,(row,number) in enumerate(zip(rows,catalog_numbers)):
+                    phrases += ['First choice.' if index==0 else 'Second choice.',
+                                f"{'Story' if row['kind']=='story' else 'Track'} number {number_word(number)}.",
+                                row['call_name']+'.']
+            else:
+                phrases += ['First choice.',rows[0]['call_name']+'.','Second choice.',rows[1]['call_name']+'.']
+            phrases.append('Please say first or second.')
         segments=[s for phrase in phrases for s in self._speech_segments(phrase)]
         return self._result('speak',' '.join(phrases),segments=segments,decision='media.name_confirmation',requires_confirmation=True,original_transcript=original,proposed_media=[{'kind':e['kind'],'id':e['id'],'call_name':e['call_name']} for e in rows])
     def ask_media(self,item,original):
@@ -259,7 +451,7 @@ class HolidayDialogue:
             r'^(?:what|who|when|where|why|how|does|do|is|are|can|could|would|will|i|my|he|she|we|they|play|read|tell|hear|listen|song|track|story|music|bgm)\b',
             normalized
         )
-        pending=bool(snapshot['pending_media'] or snapshot['pending_holiday_intent'] or snapshot['pending_story_id'] or previous.get('pending_choice'))
+        pending=bool(snapshot['pending_media'] or snapshot['pending_holiday_intent'] or snapshot['pending_story_id'] or previous.get('pending_choice') or previous.get('topic') in ('story_confirm','holiday_confirm'))
         if input_mode=='asr_final' and failed and recent and (confirmed_topic or pending and short_retry and result.get('decision')=='fallback.unclear'):
             for name,value in snapshot.items():setattr(self,name,value)
             self.context_retry_deadline=min(now+60,snapshot['last_time']+120)
@@ -271,14 +463,57 @@ class HolidayDialogue:
         if input_mode not in ('typed','asr_final'):raise ValueError('Unknown story input mode')
         now=time.monotonic() if now is None else now
         completed=self.state['holiday'] if self.engine_profile=='compiled_e12_v1' and self.last_time is not None and now-self.last_time<=120 and self.turns>=4 and self.state['facet']>=4 and self.state['topic'] not in ('story','story_choice','common') else None
-        if self.last_time is not None and (now-self.last_time>120 or self.turns>=4):self.clear()
-        self.last_time=now;self.turns+=1;n=normalize(text)
+        expanded=any(e.active for e in getattr(self,'expansions',{}).values())
+        n=normalize(text)
+        if input_mode=='asr_final':n=repair_leading_play(n)
+        pending_confirmation=bool(getattr(self,'pending_expansion_qa',None) or getattr(self,'pending_expansion_game',None)) and n in (MEDIA_YES|MEDIA_NO)
+        if self.last_time is not None and (now-self.last_time>120 or (self.turns>=4 and not expanded and not pending_confirmation)):self.clear()
+        self.last_time=now;self.turns+=1
         request_text=re.sub(r'^(?:hello|hi|hey)(?: buddy)? (?=(?:(?:can|could|would) you |tell |read |play |listen ))','',n)
         core,explicit_request=request_frame(request_text)
+        repaired_hint=holiday_word_repair(n)
         base=self.common.route(text)
+        if self.pending_expansion_qa and n in MEDIA_YES:
+            holiday,qid=self.pending_expansion_qa
+            self.pending_expansion_qa=None
+            if holiday in self.expansions:
+                self._clear_expansions()
+                reply=self.expansions[holiday].start_qa(qid)
+                if reply:
+                    self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                    return self._result('speak',reply,decision=self.expansions[holiday].last_decision,intent_confirmed=True)
+        if self.pending_expansion_qa and n in MEDIA_NO:
+            self.pending_expansion_qa=None
+            self.clear()
+            return self._result('speak','All right. What would you like to ask?',decision='holiday.confirm_declined')
+        if self.pending_expansion_game and n in MEDIA_YES:
+            holiday=self.pending_expansion_game
+            self.pending_expansion_game=None
+            if holiday=='both':
+                holiday=self.state.get('holiday') if self.state.get('holiday') in self.expansions else self.active_card
+            if holiday in self.expansions:
+                self._clear_expansions()
+                gid=self.expansions[holiday].next_game()
+                reply=self.expansions[holiday].start_game(gid) if gid else None
+                if reply:
+                    self.state.update(holiday=holiday,topic='expansion',facet=0,pending_choice=None,last_story=None)
+                    return self._result('speak',reply,decision=self.expansions[holiday].last_decision,intent_confirmed=True)
+        if self.pending_expansion_game and n in MEDIA_NO:
+            self.pending_expansion_game=None
+            return self._result('speak','All right. We can do something else.',decision='expansion.game_declined')
+        # A new request cancels an unanswered riddle/QA yes-no prompt.  Without
+        # this, the next unrelated 'yes' would start the old game instead of
+        # confirming the current media question.
+        if n not in MEDIA_YES and n not in MEDIA_NO:
+            self.pending_expansion_qa=None
+            self.pending_expansion_game=None
         if n in ('what can you do','what can i ask you','what do you do','how can you help','can you help me'):
             return self._result('speak','You can ask for a story, a song, or a holiday question. Press the talk button and say what you want.',decision='social.capabilities')
         if base.answer_id=='identity.thanks' and not explicit_request:
+            # A QA answer has already been delivered; an immediate thank-you
+            # closes it instead of leaving the pack armed for the next turn.
+            if self.expansions and any(e.active for e in self.expansions.values()):
+                self._clear_expansions();self.state.update(holiday=None,topic=None,facet=0,pending_choice=None,last_story=None)
             return self._result('speak',base.text,decision=base.answer_id)
         if base.action in ('stop','sleep'):
             self.clear()
@@ -314,10 +549,19 @@ class HolidayDialogue:
             self.clear();return self._result('speak','All right. What would you like to ask?',decision='holiday.confirm_declined')
         if self.state['topic']=='story_confirm' and n in ('no','no thanks','no thank you','not now'):
             self.clear();return self._result('speak','All right. You can ask for a story later.',decision='stories.confirm_declined')
+        # While a scenario/game/QA step is active, its authored "no"/"yes"/hint
+        # turn must be seen before the generic negation guard.  Explicit stop,
+        # sleep and social turns were already handled above.
+        if self.expansions and any(e.active for e in self.expansions.values()) and social_reply(n) is None:
+            expansion=self._expansion_reply(text,n,core,story_request,repaired_hint)
+            if expansion is not None:return expansion
         if base.decision in ('quoted_or_hypothetical','negation','wish','future_plan','recipient','support_recipient','feeling_negated') and not (base.decision=='wish' and explicit_request):
             self.clear();return self._result('speak',base.text,decision=base.answer_id)
         social=social_reply(n)
-        if social and base.decision=='unknown':return self._result('speak',social,decision='social.greeting')
+        # Exact curated social turns outrank a generic QA entry.  The QA
+        # expansion deliberately adds variants, not replacements for these
+        # pinned child-facing replies.
+        if social:return self._result('speak',social,decision='social.greeting')
         damaged_holiday_question=re.fullmatch(r'(?:w|wat|wot|wha|what|wht) (christmas|halloween)',n)
         if damaged_holiday_question:
             holiday=damaged_holiday_question.group(1)
@@ -328,6 +572,11 @@ class HolidayDialogue:
                 return result
         missing_holiday=next((h for h in ['christmas','halloween'] if h not in self.cards and re.search(r'\b'+h+r'\b',n)),None)
         if missing_holiday:return self._result('speak','That holiday pack is not on this card.',decision='card.holiday_missing')
+        # A child's authored feeling sentence or a clear holiday question is a
+        # topic change, even when the ASR damaged the holiday word.  Try both
+        # packs before a damaged word falls through to a generic meaning answer.
+        topic=self._expansion_topic(text,n,repaired_hint)
+        if topic is not None:return topic
         # A new explicit topic always outranks a previous clarification/follow-up.
         damaged_story_context=bool(re.search(r'\b(story|stories|read|tell|hear|listen)\b',n))
         repaired=holiday_word_repair(n,allow_missing_final_s=damaged_story_context)
@@ -355,13 +604,20 @@ class HolidayDialogue:
                     return result
         # A damaged number head or 'to/too' for 'two' may only ask; it never
         # starts playback. This is the one-spelling repair for ASR output.
-        repaired_number=catalog_number_repair(core) if self.media_names else None
-        if repaired_number is not None:
-            kind,number=repaired_number;entries=self.media_order[kind]
-            if 1<=number<=len(entries):
-                item=self.media_names.by_id[(kind,entries[number-1])]
-                result=self._media_question({'entries':[item]},text)
-                result.update(decision='media.number_confirmation',number_repaired=True,catalog_number=number)
+        repaired_numbers=catalog_number_repair_candidates(core) if self.media_names else []
+        if repaired_numbers:
+            rows=[];numbers=[]
+            for kind,number in repaired_numbers:
+                entries=self.media_order[kind]
+                if not 1<=number<=len(entries):break
+                rows.append(self.media_names.by_id[(kind,entries[number-1])]);numbers.append(number)
+            if len(rows)==len(repaired_numbers) and len(rows)==1:
+                result=self._media_question({'entries':rows},text,catalog_number=numbers[0])
+                result.update(decision='media.number_confirmation',number_repaired=True,catalog_number=numbers[0])
+                return result
+            if len(rows)==len(repaired_numbers) and len(rows)>1:
+                result=self._media_question({'entries':rows},text,catalog_numbers=numbers)
+                result.update(decision='media.number_confirmation',number_repaired=True,catalog_numbers=numbers)
                 return result
             self.clear();return self._result('speak','All right. Please say the English name again.',decision='media.number_out_of_range',original_transcript=text)
         # A media noun and exact ordinal refer to the visible catalog order.
@@ -372,6 +628,17 @@ class HolidayDialogue:
             entries=self.media_order[kind]
             if 1<=number<=len(entries):
                 result=self._media_play(self.media_names.by_id[(kind,entries[number-1])]);result.update(decision='media.catalog_number',catalog_number=number,original_transcript=text);return result
+            # The live 014 test asked for track 150; ASR returned 151.  When the
+            # requested number is exactly one past the catalog end, offer the
+            # last item as a confirmation instead of a dead end.  Nothing plays
+            # without an explicit yes.
+            if number==len(entries)+1 and entries:
+                from hotword_spot import number_word
+                noun='Story' if kind=='story' else 'Track'
+                row=self.media_names.by_id[(kind,entries[-1])]
+                result=self._media_question({'entries':[row]},text,catalog_number=len(entries),intro=f'There is no {noun.lower()} {number_word(number)}.')
+                result.update(decision='media.number_confirmation',number_near_max=True,catalog_number=len(entries))
+                return result
             self.clear();return self._result('speak','All right. Please say the English name again.',decision='media.number_out_of_range',original_transcript=text)
         choice=CHOICE_REPLIES.get(core)
         if self.media_names and self.pending_media and choice is not None and choice<len(self.pending_media):
@@ -435,6 +702,16 @@ class HolidayDialogue:
               'inclusion':'No, not everyone celebrates it. Different families have different traditions.'}[facet]
             self.state.update(holiday=context_holiday,topic='meaning',facet=min(4,int(self.state['facet'])+1),pending_choice=None,last_story=None)
             return self._result('speak',response,decision=context_holiday+'.'+facet)
+        expansion=self._expansion_reply(text,n,core,story_request,repaired_hint)
+        if expansion is not None:return expansion
+        if input_mode=='asr_final' and re.search(r'\btwelve days?\b',n) and not re.search(r'\b(?:play|read|track|song|music|story|stop|later)\b',n):
+            self._clear_expansions()
+            self.pending_expansion_qa=('christmas','CH-Q12')
+            return self._result('speak','Did you mean the twelve days of Christmas? Please say yes or no.',decision='holiday.narrow_confirm')
+        if input_mode=='asr_final' and looks_like_damaged_riddle_request(n):
+            self._clear_expansions()
+            self.pending_expansion_game='both'
+            return self._result('speak','Would you like to play a riddle? Please say yes or no.',decision='expansion.narrow_confirm')
         # Exact audited title aliases; no nearest-title auto execution.
         request=story_request
         story_text=repaired[1] if repaired else n
@@ -466,11 +743,20 @@ class HolidayDialogue:
         if self.state['pending_choice'] and n in ('first','the first one','second','the second one'):
             pos=0 if 'first' in n else 1;sid=self.state['pending_choice'][pos]
             return self._story(next(x for x in self.catalog if x['story_id']==sid),True)
+        # A holiday music request is a playable request, not a story and not a
+        # button lesson.  Keep it before the story branch so "play Christmas
+        # music" cannot fall through to the generic fallback.
+        if request and not re.search(r'\b(story|stories)\b',n) and re.search(r'\b(music|song|songs|track|tracks)\b',story_core) and not named:
+            holiday='christmas' if 'christmas' in story_text else 'halloween' if 'halloween' in story_text else None
+            if holiday=='christmas' and self.media_order['music']:
+                self.state.update(holiday='christmas',topic='music',facet=0,pending_choice=None,last_story=None)
+                return self._result('music','',decision='music.holiday_request',music_id=self.media_order['music'][0],holiday='christmas')
+            return self._result('speak','Use the music button to play a track. A long music press stops it.',decision='music.button_help')
         polite=core
         if polite in ('another','another story','another one','a different one','one more story','can i hear another story','can i hear another one'):
             if self.state['topic']=='story':return self._random_story(self.state['holiday'])
             return self.fallback('clarify')
-        if request and (re.search(r'\b(story|stories)\b',n) or re.match(r'^(?:please )?(?:read|play|can i hear|could i hear)\b',n)):
+        if request and re.search(r'\b(story|stories)\b',n):
             if self.engine_profile=='compiled_e12_v1' and re.search(r'\b(music|song|songs|track|tracks)\b',story_core) and not named:
                 holiday='christmas' if 'christmas' in story_text else 'halloween' if 'halloween' in story_text else None
                 if holiday=='christmas' and self.media_order['music']:
@@ -480,6 +766,19 @@ class HolidayDialogue:
             holiday='christmas' if 'christmas' in story_text else 'halloween' if 'halloween' in story_text else None
             generic=bool(re.fullmatch(r'(?:(?:(?:tell|read|play)(?: me)?|hear|listen to) )?(?:a |an |the |random )?(?:(christmas|halloween) )?stor(?:y|ies)',story_core))
             if generic:return self._random_story(holiday)
+            if input_mode=='asr_final' and self.media_names and not re.search(r'\b(?:crema|crime|cross)\b',n) and not re.match(r'^(?:what|who|when|where|why|how|can|could|does|do|did|is|are)\b',n):
+                # The five 2026-11-24 requests were damaged in the holiday word
+                # but still clearly asked for a story.  Ask one bounded yes/no
+                # question instead of falling through to unclear; never start a
+                # story without the child's confirmation.  The older short
+                # near-misses (crema/crime/cross) remain outside this path.
+                ask_holiday=holiday if holiday in self.cards else self.active_card
+                label=HOLIDAY_LABELS.get(ask_holiday,{}).get('meaning',ask_holiday.capitalize())
+                self.pending_story_id=None;self.pending_media=None;self.pending_holiday_intent=None
+                self.state.update(holiday=ask_holiday,topic='story_confirm',facet=0,pending_choice=None,last_story=None)
+                return self._result('speak',f'Would you like a {label} story? Please say yes or no.',
+                    decision='stories.asr_confirmation',original_transcript=text,proposed_holiday=ask_holiday,
+                    requires_confirmation=True)
             if input_mode=='asr_final' and self.media_names:
                 self.clear();return self.fallback('unclear')
             ranked=sorted(self.catalog,key=lambda x:max(difflib.SequenceMatcher(None,n,a).ratio() for a in x['aliases']),reverse=True)

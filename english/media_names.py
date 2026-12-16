@@ -74,10 +74,17 @@ def _number_body(core):
     body=re.sub(r'^(?:(?:play|read|tell)(?: me)?|hear|listen to) ','',core)
     return re.sub(r'^the ','',body)
 
+MAX_CATALOG_NUMBER = 1500
+
 def _word_number(value):
-    """Cardinal words for catalog requests, bounded to 1..1000."""
+    """Cardinal words used to address the media catalog by number."""
     if value in NUMBER_VALUES:return NUMBER_VALUES[value]
     if value=='one thousand':return 1000
+    thousands = re.fullmatch(r'one thousand (?:and )?(.+)', value)
+    if thousands and not thousands[1].startswith('one thousand'):
+        rest = _word_number(thousands[1])
+        if rest is not None and 0 < rest < 1000:
+            return 1000 + rest
     match=re.fullmatch(r'(one|two|three|four|five|six|seven|eight|nine) hundred(?: (?:and )?(.+))?',value)
     if match:
         rest=0 if match.group(2) is None else NUMBER_VALUES.get(match.group(2))
@@ -88,12 +95,14 @@ def _parse_number_body(body):
     match=re.fullmatch(r'(.+) (story|song|track|music|bgm)',body)
     if match:
         value=_word_number(match.group(1))
+        if value is None and match.group(1).startswith('hundred '):value=_word_number('one '+match.group(1))
         if value is None:value=ORDINAL_VALUES.get(match.group(1))
         if value is None and re.fullmatch(r'\d+',match.group(1)):value=int(match.group(1))
         if value is not None:return ('story' if match.group(2)=='story' else 'music',value)
     match=re.fullmatch(r'(story|song|track|music|bgm) (?:number )?(.+)',body)
     if match:
         value=_word_number(match.group(2))
+        if value is None and match.group(2).startswith('hundred '):value=_word_number('one '+match.group(2))
         if value is None:value=ORDINAL_VALUES.get(match.group(2))
         if value is None and re.fullmatch(r'\d+',match.group(2)):value=int(match.group(2))
         if value is not None:return ('story' if match.group(1)=='story' else 'music',value)
@@ -107,8 +116,26 @@ def catalog_number(core):
     """
     return _parse_number_body(_number_body(core))
 
-_HEAD_REPAIR={'stary':'story','starry':'story','stori':'story','trak':'track'}
+_HEAD_REPAIR={'stary':'story','starry':'story','stori':'story','trak':'track','sound':'song'}
 _NUMBER_REPAIR={'to':'two','too':'two'}
+_NUMBER_WORD_REPAIR={'soousand':'thousand','soilding':'thousand','sousand':'thousand','thousan':'thousand','thousandd':'thousand','onece':'one','handdre':'hundred','handred':'hundred','hunderd':'hundred','hundered':'hundred','hundur':'hundred','hundr':'hundred','anddur':'hundred','fiften':'fifteen','fivety':'fifty'}
+_MEDIA_ACTION_REPAIR={'plays':'play','playa':'play','playin':'play','clay':'play','claye':'play','clayee':'play','clayeer':'play','klay':'play','pray':'play'}
+_MEDIA_NOUN_REPAIR={'ong':'song','ongs':'song','sangu':'song','sang':'song','son':'song','sona':'song','songs':'song','stary':'story','starry':'story','stori':'story','trak':'track'}
+
+def _repair_media_number_core(core):
+    """Restore only the action/media head of a damaged number request."""
+    body=_number_body(core)
+    words=body.split()
+    if not words:return body
+    if words[0] in _MEDIA_ACTION_REPAIR:words[0]='play'
+    # One observed 014 ASR form kept a filler after the action: 'play so ong'.
+    if len(words)>=2 and words[0] in ('so','on') and words[1] in _MEDIA_NOUN_REPAIR:words.pop(0)
+    if words[0] in _MEDIA_NOUN_REPAIR:words[0]=_MEDIA_NOUN_REPAIR[words[0]]
+    if len(words)>=2 and words[0]=='play' and words[1] in _MEDIA_NOUN_REPAIR:words[1]=_MEDIA_NOUN_REPAIR[words[1]]
+    # One observed 014 ASR form reduced 'one hundred' to a lone 'w'.
+    if len(words)>=3 and words[0] in ('story','song','track','music','bgm') and words[1]=='w' and words[2] in _NUMBER_WORD_REPAIR:words[1]='one'
+    return ' '.join(words)
+_THOUSAND_ASR_FORMS = {'one out', 'ones out and', 'thousand'}
 
 def catalog_number_repair(core):
     """A guarded spelling repair for a damaged number request.
@@ -117,16 +144,52 @@ def catalog_number_repair(core):
     that is the common ASR spelling of 'two' are repaired. The caller must
     still ask yes/no; this function never starts playback.
     """
-    body=_number_body(core)
-    original=_parse_number_body(body)
+    original=_parse_number_body(_number_body(core))
+    body=_number_body(_repair_media_number_core(core))
     head,sep,rest=body.partition(' ')
     fixed_head=_HEAD_REPAIR.get(head)
     if fixed_head:body=fixed_head+sep+rest
+    # Recorded near-misses from the 013 microphone test.  They only produce
+    # a numbered confirmation, including the observed spurious final "and".
+    if body.startswith('story ') and body.removeprefix('story ') in _THOUSAND_ASR_FORMS:
+        return 'story',1000
+    if body in ('song whnddur', 'track whnddur'):
+        return 'music',100
     words=body.split()
+    # The observed 014 microphone sentence began with one or two damaged
+    # words before the real request head ("ray starry ...", "great starry
+    # ...").  Only a bounded prefix is skipped, and a conjunction in that
+    # prefix keeps the utterance out of this repair.
+    head_index=next((i for i,w in enumerate(words[:4])
+        if w in ('story','song','track','music','bgm') or w in _HEAD_REPAIR),None)
+    if head_index is not None:
+        prefix=words[:head_index]
+        if not any(w in ('and','or','but','not','no','then','also') for w in prefix):
+            words=words[head_index:]
+            if words[0] in _HEAD_REPAIR:words[0]=_HEAD_REPAIR[words[0]]
+    words=[_NUMBER_WORD_REPAIR.get(w,w) for w in words]
     if words and words[-1] in _NUMBER_REPAIR:words[-1]=_NUMBER_REPAIR[words[-1]]
     repaired=_parse_number_body(' '.join(words))
     if repaired is None or repaired==original:return None
     return repaired
+
+def catalog_number_repair_candidates(core):
+    """Return the bounded confirmation set for a damaged catalog number.
+
+    A number head repaired from 'clay sangu' or 'plays ong' is still damaged;
+    when the repaired number ends in fifteen, fifty is the one competing
+    reading observed in the live test.  Return both so the caller asks instead
+    of silently choosing the wrong track.  All other repairs stay single.
+    """
+    repaired=catalog_number_repair(core)
+    if repaired is None:return []
+    kind,number=repaired
+    raw=normalize(core)
+    damaged=bool(re.search(r'\b(?:clay|claye|clayee|clayeer|klay|pray|plays|playa|paly|handdre|handred|hunderd|hundered|fiften|fivety)\b',raw))
+    if damaged and number%100==15 and re.search(r'\b(?:fifteen|fiften)\b',raw):
+        alt=number+35
+        if number<alt<=MAX_CATALOG_NUMBER:return [(kind,number),(kind,alt)]
+    return [repaired]
 
 def title_key(value):
     """Article variants are comparison keys, never replacement transcripts."""
@@ -139,6 +202,23 @@ def bare_title_field(value):
         and not re.search(r"\b(then|also|but|not|never|don't|cannot|can't|said|says|pretend|imagine)\b",value)
         and not re.match(r'(?:what|who|when|where|why|how|is|are|do|does|did|can|could|would|will|i|my|he|she|we|they|our|his|her|tell|read|play|hear|listen)\b',value)
         and value not in YES|NO|set(CHOICE_REPLIES))
+
+def control_like(value):
+    """True for the observed ASR near-misses of a playback control word.
+
+    This only stops a *fuzzy media candidate* from being proposed for a damaged
+    bare or framed request; an exact registered title still plays normally.  The
+    guard is deliberately limited to one or two words and to the observed
+    stop/continue/goodbye prefixes, so ordinary titles and the required
+    stock/do/dog/contain negatives are not rewritten into commands.
+    """
+    compact=re.sub(r'[^a-z]','',value.lower())
+    if not 4<=len(compact)<=12 or len(value.split())>2:return False
+    def ratio(target):return difflib.SequenceMatcher(None,compact,target).ratio()
+    if compact.startswith('st') and ratio('stop')>=.80:return True
+    if compact.startswith('con') and ratio('continue')>=.60:return True
+    if compact.startswith('by') and ratio('byebye')>=.50:return True
+    return False
 
 def conjunctions(value):
     return [(word,index) for index,word in enumerate(title_key(value).split()) if word in ('and','or')]
@@ -174,10 +254,15 @@ class MediaNames:
         query=core;kind=None;framed=False
         direct=self.aliases.get(n)
         if direct:return self._exact(direct,n,None)
+        # 'play again' is a replay control, never a fuzzy media title candidate.
+        if re.fullmatch(r'play(?: it)? again',n):return None
         # "track one"/"song number one" are catalog syntax.  An explicit
         # titled field such as "play the song One" still preserves the
         # registered song name, including numeric titles such as1234567.
         if catalog_number(core) is not None and not re.search(r'\bthe (?:story|song|track|music|bgm) ',core):return None
+        # A repairable number request ('starry to', 'play stary to') must reach
+        # the confirmation path, not a fuzzy title match.
+        if catalog_number_repair(core) is not None:return None
         # 'track a tin' is a damaged number request, not a title; never let it
         # fall through to fuzzy title scoring.
         if re.fullmatch(r'(?:track|song|story|music|bgm) (?:number )?\S+(?: \S+)?',core):return None
@@ -203,6 +288,10 @@ class MediaNames:
                 title,artist=candidate.rsplit(' by ',1)
                 exact=[e for e in self.aliases.get(title,[]) if (kind is None or e['kind']==kind) and artist in [normalize(a) for a in e.get('artist_aliases',[e.get('artist','')])]]
                 if exact:return self._exact(exact,candidate,kind)
+        # A damaged control word must not become a song/story confirmation. Exact
+        # registered titles were already returned above; only fuzzy candidates
+        # are blocked here (coneu/contigu/stopb/...).
+        if any(control_like(candidate) for candidate in queries):return None
         generic={'a story','the story','story','another story','a different story','a christmas story','a halloween story','christmas story','halloween story','a song','song','music','christmas music','halloween music','another song','the music','a track'}
         if query in generic or catalog_number(core) is not None:return None
         # Do not erase a second command or negation to force a nearby name.
