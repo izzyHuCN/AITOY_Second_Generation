@@ -1,0 +1,29 @@
+{
+  "sample_rate": 16000,
+  "dc_removal": false,
+  "trim": {
+    "enable": true,
+    "frame_ms": 20,
+    "abs_floor_rms": 0.02,
+    "peak_factor": 0.08,
+    "margin_ms": 100
+  },
+  "pad": {
+    "enable": false,
+    "ms": 60
+  },
+  "features": {
+    "n_fft": 512,
+    "hop": 160,
+    "win": 400,
+    "n_mels": 40,
+    "normalize": "per_utterance_mean_std"
+  },
+  "ctc": {
+    "blank": 0,
+    "stride_total": 2,
+    "vocab": 29
+  },
+  "version": "007-pipeline-v2-trimonly",
+  "param_hash": "06ba6c1b4ce7c054"
+}
