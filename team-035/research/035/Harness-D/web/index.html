@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>035 · Harness-D · 电脑强模型离线回放</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div>
+      <div class="kicker">AITOY · 035 · Harness-D · 离线 PC 研究演示</div>
+      <h1>电脑强模型回放 <span>Whisper + 原字符 / 近音增强影子</span></h1>
+    </div>
+    <div class="badges" aria-label="状态">
+      <span class="badge badge-gold">completed_pending_review</span>
+      <span class="badge badge-dark">signable=false</span>
+      <span class="badge badge-outline">仅 PC · 非板端</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+  <section class="notice" aria-label="范围声明">
+    <strong>这是电脑强模型演示，不是 S3 板端效果，不是验收，也不替用户批准。</strong>
+    <p>本页把本机 Whisper 转写、原字符距离前三、可选近音增强影子、明确确认和官方 61 条答复缓存串起来。近音增强仅以 Q/gate.py 的预生成 1014 行结果作影子切换：原字符通道优先，仅当字符不满足阈值/唯一性时用预生成 sound 通道补回；仍先经过否定、情绪方向、问题类型、主题冲突等守卫，最后必须明确点“是”。0.17 是字符/音标编辑代价阈值，不是概率；不自动回答、不自动播放、不上传。原声学 top1 只从 033 的预录回放结果并排显示，不参与字符路由，也不是本轮新推理。默认用 033 预生成盲转写；不会自动开麦、自动播放或上传，也不把模拟点击计作真人成功。</p>
+  </section>
+
+  <section class="panel mode-panel" aria-labelledby="modeTitle">
+    <div class="section-head">
+      <h2 id="modeTitle">匹配模式切换</h2>
+      <span class="small">原字符 / 近音增强影子 · 切换不会给答案</span>
+    </div>
+    <div class="mode-switch" role="group" aria-label="字符或近音增强匹配模式">
+      <button id="modeCharBtn" type="button" class="btn mode-btn" data-mode="char" aria-pressed="true">原字符 · 阈值 0.17</button>
+      <button id="modePhoneticBtn" type="button" class="btn mode-btn" data-mode="phonetic" aria-pressed="false">近音增强 · Q/gate.py 影子</button>
+    </div>
+    <p id="modeSummary" class="small">当前：原字符。切换会按同一段原始转写重算并回到澄清或待确认；已确认回答会被清空，仍需重新明确确认。</p>
+  </section>
+
+  <section class="panel controls" aria-labelledby="controlsTitle">
+    <div class="section-head">
+      <h2 id="controlsTitle">选择预录样例</h2>
+      <span class="small">默认预录 · 2.88 s / 16 kHz mono WAV · 本机文件</span>
+    </div>
+    <div class="control-row">
+      <label class="field grow" for="sampleSelect"><span>预录样例（033 已用同一 WAV 生成的盲转写）</span>
+        <select id="sampleSelect"></select>
+      </label>
+      <button id="loadSampleBtn" type="button" class="btn primary">载入预录盲转写</button>
+      <button id="sampleWhisperBtn" type="button" class="btn">本机 Whisper 重转写所选样例</button>
+    </div>
+    <p class="small">打开页面只自动载入 S01 的预生成文本，不启动模型或麦克风。只有点击“本机 Whisper 重转写”才会把所选锁定样例发到仅绑定 127.0.0.1 的本机服务；首次加载模型可能较慢。</p>
+  </section>
+
+  <section class="grid two subgrid" aria-label="自测与可选麦克风">
+    <div class="panel subpanel">
+      <h2>边界自测 · 合成文本与近音影子文本探针</h2>
+      <p class="small">手动载入文本探针。<strong>前 7 项是内部合成边界文本，不是录音、不是 ASR、不是真人样本</strong>；最后一项“How does life happen?”来自 033 已预生成的盲转写文本，仅用于观察切到近音增强后从 low_similarity 变 confirm_candidate 的影子差异，不是新 ASR、也不是真值。全部仍需确认。</p>
+      <div class="control-row tight">
+        <label class="field grow" for="syntheticSelect"><span>边界 / 影子文本预设</span><select id="syntheticSelect"></select></label>
+        <button id="runSyntheticBtn" type="button" class="btn">运行所选文本探针</button>
+      </div>
+    </div>
+    <div class="panel subpanel">
+      <h2>可选 · 显式开麦</h2>
+      <p class="small">默认关闭。只在点击“开始麦克风录音”后请求权限（≤ 10 秒），原音只在浏览器内存中处理；停止后发往本机 Whisper，不上传、不写盘保存原音，只保留事件文本日志在内存。</p>
+      <div class="control-row tight">
+        <button id="startMicBtn" type="button" class="btn">开始麦克风录音</button>
+        <button id="stopMicBtn" type="button" class="btn">停止并本机转写</button>
+      </div>
+      <p id="micStatus" class="small mic-status" role="status">麦克风未开启。</p>
+    </div>
+  </section>
+
+  <section class="grid main-grid">
+    <article class="panel workflow" aria-labelledby="workflowTitle">
+      <div class="section-head">
+        <h2 id="workflowTitle">① Whisper 原始转写 → 原字符 / 近音增强 → 明确确认</h2>
+        <span id="phaseBadge" class="phase-pill">idle</span>
+      </div>
+
+      <div class="stage-label">原始转写 <span class="small">（原样显示，不改写）</span></div>
+      <pre id="rawTranscript" class="transcript">—</pre>
+      <div class="meta-line">
+        <span id="transcriptSourceMeta">尚未载入输入</span>
+      </div>
+      <div class="normalized"><span>匹配归一化：仅保留 [a-z] 并转小写</span><code id="normalizedText">—</code></div>
+
+      <div id="guardBox" class="callout" role="status" hidden>
+        <strong id="guardTitle"></strong>
+        <p id="guardDetail"></p>
+      </div>
+
+      <div class="stage-label candidates-title">字符距离前三 <span class="small">（只是候选，不是答案；相似度 = 1 − cost，不是概率）</span></div>
+      <ol id="candidateList" class="candidate-list"></ol>
+      <p class="small candidates-help">可从这 3 个字符距离候选人工改选；下方关键词召回若给出建议，也可显式选作候选。任何改选后仍停留在“待确认”，必须再次明确点“是”，不会自动答。</p>
+
+      <div id="recallBox" class="recall-box" role="region" aria-label="关键词意图召回建议" hidden>
+        <div class="eyebrow">意图关键词召回 · 40 个改述意图 · 独立建议，不自动路由</div>
+        <p id="recallStatusTitle" class="recall-status"></p>
+        <p id="recallCandidateText" class="recall-question"></p>
+        <p id="recallMeta" class="small"></p>
+        <button id="recallSelectBtn" type="button" class="btn">选作候选（仍需明确确认）</button>
+        <p class="small">这是人工编写的意图关键词规则，不是新模型；正确/错误建议均只作研究对照。任何建议都必须显式选择并再次确认，未通过确认不会显示或播放答案。</p>
+      </div>
+
+      <div id="confirmBox" class="confirm-box" hidden>
+        <div class="eyebrow" id="confirmEyebrow">待你确认 · 尚未解锁答案</div>
+        <div class="prompt-label">你刚才是在问：</div>
+        <h3 id="confirmQuestion"></h3>
+        <p id="confirmMeta" class="small"></p>
+        <div class="actions">
+          <button id="confirmYesBtn" type="button" class="btn primary">是，确认这个问题</button>
+          <button id="confirmNoBtn" type="button" class="btn ghost">不是，先别回答</button>
+        </div>
+        <p class="small">点击“是”之前不会显示或播放官方回答。确认只表示选定问题，不代表儿童真实同意或验收成功。</p>
+      </div>
+
+      <div id="rejectedBox" class="callout warn" role="status" hidden>
+        <strong>已否定上一个候选，答案仍未解锁。</strong>
+        <p>你可以从上方前三里人工改选另一问句（改选后仍需再次“是”），或重选样例 / 重说 / 重置。不会自动选第二名，也不会自动播答。</p>
+      </div>
+
+      <div id="answerBox" class="answer-box" aria-live="polite" hidden>
+        <div class="section-head tight">
+          <div class="eyebrow">已确认 · 官方缓存答复</div>
+          <span id="answerAid" class="badge badge-teal"></span>
+        </div>
+        <p id="answerText" class="answer-text"></p>
+        <p id="answerMeta" class="small"></p>
+        <div class="actions answer-actions">
+          <button id="playBtn" type="button" class="btn primary">手动校验 SHA-256 并播放</button>
+          <span id="playStatus" class="small" role="status"></span>
+        </div>
+        <p class="small">只有显式点击、取回 WAV 并核对 SHA-256 通过后，才发 play_requested 并调用浏览器音频。播放结束只表示音频 ended；首确认音节和最终回答首音节均未测。</p>
+      </div>
+
+      <div id="uiError" class="callout error" role="alert" hidden></div>
+    </article>
+
+    <aside class="right-col">
+      <section class="panel" id="phoneticPanel" aria-labelledby="phoneticTitle">
+        <div class="section-head"><h2 id="phoneticTitle">② 近音增强影子 <span class="small">Q/gate.py · 不直答</span></h2><span id="phoneticBadge" class="badge badge-outline">未载入</span></div>
+        <p id="phoneticModeNote" class="small">近音结果只来自 033 预生成 Whisper 文本的 1014 行 phonetic_whisper.csv；不运行新声学模型，也不是本轮新 ASR。</p>
+        <dl class="phonetic-list">
+          <div><dt>匹配到的主题 / 意图</dt><dd id="phoneticTopic">—</dd></div>
+          <div><dt>Q/gate.py 影子原候选</dt><dd id="phoneticRaw">—</dd></div>
+          <div><dt>变化原因（与原字符对照）</dt><dd id="phoneticReason">—</dd></div>
+          <div><dt>char 通道（字符）</dt><dd id="phoneticChar">—</dd></div>
+          <div><dt>sound 通道（近音）</dt><dd id="phoneticSound">—</dd></div>
+          <div><dt>独立字符距离 top1</dt><dd id="phoneticCharTop1">—</dd></div>
+        </dl>
+      </section>
+
+      <section class="panel" aria-labelledby="acousticTitle">
+        <div class="section-head"><h2 id="acousticTitle">③ 原声学候选 <span class="small">并排看 · 不参与路由</span></h2></div>
+        <p class="small">来自 033 F5000 预录 gpu_replay 的 top1 历史回放，仅当前预录样例有；不运行原声学模型，不影响 Whisper/字符路由，也不是当前声学版本的新结果。</p>
+        <div id="acousticCard" class="acoustic-card" hidden>
+          <div id="acousticQuestion" class="acoustic-question"></div>
+          <div id="acousticMeta" class="small"></div>
+        </div>
+        <p id="acousticEmpty" class="small empty-note">未选择预录样例。</p>
+      </section>
+
+      <section class="panel" aria-labelledby="timingTitle">
+        <h2 id="timingTitle">④ 本次显示耗时</h2>
+        <dl class="timing-list">
+          <div><dt>ASR / 转写</dt><dd id="timingAsr">—</dd></div>
+          <div><dt>检索 + 守卫（当前模式）</dt><dd id="timingRetrieval">—</dd></div>
+        </dl>
+        <p id="timingNote" class="small">尚未转写。预生成文本不把历史耗时报成这次实测。</p>
+      </section>
+
+      <section class="panel session-panel" aria-labelledby="sessionTitle">
+        <div class="section-head"><h2 id="sessionTitle">⑤ 本机会话与事件日志</h2></div>
+        <p id="sessionMeta" class="small"></p>
+        <div id="countsStrip" class="counts-strip" aria-label="会话计数"></div>
+        <div class="actions">
+          <button id="resetInputBtn" type="button" class="btn ghost">重置本次输入</button>
+          <button id="downloadBtn" type="button" class="btn">下载事件 JSONL</button>
+        </div>
+        <ol id="logList" class="log-list" aria-label="会话事件"></ol>
+        <p class="small">日志只在页面内存中；只有你主动下载 JSONL 才会通过浏览器下载文件。日志不含原始音频、不写回任何验收或训练集合。</p>
+      </section>
+    </aside>
+  </section>
+
+  <details class="panel evidence">
+    <summary>版本、哈希与边界证据（只读）</summary>
+    <pre id="evidenceText" class="evidence-text"></pre>
+  </details>
+  <footer class="footer">035 · Harness-D · 本机离线研究夹具 · 非正式版本切换 · 未训练/未上板/未改现役</footer>
+</main>
+
+<noscript>本页需要启用 JavaScript。</noscript>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

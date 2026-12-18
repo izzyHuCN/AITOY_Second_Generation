@@ -1,0 +1,21 @@
+{
+  "logp": 1151,
+  "agreement": 1151,
+  "reasons": {
+    "base_offer": 262,
+    "different_answer": 485,
+    "spf_extension": 94,
+    "extension_offer": 99,
+    "rival_close": 105,
+    "acoustic_bound": 14,
+    "sqrt_disagrees": 19,
+    "spf_base": 54,
+    "check_feeling": 17,
+    "ask_topic": 2
+  },
+  "pcm": 24,
+  "historic": 4,
+  "diagnostic_us_host_median": 12,
+  "endpoint_us_host_median": 3.0,
+  "prep_ms_043": 1399.434
+}

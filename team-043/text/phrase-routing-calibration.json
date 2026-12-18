@@ -1,0 +1,6 @@
+{
+  "selected": {
+    "phrase_threshold": 0.78,
+    "phrase_margin": 0.08
+  }
+}

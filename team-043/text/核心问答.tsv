@@ -1,0 +1,45 @@
+id	原点	分支	英文主句	日常说法	英文回答	词组	原库依据
+CH-01	节日	圣诞／日期	When is Christmas?	What day is Christmas?|What's the date of Christmas?	Christmas Day is December 25.	christmas&when/day/date	新增
+CH-02	节日	圣诞／过节	How do people celebrate Christmas?	What do people do at Christmas?|What can we do for Christmas?	People may share a meal, sing, or spend time together. Every family has its own traditions.	christmas&celebrate/do	CHX-25-1,CHX-38-1
+CH-03	节日	圣诞／圣诞老人	Who is Santa?	Who is Santa Claus?|Who is Father Christmas?	He is a character in Christmas stories who brings gifts.	santa/father christmas&who	新增
+CH-04	节日	圣诞／圣诞树	Why do people have Christmas trees?	Why do we put up a Christmas tree?|What's a Christmas tree for?	A Christmas tree is a holiday decoration. Some families add lights and ornaments.	christmas&tree/trees&why/for	CH-LIGHT-1,CHX-12-1
+CH-05	节日	圣诞／礼物	What can I give for Christmas?	What is a good Christmas gift?|Can I make a Christmas present?	A card or something you make can be a lovely gift. Think of what the person likes.	christmas&gift/present/give	CHX-02-1,CHX-04-1
+CH-06	节日	圣诞／问候	What can I say at Christmas?	How do I wish someone a Merry Christmas?|What's a Christmas greeting?	You can say “Merry Christmas” or “Happy Holidays.”	christmas&say/wish/greeting	CHX-21-1,CHX-26-1
+CH-07	节日	圣诞／颂歌	What is a Christmas carol?	What are Christmas carols?|What is a Christmas song called?	A Christmas carol is a song people sing at Christmas.	christmas&carol/carols	CH-SONG-1
+HW-01	节日	万圣／日期	When is Halloween?	What day is Halloween?|What's the date of Halloween?	Halloween is October 31.	halloween&when/day/date	新增
+HW-02	节日	万圣／过节	What do people do on Halloween?	How do we celebrate Halloween?|What can I do for Halloween?	Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.	halloween&do/celebrate	HWX-33-1,HWX-35-1
+HW-03	节日	万圣／装扮	What can I wear for Halloween?	What should I be for Halloween?|Can I make a Halloween costume?	Pick a costume you like and can move in. Everyday clothes can work too.	halloween&wear/costume/dress up	HWX-01-1,HWX-02-1,HWX-03-1,HWX-04-1
+HW-04	节日	万圣／讨糖	What is trick-or-treating?	What does trick or treat mean?|How do I ask for Halloween candy?	People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”	trick or treat/trick or treating;halloween&candy/treats&ask	HW-TREAT-1
+HW-05	节日	万圣／南瓜灯	What is a jack-o'-lantern?	What is a pumpkin lantern?|Why do people light Halloween pumpkins?	A jack-o'-lantern is a carved pumpkin with a light inside.	jack o lantern;lantern&pumpkin;halloween&pumpkins&light	HW-PUMPKIN-1
+HW-06	节日	万圣／害怕	What if Halloween is too scary?	Halloween scares me.|I don't like scary costumes.	You can skip the scary parts and pick something fun. Staying close to someone you trust can help.	halloween&scary/scares/spooky	HWX-19-1,HWX-32-1
+EM-01	情绪	感受／难过	I feel sad.	I'm sad.|I feel down.|I'm feeling sad today.	I'm here with you. Want to tell me what happened, or sit quietly for a bit?	sad/down&i feel/i am/i'm	EMX-30-1
+EM-02	情绪	感受／生气	I'm angry.	I feel angry.|I'm mad.|I feel really upset.	That sounds hard. Take a moment, then tell me what made you feel that way.	angry/mad/upset&i feel/i am/i'm	EMX-24-1,EMX-31-1
+EM-03	情绪	感受／害怕	I'm scared.	I feel scared.|I'm afraid.|Something scared me.	I'm here with you. Want to tell me what scared you or find someone you trust?	scared/afraid&i feel/i am/i'm/something	EM-DREAM-1
+EM-04	情绪	感受／担心	I'm worried.	I feel nervous.|I'm nervous.|I keep worrying.	Waiting can feel hard. What part are you worried about?	worried/nervous/worrying&i feel/i am/i'm/i keep	EMX-38-1,EMX-39-1
+EM-05	情绪	感受／孤单	I feel lonely.	I'm lonely.|I wish someone were here.|I feel all alone.	Feeling alone can be hard. Want to talk or think of someone you could spend time with?	lonely/all alone&i feel/i am/i'm	EMX-03-1,EMX-09-1
+EM-06	情绪	感受／开心	I'm happy.	I feel happy.|I'm excited.|I'm really glad.	I'm glad to hear that. What made you feel that way?	happy/excited/glad&i feel/i am/i'm	EMX-37-1
+EM-07	情绪	相处／被落下	They left me out.	I feel left out.|My friends won't let me play.|How can I join in?	Being left out can hurt. You could try asking, “Can I play too?”	left out;join in;friends&let me play	EM-LEFT-1,EMX-23-1
+EM-08	情绪	相处／想念	I miss someone.	I miss my friend.|I miss my family.|I miss them.	Missing someone shows they matter to you. Want to tell me something you like about them?	miss&someone/friend/family/them	EMX-09-1,EMX-10-1,EMX-53-1
+EM-09	情绪	应对／犯错	I made a mistake.	I messed up.|What do I do if I make a mistake?	Mistakes happen. We can think about one thing you could do next.	made a mistake/make a mistake/messed up	EM-MISTAKE-1,EMX-15-1,EMX-52-1
+EM-10	情绪	相处／道歉	How do I say sorry?	How can I apologize?|What should I say after I hurt someone?	Say what you're sorry for. You can ask what would help make things better.	say sorry;how&apologize	EM-MISTAKE-1,EMX-29-1
+EM-11	情绪	应对／冷静	How can I calm down?	I need to calm down.|How can I feel calmer?	Try one slow breath, or find a quiet spot. We can take it one step at a time.	calm down/feel calmer	EMX-31-1,EMX-32-1
+EM-12	情绪	应对／空间	I want to be alone.	I need some space.|Can I have some quiet time?	It's okay to ask for a little space. You can say, “I need some quiet time.”	want to be alone/need some space/quiet time	EMX-22-1,EMX-43-1
+EM-13	情绪	安全／欺负	Someone is bullying me.	I'm being bullied.|Someone keeps calling me names.	That isn't okay. Tell a trusted grown-up who can help you.	bullying/bullied/calling me names	EMX-48-1
+EM-14	情绪	应对／噩梦	I had a bad dream.	I had a nightmare.|My dream scared me.	Bad dreams can feel very real. You can tell someone you trust if you still feel scared.	bad dream/nightmare;dream&scared	EM-DREAM-1
+SC-01	科普	天气／雨	Why does it rain?	Where does rain come from?|How does rain happen?	Tiny drops in clouds join up. When they get big enough, they fall as rain.	rain&why/how/where	SCX-14-1
+SC-02	科普	天气／云	What are clouds made of?	What's inside a cloud?|What makes a cloud?	Clouds are made of tiny drops of water, tiny bits of ice, or both.	cloud/clouds&made/inside/makes	SCX-05-1
+SC-03	科普	天气／雪	How does snow form?	Where does snow come from?|How are snowflakes made?	Ice crystals grow in cold clouds. They can fall together as snowflakes.	snow/snowflakes&how/where	SCX-08-1
+SC-04	科普	天气／风	What is wind?	What makes the wind blow?|Why does the wind blow?	Wind is moving air. Air moves when pressure changes from one place to another.	wind&what/why/blow	SCX-09-1
+SC-05	科普	天气／雷	What makes thunder?	Why do we hear thunder?|Where does thunder come from?	Lightning heats the air very fast. The air expands, and we hear thunder.	thunder&what/why/where	SC-THUNDER-1
+SC-06	科普	天空／蓝天	Why is the sky blue?	What makes the sky look blue?|Why does the sky look blue?	Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.	sky&blue	SCX-55-1
+SC-07	科普	天空／昼夜	Why does it get dark at night?	Why do we have day and night?|What makes night happen?	Earth spins. When your side turns away from the Sun, it gets dark.	night&day/dark/why/makes	SCX-10-1
+SC-08	科普	天空／太阳	Is the Sun a star?	Is our Sun a star?|What kind of star is the Sun?	Yes. The Sun is our nearest star.	sun&star	SCX-13-1
+SC-09	科普	天空／月亮	Why does the Moon shine?	How does the Moon light up?|Does the Moon make its own light?	The Moon reflects sunlight. That's the light you see.	moon&shine/light	SC-MOON-1
+SC-10	科普	物体／影子	What makes a shadow?	How do shadows form?|Where do shadows come from?	A shadow forms when something blocks light. The area behind it looks darker.	shadow/shadows&what/how/where	SCX-11-1
+SC-11	科普	物体／冰	Why does ice float?	Why does ice float in water?|Why doesn't ice sink?	Ice takes up more room than the same amount of liquid water, so it floats.	ice&float/sink	SC-ICE-1
+SC-12	科普	物体／磁铁	How do magnets work?	What does a magnet stick to?|Why do magnets stick?	A magnet can pull on some metals, like iron. Magnets can also push or pull each other.	magnets/magnet&how/what/why	SCX-25-1
+SC-13	科普	物体／回声	What is an echo?	Why does my voice echo?|What makes an echo?	An echo is a sound that bounces back from a surface.	echo&what/why	SCX-24-1
+SC-14	科普	生物／植物	How do plants grow?	What do plants need to grow?|How does a seed grow?	A seed can sprout with water and warmth. The young plant then uses light to make food.	plant/plants/seed&grow	SCX-29-1,SCX-30-1,SCX-31-1
+SC-15	科普	生物／蜜蜂	Why do bees visit flowers?	Why do bees like flowers?|What do bees get from flowers?	Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.	bees&flowers	SCX-33-1
+SC-16	科普	生物／鱼	How do fish breathe?	How can fish breathe underwater?|Do fish breathe in water?	Most fish use gills to take oxygen from the water.	fish&breathe/gills	SCX-40-1
+SC-17	科普	身体／出汗	Why do we sweat?	Why am I sweaty after running?|What is sweat for?	When sweat dries on your skin, it helps cool your body.	sweat/sweaty&why/what	SCX-46-1

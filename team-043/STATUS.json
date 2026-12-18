@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-18",
+  "stage": "research",
+  "device": "ESP32-S3",
+  "on_board": "043",
+  "offline": "044",
+  "production_accepted": false,
+  "board_model": "F80000.bin",
+  "bank": {
+    "utterances": 1000,
+    "groups": 61
+  },
+  "four_speaker_regression": {
+    "n": 800,
+    "first_correct": 645,
+    "base": [
+      242,
+      2
+    ],
+    "gate43": [
+      335,
+      2
+    ],
+    "L44_offline": [
+      340,
+      2
+    ],
+    "unit": "correct and incorrect offers, not playback"
+  },
+  "live": {
+    "people": 1,
+    "prompts": 2,
+    "attempts": 4,
+    "prompt_first_match": 4,
+    "confirmed_playback": 3,
+    "capture_s": 6,
+    "assumption": "prompt is reference, no raw audio retained"
+  },
+  "entry": "README.md",
+  "review": "REVIEW.md",
+  "evidence": "RESULTS.md",
+  "tests": [
+    "python -B verify.py",
+    "python -B text/reproduce.py",
+    "python -B text/context_trial.py",
+    "python -B demo.py"
+  ]
+}

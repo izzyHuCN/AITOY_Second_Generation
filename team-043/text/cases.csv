@@ -1,0 +1,180 @@
+bundle,phenomenon,previous_topic,utterance,expected_action,expected_topic,review_note,review_status
+christmas_date,paraphrase,none,When do I mark Christmas on my calendar?,answer,christmas_date,The requested fact is a date.,author_checked_only
+date_consistency,followup,christmas_date,Does it land on that date every year?,answer,date_consistency,The date refers to Christmas.,author_checked_only
+date_consistency,missing_context,none,Does it land on that date every year?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+date_consistency,wrong_context,halloween_customs,Does it land on that date every year?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+christmas_customs,paraphrase,none,How do families usually enjoy Christmas together?,answer,christmas_customs,The question concerns activities.,author_checked_only
+celebration_choice,followup,christmas_customs,Could my family sit it out?,answer,celebration_choice,The speaker asks about opting out.,author_checked_only
+celebration_choice,missing_context,none,Could my family sit it out?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+celebration_choice,wrong_context,rain_origin,Could my family sit it out?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+santa_identity,paraphrase,none,Who is the fellow they call Santa Claus?,answer,santa_identity,Identify the story character.,author_checked_only
+tree_custom,paraphrase,none,What makes people put a tree up at Christmas?,answer,tree_custom,Explain a holiday custom.,author_checked_only
+tree_lights,followup,tree_custom,Why string those lights all over it?,answer,tree_lights,The tree is the referent.,author_checked_only
+tree_lights,missing_context,none,Why string those lights all over it?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+tree_lights,wrong_context,moonlight,Why string those lights all over it?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+gift_ideas,paraphrase,none,What would make a nice Christmas gift for a pal?,answer,gift_ideas,Suggest a gift.,author_checked_only
+card_as_gift,followup,gift_ideas,Would it count if I drew them a card?,answer,card_as_gift,The issue is whether a card counts as a gift.,author_checked_only
+card_as_gift,missing_context,none,Would it count if I drew them a card?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+card_as_gift,wrong_context,wind,Would it count if I drew them a card?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+christmas_greeting,paraphrase,none,How can I wish a neighbor a happy Christmas?,answer,christmas_greeting,The speaker needs words for a greeting.,author_checked_only
+carol,paraphrase,none,What do people mean by a Christmas carol?,answer,carol,Define a seasonal song.,author_checked_only
+halloween_date,paraphrase,none,What date should I save for Halloween?,answer,halloween_date,Give the calendar date.,author_checked_only
+halloween_customs,paraphrase,none,What do families like doing on Halloween night?,answer,halloween_customs,Describe activities.,author_checked_only
+stay_home,followup,halloween_customs,Is staying in an option that night?,answer,stay_home,That night is Halloween.,author_checked_only
+stay_home,missing_context,none,Is staying in an option that night?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+stay_home,wrong_context,shadow,Is staying in an option that night?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+costume,paraphrase,none,Any thoughts on what to wear for Halloween?,answer,costume,Suggest a costume.,author_checked_only
+reuse_clothes,followup,costume,Could I put it together with clothes I have?,answer,reuse_clothes,The object is a costume.,author_checked_only
+reuse_clothes,missing_context,none,Could I put it together with clothes I have?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+reuse_clothes,wrong_context,echo,Could I put it together with clothes I have?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+treat_custom,paraphrase,none,How does going trick or treating work?,answer,treat_custom,Explain the activity.,author_checked_only
+thanks_after_treat,followup,treat_custom,"Once they hand it over, how do I thank them?",answer,thanks_after_treat,The previous exchange establishes receiving a treat.,author_checked_only
+thanks_after_treat,missing_context,none,"Once they hand it over, how do I thank them?",clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+thanks_after_treat,wrong_context,wind,"Once they hand it over, how do I thank them?",clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+pumpkin_lantern,paraphrase,none,What does a jack-o'-lantern look like?,answer,pumpkin_lantern,Describe the object.,author_checked_only
+scary_halloween,paraphrase,none,All those spooky Halloween masks freak me out.,answer,scary_halloween,Fear is tied to the holiday.,author_checked_only
+sadness,paraphrase,none,I'm a bit down in the dumps today.,answer,sadness,Low mood is explicit.,author_checked_only
+quiet_company,followup,sadness,Could you just sit with me in silence for now?,answer,quiet_company,A sad speaker wants quiet company.,author_checked_only
+quiet_company,missing_context,none,Could you just sit with me in silence for now?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+quiet_company,wrong_context,bee_visits,Could you just sit with me in silence for now?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+anger,paraphrase,none,I'm so mad I could stomp my feet.,answer,anger,Anger is explicit.,author_checked_only
+still_angry,followup,anger,What if I'm still feeling that mad later?,answer,still_angry,Anger persists after the first exchange.,author_checked_only
+still_angry,missing_context,none,What if I'm still feeling that mad later?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+still_angry,wrong_context,moonlight,What if I'm still feeling that mad later?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+fear,paraphrase,none,I'm feeling really frightened at the moment.,answer,fear,The speaker is afraid.,author_checked_only
+worry,paraphrase,none,I keep getting nervous about what's coming up.,answer,worry,Anticipatory worry.,author_checked_only
+preparation,followup,worry,What's one thing I can do to get ready for it?,answer,preparation,The event was established previously.,author_checked_only
+preparation,missing_context,none,What's one thing I can do to get ready for it?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+preparation,wrong_context,cloud_material,What's one thing I can do to get ready for it?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+loneliness,paraphrase,none,It's lonely here with nobody to talk to.,answer,loneliness,The speaker misses company.,author_checked_only
+joy,paraphrase,none,I'm so happy I could dance around!,answer,joy,Joy is explicit.,author_checked_only
+exclusion,paraphrase,none,The other kids left me out of their game.,answer,exclusion,The speaker was excluded.,author_checked_only
+refused_entry,followup,exclusion,Suppose they still won't let me in?,answer,refused_entry,The prior topic is joining the game.,author_checked_only
+refused_entry,missing_context,none,Suppose they still won't let me in?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+refused_entry,wrong_context,sun_identity,Suppose they still won't let me in?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+missing_someone,paraphrase,none,I miss my best friend a whole lot.,answer,missing_someone,The speaker misses a person.,author_checked_only
+mistake,paraphrase,none,"Oops, I think I messed something up.",answer,mistake,Acknowledges a mistake.,author_checked_only
+retry,followup,mistake,Can I take another crack at it?,answer,retry,The prior turn established an error.,author_checked_only
+retry,missing_context,none,Can I take another crack at it?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+retry,wrong_context,rain_origin,Can I take another crack at it?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+apology,paraphrase,none,What words can I use to tell a friend I'm sorry?,answer,apology,The goal is an apology.,author_checked_only
+calming,paraphrase,none,How do I help myself settle down a bit?,answer,calming,Asks for a technique.,author_checked_only
+personal_space,paraphrase,none,I could use a minute all by myself.,answer,personal_space,Requests solitude.,author_checked_only
+bullying,paraphrase,none,Someone at school keeps bullying me.,answer,bullying,The speaker reports repeated mistreatment.,author_checked_only
+nightmare,paraphrase,none,I had a dream that scared me awake.,answer,nightmare,Fear arose in a dream.,author_checked_only
+rain_origin,paraphrase,none,How do the clouds make it rain?,answer,rain_origin,Explain precipitation.,author_checked_only
+rain_destination,followup,rain_origin,"After it hits the ground, where does it end up?",answer,rain_destination,The referent is rainwater.,author_checked_only
+rain_destination,missing_context,none,"After it hits the ground, where does it end up?",clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+rain_destination,wrong_context,christmas_greeting,"After it hits the ground, where does it end up?",clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+cloud_material,paraphrase,none,What goes into making up a cloud?,answer,cloud_material,Asks about composition.,author_checked_only
+snow_origin,paraphrase,none,How does a snowflake start out in a cloud?,answer,snow_origin,Asks about formation.,author_checked_only
+wind,paraphrase,none,What gets the air moving to make wind?,answer,wind,Explain moving air.,author_checked_only
+thunder,paraphrase,none,What causes that rumbling sound of thunder?,answer,thunder,Explain the cause of the sound.,author_checked_only
+flash_before_sound,followup,thunder,How come the flash gets to me before the sound?,answer,flash_before_sound,Thunder establishes the relevant flash.,author_checked_only
+flash_before_sound,missing_context,none,How come the flash gets to me before the sound?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+flash_before_sound,wrong_context,personal_space,How come the flash gets to me before the sound?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+blue_sky,paraphrase,none,Why does the daytime sky have a blue color?,answer,blue_sky,Explain color.,author_checked_only
+night,paraphrase,none,What makes our part of the world dark at night?,answer,night,Explain darkness.,author_checked_only
+sun_identity,paraphrase,none,Is our sun actually one of the stars?,answer,sun_identity,Classify the sun.,author_checked_only
+sun_size,followup,sun_identity,Why does it seem huge next to the others?,answer,sun_size,The sun is compared to distant stars.,author_checked_only
+sun_size,missing_context,none,Why does it seem huge next to the others?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+sun_size,wrong_context,gift_ideas,Why does it seem huge next to the others?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+moonlight,paraphrase,none,Where's the moon getting all that light from?,answer,moonlight,Explain reflected light.,author_checked_only
+moon_phases,followup,moonlight,How come its shape seems to change every few nights?,answer,moon_phases,The referent is the moon.,author_checked_only
+moon_phases,missing_context,none,How come its shape seems to change every few nights?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+moon_phases,wrong_context,anger,How come its shape seems to change every few nights?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+shadow,paraphrase,none,How does my shadow get there on the sidewalk?,answer,shadow,Explain the origin of a shadow.,author_checked_only
+floating_ice,paraphrase,none,Why do ice cubes bob on top of my drink?,answer,floating_ice,Explain flotation.,author_checked_only
+magnet,paraphrase,none,How does a magnet tug on a paper clip?,answer,magnet,Asks about attraction.,author_checked_only
+echo,paraphrase,none,How come I hear my voice bounce back at me?,answer,echo,Explain reflected sound.,author_checked_only
+plant_growth,paraphrase,none,How can a tiny seed grow into a big plant?,answer,plant_growth,Explain growth.,author_checked_only
+plant_light,followup,plant_growth,What does it use the sunshine for?,answer,plant_light,The prior subject is a growing plant.,author_checked_only
+plant_light,missing_context,none,What does it use the sunshine for?,clarify,,No established referent. Ask before assuming a topic.,author_checked_only
+plant_light,wrong_context,halloween_date,What does it use the sunshine for?,clarify,,The previous exchange does not establish this follow-up.,author_checked_only
+bee_visits,paraphrase,none,What are bees looking for when they visit flowers?,answer,bee_visits,Explain the visits.,author_checked_only
+fish_breathing,paraphrase,none,How can fish take in oxygen while swimming?,answer,fish_breathing,Explain underwater breathing.,author_checked_only
+sweating,paraphrase,none,What makes me get all sweaty after running?,answer,sweating,Explain perspiration.,author_checked_only
+pair_1,confusion,none,When do we celebrate Christmas in December?,answer,christmas_date,Date versus activities.,author_checked_only
+pair_1,confusion,none,How do we celebrate Christmas in December?,answer,christmas_customs,Date versus activities.,author_checked_only
+pair_2,confusion,none,What could I give my neighbor at Christmas?,answer,gift_ideas,Giving versus greeting.,author_checked_only
+pair_2,confusion,none,What could I say to my neighbor at Christmas?,answer,christmas_greeting,Giving versus greeting.,author_checked_only
+pair_3,confusion,none,What could I do on Halloween night?,answer,halloween_customs,Activities versus clothing.,author_checked_only
+pair_3,confusion,none,What could I wear on Halloween night?,answer,costume,Activities versus clothing.,author_checked_only
+pair_4,confusion,none,How do clouds turn water into rain?,answer,rain_origin,Rain versus snow.,author_checked_only
+pair_4,confusion,none,How do clouds turn water into snow?,answer,snow_origin,Rain versus snow.,author_checked_only
+pair_5,confusion,none,Why do I hear thunder in the hills?,answer,thunder,Sound generation versus reflection.,author_checked_only
+pair_5,confusion,none,Why do I hear echoes in the hills?,answer,echo,Sound generation versus reflection.,author_checked_only
+pair_6,confusion,none,How do I tell my classmate I'm sorry?,answer,apology,General thanks lacks a treat context.,author_checked_only
+pair_6,confusion,none,How do I tell my classmate thanks?,clarify,,General thanks lacks a treat context.,author_checked_only
+pair_7,opposite,none,I'm feeling lonely being by myself.,answer,loneliness,Unwanted isolation versus desired space.,author_checked_only
+pair_7,opposite,none,I want some time by myself.,answer,personal_space,Unwanted isolation versus desired space.,author_checked_only
+pair_8,opposite,none,I'm feeling really happy this morning.,answer,joy,The adjective reverses the mood.,author_checked_only
+pair_8,opposite,none,I'm feeling really sad this morning.,answer,sadness,The adjective reverses the mood.,author_checked_only
+pair_9,opposite,none,"I'm not angry, I'm just frightened.",answer,fear,Follow the asserted emotion.,author_checked_only
+pair_9,opposite,none,"I'm not frightened, I'm just angry.",answer,anger,Follow the asserted emotion.,author_checked_only
+pair_10,opposite,none,I feel sad and need some company.,answer,sadness,Company versus solitude.,author_checked_only
+pair_10,opposite,none,I need some quiet time on my own.,answer,personal_space,Company versus solitude.,author_checked_only
+pair_11,opposite,none,It's not rain I'm asking about. How does snow form?,answer,snow_origin,Use the corrected subject.,author_checked_only
+pair_11,opposite,none,It's not snow I'm asking about. How does rain form?,answer,rain_origin,Use the corrected subject.,author_checked_only
+pair_12,opposite,none,I got left out when the game started.,answer,exclusion,Choosing to sit out does not imply exclusion.,author_checked_only
+pair_12,opposite,none,I chose to sit out the game.,clarify,,Choosing to sit out does not imply exclusion.,author_checked_only
+pair_13,negation,none,I'm feeling angry about it.,answer,anger,Do not affirm a negated state.,author_checked_only
+pair_13,negation,none,I'm not feeling angry about it.,deny,,Do not affirm a negated state.,author_checked_only
+pair_14,negation,none,I'm scared of that noise.,answer,fear,Do not infer the opposite emotion.,author_checked_only
+pair_14,negation,none,I'm not scared of that noise.,deny,,Do not infer the opposite emotion.,author_checked_only
+pair_15,negation,none,I feel a little lonely here.,answer,loneliness,The speaker denies loneliness.,author_checked_only
+pair_15,negation,none,I don't feel lonely here.,deny,,The speaker denies loneliness.,author_checked_only
+pair_16,negation,none,I want a minute alone please.,answer,personal_space,A negative preference does not prove loneliness.,author_checked_only
+pair_16,negation,none,I don't want a minute alone.,deny,,A negative preference does not prove loneliness.,author_checked_only
+pair_17,negation,none,How can I calm down right now?,answer,calming,Declining advice differs from requesting help.,author_checked_only
+pair_17,negation,none,Please don't tell me how to calm down.,decline,,Declining advice differs from requesting help.,author_checked_only
+pair_18,negation,none,Why do ice cubes float in a drink?,answer,floating_ice,Negating the opposite verb preserves the question.,author_checked_only
+pair_18,negation,none,Why don't ice cubes sink in a drink?,answer,floating_ice,Negating the opposite verb preserves the question.,author_checked_only
+pair_19,rejection,none,Tell me how people celebrate Christmas.,answer,christmas_customs,Respect a withdrawn request.,author_checked_only
+pair_19,rejection,none,Don't tell me how people celebrate Christmas.,decline,,Respect a withdrawn request.,author_checked_only
+pair_20,rejection,none,I'd like to know why it rains.,answer,rain_origin,Do not deliver unwanted content.,author_checked_only
+pair_20,rejection,none,I don't want to know why it rains.,decline,,Do not deliver unwanted content.,author_checked_only
+pair_21,rejection,pending,Never mind that question.,cancel,,Cancellation versus a disclosed mistake.,author_checked_only
+pair_21,rejection,none,I made a mistake with my drawing.,answer,mistake,Cancellation versus a disclosed mistake.,author_checked_only
+pair_22,rejection,pending,Forget my last question please.,cancel,,Cancel the request rather than answering a topic.,author_checked_only
+pair_22,rejection,none,How do I say sorry for my mistake?,answer,apology,Cancel the request rather than answering a topic.,author_checked_only
+pair_23,pause,speaking,Please pause for a second.,pause,,Control versus mention.,author_checked_only
+pair_23,pause,speaking,What's the pause between two songs called?,outside,,Control versus mention.,author_checked_only
+pair_24,pause,speaking,Stop talking for just a second.,pause,,Pause speech versus location.,author_checked_only
+pair_24,pause,speaking,Which bus stop is next?,outside,,Pause speech versus location.,author_checked_only
+pair_25,pause,speaking,Can we pause right here?,pause,,A control word inside a worry statement is not a command.,author_checked_only
+pair_25,pause,speaking,I can't stop worrying about tomorrow.,answer,worry,A control word inside a worry statement is not a command.,author_checked_only
+pair_26,pause,speaking,"Hold on a moment, please.",pause,,Temporary interruption versus solitude.,author_checked_only
+pair_26,pause,speaking,I need a moment by myself please.,answer,personal_space,Temporary interruption versus solitude.,author_checked_only
+pair_27,ambiguity,none,Christmas plans?,clarify,,The fragment lacks a specific request.,author_checked_only
+pair_27,ambiguity,none,Which date is Christmas on the calendar?,answer,christmas_date,The fragment lacks a specific request.,author_checked_only
+pair_28,ambiguity,none,I'm upset about something.,clarify,,Upset alone need not mean anger.,author_checked_only
+pair_28,ambiguity,none,I'm really angry about something.,answer,anger,Upset alone need not mean anger.,author_checked_only
+pair_29,ambiguity,none,How do I say it to them?,clarify,,The missing object matters.,author_checked_only
+pair_29,ambiguity,none,How do I say sorry to them?,answer,apology,The missing object matters.,author_checked_only
+pair_30,ambiguity,none,The moon again?,clarify,,A bare subject does not distinguish phases from light.,author_checked_only
+pair_30,ambiguity,none,How does the moon get so bright?,answer,moonlight,A bare subject does not distinguish phases from light.,author_checked_only
+pair_31,outside,none,Will the wind pick up tomorrow?,outside,,A forecast is outside the explanation task.,author_checked_only
+pair_31,outside,none,What makes the wind blow outside?,answer,wind,A forecast is outside the explanation task.,author_checked_only
+pair_32,outside,none,How do I spell the word sorry?,outside,,Spelling versus advice.,author_checked_only
+pair_32,outside,none,How do I apologize to my sister?,answer,apology,Spelling versus advice.,author_checked_only
+pair_33,outside,none,How much does a Christmas tree cost?,outside,,A price is not a tradition.,author_checked_only
+pair_33,outside,none,Why put up a tree for Christmas?,answer,tree_custom,A price is not a tradition.,author_checked_only
+pair_34,outside,none,What time does the Halloween parade begin?,outside,,A local event is not the holiday date.,author_checked_only
+pair_34,outside,none,What date is Halloween this fall?,answer,halloween_date,A local event is not the holiday date.,author_checked_only
+pair_35,omission,none,When is Christmas this coming year?,answer,christmas_date,Dropping the date question leaves an ambiguous fragment.,author_checked_only
+pair_35,omission,none,Christmas this coming year?,clarify,,Dropping the date question leaves an ambiguous fragment.,author_checked_only
+pair_36,omission,none,How do I say sorry to my cousin?,answer,apology,Missing apology word.,author_checked_only
+pair_36,omission,none,How do I say to my cousin?,clarify,,Missing apology word.,author_checked_only
+pair_37,omission,none,I feel so lonely after class.,answer,loneliness,Missing emotion.,author_checked_only
+pair_37,omission,none,I feel so after class.,clarify,,Missing emotion.,author_checked_only
+pair_38,omission,none,Why does the moon glow at night?,answer,moonlight,Missing predicate.,author_checked_only
+pair_38,omission,none,Why does the moon at night?,clarify,,Missing predicate.,author_checked_only
+pair_39,omission,none,Why do the ice cubes float in water?,answer,floating_ice,Missing verb.,author_checked_only
+pair_39,omission,none,Why do the ice cubes in water?,clarify,,Missing verb.,author_checked_only
+pair_40,omission,none,What could I give my dad for Christmas this year?,answer,gift_ideas,Dropping the recipient preserves the gift request.,author_checked_only
+pair_40,omission,none,What could I give for Christmas this year?,answer,gift_ideas,Dropping the recipient preserves the gift request.,author_checked_only
+pair_41,omission,none,I'm really feeling lonely after school.,answer,loneliness,An intensifier is optional.,author_checked_only
+pair_41,omission,none,I'm feeling lonely after school.,answer,loneliness,An intensifier is optional.,author_checked_only
+pair_42,omission,none,How do families celebrate Christmas together at home?,answer,christmas_customs,An optional location is missing.,author_checked_only
+pair_42,omission,none,How do families celebrate Christmas together?,answer,christmas_customs,An optional location is missing.,author_checked_only
