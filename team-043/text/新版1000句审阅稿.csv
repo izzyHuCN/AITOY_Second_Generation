@@ -1,0 +1,1001 @@
+编号,主题,意图,上文意图,英文说法,英文回答,说法状态
+V0001,节日,CH-01,,When is Christmas?,Christmas Day is December 25.,原型已有说法
+V0002,节日,CH-01,,What day is Christmas?,Christmas Day is December 25.,原型已有说法
+V0003,节日,CH-01,,What's the date of Christmas?,Christmas Day is December 25.,原型已有说法
+V0004,节日,CH-01,,I'd like to know when Christmas is.,Christmas Day is December 25.,新增待审
+V0005,节日,CH-01,,When do we have Christmas this year?,Christmas Day is December 25.,新增待审
+V0006,节日,CH-01,,Which day do we celebrate Christmas?,Christmas Day is December 25.,新增待审
+V0007,节日,CH-01,,When does Christmas Day arrive?,Christmas Day is December 25.,新增待审
+V0008,节日,CH-01,,What day does Christmas fall on this year?,Christmas Day is December 25.,新增待审
+V0009,节日,CH-01,,Tell me the day of Christmas.,Christmas Day is December 25.,新增待审
+V0010,节日,CH-01,,In what month is Christmas?,Christmas Day is December 25.,新增待审
+V0011,节日,CH-01,,What date is Christmas this year?,Christmas Day is December 25.,新增待审
+V0012,节日,CH-01,,What date does Christmas fall on?,Christmas Day is December 25.,新增待审
+V0013,节日,CH-01,,When do we have Christmas?,Christmas Day is December 25.,新增待审
+V0014,节日,CH-01,,When does Christmas Day come?,Christmas Day is December 25.,新增待审
+V0015,节日,CH-01,,What date is Christmas on?,Christmas Day is December 25.,新增待审
+V0016,节日,CH-01,,When is Christmas this year?,Christmas Day is December 25.,新增待审
+V0017,节日,CH-01,,What day do we celebrate Christmas?,Christmas Day is December 25.,新增待审
+V0018,节日,CH-01,,What date is Christmas?,Christmas Day is December 25.,新增待审
+V0019,节日,CH-01,,What day is Christmas on?,Christmas Day is December 25.,新增待审
+V0020,节日,CH-01,,Tell me the date of Christmas.,Christmas Day is December 25.,新增待审
+V0021,节日,CH-01,,What day is Christmas this year?,Christmas Day is December 25.,新增待审
+V0022,节日,CH-01,,What day does Christmas fall on?,Christmas Day is December 25.,新增待审
+V0023,节日,CH-01,,What date does Christmas fall on this year?,Christmas Day is December 25.,新增待审
+V0024,节日,CH-02,,How do people celebrate Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",原型已有说法
+V0025,节日,CH-02,,What do people do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",原型已有说法
+V0026,节日,CH-02,,What can we do for Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",原型已有说法
+V0027,节日,CH-02,,How do families spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0028,节日,CH-02,,What are some Christmas traditions?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0029,节日,CH-02,,What happens on Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0030,节日,CH-02,,What are fun things to do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0031,节日,CH-02,,How can we celebrate Christmas as a family?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0032,节日,CH-02,,How might we spend Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0033,节日,CH-02,,What do families do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0034,节日,CH-02,,What do children usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0035,节日,CH-02,,How can we celebrate Christmas together?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0036,节日,CH-02,,How do people spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0037,节日,CH-02,,What do people do to celebrate Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0038,节日,CH-02,,What do families usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0039,节日,CH-02,,What do children do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0040,节日,CH-02,,How do kids spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0041,节日,CH-02,,What do people usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0042,节日,CH-02,,How can we celebrate Christmas at home?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0043,节日,CH-02,,What do people do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0044,节日,CH-02,,What are simple things to do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0045,节日,CH-02,,What are common Christmas traditions?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",新增待审
+V0046,节日,CH-03,,Who is Santa?,He is a character in Christmas stories who brings gifts.,原型已有说法
+V0047,节日,CH-03,,Who is Santa Claus?,He is a character in Christmas stories who brings gifts.,原型已有说法
+V0048,节日,CH-03,,Who is Father Christmas?,He is a character in Christmas stories who brings gifts.,原型已有说法
+V0049,节日,CH-03,,Tell me about Santa.,He is a character in Christmas stories who brings gifts.,新增待审
+V0050,节日,CH-03,,What does Santa do in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0051,节日,CH-03,,What's the story about Santa Claus?,He is a character in Christmas stories who brings gifts.,新增待审
+V0052,节日,CH-03,,Is Father Christmas a character in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0053,节日,CH-03,,Who brings gifts in stories about Christmas?,He is a character in Christmas stories who brings gifts.,新增待审
+V0054,节日,CH-03,,What is that Santa character?,He is a character in Christmas stories who brings gifts.,新增待审
+V0055,节日,CH-03,,Who is the person with the gifts in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0056,节日,CH-03,,Tell me about Father Christmas.,He is a character in Christmas stories who brings gifts.,新增待审
+V0057,节日,CH-03,,Who is Santa in the stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0058,节日,CH-03,,Who brings gifts in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0059,节日,CH-03,,Who is Father Christmas in the stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0060,节日,CH-03,,Is Santa a character in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0061,节日,CH-03,,What does Father Christmas do in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0062,节日,CH-03,,Tell me about Santa Claus.,He is a character in Christmas stories who brings gifts.,新增待审
+V0063,节日,CH-03,,Who is Santa Claus in the stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0064,节日,CH-03,,What's the story about Santa?,He is a character in Christmas stories who brings gifts.,新增待审
+V0065,节日,CH-03,,What does Santa Claus do in Christmas stories?,He is a character in Christmas stories who brings gifts.,新增待审
+V0066,节日,CH-03,,Who is that Santa character?,He is a character in Christmas stories who brings gifts.,新增待审
+V0067,节日,CH-04,,Why do people have Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,原型已有说法
+V0068,节日,CH-04,,Why do we put up a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,原型已有说法
+V0069,节日,CH-04,,What's a Christmas tree for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,原型已有说法
+V0070,节日,CH-04,,Why is there a tree at Christmas?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0071,节日,CH-04,,Tell me about Christmas trees.,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0072,节日,CH-04,,Why do families decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0073,节日,CH-04,,What's the point of a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0074,节日,CH-04,,How do people decorate their Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0075,节日,CH-04,,Why do some people put lights on a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0076,节日,CH-04,,What goes on a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0077,节日,CH-04,,What do people use a Christmas tree for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0078,节日,CH-04,,Why do we keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0079,节日,CH-04,,What are Christmas trees used for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0080,节日,CH-04,,Why do families put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0081,节日,CH-04,,Why do people put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0082,节日,CH-04,,How do people dress up their Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0083,节日,CH-04,,Why do people decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0084,节日,CH-04,,Why do families keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0085,节日,CH-04,,Why do people keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0086,节日,CH-04,,Why do we decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0087,节日,CH-04,,Why do we put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,新增待审
+V0088,节日,CH-05,,What can I give for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,原型已有说法
+V0089,节日,CH-05,,What is a good Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.,原型已有说法
+V0090,节日,CH-05,,Can I make a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.,原型已有说法
+V0091,节日,CH-05,,Do you have Christmas gift ideas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0092,节日,CH-05,,Can I make someone something for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0093,节日,CH-05,,How do I pick a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0094,节日,CH-05,,What's a simple present for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0095,节日,CH-05,,I need a Christmas gift idea.,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0096,节日,CH-05,,What could I make someone for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0097,节日,CH-05,,What can I make as a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0098,节日,CH-05,,What can I give as a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0099,节日,CH-05,,What's a nice gift for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0100,节日,CH-05,,What should I make for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0101,节日,CH-05,,I need a Christmas present idea.,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0102,节日,CH-05,,How do I pick a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0103,节日,CH-05,,What should I give for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0104,节日,CH-05,,What's a simple gift for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0105,节日,CH-05,,What can I give as a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0106,节日,CH-05,,What's a nice present for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0107,节日,CH-05,,What can I make as a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0108,节日,CH-05,,What could I give someone for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0109,节日,CH-05,,Can I give someone something for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,新增待审
+V0110,节日,CH-06,,What can I say at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,原型已有说法
+V0111,节日,CH-06,,How do I wish someone a Merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,原型已有说法
+V0112,节日,CH-06,,What's a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”,原型已有说法
+V0113,节日,CH-06,,How do people send Christmas wishes?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0114,节日,CH-06,,What do people say to each other at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0115,节日,CH-06,,Can I say happy holidays at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0116,节日,CH-06,,How should I greet someone at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0117,节日,CH-06,,Is merry Christmas a greeting?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0118,节日,CH-06,,How can I write a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0119,节日,CH-06,,How do I wish my friend a happy Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0120,节日,CH-06,,What greeting can I use at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0121,节日,CH-06,,What can I write to wish someone a merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0122,节日,CH-06,,What words can I use at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0123,节日,CH-06,,How can I say a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0124,节日,CH-06,,How do I wish someone a happy Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0125,节日,CH-06,,How should I welcome someone at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0126,节日,CH-06,,What can I say to wish someone a merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0127,节日,CH-06,,What can people say to each other at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,新增待审
+V0128,节日,CH-07,,What is a Christmas carol?,A Christmas carol is a song people sing at Christmas.,原型已有说法
+V0129,节日,CH-07,,What are Christmas carols?,A Christmas carol is a song people sing at Christmas.,原型已有说法
+V0130,节日,CH-07,,What is a Christmas song called?,A Christmas carol is a song people sing at Christmas.,原型已有说法
+V0131,节日,CH-07,,What's the name for a song people sing at Christmas?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0132,节日,CH-07,,What do people call songs they sing at Christmas?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0133,节日,CH-07,,Are Christmas carols holiday songs?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0134,节日,CH-07,,Can you explain Christmas carols?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0135,节日,CH-07,,Are Christmas songs called carols?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0136,节日,CH-07,,What's the meaning of a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0137,节日,CH-07,,What are carols people sing at Christmas?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0138,节日,CH-07,,What turns a song into a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0139,节日,CH-07,,What do you mean by a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0140,节日,CH-07,,Explain what a Christmas carol is.,A Christmas carol is a song people sing at Christmas.,新增待审
+V0141,节日,CH-07,,What does Christmas carol mean?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0142,节日,CH-07,,What type of song is a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0143,节日,CH-07,,Tell me what a Christmas carol is.,A Christmas carol is a song people sing at Christmas.,新增待审
+V0144,节日,CH-07,,Are Christmas carols songs?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0145,节日,CH-07,,What kind of song is a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0146,节日,CH-07,,What makes a song into a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0147,节日,CH-07,,What do people call music they sing at Christmas?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0148,节日,CH-07,,What's a Christmas carol?,A Christmas carol is a song people sing at Christmas.,新增待审
+V0149,节日,HW-01,,When is Halloween?,Halloween is October 31.,原型已有说法
+V0150,节日,HW-01,,What day is Halloween?,Halloween is October 31.,原型已有说法
+V0151,节日,HW-01,,What's the date of Halloween?,Halloween is October 31.,原型已有说法
+V0152,节日,HW-01,,Is Halloween always on the same date?,Halloween is October 31.,新增待审
+V0153,节日,HW-01,,When do we have Halloween this year?,Halloween is October 31.,新增待审
+V0154,节日,HW-01,,Which day do we celebrate Halloween?,Halloween is October 31.,新增待审
+V0155,节日,HW-01,,What day does Halloween fall on this year?,Halloween is October 31.,新增待审
+V0156,节日,HW-01,,When does Halloween arrive?,Halloween is October 31.,新增待审
+V0157,节日,HW-01,,Tell me the day of Halloween.,Halloween is October 31.,新增待审
+V0158,节日,HW-01,,In what month is Halloween?,Halloween is October 31.,新增待审
+V0159,节日,HW-01,,What date is Halloween this year?,Halloween is October 31.,新增待审
+V0160,节日,HW-01,,What date does Halloween fall on?,Halloween is October 31.,新增待审
+V0161,节日,HW-01,,When do we have Halloween?,Halloween is October 31.,新增待审
+V0162,节日,HW-01,,When does Halloween come?,Halloween is October 31.,新增待审
+V0163,节日,HW-01,,What date is Halloween on?,Halloween is October 31.,新增待审
+V0164,节日,HW-01,,When is Halloween this year?,Halloween is October 31.,新增待审
+V0165,节日,HW-01,,What date is Halloween?,Halloween is October 31.,新增待审
+V0166,节日,HW-01,,What day is Halloween on?,Halloween is October 31.,新增待审
+V0167,节日,HW-01,,Tell me the date of Halloween.,Halloween is October 31.,新增待审
+V0168,节日,HW-01,,What day is Halloween this year?,Halloween is October 31.,新增待审
+V0169,节日,HW-01,,What day does Halloween fall on?,Halloween is October 31.,新增待审
+V0170,节日,HW-01,,What date does Halloween fall on this year?,Halloween is October 31.,新增待审
+V0171,节日,HW-02,,What do people do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",原型已有说法
+V0172,节日,HW-02,,How do we celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",原型已有说法
+V0173,节日,HW-02,,What can I do for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",原型已有说法
+V0174,节日,HW-02,,What are some Halloween traditions?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0175,节日,HW-02,,What is a fun way to spend Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0176,节日,HW-02,,What activities are fun for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0177,节日,HW-02,,How can we spend Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0178,节日,HW-02,,What happens on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0179,节日,HW-02,,What do families usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0180,节日,HW-02,,What can we do as a family on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0181,节日,HW-02,,What can we do together on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0182,节日,HW-02,,What things are fun for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0183,节日,HW-02,,What can we do at home on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0184,节日,HW-02,,How do families celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0185,节日,HW-02,,What do people usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0186,节日,HW-02,,What do kids usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0187,节日,HW-02,,How do kids celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0188,节日,HW-02,,How do people celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0189,节日,HW-02,,What are common Halloween traditions?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0190,节日,HW-02,,How can we celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",新增待审
+V0191,节日,HW-03,,What can I wear for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,原型已有说法
+V0192,节日,HW-03,,What should I be for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,原型已有说法
+V0193,节日,HW-03,,Can I make a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.,原型已有说法
+V0194,节日,HW-03,,Do I need special clothes to dress up for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0195,节日,HW-03,,Can I dress up for Halloween in regular clothes?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0196,节日,HW-03,,What kind of Halloween costume can I wear?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0197,节日,HW-03,,What do I dress up as on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0198,节日,HW-03,,I need a comfortable Halloween costume.,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0199,节日,HW-03,,How do I choose a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0200,节日,HW-03,,What clothes should I wear on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0201,节日,HW-03,,What can I use to make a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0202,节日,HW-03,,I need a simple Halloween costume.,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0203,节日,HW-03,,Can I dress up for Halloween in clothes I have?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0204,节日,HW-03,,How do I pick a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0205,节日,HW-03,,What outfit should I wear on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0206,节日,HW-03,,What could I dress up as for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0207,节日,HW-03,,What could I wear for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0208,节日,HW-03,,What kind of Halloween costume can I make?,Pick a costume you like and can move in. Everyday clothes can work too.,新增待审
+V0209,节日,HW-04,,What is trick-or-treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,原型已有说法
+V0210,节日,HW-04,,What does trick or treat mean?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,原型已有说法
+V0211,节日,HW-04,,How do I ask for Halloween candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,原型已有说法
+V0212,节日,HW-04,,What's the Halloween game where kids ask for candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0213,节日,HW-04,,How do people get treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0214,节日,HW-04,,What do kids say when they ask for candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0215,节日,HW-04,,What should I say to ask for candy on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0216,节日,HW-04,,What are kids doing when they say trick or treat?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0217,节日,HW-04,,What do we say when we go trick or treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0218,节日,HW-04,,Why do people say trick or treat?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0219,节日,HW-04,,How does trick or treating happen?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0220,节日,HW-04,,How does trick or treating work?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0221,节日,HW-04,,How do people ask for treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0222,节日,HW-04,,What do kids say when they ask for treats?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0223,节日,HW-04,,What should I say to ask for treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0224,节日,HW-04,,What does trick or treating mean?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0225,节日,HW-04,,What do we do when we go trick or treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,新增待审
+V0226,节日,HW-05,,What is a jack-o'-lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,原型已有说法
+V0227,节日,HW-05,,What is a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,原型已有说法
+V0228,节日,HW-05,,Why do people light Halloween pumpkins?,A jack-o'-lantern is a carved pumpkin with a light inside.,原型已有说法
+V0229,节日,HW-05,,What's the name for a carved pumpkin with a light?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0230,节日,HW-05,,Is a pumpkin lantern the same as a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0231,节日,HW-05,,What is the carved Halloween pumpkin called?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0232,节日,HW-05,,Tell me about Halloween pumpkin lanterns.,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0233,节日,HW-05,,What do you call a pumpkin with a light inside?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0234,节日,HW-05,,What is that glowing pumpkin at Halloween?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0235,节日,HW-05,,Is a jack o lantern a lit pumpkin?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0236,节日,HW-05,,What does the inside of a jack o lantern have?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0237,节日,HW-05,,Tell me about jack o lanterns.,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0238,节日,HW-05,,What do people put inside a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0239,节日,HW-05,,What makes a pumpkin a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0240,节日,HW-05,,What is the glowing Halloween pumpkin called?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0241,节日,HW-05,,What's inside a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0242,节日,HW-05,,Is a jack o lantern a pumpkin?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0243,节日,HW-05,,What's a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,新增待审
+V0244,节日,HW-06,,What if Halloween is too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,原型已有说法
+V0245,节日,HW-06,,Halloween scares me.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,原型已有说法
+V0246,节日,HW-06,,I don't like scary costumes.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,原型已有说法
+V0247,节日,HW-06,,I'm worried about Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0248,节日,HW-06,,Can I skip the scary parts of Halloween?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0249,节日,HW-06,,Do I have to do scary Halloween things?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0250,节日,HW-06,,I don't want to do scary things on Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0251,节日,HW-06,,Halloween is too spooky for me.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0252,节日,HW-06,,What can I do if Halloween scares me?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0253,节日,HW-06,,What if the Halloween decorations are too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0254,节日,HW-06,,Halloween makes me nervous.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0255,节日,HW-06,,I'm scared of Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0256,节日,HW-06,,Halloween feels too scary.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0257,节日,HW-06,,I'm nervous about Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0258,节日,HW-06,,What if the Halloween party is too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0259,节日,HW-06,,What if the Halloween costumes are too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0260,节日,HW-06,,What if the Halloween party is too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0261,节日,HW-06,,What if the Halloween costumes are too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0262,节日,HW-06,,What if the Halloween decorations are too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,新增待审
+V0263,情绪,EM-01,,I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",原型已有说法
+V0264,情绪,EM-01,,I'm sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",原型已有说法
+V0265,情绪,EM-01,,I feel down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",原型已有说法
+V0266,情绪,EM-01,,I'm feeling sad today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",原型已有说法
+V0267,情绪,EM-01,,I could use some company. I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0268,情绪,EM-01,,I feel like crying.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0269,情绪,EM-01,,I am a bit sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0270,情绪,EM-01,,My feelings are hurt.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0271,情绪,EM-01,,I don't feel very happy today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0272,情绪,EM-01,,Can we talk? I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0273,情绪,EM-01,,I feel sad right now.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0274,情绪,EM-01,,I am sad today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0275,情绪,EM-01,,I am really sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0276,情绪,EM-01,,I feel like having a cry.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0277,情绪,EM-01,,I'm having a sad day.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0278,情绪,EM-01,,I'm a little sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0279,情绪,EM-01,,Today I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0280,情绪,EM-01,,I feel down today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0281,情绪,EM-01,,I feel a bit sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0282,情绪,EM-01,,I feel really sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0283,情绪,EM-01,,I'm feeling down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0284,情绪,EM-01,,I'm so sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0285,情绪,EM-01,,I'm feeling sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0286,情绪,EM-01,,Today I feel down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",新增待审
+V0287,情绪,EM-02,,I'm angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",原型已有说法
+V0288,情绪,EM-02,,I feel angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",原型已有说法
+V0289,情绪,EM-02,,I'm mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",原型已有说法
+V0290,情绪,EM-02,,I feel really upset.,"That sounds hard. Take a moment, then tell me what made you feel that way.",原型已有说法
+V0291,情绪,EM-02,,That made me so mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0292,情绪,EM-02,,I'm having a hard time because I'm mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0293,情绪,EM-02,,Something upset me.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0294,情绪,EM-02,,I got upset and I'm still angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0295,情绪,EM-02,,I'm mad right now.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0296,情绪,EM-02,,I am really mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0297,情绪,EM-02,,I am angry today.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0298,情绪,EM-02,,I feel cross.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0299,情绪,EM-02,,Something made me angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0300,情绪,EM-02,,I'm getting angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0301,情绪,EM-02,,I'm a bit mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0302,情绪,EM-02,,I feel angry right now.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0303,情绪,EM-02,,I feel mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0304,情绪,EM-02,,I am so angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0305,情绪,EM-02,,I feel really annoyed.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0306,情绪,EM-02,,I'm pretty angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0307,情绪,EM-02,,Today I feel angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0308,情绪,EM-02,,I feel angry today.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0309,情绪,EM-02,,I feel really mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0310,情绪,EM-02,,Something made me mad.,"That sounds hard. Take a moment, then tell me what made you feel that way.",新增待审
+V0311,情绪,EM-03,,I'm scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,原型已有说法
+V0312,情绪,EM-03,,I feel scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,原型已有说法
+V0313,情绪,EM-03,,I'm afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?,原型已有说法
+V0314,情绪,EM-03,,Something scared me.,I'm here with you. Want to tell me what scared you or find someone you trust?,原型已有说法
+V0315,情绪,EM-03,,That frightened me.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0316,情绪,EM-03,,I got scared just now.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0317,情绪,EM-03,,Something's making me feel afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0318,情绪,EM-03,,I feel afraid right now.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0319,情绪,EM-03,,I still feel afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0320,情绪,EM-03,,Can we talk? I'm scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0321,情绪,EM-03,,I am a bit scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0322,情绪,EM-03,,I'm a little afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0323,情绪,EM-03,,I'm scared right now.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0324,情绪,EM-03,,I feel frightened.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0325,情绪,EM-03,,I am getting scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0326,情绪,EM-03,,That scared me.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0327,情绪,EM-03,,I am really scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0328,情绪,EM-03,,I feel a bit scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0329,情绪,EM-03,,I'm feeling scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0330,情绪,EM-03,,I still feel scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0331,情绪,EM-03,,I feel really scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0332,情绪,EM-03,,I'm afraid right now.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0333,情绪,EM-03,,I'm so scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,新增待审
+V0334,情绪,EM-04,,I'm worried.,Waiting can feel hard. What part are you worried about?,原型已有说法
+V0335,情绪,EM-04,,I feel nervous.,Waiting can feel hard. What part are you worried about?,原型已有说法
+V0336,情绪,EM-04,,I'm nervous.,Waiting can feel hard. What part are you worried about?,原型已有说法
+V0337,情绪,EM-04,,I keep worrying.,Waiting can feel hard. What part are you worried about?,原型已有说法
+V0338,情绪,EM-04,,Can we talk about what worries me?,Waiting can feel hard. What part are you worried about?,新增待审
+V0339,情绪,EM-04,,What should I do when I feel worried?,Waiting can feel hard. What part are you worried about?,新增待审
+V0340,情绪,EM-04,,Something is making me nervous.,Waiting can feel hard. What part are you worried about?,新增待审
+V0341,情绪,EM-04,,I'm worried about what might happen.,Waiting can feel hard. What part are you worried about?,新增待审
+V0342,情绪,EM-04,,I keep thinking about tomorrow.,Waiting can feel hard. What part are you worried about?,新增待审
+V0343,情绪,EM-04,,I feel worried today.,Waiting can feel hard. What part are you worried about?,新增待审
+V0344,情绪,EM-04,,I'm feeling anxious.,Waiting can feel hard. What part are you worried about?,新增待审
+V0345,情绪,EM-04,,I feel nervous about what's next.,Waiting can feel hard. What part are you worried about?,新增待审
+V0346,情绪,EM-04,,I'm worried about tomorrow.,Waiting can feel hard. What part are you worried about?,新增待审
+V0347,情绪,EM-04,,I can't stop worrying.,Waiting can feel hard. What part are you worried about?,新增待审
+V0348,情绪,EM-04,,I can't stop feeling nervous.,Waiting can feel hard. What part are you worried about?,新增待审
+V0349,情绪,EM-04,,I am a bit worried.,Waiting can feel hard. What part are you worried about?,新增待审
+V0350,情绪,EM-04,,Something is worrying me.,Waiting can feel hard. What part are you worried about?,新增待审
+V0351,情绪,EM-04,,I am really nervous.,Waiting can feel hard. What part are you worried about?,新增待审
+V0352,情绪,EM-04,,I'm getting nervous.,Waiting can feel hard. What part are you worried about?,新增待审
+V0353,情绪,EM-04,,I'm a little worried.,Waiting can feel hard. What part are you worried about?,新增待审
+V0354,情绪,EM-04,,What should I do when I feel nervous?,Waiting can feel hard. What part are you worried about?,新增待审
+V0355,情绪,EM-04,,I am worried today.,Waiting can feel hard. What part are you worried about?,新增待审
+V0356,情绪,EM-04,,I feel a bit worried.,Waiting can feel hard. What part are you worried about?,新增待审
+V0357,情绪,EM-05,,I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,原型已有说法
+V0358,情绪,EM-05,,I'm lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,原型已有说法
+V0359,情绪,EM-05,,I wish someone were here.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,原型已有说法
+V0360,情绪,EM-05,,I feel all alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,原型已有说法
+V0361,情绪,EM-05,,I wish I had some company.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0362,情绪,EM-05,,I'm tired of being alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0363,情绪,EM-05,,I would like someone to keep me company.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0364,情绪,EM-05,,I feel like I'm all by myself.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0365,情绪,EM-05,,Nobody is here and I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0366,情绪,EM-05,,I wish someone could sit with me.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0367,情绪,EM-05,,I'm alone and lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0368,情绪,EM-05,,I am lonely today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0369,情绪,EM-05,,I wish I had someone to talk to.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0370,情绪,EM-05,,Can we talk? I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0371,情绪,EM-05,,I'm a little lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0372,情绪,EM-05,,Today I feel alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0373,情绪,EM-05,,I am really lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0374,情绪,EM-05,,It feels lonely here.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0375,情绪,EM-05,,I am all alone today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0376,情绪,EM-05,,I feel lonely today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0377,情绪,EM-05,,I'm feeling lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0378,情绪,EM-05,,I feel really lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0379,情绪,EM-05,,I feel all alone today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,新增待审
+V0380,情绪,EM-06,,I'm happy.,I'm glad to hear that. What made you feel that way?,原型已有说法
+V0381,情绪,EM-06,,I feel happy.,I'm glad to hear that. What made you feel that way?,原型已有说法
+V0382,情绪,EM-06,,I'm excited.,I'm glad to hear that. What made you feel that way?,原型已有说法
+V0383,情绪,EM-06,,I'm really glad.,I'm glad to hear that. What made you feel that way?,原型已有说法
+V0384,情绪,EM-06,,Something made me smile.,I'm glad to hear that. What made you feel that way?,新增待审
+V0385,情绪,EM-06,,I have good news.,I'm glad to hear that. What made you feel that way?,新增待审
+V0386,情绪,EM-06,,I want to tell you something good.,I'm glad to hear that. What made you feel that way?,新增待审
+V0387,情绪,EM-06,,This is a happy day for me.,I'm glad to hear that. What made you feel that way?,新增待审
+V0388,情绪,EM-06,,I'm happy about what happened.,I'm glad to hear that. What made you feel that way?,新增待审
+V0389,情绪,EM-06,,I feel glad right now.,I'm glad to hear that. What made you feel that way?,新增待审
+V0390,情绪,EM-06,,I feel really excited.,I'm glad to hear that. What made you feel that way?,新增待审
+V0391,情绪,EM-06,,I am so glad.,I'm glad to hear that. What made you feel that way?,新增待审
+V0392,情绪,EM-06,,I'm having a good day.,I'm glad to hear that. What made you feel that way?,新增待审
+V0393,情绪,EM-06,,I feel great today.,I'm glad to hear that. What made you feel that way?,新增待审
+V0394,情绪,EM-06,,I am happy today.,I'm glad to hear that. What made you feel that way?,新增待审
+V0395,情绪,EM-06,,Today made me smile.,I'm glad to hear that. What made you feel that way?,新增待审
+V0396,情绪,EM-06,,I'm feeling excited.,I'm glad to hear that. What made you feel that way?,新增待审
+V0397,情绪,EM-06,,I feel so glad.,I'm glad to hear that. What made you feel that way?,新增待审
+V0398,情绪,EM-06,,I'm really happy.,I'm glad to hear that. What made you feel that way?,新增待审
+V0399,情绪,EM-06,,Something made me happy.,I'm glad to hear that. What made you feel that way?,新增待审
+V0400,情绪,EM-06,,I feel excited right now.,I'm glad to hear that. What made you feel that way?,新增待审
+V0401,情绪,EM-06,,I feel happy today.,I'm glad to hear that. What made you feel that way?,新增待审
+V0402,情绪,EM-06,,I am really excited.,I'm glad to hear that. What made you feel that way?,新增待审
+V0403,情绪,EM-07,,They left me out.,"Being left out can hurt. You could try asking, “Can I play too?”",原型已有说法
+V0404,情绪,EM-07,,I feel left out.,"Being left out can hurt. You could try asking, “Can I play too?”",原型已有说法
+V0405,情绪,EM-07,,My friends won't let me play.,"Being left out can hurt. You could try asking, “Can I play too?”",原型已有说法
+V0406,情绪,EM-07,,How can I join in?,"Being left out can hurt. You could try asking, “Can I play too?”",原型已有说法
+V0407,情绪,EM-07,,I didn't get to play with my friends.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0408,情绪,EM-07,,Nobody asked me to join.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0409,情绪,EM-07,,How do I ask if I can play with them?,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0410,情绪,EM-07,,They let everyone in except me.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0411,情绪,EM-07,,My friends started playing before I could join.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0412,情绪,EM-07,,I want to play too.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0413,情绪,EM-07,,I feel like nobody included me.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0414,情绪,EM-07,,They didn't include me.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0415,情绪,EM-07,,They won't play with me.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0416,情绪,EM-07,,How can I get in the game?,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0417,情绪,EM-07,,How can I ask to play too?,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0418,情绪,EM-07,,They left me out of the game.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0419,情绪,EM-07,,My friends started playing without me.,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0420,情绪,EM-07,,How can I join the game?,"Being left out can hurt. You could try asking, “Can I play too?”",新增待审
+V0421,情绪,EM-08,,I miss someone.,Missing someone shows they matter to you. Want to tell me something you like about them?,原型已有说法
+V0422,情绪,EM-08,,I miss my friend.,Missing someone shows they matter to you. Want to tell me something you like about them?,原型已有说法
+V0423,情绪,EM-08,,I miss my family.,Missing someone shows they matter to you. Want to tell me something you like about them?,原型已有说法
+V0424,情绪,EM-08,,I miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?,原型已有说法
+V0425,情绪,EM-08,,I'm thinking about a friend I miss.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0426,情绪,EM-08,,Being away from my family makes me miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0427,情绪,EM-08,,I wish my grandma were here.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0428,情绪,EM-08,,I want to see my friend again.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0429,情绪,EM-08,,I feel sad because I miss someone.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0430,情绪,EM-08,,What can I do when I miss someone?,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0431,情绪,EM-08,,I miss my friend from school.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0432,情绪,EM-08,,I really miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0433,情绪,EM-08,,I miss my mom.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0434,情绪,EM-08,,I miss my dad.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0435,情绪,EM-08,,I miss my grandpa.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0436,情绪,EM-08,,I really miss my friend.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0437,情绪,EM-08,,I really miss my family.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0438,情绪,EM-08,,I wish my family were here.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0439,情绪,EM-08,,I'm thinking about someone I miss.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0440,情绪,EM-08,,I wish my friend were here.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0441,情绪,EM-08,,I miss my grandma.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0442,情绪,EM-08,,I miss my friends.,Missing someone shows they matter to you. Want to tell me something you like about them?,新增待审
+V0443,情绪,EM-09,,I made a mistake.,Mistakes happen. We can think about one thing you could do next.,原型已有说法
+V0444,情绪,EM-09,,I messed up.,Mistakes happen. We can think about one thing you could do next.,原型已有说法
+V0445,情绪,EM-09,,What do I do if I make a mistake?,Mistakes happen. We can think about one thing you could do next.,原型已有说法
+V0446,情绪,EM-09,,I got it wrong.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0447,情绪,EM-09,,Things went wrong and I feel bad.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0448,情绪,EM-09,,What can I do when I get something wrong?,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0449,情绪,EM-09,,I wish I could undo my mistake.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0450,情绪,EM-09,,Can you help me figure out what to do after a mistake?,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0451,情绪,EM-09,,What can I do after I mess up?,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0452,情绪,EM-09,,I did something wrong.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0453,情绪,EM-09,,I feel bad about a mistake.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0454,情绪,EM-09,,I wish I hadn't made that mistake.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0455,情绪,EM-09,,What should I do about my mistake?,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0456,情绪,EM-09,,I messed up today.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0457,情绪,EM-09,,What can I do after a mistake?,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0458,情绪,EM-09,,I messed that up.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0459,情绪,EM-09,,I made a little mistake.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0460,情绪,EM-09,,I made a mistake today.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0461,情绪,EM-09,,I just made a mistake.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0462,情绪,EM-09,,I messed it up.,Mistakes happen. We can think about one thing you could do next.,新增待审
+V0463,情绪,EM-10,,How do I say sorry?,Say what you're sorry for. You can ask what would help make things better.,原型已有说法
+V0464,情绪,EM-10,,How can I apologize?,Say what you're sorry for. You can ask what would help make things better.,原型已有说法
+V0465,情绪,EM-10,,What should I say after I hurt someone?,Say what you're sorry for. You can ask what would help make things better.,原型已有说法
+V0466,情绪,EM-10,,I want to tell someone I'm sorry.,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0467,情绪,EM-10,,What do you say when you want to apologize?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0468,情绪,EM-10,,How do I make a real apology?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0469,情绪,EM-10,,I hurt my friend's feelings. How do I say sorry?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0470,情绪,EM-10,,How can I say sorry to someone I hurt?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0471,情绪,EM-10,,I need to say sorry.,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0472,情绪,EM-10,,What are kind words to use when I apologize?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0473,情绪,EM-10,,What should I say to make an apology?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0474,情绪,EM-10,,How can I say sorry to a friend?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0475,情绪,EM-10,,How do I start an apology?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0476,情绪,EM-10,,How can I say I'm sorry?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0477,情绪,EM-10,,How do I give an apology?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0478,情绪,EM-10,,What should I say to apologize?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0479,情绪,EM-10,,How do I say I'm sorry?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0480,情绪,EM-10,,What are good words to use when I apologize?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0481,情绪,EM-10,,How can I say sorry to my friend?,Say what you're sorry for. You can ask what would help make things better.,新增待审
+V0482,情绪,EM-11,,How can I calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",原型已有说法
+V0483,情绪,EM-11,,I need to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",原型已有说法
+V0484,情绪,EM-11,,How can I feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",原型已有说法
+V0485,情绪,EM-11,,What can I try when I'm worked up?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0486,情绪,EM-11,,Can you help me settle down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0487,情绪,EM-11,,What helps when I can't calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0488,情绪,EM-11,,Can we do something to help me calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0489,情绪,EM-11,,How can I take a moment to calm myself?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0490,情绪,EM-11,,I want to feel more calm.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0491,情绪,EM-11,,How do I get a little calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0492,情绪,EM-11,,What can I do to settle down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0493,情绪,EM-11,,Can you help me feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0494,情绪,EM-11,,I need to feel calmer.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0495,情绪,EM-11,,I would like to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0496,情绪,EM-11,,How do I get calm?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0497,情绪,EM-11,,What can I do to feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0498,情绪,EM-11,,I need help calming down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0499,情绪,EM-11,,I want to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0500,情绪,EM-11,,Can you help me calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0501,情绪,EM-11,,What can I do to calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",新增待审
+V0502,情绪,EM-12,,I want to be alone.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",原型已有说法
+V0503,情绪,EM-12,,I need some space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",原型已有说法
+V0504,情绪,EM-12,,Can I have some quiet time?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",原型已有说法
+V0505,情绪,EM-12,,I'd like a little time by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0506,情绪,EM-12,,How do I ask for a moment alone?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0507,情绪,EM-12,,I need a break from talking.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0508,情绪,EM-12,,Can I sit by myself?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0509,情绪,EM-12,,I want a quiet moment.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0510,情绪,EM-12,,It's too loud and I want quiet time.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0511,情绪,EM-12,,I want to be by myself for a bit.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0512,情绪,EM-12,,I'd like time alone.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0513,情绪,EM-12,,Can I be alone for a bit?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0514,情绪,EM-12,,I want some personal space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0515,情绪,EM-12,,I want a moment by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0516,情绪,EM-12,,I need to be by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0517,情绪,EM-12,,How do I ask for space?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0518,情绪,EM-12,,How do I ask for quiet time?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0519,情绪,EM-12,,I need a little space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0520,情绪,EM-12,,Can I have some space?,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0521,情绪,EM-12,,I'd like some quiet time.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0522,情绪,EM-12,,I want to be by myself now.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",新增待审
+V0523,情绪,EM-13,,Someone is bullying me.,That isn't okay. Tell a trusted grown-up who can help you.,原型已有说法
+V0524,情绪,EM-13,,I'm being bullied.,That isn't okay. Tell a trusted grown-up who can help you.,原型已有说法
+V0525,情绪,EM-13,,Someone keeps calling me names.,That isn't okay. Tell a trusted grown-up who can help you.,原型已有说法
+V0526,情绪,EM-13,,What should I do if I'm being picked on?,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0527,情绪,EM-13,,What can I do about bullying?,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0528,情绪,EM-13,,I'm getting picked on at school.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0529,情绪,EM-13,,They keep picking on me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0530,情绪,EM-13,,Who can I tell if someone is picking on me?,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0531,情绪,EM-13,,Someone is being mean to me all the time.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0532,情绪,EM-13,,A kid always calls me names.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0533,情绪,EM-13,,What should I do if someone bullies me?,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0534,情绪,EM-13,,A kid keeps bullying me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0535,情绪,EM-13,,I'm worried because someone is bullying me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0536,情绪,EM-13,,Someone keeps making fun of me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0537,情绪,EM-13,,A kid keeps calling me mean names.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0538,情绪,EM-13,,What can I do about someone picking on me?,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0539,情绪,EM-13,,Someone keeps picking on me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0540,情绪,EM-13,,Someone won't stop bullying me.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0541,情绪,EM-13,,They keep calling me names.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0542,情绪,EM-13,,I'm getting bullied at school.,That isn't okay. Tell a trusted grown-up who can help you.,新增待审
+V0543,情绪,EM-14,,I had a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,原型已有说法
+V0544,情绪,EM-14,,I had a nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,原型已有说法
+V0545,情绪,EM-14,,My dream scared me.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,原型已有说法
+V0546,情绪,EM-14,,I woke up scared because of my dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0547,情绪,EM-14,,I dreamed something scary.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0548,情绪,EM-14,,My nightmare felt real.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0549,情绪,EM-14,,A bad dream woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0550,情绪,EM-14,,I keep thinking about my nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0551,情绪,EM-14,,What can I do after a bad dream?,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0552,情绪,EM-14,,I had a scary dream last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0553,情绪,EM-14,,I woke up from a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0554,情绪,EM-14,,I feel scared after a nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0555,情绪,EM-14,,I had a dream that scared me.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0556,情绪,EM-14,,My bad dream felt real.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0557,情绪,EM-14,,A nightmare woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0558,情绪,EM-14,,I had a nightmare last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0559,情绪,EM-14,,I feel scared after a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0560,情绪,EM-14,,I keep thinking about my bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0561,情绪,EM-14,,A scary dream woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0562,情绪,EM-14,,I had a bad dream last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,新增待审
+V0563,科普,SC-01,,Why does it rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",原型已有说法
+V0564,科普,SC-01,,Where does rain come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",原型已有说法
+V0565,科普,SC-01,,How does rain happen?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",原型已有说法
+V0566,科普,SC-01,,Why do drops fall from clouds?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0567,科普,SC-01,,Why do clouds let go of water?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0568,科普,SC-01,,How do clouds produce rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0569,科普,SC-01,,Tell me how rain forms.,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0570,科普,SC-01,,What makes rain fall?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0571,科普,SC-01,,How do raindrops form?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0572,科普,SC-01,,How does water in a cloud become rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0573,科普,SC-01,,What makes it start raining?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0574,科普,SC-01,,What makes rain come out of clouds?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0575,科普,SC-01,,What causes rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0576,科普,SC-01,,How does rain start?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0577,科普,SC-01,,Why do clouds drop rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0578,科普,SC-01,,How do clouds make rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0579,科普,SC-01,,How does rain form?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0580,科普,SC-01,,Where do drops of rain come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0581,科普,SC-01,,Where do raindrops come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",新增待审
+V0582,科普,SC-02,,What are clouds made of?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",原型已有说法
+V0583,科普,SC-02,,What's inside a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",原型已有说法
+V0584,科普,SC-02,,What makes a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",原型已有说法
+V0585,科普,SC-02,,Is there ice in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0586,科普,SC-02,,Are clouds tiny drops of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0587,科普,SC-02,,Are there water drops in a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0588,科普,SC-02,,What goes into making a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0589,科普,SC-02,,Is a cloud made of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0590,科普,SC-02,,What fills up a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0591,科普,SC-02,,What are the bits inside a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0592,科普,SC-02,,Tell me what's inside clouds.,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0593,科普,SC-02,,What is a cloud made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0594,科普,SC-02,,What's in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0595,科普,SC-02,,What are those clouds made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0596,科普,SC-02,,Is there water in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0597,科普,SC-02,,Is a cloud made of ice?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0598,科普,SC-02,,Are clouds made of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0599,科普,SC-02,,What's in a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0600,科普,SC-02,,What are clouds made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0601,科普,SC-02,,What is a cloud made of?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",新增待审
+V0602,科普,SC-03,,How does snow form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,原型已有说法
+V0603,科普,SC-03,,Where does snow come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,原型已有说法
+V0604,科普,SC-03,,How are snowflakes made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,原型已有说法
+V0605,科普,SC-03,,How do little bits of ice become snowflakes?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0606,科普,SC-03,,Why do snowflakes come out of clouds?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0607,科普,SC-03,,How do clouds make snow?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0608,科普,SC-03,,Tell me how snowflakes form.,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0609,科普,SC-03,,Why does snow fall from cold clouds?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0610,科普,SC-03,,How is snow made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0611,科普,SC-03,,What makes snow form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0612,科普,SC-03,,How do snowflakes start?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0613,科普,SC-03,,How does a cloud make a snowflake?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0614,科普,SC-03,,How does snow start?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0615,科普,SC-03,,How do snowflakes form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0616,科普,SC-03,,Where do snowflakes come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0617,科普,SC-03,,Where do bits of snow come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0618,科普,SC-03,,What makes snowflakes form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0619,科普,SC-03,,How is a snowflake made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0620,科普,SC-03,,Where are snowflakes made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,新增待审
+V0621,科普,SC-04,,What is wind?,Wind is moving air. Air moves when pressure changes from one place to another.,原型已有说法
+V0622,科普,SC-04,,What makes the wind blow?,Wind is moving air. Air moves when pressure changes from one place to another.,原型已有说法
+V0623,科普,SC-04,,Why does the wind blow?,Wind is moving air. Air moves when pressure changes from one place to another.,原型已有说法
+V0624,科普,SC-04,,Is wind just moving air?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0625,科普,SC-04,,What is the air doing when it's windy?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0626,科普,SC-04,,How do we get wind?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0627,科普,SC-04,,Why does air move around?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0628,科普,SC-04,,Where does wind come from?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0629,科普,SC-04,,How does wind happen?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0630,科普,SC-04,,What makes air move?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0631,科普,SC-04,,Why is there wind?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0632,科普,SC-04,,How does wind form?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0633,科普,SC-04,,Tell me what makes the wind.,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0634,科普,SC-04,,What starts wind?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0635,科普,SC-04,,What causes wind?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0636,科普,SC-04,,What makes it windy?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0637,科普,SC-04,,How does wind start?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0638,科普,SC-04,,Why does the wind move?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0639,科普,SC-04,,What makes wind?,Wind is moving air. Air moves when pressure changes from one place to another.,新增待审
+V0640,科普,SC-05,,What makes thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",原型已有说法
+V0641,科普,SC-05,,Why do we hear thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",原型已有说法
+V0642,科普,SC-05,,Where does thunder come from?,"Lightning heats the air very fast. The air expands, and we hear thunder.",原型已有说法
+V0643,科普,SC-05,,Why does lightning make a loud noise?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0644,科普,SC-05,,Is thunder a sound from lightning?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0645,科普,SC-05,,Does lightning cause thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0646,科普,SC-05,,How does thunder happen?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0647,科普,SC-05,,What is making that thunder sound?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0648,科普,SC-05,,Why is there thunder after lightning?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0649,科普,SC-05,,What can make a thunder noise?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0650,科普,SC-05,,What makes the sound of thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0651,科普,SC-05,,What produces thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0652,科普,SC-05,,How does lightning make that sound?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0653,科普,SC-05,,How does thunder form?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0654,科普,SC-05,,Explain why we hear thunder.,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0655,科普,SC-05,,How does thunder start?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0656,科普,SC-05,,What causes thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0657,科普,SC-05,,Does lightning make thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0658,科普,SC-05,,What makes a thunder noise?,"Lightning heats the air very fast. The air expands, and we hear thunder.",新增待审
+V0659,科普,SC-06,,Why is the sky blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,原型已有说法
+V0660,科普,SC-06,,What makes the sky look blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,原型已有说法
+V0661,科普,SC-06,,Why does the sky look blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,原型已有说法
+V0662,科普,SC-06,,Why do we see blue in the sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0663,科普,SC-06,,What causes that blue sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0664,科普,SC-06,,How does the sky get its blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0665,科普,SC-06,,Tell me why the sky is blue.,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0666,科普,SC-06,,What makes the sky blue in the daytime?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0667,科普,SC-06,,Why does the sky look blue during the day?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0668,科普,SC-06,,How come the sky looks blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0669,科普,SC-06,,Why is the sky above us blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0670,科普,SC-06,,Why does the sky have a blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0671,科普,SC-06,,What makes the sky a blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0672,科普,SC-06,,Why is the daytime sky blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0673,科普,SC-06,,Why do we see a blue sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0674,科普,SC-06,,Why is the sky so blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,新增待审
+V0675,科普,SC-07,,Why does it get dark at night?,"Earth spins. When your side turns away from the Sun, it gets dark.",原型已有说法
+V0676,科普,SC-07,,Why do we have day and night?,"Earth spins. When your side turns away from the Sun, it gets dark.",原型已有说法
+V0677,科普,SC-07,,What makes night happen?,"Earth spins. When your side turns away from the Sun, it gets dark.",原型已有说法
+V0678,科普,SC-07,,Where is the Sun when it's night for us?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0679,科普,SC-07,,Why does night come every day?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0680,科普,SC-07,,How does day turn into night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0681,科普,SC-07,,How do we get night after day?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0682,科普,SC-07,,Why is it sometimes day and sometimes night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0683,科普,SC-07,,What causes day and night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0684,科普,SC-07,,Why is there darkness at night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0685,科普,SC-07,,What makes it get dark every night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0686,科普,SC-07,,How does night happen?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0687,科普,SC-07,,What makes day turn to night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0688,科普,SC-07,,What causes night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0689,科普,SC-07,,What makes night come?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0690,科普,SC-07,,Why does Earth have days and nights?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0691,科普,SC-07,,Why do we get darkness at night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0692,科普,SC-07,,Why does the sky get dark at night?,"Earth spins. When your side turns away from the Sun, it gets dark.",新增待审
+V0693,科普,SC-08,,Is the Sun a star?,Yes. The Sun is our nearest star.,原型已有说法
+V0694,科普,SC-08,,Is our Sun a star?,Yes. The Sun is our nearest star.,原型已有说法
+V0695,科普,SC-08,,What kind of star is the Sun?,Yes. The Sun is our nearest star.,原型已有说法
+V0696,科普,SC-08,,Which is the star closest to us?,Yes. The Sun is our nearest star.,新增待审
+V0697,科普,SC-08,,What is the nearest star to Earth?,Yes. The Sun is our nearest star.,新增待审
+V0698,科普,SC-08,,Is the Sun a star like the ones at night?,Yes. The Sun is our nearest star.,新增待审
+V0699,科普,SC-08,,Which star is nearest Earth?,Yes. The Sun is our nearest star.,新增待审
+V0700,科普,SC-08,,Is the Sun one of those stars?,Yes. The Sun is our nearest star.,新增待审
+V0701,科普,SC-08,,"The Sun is a star, right?",Yes. The Sun is our nearest star.,新增待审
+V0702,科普,SC-08,,Does the Sun count as a star?,Yes. The Sun is our nearest star.,新增待审
+V0703,科普,SC-08,,Which is our nearest star?,Yes. The Sun is our nearest star.,新增待审
+V0704,科普,SC-08,,Is the Sun actually a star?,Yes. The Sun is our nearest star.,新增待审
+V0705,科普,SC-08,,Is there a star close to us?,Yes. The Sun is our nearest star.,新增待审
+V0706,科普,SC-08,,Is the Sun a star like the others?,Yes. The Sun is our nearest star.,新增待审
+V0707,科普,SC-08,,Which star is closest to us?,Yes. The Sun is our nearest star.,新增待审
+V0708,科普,SC-08,,Is our Sun really a star?,Yes. The Sun is our nearest star.,新增待审
+V0709,科普,SC-08,,Is the Sun also a star?,Yes. The Sun is our nearest star.,新增待审
+V0710,科普,SC-08,,What is the closest star to Earth?,Yes. The Sun is our nearest star.,新增待审
+V0711,科普,SC-08,,Is the Sun really a star?,Yes. The Sun is our nearest star.,新增待审
+V0712,科普,SC-08,,Is the Sun one of the stars?,Yes. The Sun is our nearest star.,新增待审
+V0713,科普,SC-09,,Why does the Moon shine?,The Moon reflects sunlight. That's the light you see.,原型已有说法
+V0714,科普,SC-09,,How does the Moon light up?,The Moon reflects sunlight. That's the light you see.,原型已有说法
+V0715,科普,SC-09,,Does the Moon make its own light?,The Moon reflects sunlight. That's the light you see.,原型已有说法
+V0716,科普,SC-09,,Does sunlight light up the Moon?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0717,科普,SC-09,,Where does the light on the Moon come from?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0718,科普,SC-09,,What makes the Moon bright at night?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0719,科普,SC-09,,Does the Moon glow by itself?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0720,科普,SC-09,,Does sunlight make the Moon shine?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0721,科普,SC-09,,Why does the Moon look bright?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0722,科普,SC-09,,How does the Moon shine at night?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0723,科普,SC-09,,Where does the Moon get its light?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0724,科普,SC-09,,Why does the Moon glow?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0725,科普,SC-09,,What makes the Moon light up?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0726,科普,SC-09,,What makes the Moon shine?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0727,科普,SC-09,,What makes the Moon look bright?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0728,科普,SC-09,,How does the Moon get light?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0729,科普,SC-09,,Where does the Moon get its shine?,The Moon reflects sunlight. That's the light you see.,新增待审
+V0730,科普,SC-10,,What makes a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,原型已有说法
+V0731,科普,SC-10,,How do shadows form?,A shadow forms when something blocks light. The area behind it looks darker.,原型已有说法
+V0732,科普,SC-10,,Where do shadows come from?,A shadow forms when something blocks light. The area behind it looks darker.,原型已有说法
+V0733,科普,SC-10,,What happens to the light when there's a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0734,科普,SC-10,,Why is there a shadow behind me?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0735,科普,SC-10,,Why can I see my shadow on the ground?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0736,科普,SC-10,,Why do people make shadows?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0737,科普,SC-10,,How do we get a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0738,科普,SC-10,,What makes the shape of a shadow appear?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0739,科普,SC-10,,Why is it dark in a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0740,科普,SC-10,,What causes shadows?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0741,科普,SC-10,,Why do objects make shadows?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0742,科普,SC-10,,How does my shadow form?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0743,科普,SC-10,,How do we make a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0744,科普,SC-10,,Where does my shadow come from?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0745,科普,SC-10,,What causes a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0746,科普,SC-10,,How does a shadow form?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0747,科普,SC-10,,Where does a shadow come from?,A shadow forms when something blocks light. The area behind it looks darker.,新增待审
+V0748,科普,SC-11,,Why does ice float?,"Ice takes up more room than the same amount of liquid water, so it floats.",原型已有说法
+V0749,科普,SC-11,,Why does ice float in water?,"Ice takes up more room than the same amount of liquid water, so it floats.",原型已有说法
+V0750,科普,SC-11,,Why doesn't ice sink?,"Ice takes up more room than the same amount of liquid water, so it floats.",原型已有说法
+V0751,科普,SC-11,,Does ice float because it takes up more room?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0752,科普,SC-11,,What makes ice stay on top?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0753,科普,SC-11,,How can ice float in my drink?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0754,科普,SC-11,,How come ice doesn't sink?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0755,科普,SC-11,,Why do I see ice on top of my water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0756,科普,SC-11,,Why does ice stay at the top of water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0757,科普,SC-11,,Why do big pieces of ice float?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0758,科普,SC-11,,How does ice float in a glass?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0759,科普,SC-11,,How can ice float on water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0760,科普,SC-11,,Why do ice cubes float?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0761,科普,SC-11,,Why don't ice cubes sink?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0762,科普,SC-11,,Why is ice floating in my water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0763,科普,SC-11,,How can ice float in a glass?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0764,科普,SC-11,,How does ice float in my drink?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0765,科普,SC-11,,Why does ice stay on top of water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0766,科普,SC-11,,How does ice float on water?,"Ice takes up more room than the same amount of liquid water, so it floats.",新增待审
+V0767,科普,SC-12,,How do magnets work?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",原型已有说法
+V0768,科普,SC-12,,What does a magnet stick to?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",原型已有说法
+V0769,科普,SC-12,,Why do magnets stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",原型已有说法
+V0770,科普,SC-12,,How can a magnet pull on something?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0771,科普,SC-12,,Can magnets push apart?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0772,科普,SC-12,,Why can two magnets push each other?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0773,科普,SC-12,,What does a magnet do to another magnet?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0774,科普,SC-12,,Can magnets pull together?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0775,科普,SC-12,,Can a magnet stick to metal?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0776,科普,SC-12,,Why does a magnet pull on metal?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0777,科普,SC-12,,What can magnets pull on?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0778,科普,SC-12,,Why do magnets pull some things?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0779,科普,SC-12,,Tell me how magnets work.,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0780,科普,SC-12,,What does a magnet do to iron?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0781,科普,SC-12,,Why can two magnets stick together?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0782,科普,SC-12,,What makes a magnet stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0783,科普,SC-12,,What can magnets stick to?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0784,科普,SC-12,,Why does a magnet stick to iron?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0785,科普,SC-12,,What helps a magnet stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",新增待审
+V0786,科普,SC-13,,What is an echo?,An echo is a sound that bounces back from a surface.,原型已有说法
+V0787,科普,SC-13,,Why does my voice echo?,An echo is a sound that bounces back from a surface.,原型已有说法
+V0788,科普,SC-13,,What makes an echo?,An echo is a sound that bounces back from a surface.,原型已有说法
+V0789,科普,SC-13,,What's the sound called when it comes back?,An echo is a sound that bounces back from a surface.,新增待审
+V0790,科普,SC-13,,How can a sound come back as an echo?,An echo is a sound that bounces back from a surface.,新增待审
+V0791,科普,SC-13,,Why do I hear a sound twice?,An echo is a sound that bounces back from a surface.,新增待审
+V0792,科普,SC-13,,Why does sound bounce back sometimes?,An echo is a sound that bounces back from a surface.,新增待审
+V0793,科普,SC-13,,Why did my clap come back?,An echo is a sound that bounces back from a surface.,新增待审
+V0794,科普,SC-13,,How does a sound echo happen?,An echo is a sound that bounces back from a surface.,新增待审
+V0795,科普,SC-13,,What is happening when I hear an echo?,An echo is a sound that bounces back from a surface.,新增待审
+V0796,科普,SC-13,,Where does my echo come from?,An echo is a sound that bounces back from a surface.,新增待审
+V0797,科普,SC-13,,Tell me what an echo is.,An echo is a sound that bounces back from a surface.,新增待审
+V0798,科普,SC-13,,How can my voice come back to me?,An echo is a sound that bounces back from a surface.,新增待审
+V0799,科普,SC-13,,What does echo mean?,An echo is a sound that bounces back from a surface.,新增待审
+V0800,科普,SC-13,,What causes echoes?,An echo is a sound that bounces back from a surface.,新增待审
+V0801,科普,SC-13,,Why did my clap echo?,An echo is a sound that bounces back from a surface.,新增待审
+V0802,科普,SC-13,,Why do I hear my voice twice?,An echo is a sound that bounces back from a surface.,新增待审
+V0803,科普,SC-13,,What causes an echo?,An echo is a sound that bounces back from a surface.,新增待审
+V0804,科普,SC-13,,How does an echo happen?,An echo is a sound that bounces back from a surface.,新增待审
+V0805,科普,SC-14,,How do plants grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,原型已有说法
+V0806,科普,SC-14,,What do plants need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,原型已有说法
+V0807,科普,SC-14,,How does a seed grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,原型已有说法
+V0808,科普,SC-14,,How can a seed turn into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0809,科普,SC-14,,What makes seeds sprout?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0810,科普,SC-14,,How does a little plant grow into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0811,科普,SC-14,,What happens when a seed starts to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0812,科普,SC-14,,What helps a plant grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0813,科普,SC-14,,What does a little plant need?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0814,科普,SC-14,,Tell me how plants grow.,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0815,科普,SC-14,,What does a seed need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0816,科普,SC-14,,What makes plants grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0817,科普,SC-14,,How does a seed get started?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0818,科普,SC-14,,How does a little plant grow bigger?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0819,科普,SC-14,,How do plants start growing?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0820,科普,SC-14,,What helps a seed sprout?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0821,科普,SC-14,,How does a seed grow into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0822,科普,SC-14,,What does a young plant need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0823,科普,SC-14,,How does a seed grow bigger?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0824,科普,SC-14,,How does a little plant grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,新增待审
+V0825,科普,SC-15,,Why do bees visit flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,原型已有说法
+V0826,科普,SC-15,,Why do bees like flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,原型已有说法
+V0827,科普,SC-15,,What do bees get from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,原型已有说法
+V0828,科普,SC-15,,Are bees looking for food in flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0829,科普,SC-15,,Why do bees collect nectar?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0830,科普,SC-15,,Why does a bee go from flower to flower?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0831,科普,SC-15,,Why are bees around flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0832,科普,SC-15,,Do bees visit flowers to find food?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0833,科普,SC-15,,What are bees doing in flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0834,科普,SC-15,,Why do bees look for nectar?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0835,科普,SC-15,,Why do bees land on flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0836,科普,SC-15,,What do bees look for from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0837,科普,SC-15,,What does a bee eat from a flower?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0838,科普,SC-15,,Why do bees go to flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0839,科普,SC-15,,Why do bees fly to flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0840,科普,SC-15,,What do bees want from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0841,科普,SC-15,,What do bees take from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0842,科普,SC-15,,Why are bees on flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,新增待审
+V0843,科普,SC-16,,How do fish breathe?,Most fish use gills to take oxygen from the water.,原型已有说法
+V0844,科普,SC-16,,How can fish breathe underwater?,Most fish use gills to take oxygen from the water.,原型已有说法
+V0845,科普,SC-16,,Do fish breathe in water?,Most fish use gills to take oxygen from the water.,原型已有说法
+V0846,科普,SC-16,,What are gills for on fish?,Most fish use gills to take oxygen from the water.,新增待审
+V0847,科普,SC-16,,Where do fish get oxygen?,Most fish use gills to take oxygen from the water.,新增待审
+V0848,科普,SC-16,,Why can a fish stay underwater to breathe?,Most fish use gills to take oxygen from the water.,新增待审
+V0849,科普,SC-16,,What helps a fish to breathe in water?,Most fish use gills to take oxygen from the water.,新增待审
+V0850,科普,SC-16,,Do fish need oxygen in water?,Most fish use gills to take oxygen from the water.,新增待审
+V0851,科普,SC-16,,What do fish use to breathe?,Most fish use gills to take oxygen from the water.,新增待审
+V0852,科普,SC-16,,How do gills help a fish breathe?,Most fish use gills to take oxygen from the water.,新增待审
+V0853,科普,SC-16,,Can a fish breathe while it's underwater?,Most fish use gills to take oxygen from the water.,新增待审
+V0854,科普,SC-16,,How can fish get oxygen?,Most fish use gills to take oxygen from the water.,新增待审
+V0855,科普,SC-16,,What lets fish breathe underwater?,Most fish use gills to take oxygen from the water.,新增待审
+V0856,科普,SC-16,,How can fish breathe in water?,Most fish use gills to take oxygen from the water.,新增待审
+V0857,科普,SC-16,,What lets fish breathe in water?,Most fish use gills to take oxygen from the water.,新增待审
+V0858,科普,SC-16,,What allows a fish to breathe in water?,Most fish use gills to take oxygen from the water.,新增待审
+V0859,科普,SC-16,,How can fish breathe under water?,Most fish use gills to take oxygen from the water.,新增待审
+V0860,科普,SC-17,,Why do we sweat?,"When sweat dries on your skin, it helps cool your body.",原型已有说法
+V0861,科普,SC-17,,Why am I sweaty after running?,"When sweat dries on your skin, it helps cool your body.",原型已有说法
+V0862,科普,SC-17,,What is sweat for?,"When sweat dries on your skin, it helps cool your body.",原型已有说法
+V0863,科普,SC-17,,How can sweating help my body?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0864,科普,SC-17,,What's the point of sweating?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0865,科普,SC-17,,How does sweat keep us cool?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0866,科普,SC-17,,Why do people sweat when it's hot?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0867,科普,SC-17,,What happens when sweat dries?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0868,科普,SC-17,,Why does my body get sweaty?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0869,科普,SC-17,,What causes us sweat?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0870,科普,SC-17,,Why do we get sweaty when we move?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0871,科普,SC-17,,How does sweat cool me down?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0872,科普,SC-17,,Why do I sweat when I play?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0873,科普,SC-17,,Why am I getting sweaty after exercise?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0874,科普,SC-17,,What does sweat do for me?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0875,科普,SC-17,,Why do I sweat when I get hot?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0876,科普,SC-17,,How does sweat cool us?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0877,科普,SC-17,,Why am I sweating after exercise?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0878,科普,SC-17,,Why do I sweat when I run?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0879,科普,SC-17,,What makes us sweat?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0880,科普,SC-17,,Why does my body sweat?,"When sweat dries on your skin, it helps cool your body.",新增待审
+V0881,节日,CH-01.1,CH-01,Is it the same every year?,December 25 is the usual date. Some churches celebrate Christmas in January.,原型已有说法
+V0882,节日,CH-01.1,CH-01,Is it always that day?,December 25 is the usual date. Some churches celebrate Christmas in January.,原型已有说法
+V0883,节日,CH-01.1,CH-01,Do some people celebrate it on a different day?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0884,节日,CH-01.1,CH-01,Can Christmas be in January?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0885,节日,CH-01.1,CH-01,Does that date ever change?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0886,节日,CH-01.1,CH-01,Do all churches celebrate on the same date?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0887,节日,CH-01.1,CH-01,Is Christmas on the same day each year?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0888,节日,CH-01.1,CH-01,Is that day the same for everyone?,December 25 is the usual date. Some churches celebrate Christmas in January.,新增待审
+V0889,节日,CH-02.1,CH-02,Do I have to celebrate?,You can follow your family's traditions or choose a way to spend the day together.,原型已有说法
+V0890,节日,CH-02.1,CH-02,Can I skip it?,You can follow your family's traditions or choose a way to spend the day together.,原型已有说法
+V0891,节日,CH-02.1,CH-02,Can we do something else that day?,You can follow your family's traditions or choose a way to spend the day together.,新增待审
+V0892,节日,CH-02.1,CH-02,What if my family doesn't celebrate Christmas?,You can follow your family's traditions or choose a way to spend the day together.,新增待审
+V0893,节日,CH-02.1,CH-02,Do I need to join in?,You can follow your family's traditions or choose a way to spend the day together.,新增待审
+V0894,节日,CH-02.1,CH-02,Do all families celebrate it?,You can follow your family's traditions or choose a way to spend the day together.,新增待审
+V0895,节日,CH-02.1,CH-02,Is it okay if we don't celebrate?,You can follow your family's traditions or choose a way to spend the day together.,新增待审
+V0896,节日,CH-04.1,CH-04,Why do they have lights?,The lights make the tree bright and festive. Some families use other decorations too.,原型已有说法
+V0897,节日,CH-04.1,CH-04,What are the lights for?,The lights make the tree bright and festive. Some families use other decorations too.,原型已有说法
+V0898,节日,CH-04.1,CH-04,Do all trees need lights?,The lights make the tree bright and festive. Some families use other decorations too.,新增待审
+V0899,节日,CH-04.1,CH-04,Why is the tree all lit up?,The lights make the tree bright and festive. Some families use other decorations too.,新增待审
+V0900,节日,CH-04.1,CH-04,Why put lights on it?,The lights make the tree bright and festive. Some families use other decorations too.,新增待审
+V0901,节日,CH-04.1,CH-04,Why do people add little lights?,The lights make the tree bright and festive. Some families use other decorations too.,新增待审
+V0902,节日,CH-04.1,CH-04,Why do they light it up?,The lights make the tree bright and festive. Some families use other decorations too.,新增待审
+V0903,节日,CH-05.1,CH-05,Can I make a card?,Yes. You can draw something and write a kind note inside.,原型已有说法
+V0904,节日,CH-05.1,CH-05,Would a card be okay?,Yes. You can draw something and write a kind note inside.,原型已有说法
+V0905,节日,CH-05.1,CH-05,Is a handmade card a good gift?,Yes. You can draw something and write a kind note inside.,新增待审
+V0906,节日,CH-05.1,CH-05,Could I draw a card for them?,Yes. You can draw something and write a kind note inside.,新增待审
+V0907,节日,CH-05.1,CH-05,Is a card enough?,Yes. You can draw something and write a kind note inside.,新增待审
+V0908,节日,CH-05.1,CH-05,Can my gift just be a card?,Yes. You can draw something and write a kind note inside.,新增待审
+V0909,节日,CH-05.1,CH-05,Could I make a card instead?,Yes. You can draw something and write a kind note inside.,新增待审
+V0910,节日,HW-02.1,HW-02,Can I stay home?,"You can stay home and make paper pumpkins, read a story, or play a game.",原型已有说法
+V0911,节日,HW-02.1,HW-02,What can I do at home?,"You can stay home and make paper pumpkins, read a story, or play a game.",原型已有说法
+V0912,节日,HW-02.1,HW-02,Can we have fun without going out?,"You can stay home and make paper pumpkins, read a story, or play a game.",新增待审
+V0913,节日,HW-02.1,HW-02,Could we celebrate at home?,"You can stay home and make paper pumpkins, read a story, or play a game.",新增待审
+V0914,节日,HW-02.1,HW-02,Do I have to go out?,"You can stay home and make paper pumpkins, read a story, or play a game.",新增待审
+V0915,节日,HW-02.1,HW-02,Is staying home okay?,"You can stay home and make paper pumpkins, read a story, or play a game.",新增待审
+V0916,节日,HW-02.1,HW-02,What's something fun to do at home?,"You can stay home and make paper pumpkins, read a story, or play a game.",新增待审
+V0917,节日,HW-03.1,HW-03,Can I use old clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",原型已有说法
+V0918,节日,HW-03.1,HW-03,Can I wear clothes I already have?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",原型已有说法
+V0919,节日,HW-03.1,HW-03,Do I need to buy a costume?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",新增待审
+V0920,节日,HW-03.1,HW-03,Do my clothes have to be new?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",新增待审
+V0921,节日,HW-03.1,HW-03,What if I only have regular clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",新增待审
+V0922,节日,HW-03.1,HW-03,Would my old clothes work?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",新增待审
+V0923,节日,HW-03.1,HW-03,Can I make it from my own clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",新增待审
+V0924,节日,HW-04.1,HW-04,What do I say after?,"You can say, “Thank you!” before you go.",原型已有说法
+V0925,节日,HW-04.1,HW-04,How do I thank them?,"You can say, “Thank you!” before you go.",原型已有说法
+V0926,节日,HW-04.1,HW-04,What should I say to the person who gave me candy?,"You can say, “Thank you!” before you go.",新增待审
+V0927,节日,HW-04.1,HW-04,Should I say thank you?,"You can say, “Thank you!” before you go.",新增待审
+V0928,节日,HW-04.1,HW-04,How do I thank someone for candy?,"You can say, “Thank you!” before you go.",新增待审
+V0929,节日,HW-04.1,HW-04,How can I thank them for the treat?,"You can say, “Thank you!” before you go.",新增待审
+V0930,节日,HW-04.1,HW-04,What should I say after I get a treat?,"You can say, “Thank you!” before you go.",新增待审
+V0931,情绪,EM-01.1,EM-01,Can I stay quiet?,You can be quiet for a while. I'll be here when you're ready.,原型已有说法
+V0932,情绪,EM-01.1,EM-01,Do I have to talk?,You can be quiet for a while. I'll be here when you're ready.,原型已有说法
+V0933,情绪,EM-01.1,EM-01,Is it okay not to say anything?,You can be quiet for a while. I'll be here when you're ready.,新增待审
+V0934,情绪,EM-01.1,EM-01,Could I talk later?,You can be quiet for a while. I'll be here when you're ready.,新增待审
+V0935,情绪,EM-01.1,EM-01,Can we be quiet for a while?,You can be quiet for a while. I'll be here when you're ready.,新增待审
+V0936,情绪,EM-01.1,EM-01,Can we just sit together?,You can be quiet for a while. I'll be here when you're ready.,新增待审
+V0937,情绪,EM-01.1,EM-01,Do I need to tell you now?,You can be quiet for a while. I'll be here when you're ready.,新增待审
+V0938,情绪,EM-02.1,EM-02,What if I'm still angry?,Give yourself time. You can take a break and talk when your body feels calmer.,原型已有说法
+V0939,情绪,EM-02.1,EM-02,What if I still feel mad?,Give yourself time. You can take a break and talk when your body feels calmer.,原型已有说法
+V0940,情绪,EM-02.1,EM-02,What do I do if I can't calm down yet?,Give yourself time. You can take a break and talk when your body feels calmer.,新增待审
+V0941,情绪,EM-02.1,EM-02,I'm still mad. What can I do?,Give yourself time. You can take a break and talk when your body feels calmer.,新增待审
+V0942,情绪,EM-02.1,EM-02,Can I talk when I'm less mad?,Give yourself time. You can take a break and talk when your body feels calmer.,新增待审
+V0943,情绪,EM-02.1,EM-02,What if I need time to cool down?,Give yourself time. You can take a break and talk when your body feels calmer.,新增待审
+V0944,情绪,EM-02.1,EM-02,I'm still angry. Can I take a break?,Give yourself time. You can take a break and talk when your body feels calmer.,新增待审
+V0945,情绪,EM-04.1,EM-04,How do I get ready?,Pick one small thing you can do now. We can think of the next step after that.,原型已有说法
+V0946,情绪,EM-04.1,EM-04,What can I do first?,Pick one small thing you can do now. We can think of the next step after that.,原型已有说法
+V0947,情绪,EM-04.1,EM-04,What's one thing I can do now?,Pick one small thing you can do now. We can think of the next step after that.,新增待审
+V0948,情绪,EM-04.1,EM-04,Where do I start?,Pick one small thing you can do now. We can think of the next step after that.,新增待审
+V0949,情绪,EM-04.1,EM-04,How can I take the first step?,Pick one small thing you can do now. We can think of the next step after that.,新增待审
+V0950,情绪,EM-04.1,EM-04,What should I try first?,Pick one small thing you can do now. We can think of the next step after that.,新增待审
+V0951,情绪,EM-04.1,EM-04,How can I start getting ready?,Pick one small thing you can do now. We can think of the next step after that.,新增待审
+V0952,情绪,EM-07.1,EM-07,What if they say no?,That might hurt. You can ask someone else to play or do something you enjoy.,原型已有说法
+V0953,情绪,EM-07.1,EM-07,What if they won't let me play?,That might hurt. You can ask someone else to play or do something you enjoy.,原型已有说法
+V0954,情绪,EM-07.1,EM-07,What do I do if I still can't join?,That might hurt. You can ask someone else to play or do something you enjoy.,新增待审
+V0955,情绪,EM-07.1,EM-07,What if the game is full?,That might hurt. You can ask someone else to play or do something you enjoy.,新增待审
+V0956,情绪,EM-07.1,EM-07,What if they don't want me to join?,That might hurt. You can ask someone else to play or do something you enjoy.,新增待审
+V0957,情绪,EM-07.1,EM-07,What if they say I can't play?,That might hurt. You can ask someone else to play or do something you enjoy.,新增待审
+V0958,情绪,EM-07.1,EM-07,What if they won't include me?,That might hurt. You can ask someone else to play or do something you enjoy.,新增待审
+V0959,情绪,EM-09.1,EM-09,Can I try again?,Yes. Try one small change and see how it goes.,原型已有说法
+V0960,情绪,EM-09.1,EM-09,Should I start over?,Yes. Try one small change and see how it goes.,原型已有说法
+V0961,情绪,EM-09.1,EM-09,Is it okay to try one more time?,Yes. Try one small change and see how it goes.,新增待审
+V0962,情绪,EM-09.1,EM-09,Can I make a little change and try?,Yes. Try one small change and see how it goes.,新增待审
+V0963,情绪,EM-09.1,EM-09,Can I take another shot at it?,Yes. Try one small change and see how it goes.,新增待审
+V0964,情绪,EM-09.1,EM-09,Should I give it another go?,Yes. Try one small change and see how it goes.,新增待审
+V0965,情绪,EM-09.1,EM-09,What if I want to try again?,Yes. Try one small change and see how it goes.,新增待审
+V0966,科普,SC-01.1,SC-01,Where does it go?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",原型已有说法
+V0967,科普,SC-01.1,SC-01,Where does the water go?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",原型已有说法
+V0968,科普,SC-01.1,SC-01,What happens to it when it hits the ground?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",新增待审
+V0969,科普,SC-01.1,SC-01,Does it all go into the ground?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",新增待审
+V0970,科普,SC-01.1,SC-01,Where does rain go after it falls?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",新增待审
+V0971,科普,SC-01.1,SC-01,What happens after the rain lands?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",新增待审
+V0972,科普,SC-01.1,SC-01,Where does rainwater end up?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",新增待审
+V0973,科普,SC-05.1,SC-05,Why do I see it first?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",原型已有说法
+V0974,科普,SC-05.1,SC-05,Why do I see the flash first?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",原型已有说法
+V0975,科普,SC-05.1,SC-05,Why does the lightning come before the thunder?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",新增待审
+V0976,科普,SC-05.1,SC-05,Why does the sound take longer?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",新增待审
+V0977,科普,SC-05.1,SC-05,Why don't I see and hear them together?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",新增待审
+V0978,科普,SC-05.1,SC-05,Why do I hear thunder later?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",新增待审
+V0979,科普,SC-05.1,SC-05,Why is the flash faster?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",新增待审
+V0980,科普,SC-08.1,SC-08,Why does it look so big?,The Sun looks big because it's much closer to Earth than other stars.,原型已有说法
+V0981,科普,SC-08.1,SC-08,Why does it look bigger?,The Sun looks big because it's much closer to Earth than other stars.,原型已有说法
+V0982,科普,SC-08.1,SC-08,Does it look big because it's near us?,The Sun looks big because it's much closer to Earth than other stars.,新增待审
+V0983,科普,SC-08.1,SC-08,What makes it look bigger than other stars?,The Sun looks big because it's much closer to Earth than other stars.,新增待审
+V0984,科普,SC-08.1,SC-08,How come it looks huge?,The Sun looks big because it's much closer to Earth than other stars.,新增待审
+V0985,科普,SC-08.1,SC-08,Why doesn't it look like a little dot?,The Sun looks big because it's much closer to Earth than other stars.,新增待审
+V0986,科普,SC-08.1,SC-08,Why does the Sun look bigger than the other stars?,The Sun looks big because it's much closer to Earth than other stars.,新增待审
+V0987,科普,SC-09.1,SC-09,Why does it change shape?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",原型已有说法
+V0988,科普,SC-09.1,SC-09,Why does it look different?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",原型已有说法
+V0989,科普,SC-09.1,SC-09,Why is the Moon sometimes a crescent?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",新增待审
+V0990,科普,SC-09.1,SC-09,Why do I only see part of the Moon?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",新增待审
+V0991,科普,SC-09.1,SC-09,Why doesn't the Moon look round every night?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",新增待审
+V0992,科普,SC-09.1,SC-09,Why do we see different bits lit up?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",新增待审
+V0993,科普,SC-09.1,SC-09,Why is it a different shape tonight?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",新增待审
+V0994,科普,SC-14.1,SC-14,Why does it need light?,"Plants use light to make sugar, which gives them energy to grow.",原型已有说法
+V0995,科普,SC-14.1,SC-14,What is the light for?,"Plants use light to make sugar, which gives them energy to grow.",原型已有说法
+V0996,科普,SC-14.1,SC-14,How does light help it grow?,"Plants use light to make sugar, which gives them energy to grow.",新增待审
+V0997,科普,SC-14.1,SC-14,Does a plant use light to make food?,"Plants use light to make sugar, which gives them energy to grow.",新增待审
+V0998,科普,SC-14.1,SC-14,What does it do with light?,"Plants use light to make sugar, which gives them energy to grow.",新增待审
+V0999,科普,SC-14.1,SC-14,Why do plants need sunlight?,"Plants use light to make sugar, which gives them energy to grow.",新增待审
+V1000,科普,SC-14.1,SC-14,Why do we put it near light?,"Plants use light to make sugar, which gives them energy to grow.",新增待审

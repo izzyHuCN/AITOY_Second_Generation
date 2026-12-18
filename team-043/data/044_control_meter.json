@@ -1,0 +1,13 @@
+{
+  "historical": 1184,
+  "truncated_to_10s": 71,
+  "synthetic": 40,
+  "disagreements": 0,
+  "host_state_bytes": 2040,
+  "max_rms_delta": 8.378719940083101e-10,
+  "host_us_median_old_push_finish": [
+    201.4,
+    118.4,
+    7.7
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "unclear": "I may have missed a word. Could you say that again?",
+  "ambiguous": "I want to get it right. Could you tell me a little more?",
+  "out_of_scope": "I am not sure about that yet. Want to ask me something else?",
+  "repeat_unclear": "Can you try saying it in a few words?",
+  "silence": null
+}

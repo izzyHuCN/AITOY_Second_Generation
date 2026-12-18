@@ -1,0 +1,5 @@
+turn,prompt,outcome,winner,hit,offered,played,original,route,frames,kept_ms,capture_ms,stop_ms,acoustic_ms,decode_ms,first_pcm_ms,margin,spf
+1,Why is there wind?,played,Why is there wind?,1,1,1,0,1,149,1480.0,5999.827,926.7,552.093,168.886,252.099,0.444067717,-0.540504557
+2,How do people celebrate Christmas?,miss,How do people celebrate Christmas?,1,0,0,0,0,237,2360.0,5999.812,1438.153,897.765,287.968,,0.262099743,-0.825677439
+3,How do people celebrate Christmas?,played,How do people celebrate Christmas?,1,1,1,0,1,225,2240.0,5999.825,1369.605,845.921,277.298,263.092,0.3806777,-0.710956945
+4,Why is there wind?,played,Why is there wind?,1,1,1,1,1,133,1320.0,5999.812,836.992,491.304,148.375,250.095,0.820360422,-0.45465179
