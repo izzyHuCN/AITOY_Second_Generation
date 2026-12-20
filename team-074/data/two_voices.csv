@@ -1,0 +1,13 @@
+section,n,exact,top,base_right,base_wrong,candidate_right,candidate_wrong,right_gained,right_lost,wrong_gained,wrong_lost,old_call,new_call
+all_all,2000,1945,1991,1940,1,1952,3,14,2,2,0,11,38
+all_standalone,1760,1706,1751,1713,1,1721,3,10,2,2,0,9,30
+all_context,240,239,240,227,0,231,0,4,0,0,0,2,8
+all_short,116,116,116,115,0,115,0,0,0,0,0,0,1
+all_short_standalone,116,116,116,115,0,115,0,0,0,0,0,0,1
+all_mood,82,82,82,82,0,81,0,0,1,0,0,0,0
+all_negative_surface,58,58,58,49,0,51,0,2,0,0,0,1,4
+all_holiday,624,601,623,615,0,616,1,1,0,1,0,1,7
+all_life,670,660,666,648,0,651,0,5,2,0,0,4,10
+all_science,706,684,702,677,1,685,2,8,0,1,0,6,21
+all_slow,1000,979,997,990,1,990,1,0,0,0,0,0,3
+all_fast,1000,966,994,950,0,962,2,14,2,2,0,11,35

@@ -1,0 +1,17 @@
+who,kind,n,top,right,wrong,endpoint,median_frames
+four,original,800,731,593,4,0,239.0
+four,padded,800,724,583,5,539,243.0
+four,padded_gain,800,733,602,5,634,267.0
+four,padded_reduce,800,733,602,5,634,267.0
+four,quiet,800,570,369,9,201,601.0
+four,quiet_gain,800,723,578,6,646,241.0
+four,quiet_reduce,800,723,578,6,646,241.0
+four,noise,800,350,158,14,0,233.0
+four,noise_gain,800,339,148,10,650,245.0
+four,noise_reduce,800,512,286,5,654,236.0
+four,impact,800,561,388,8,541,383.0
+four,impact_gain,800,674,463,4,628,268.0
+four,impact_reduce,800,686,505,4,637,264.0
+four,reduced,800,31,3,2,0,371.0
+four,reduced_gain,800,34,3,3,385,601.0
+four,reduced_reduce,800,107,32,5,385,601.0

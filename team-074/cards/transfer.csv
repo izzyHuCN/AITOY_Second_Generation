@@ -1,0 +1,101 @@
+prompt,expected_group,kind
+When is Christmas?,CH-01,literal
+Can you remind me when Christmas is?,CH-01,paraphrase
+How do people celebrate Christmas?,CH-02,literal
+What's a fun way to celebrate Christmas?,CH-02,paraphrase
+Who is Santa?,CH-03,literal
+Could you tell me who Santa is?,CH-03,paraphrase
+Why do people have Christmas trees?,CH-04,literal
+Why put up a tree for Christmas?,CH-04,paraphrase
+What can I give for Christmas?,CH-05,literal
+"Hey, i need a Christmas present idea.",CH-05,paraphrase
+What can I say at Christmas?,CH-06,literal
+What should I say to someone on Christmas Day?,CH-06,paraphrase
+What is a Christmas carol?,CH-07,literal
+Tell me what a carol is.,CH-07,paraphrase
+When is Halloween?,HW-01,literal
+What day do we have Halloween on?,HW-01,paraphrase
+What do people do on Halloween?,HW-02,literal
+How do families enjoy Halloween together?,HW-02,paraphrase
+What can I wear for Halloween?,HW-03,literal
+Help me pick a Halloween outfit.,HW-03,paraphrase
+What is trick-or-treating?,HW-04,literal
+What do kids mean by trick or treat?,HW-04,paraphrase
+What is a jack-o'-lantern?,HW-05,literal
+What's that pumpkin with a face and a light?,HW-05,paraphrase
+What if Halloween is too scary?,HW-06,literal
+Halloween really frightens me.,HW-06,paraphrase
+I feel sad.,EM-01,literal
+I'm feeling kind of sad right now.,EM-01,paraphrase
+I'm angry.,EM-02,literal
+I'm getting really mad.,EM-02,paraphrase
+I'm scared.,EM-03,literal
+I'm feeling pretty scared.,EM-03,paraphrase
+I'm worried.,EM-04,literal
+I feel a little worried right now.,EM-04,paraphrase
+I feel lonely.,EM-05,literal
+I feel so lonely today.,EM-05,paraphrase
+I'm happy.,EM-06,literal
+I'm feeling really happy today.,EM-06,paraphrase
+They left me out.,EM-07,literal
+They wouldn't let me join their game.,EM-07,paraphrase
+I miss someone.,EM-08,literal
+I wish someone I miss was here.,EM-08,paraphrase
+I made a mistake.,EM-09,literal
+"Oops, I got something wrong.",EM-09,paraphrase
+How do I say sorry?,EM-10,literal
+Can you help me apologize?,EM-10,paraphrase
+How can I calm down?,EM-11,literal
+I need some help calming down.,EM-11,paraphrase
+I want to be alone.,EM-12,literal
+I'd like some time by myself.,EM-12,paraphrase
+Someone is bullying me.,EM-13,literal
+Someone keeps picking on me at school.,EM-13,paraphrase
+I had a bad dream.,EM-14,literal
+"Hey, i had a nightmare last night.",EM-14,paraphrase
+Why does it rain?,SC-01,literal
+How come we get rain?,SC-01,paraphrase
+What are clouds made of?,SC-02,literal
+What's inside those clouds up there?,SC-02,paraphrase
+How does snow form?,SC-03,literal
+How do we get snow from clouds?,SC-03,paraphrase
+What is wind?,SC-04,literal
+What makes the air move around?,SC-04,paraphrase
+What makes thunder?,SC-05,literal
+What makes that loud thunder sound?,SC-05,paraphrase
+Why is the sky blue?,SC-06,literal
+How come the sky looks blue to us?,SC-06,paraphrase
+Why does it get dark at night?,SC-07,literal
+How come it gets dark at night?,SC-07,paraphrase
+Is the Sun a star?,SC-08,literal
+Is our sun one of the stars?,SC-08,paraphrase
+Why does the Moon shine?,SC-09,literal
+What makes the moon look so bright?,SC-09,paraphrase
+What makes a shadow?,SC-10,literal
+How did my shadow get there?,SC-10,paraphrase
+Why does ice float?,SC-11,literal
+How come ice stays on top of water?,SC-11,paraphrase
+How do magnets work?,SC-12,literal
+Tell me how a magnet works.,SC-12,paraphrase
+What is an echo?,SC-13,literal
+Why can I hear my voice coming back?,SC-13,paraphrase
+How do plants grow?,SC-14,literal
+What helps a little plant grow?,SC-14,paraphrase
+Why do bees visit flowers?,SC-15,literal
+What brings bees to flowers?,SC-15,paraphrase
+How do fish breathe?,SC-16,literal
+How can a fish breathe under water?,SC-16,paraphrase
+Why do we sweat?,SC-17,literal
+"Hey, why do I sweat when I run?",SC-17,paraphrase
+I'm happy.,EM-06,mood
+I'm mad.,EM-02,mood
+I'm sad.,EM-01,mood
+I'm a little worried.,EM-04,mood
+I'm a little sad.,EM-01,mood
+I feel happy.,EM-06,mood
+I really don't feel happy.,,avoid
+I'm not mad at all.,,avoid
+I don't feel sad anymore.,,avoid
+I'm not scared of it.,,avoid
+My friend is really worried.,,avoid
+I don't feel very angry.,,avoid

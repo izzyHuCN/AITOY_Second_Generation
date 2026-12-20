@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-20",
+  "stage": "adult_engineering_trial",
+  "production_accepted": false,
+  "hardware": "ESP32-S3",
+  "firmware": "074.1",
+  "firmware_bytes": 795584,
+  "firmware_sha256": "bbf63e1dd88ac72e17fbc91b63a597a00d51cc94f09d7707bd34c1a826b7876d",
+  "bank_sha256": "0196fe682c217fe33ef567e405ce0a206926407a5a0bb15c98c85a770e577a01",
+  "acoustic": "K+R 144",
+  "weights_bytes": 682848,
+  "weights_shared": false,
+  "changed_acoustic_weights": false,
+  "changed_decision": true,
+  "scope": {
+    "questions": 1000,
+    "first": 880,
+    "followup": 120,
+    "groups": 61
+  },
+  "live": {
+    "players": 1,
+    "playbacks": 57,
+    "direct": 34,
+    "clarify": 23,
+    "accuracy": null,
+    "user_estimate": 0.5,
+    "latency_ms": {
+      "median": 2111,
+      "p95": 4961,
+      "metric": "last energy crossing to PCM ready, includes clarification"
+    },
+    "reused": 25,
+    "full_window": 9,
+    "review_calls": 16,
+    "review_direct": 6
+  },
+  "next": [
+    "frontend",
+    "acoustic transfer",
+    "semantic matching"
+  ],
+  "evidence": "RESULTS.md",
+  "review": "REVIEW.md"
+}

@@ -1,0 +1,4 @@
+tag,scope,n,exact,top,old_top,old_allowed,old_ok,old_err,new_allowed,new_ok,new_err,lost,new_context,wrong_changes
+all,all,1000,962,984,984,929,929,0,953,953,0,0,112,0
+trained,all,865,835,849,849,807,807,0,827,827,0,0,97,0
+not_trained,all,135,127,135,135,122,122,0,126,126,0,0,15,0
