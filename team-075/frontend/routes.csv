@@ -1,0 +1,8 @@
+kind,group,n,revised_right,revised_wrong,old_right,old_wrong,level_right,level_wrong,pair_right,pair_wrong
+original,all,800,600,3,593,4,620,3,619,5
+padded,all,800,607,5,583,5,609,4,604,6
+pause,all,200,128,0,118,0,128,0,128,0
+quiet,all,800,576,5,369,9,561,6,483,9
+noise,all,800,284,7,158,14,259,10,211,14
+impact,all,800,473,5,388,8,457,7,419,9
+reduced,all,800,63,4,3,2,62,4,5,3

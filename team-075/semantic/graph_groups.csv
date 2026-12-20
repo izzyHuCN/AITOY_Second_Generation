@@ -1,0 +1,62 @@
+intent,parent,topic,canonical,answer,cues
+CH-01,,holiday,When is Christmas?,Christmas Day is December 25.,christmas date day year fall know arrive
+CH-02,,holiday,How do people celebrate Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions.",christmas spend children together usually celebrate people
+CH-03,,holiday,Who is Santa?,He is a character in Christmas stories who brings gifts.,santa stories claus father character gifts brings
+CH-04,,holiday,Why do people have Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.,trees tree decorate christmas put people families
+CH-05,,holiday,What can I give for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.,present gift give christmas idea nice as
+CH-06,,holiday,What can I say at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”,greeting merry christmas write wish say someone
+CH-07,,holiday,What is a Christmas carol?,A Christmas carol is a song people sing at Christmas.,carol carols song sing songs christmas call
+HW-01,,holiday,When is Halloween?,Halloween is October 31.,halloween date year fall day arrive month
+HW-02,,holiday,What do people do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun.",halloween usually fun celebrate activities traditions way
+HW-03,,holiday,What can I wear for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.,costume dress wear halloween clothes choose comfortable
+HW-04,,holiday,What is trick-or-treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”,trick treating ask treats candy kids treat
+HW-05,,holiday,What is a jack-o'-lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.,pumpkin lantern jack o inside carved glowing
+HW-06,,holiday,What if Halloween is too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.,scary spooky halloween costumes decorations party scares
+EM-01,,life,I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?",sad feel today feeling cry crying having
+EM-02,,life,I'm angry.,"That sounds hard. Take a moment, then tell me what made you feel that way.",angry mad upset feel annoyed cross hard
+EM-03,,life,I'm scared.,I'm here with you. Want to tell me what scared you or find someone you trust?,scared afraid frightened now right somethings feel
+EM-04,,life,I'm worried.,Waiting can feel hard. What part are you worried about?,worried nervous worrying tomorrow stop anxious next
+EM-05,,life,I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?,lonely alone all here company feel wish
+EM-06,,life,I'm happy.,I'm glad to hear that. What made you feel that way?,happy excited glad smile good great happened
+EM-07,,life,They left me out.,"Being left out can hurt. You could try asking, “Can I play too?”",play left friends join didnt playing game
+EM-08,,life,I miss someone.,Missing someone shows they matter to you. Want to tell me something you like about them?,miss friend family were grandma here them
+EM-09,,life,I made a mistake.,Mistakes happen. We can think about one thing you could do next.,mistake messed wrong made figure hadnt mess
+EM-10,,life,How do I say sorry?,Say what you're sorry for. You can ask what would help make things better.,sorry apologize say apology hurt words feelings
+EM-11,,life,How can I calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time.",calm down calmer help settle calming worked
+EM-12,,life,I want to be alone.,"It's okay to ask for a little space. You can say, “I need some quiet time.”",space myself by time quiet want id
+EM-13,,life,Someone is bullying me.,That isn't okay. Tell a trusted grown-up who can help you.,bullying keeps names picking someone calling kid
+EM-14,,life,I had a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.,dream bad nightmare woke had last felt
+SC-01,,science,Why does it rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain.",rain clouds raindrops drop drops forms produce
+SC-02,,science,What are clouds made of?,"Clouds are made of tiny drops of water, tiny bits of ice, or both.",cloud clouds made inside water drops fills
+SC-03,,science,How does snow form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.,snowflakes snow form snowflake bits cold made
+SC-04,,science,What is wind?,Wind is moving air. Air moves when pressure changes from one place to another.,wind air move blow windy moving makes
+SC-05,,science,What makes thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder.",thunder lightning noise sound cause produces hear
+SC-06,,science,Why is the sky blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.,blue sky color daytime above during look
+SC-07,,science,Why does it get dark at night?,"Earth spins. When your side turns away from the Sun, it gets dark.",night dark darkness turn day days every
+SC-08,,science,Is the Sun a star?,Yes. The Sun is our nearest star.,star sun closest nearest which earth actually
+SC-09,,science,Why does the Moon shine?,The Moon reflects sunlight. That's the light you see.,moon shine bright light glow sunlight itself
+SC-10,,science,What makes a shadow?,A shadow forms when something blocks light. The area behind it looks darker.,shadow shadows appear behind objects theres form
+SC-11,,science,Why does ice float?,"Ice takes up more room than the same amount of liquid water, so it floats.",ice float top sink water cubes drink
+SC-12,,science,How do magnets work?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other.",magnets magnet stick pull iron metal push
+SC-13,,science,What is an echo?,An echo is a sound that bounces back from a surface.,echo back voice sound clap twice did
+SC-14,,science,How do plants grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.,grow seed plant plants sprout into growing
+SC-15,,science,Why do bees visit flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.,bees flowers bee flower nectar visit food
+SC-16,,science,How do fish breathe?,Most fish use gills to take oxygen from the water.,fish breathe underwater oxygen water gills lets
+SC-17,,science,Why do we sweat?,"When sweat dries on your skin, it helps cool your body.",sweat sweaty body sweating cool exercise hot
+CH-01.1,CH-01,holiday,Is it the same every year?,December 25 is the usual date. Some churches celebrate Christmas in January.,same churches ever january everyone day always
+CH-02.1,CH-02,holiday,Do I have to celebrate?,You can follow your family's traditions or choose a way to spend the day together.,else celebrate skip doesnt okay dont family
+CH-04.1,CH-04,holiday,Why do they have lights?,The lights make the tree bright and festive. Some families use other decorations too.,lights add all lit put tree trees
+CH-05.1,CH-05,holiday,Can I make a card?,Yes. You can draw something and write a kind note inside.,card draw enough handmade instead gift just
+HW-02.1,HW-02,holiday,Can I stay home?,"You can stay home and make paper pumpkins, read a story, or play a game.",home going staying fun out without okay
+HW-03.1,HW-03,holiday,Can I use old clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like.",clothes old already buy new only own
+HW-04.1,HW-04,holiday,What do I say after?,"You can say, “Thank you!” before you go.",thank gave treat candy person say them
+EM-01.1,EM-01,life,Can I stay quiet?,You can be quiet for a while. I'll be here when you're ready.,anything not quiet later talk while sit
+EM-02.1,EM-02,life,What if I'm still angry?,Give yourself time. You can take a break and talk when your body feels calmer.,still less yet mad break angry cool
+EM-04.1,EM-04,life,How do I get ready?,Pick one small thing you can do now. We can think of the next step after that.,ready first step thing start one take
+EM-07.1,EM-07,life,What if they say no?,That might hurt. You can ask someone else to play or do something you enjoy.,full no wont cant join include play
+EM-09.1,EM-09,life,Can I try again?,Yes. Try one small change and see how it goes.,try again another over shot change more
+SC-01.1,SC-01,science,Where does it go?,"Some soaks into the ground. Some flows into streams, and some goes back into the air.",go ground end falls hits lands rainwater
+SC-05.1,SC-05,science,Why do I see it first?,"Light reaches you faster than sound, so you see the flash before you hear the thunder.",flash faster longer see first hear before
+SC-08.1,SC-08,science,Why does it look so big?,The Sun looks big because it's much closer to Earth than other stars.,look than bigger big dot huge stars
+SC-09.1,SC-09,science,Why does it change shape?,"As the Moon goes around Earth, we see different amounts of its sunlit side.",different shape crescent part round tonight only
+SC-14.1,SC-14,science,Why does it need light?,"Plants use light to make sugar, which gives them energy to grow.",light near food sunlight plants need put

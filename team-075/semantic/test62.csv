@@ -1,0 +1,63 @@
+prompt,goal,parent,kind
+What date does Christmas fall on this year?,CH-01,,holiday
+How does your family spend Christmas Day?,CH-02,,holiday
+Who's that guy called Santa?,CH-03,,holiday
+What's the point of a Christmas tree?,CH-04,,holiday
+Could you suggest a Christmas present?,CH-05,,holiday
+How should I wish someone a happy Christmas?,CH-06,,holiday
+What do people mean by a Christmas carol?,CH-07,,holiday
+Which date is Halloween on?,HW-01,,holiday
+What do kids usually do at Halloween?,HW-02,,holiday
+Got a costume idea for Halloween?,HW-03,,holiday
+What do you actually do when you trick or treat?,HW-04,,holiday
+What do people call a jack o' lantern?,HW-05,,holiday
+Halloween feels a bit too spooky for me.,HW-06,,holiday
+I'm feeling blue today.,EM-01,,emotion
+I feel kind of angry right now.,EM-02,,emotion
+That really scared me.,EM-03,,emotion
+I've been feeling nervous lately.,EM-04,,emotion
+I get lonely sometimes.,EM-05,,emotion
+I'm in a really good mood today.,EM-06,,emotion
+Nobody let me join the game.,EM-07,,life
+I miss my best friend so much.,EM-08,,life
+I made a big mistake today.,EM-09,,life
+I want to tell my friend I'm sorry. What should I say?,EM-10,,life
+What can I do to calm myself down?,EM-11,,life
+Can I have some time to myself?,EM-12,,life
+Some kids keep bullying me.,EM-13,,life
+I just woke up from a scary dream.,EM-14,,life
+How do the drops of rain form?,SC-01,,science
+What's a fluffy cloud made out of?,SC-02,,science
+How does snow get made up there?,SC-03,,science
+What exactly is the wind?,SC-04,,science
+Where does that sound of thunder come from?,SC-05,,science
+Why does the sky look so blue in the daytime?,SC-06,,science
+Why is it dark when it's nighttime?,SC-07,,science
+Does the sun count as a star?,SC-08,,science
+Where does moonlight come from?,SC-09,,science
+Why do things have shadows?,SC-10,,science
+Why doesn't an ice cube sink in water?,SC-11,,science
+How come magnets pull things toward them?,SC-12,,science
+Can you explain what an echo is?,SC-13,,science
+What makes a plant grow big?,SC-14,,science
+What do the bees get from flowers?,SC-15,,science
+How does a fish get air in water?,SC-16,,science
+How come our bodies sweat?,SC-17,,science
+I'm not happy about that.,,,neg
+I don't think I'm angry.,,,neg
+I'm not a bit worried.,,,neg
+Don't tell me about Halloween.,,,neg
+My brother says he's lonely.,,,third
+My friend is happy for me.,,,third
+I am mad. No I mean sad.,EM-01,,repair
+I feel scared. Actually I'm excited.,EM-06,,repair
+I said wind but I meant rain. Why does it rain?,SC-01,,repair
+How about a song about rain?,,,other
+Is it going to snow tomorrow?,,,other
+It's my birthday today.,,,other
+Is that the same day every year?,CH-01.1,CH-01,context
+Do I have to talk about it?,EM-01.1,EM-01,context
+Can I try it one more time?,EM-09.1,EM-09,context
+Why does it need sunlight?,SC-14.1,SC-14,context
+Is that the same day every year?,,,expired
+Why does it need sunlight?,,,expired

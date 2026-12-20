@@ -1,0 +1,95 @@
+prompt,goal,parent,kind
+"Tell me the Christmas date again, please.",CH-01,,new
+What do families usually do for Christmas?,CH-02,,new
+Who's that Santa Claus guy?,CH-03,,new
+What's the point of decorating a Christmas tree?,CH-04,,new
+Do you have ideas for a homemade Christmas gift?,CH-05,,new
+What greeting could I use at Christmas?,CH-06,,new
+What's a carol supposed to be?,CH-07,,new
+Which month is Halloween in again?,HW-01,,new
+What are some fun Halloween traditions?,HW-02,,new
+I need ideas for a Halloween costume this year.,HW-03,,new
+What's trick or treating all about?,HW-04,,new
+Why are those pumpkins called jack o' lanterns?,HW-05,,new
+Halloween makes me feel scared sometimes.,HW-06,,new
+I just feel like crying today.,EM-01,,new
+I'm getting super frustrated.,EM-02,,new
+I'm a bit frightened right now.,EM-03,,new
+I'm a tiny bit anxious today.,EM-04,,new
+I don't have any friends here.,EM-05,,new
+I am in such a good mood.,EM-06,,new
+They didn't let me play soccer with them.,EM-07,,new
+I miss my grandma a lot.,EM-08,,new
+I messed up something important.,EM-09,,new
+How can I make an apology to my buddy?,EM-10,,new
+Can you help me relax for a bit?,EM-11,,new
+I would like some privacy please.,EM-12,,new
+There's a kid picking on me every day.,EM-13,,new
+I woke up after a horrible dream.,EM-14,,new
+Why do raindrops fall out of the sky?,SC-01,,new
+What's inside those fluffy clouds?,SC-02,,new
+How come snowflakes fall in winter?,SC-03,,new
+Why does a breeze happen?,SC-04,,new
+What causes that big boom after lightning?,SC-05,,new
+Why are clear skies blue?,SC-06,,new
+How does daytime turn into night?,SC-07,,new
+Is that bright sun really a star?,SC-08,,new
+What lights the moon up at night?,SC-09,,new
+How is my shadow formed?,SC-10,,new
+Why is ice floating in my drink?,SC-11,,new
+Why do magnets attract some things?,SC-12,,new
+Why does my voice bounce back in a cave?,SC-13,,new
+What does a seed need to sprout?,SC-14,,new
+How come bees keep landing on flowers?,SC-15,,new
+Why do people get sweaty playing sports?,SC-17,,new
+"I'm nervous. No, I'm actually angry.",EM-02,,repair
+"I'm so happy, wait, I mean I'm sad.",EM-01,,repair
+"I feel angry, no, happy!",EM-06,,repair
+"I'm sad, sorry, I'm worried.",EM-04,,repair
+"Not angry, just scared.",EM-03,,repair
+"I feel afraid, but I'm lonely.",EM-05,,repair
+"Why does it rain? I mean, where does snow come from?",SC-03,,repair
+"When's Christmas? Scratch that, when is Halloween?",HW-01,,repair
+I am not at all frightened.,,,negative
+I wouldn't say I'm happy.,,,negative
+I really don't feel sad right now.,,,negative
+I'm not that lonely.,,,negative
+I never said I was angry.,,,negative
+I'm neither nervous nor afraid.,,,negative
+"I feel mad, no, I'm not mad.",,,negative
+I don't want to be alone.,,,negative
+I'm not asking when Halloween is.,,,negative
+"I'm not worried, and I'm not scared either.",,,negative
+The boy next door is worried.,,,third
+My buddy is feeling very sad.,,,third
+My little sister says she is scared.,,,third
+My mom is so happy today.,,,third
+My friend needs space.,,,third
+My brother says I'm happy.,,,third
+What do fish like to eat?,,,distractor
+Can bees see colors?,,,distractor
+Where does Santa sleep?,,,distractor
+How do I bake Christmas cookies?,,,distractor
+Why does the sky turn red at sunset?,,,distractor
+How fast do clouds move?,,,distractor
+Will it rain at school tomorrow?,,,distractor
+I want a happy song.,,,distractor
+Tell me a scary story.,,,distractor
+Why does the moon follow my car?,,,distractor
+Can you tell me when my birthday is?,,,distractor
+What's the best way to make ice cubes?,,,distractor
+Is it always the same day every year?,CH-01.1,CH-01,follow
+Is it always the same day every year?,,,expired
+Is it always the same day every year?,,EM-08,wrongparent
+Can I wear an old shirt instead?,HW-03.1,HW-03,follow
+Can I wear an old shirt instead?,,,expired
+Can I wear an old shirt instead?,,EM-08,wrongparent
+Could I just stay silent for now?,EM-01.1,EM-01,follow
+Could I just stay silent for now?,,,expired
+Could I just stay silent for now?,,EM-08,wrongparent
+How come it changes shape?,SC-09.1,SC-09,follow
+How come it changes shape?,,,expired
+How come it changes shape?,,EM-08,wrongparent
+Why does it need sunlight to grow?,SC-14.1,SC-14,follow
+Why does it need sunlight to grow?,,,expired
+Why does it need sunlight to grow?,,EM-08,wrongparent

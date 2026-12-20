@@ -1,0 +1,21 @@
+{
+  "parent": "074.1",
+  "scope": "offline_control",
+  "hardware_changed": false,
+  "production_accepted": false,
+  "cloud_launched": false,
+  "steps_per_arm": 80,
+  "cpu_optimizer_steps": 640,
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "seeds": [
+    144,
+    145
+  ],
+  "text_card_count": 62,
+  "acoustic_bridge": "semantic/bridge.csv"
+}
