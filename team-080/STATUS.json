@@ -1,0 +1,164 @@
+{
+  "through": "080",
+  "phase_one_passed": false,
+  "reference": "074.1",
+  "installed_at_snapshot": "080.1",
+  "restored": false,
+  "model": "K+R 144 INT8",
+  "playback_077": {
+    "A01": {
+      "valid": 20,
+      "answers": {
+        "reject": 5,
+        "correct": 14,
+        "wrong": 1
+      },
+      "exact": 14,
+      "group": 15,
+      "correct_rejected": 1,
+      "trained": 17,
+      "all_ms": [
+        20,
+        2779.0,
+        3450
+      ]
+    },
+    "A02": {
+      "valid": 20,
+      "answers": {
+        "reject": 7,
+        "correct": 13,
+        "wrong": 0
+      },
+      "exact": 19,
+      "group": 19,
+      "correct_rejected": 6,
+      "trained": 16,
+      "all_ms": [
+        20,
+        2465.5,
+        4094
+      ]
+    },
+    "total": {
+      "valid": 40,
+      "answers": {
+        "reject": 12,
+        "correct": 27,
+        "wrong": 1
+      },
+      "exact": 33,
+      "group": 34,
+      "correct_rejected": 7,
+      "trained": 33,
+      "all_ms": [
+        40,
+        2576.0,
+        3879
+      ]
+    }
+  },
+  "diagnostic_078": {
+    "original": {
+      "n": 12,
+      "top": 9,
+      "correct": 6,
+      "wrong": 1,
+      "reject": 5
+    },
+    "front076_1": {
+      "n": 12,
+      "top": 10,
+      "correct": 7,
+      "wrong": 0,
+      "reject": 5
+    }
+  },
+  "diagnostic_079": {
+    "board": {
+      "n": 8,
+      "top": 4,
+      "results": {
+        "wrong": 2,
+        "ok": 4,
+        "reject": 2
+      },
+      "silent": 4,
+      "silent_active": 3,
+      "silent_wrong": 0,
+      "computed": 8,
+      "median_front": 227.56,
+      "median_infer": 1206.33,
+      "median_total": 1433.89
+    },
+    "gain": {
+      "n": 8,
+      "top": 4,
+      "results": {
+        "ok": 4,
+        "reject": 4
+      },
+      "silent": 4,
+      "silent_active": 3,
+      "silent_wrong": 0,
+      "computed": 8,
+      "median_front": 248.13,
+      "median_infer": 1588.83,
+      "median_total": 1836.95
+    },
+    "crop": {
+      "n": 8,
+      "top": 4,
+      "results": {
+        "wrong": 3,
+        "ok": 4,
+        "reject": 1
+      },
+      "silent": 4,
+      "silent_active": 3,
+      "silent_wrong": 0,
+      "computed": 8,
+      "median_front": 176.32,
+      "median_infer": 774.94,
+      "median_total": 942.11
+    },
+    "denoise": {
+      "n": 8,
+      "top": 5,
+      "results": {
+        "reject": 2,
+        "ok": 4,
+        "wrong": 2
+      },
+      "silent": 4,
+      "silent_active": 3,
+      "silent_wrong": 0,
+      "computed": 8,
+      "median_front": 554.73,
+      "median_infer": 1254.65,
+      "median_total": 1880.25
+    },
+    "pc": {
+      "n": 8,
+      "top": 8,
+      "results": {
+        "reject": 5,
+        "ok": 3
+      },
+      "silent": 4,
+      "silent_active": 2,
+      "silent_wrong": 0,
+      "computed": 0,
+      "median_front": null,
+      "median_infer": null,
+      "median_total": null
+    }
+  },
+  "trial_080": {
+    "captures": 0,
+    "new_live_score": null,
+    "candidate": "080.2",
+    "candidate_flashed": false
+  },
+  "next": "Compare RX start and settling under identical window lengths before changing thresholds."
+}

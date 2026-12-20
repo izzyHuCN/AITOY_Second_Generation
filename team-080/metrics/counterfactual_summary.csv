@@ -1,0 +1,6 @@
+kind,n,pulsegood,pulseerr,pulsetop,pulseframes,cleargood,clearerr,cleartop,clearframes,end_changed,lost,newerr
+bare,141,101,1,127,49905,104,2,127,37489,0,5,1
+hum,141,101,0,123,50995,102,0,126,35901,0,5,0
+quiet,141,44,3,76,56915,47,1,76,54834,0,4,0
+rawclip,140,103,2,120,56098,110,1,126,37160,0,2,0
+all,563,349,6,446,213913,363,4,455,165384,0,16,1

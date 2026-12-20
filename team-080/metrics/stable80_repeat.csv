@@ -1,0 +1,12 @@
+kind,n,skip
+quiet_room,100,100
+unsteady,100,0
+brief,100,0
+long,100,0
+early_word,100,0
+near_clip,100,0
+raw,703,0
+click,703,0
+soft,703,0
+very_soft,703,1
+late,703,0
