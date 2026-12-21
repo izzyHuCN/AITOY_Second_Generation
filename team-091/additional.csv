@@ -1,0 +1,316 @@
+﻿id,question,answer,intent,domain,scene,root,keyword
+E0910001,Are you happy for me?,I'm cheering for you! What was the best part?,开心与回应 / Are you happy for me?,生活与情绪,开心与回应,happy,happy
+E0910002,I can't stop smiling!,That sounds like a good moment to draw.,开心与回应 / I can't stop smiling!,生活与情绪,开心与回应,happy,smiling
+E0910004,Can we clap without making noise?,Raise both hands and wiggle your fingers.,开心与回应 / Can we clap without making noise?,生活与情绪,开心与回应,happy,clap
+E0910005,I practiced this just to show you.,That took dedication. Tell me about the trickiest part.,开心与回应 / I practiced this just to show you.,生活与情绪,开心与回应,happy,show
+E0910006,I laughed and nobody knew why.,You could let them in on the funny thought.,开心与回应 / I laughed and nobody knew why.,生活与情绪,开心与回应,happy,laughed
+E0910007,Do good days have to end?,A new day can bring back something you loved today.,开心与回应 / Do good days have to end?,生活与情绪,开心与回应,happy,good
+E0910008,Everyone says I just got lucky.,What part did you work hard on? That counts too.,开心与回应 / Everyone says I just got lucky.,生活与情绪,开心与回应,happy,lucky
+E0910009,I'm happy school is over.,What would you like to do with your free time?,开心与回应 / I'm happy school is over.,生活与情绪,开心与回应,happy,happy
+E0910011,Are you mad at me?,No. We can talk about whatever is on your mind.,生气与修复 / Are you mad at me?,生活与情绪,生气与修复,mad,mad
+E0910012,I yelled at my teddy bear.,Try again gently. What did you want Teddy to hear?,生气与修复 / I yelled at my teddy bear.,生活与情绪,生气与修复,mad,yelled
+E0910013,It's not fair!,What rule would you like everyone to follow?,生气与修复 / It's not fair!,生活与情绪,生气与修复,mad,fair
+E0910015,I'm mad at you.,Tell me what bothered you. I'll listen.,生气与修复 / I'm mad at you.,生活与情绪,生气与修复,mad,mad
+E0910016,I won but I'm still upset.,Winning doesn't fix everything. What part felt bad?,生气与修复 / I won but I'm still upset.,生活与情绪,生气与修复,mad,won
+E0910017,We all got punished for one person's mistake.,That sounds frustrating. Ask the teacher about it after class.,生气与修复 / We all got punished for one person's mistake.,生活与情绪,生气与修复,mad,punished
+E0910018,My little sister bursts into my room.,Ask her to knock and wait for an answer.,生气与修复 / My little sister bursts into my room.,生活与情绪,生气与修复,mad,bursts
+E0910020,I wake up grumpy.,A slower start might help. What feels hardest in the morning?,生气与修复 / I wake up grumpy.,生活与情绪,生气与修复,mad,grumpy
+E0910021,I miss my stuffed animal at school.,Try drawing a little picture of it inside your notebook.,想念与道别 / I miss my stuffed animal at school.,生活与情绪,想念与道别,sad,stuffed
+E0910022,We moved and I miss my tree.,What did it look like from your old window?,想念与道别 / We moved and I miss my tree.,生活与情绪,想念与道别,sad,moved
+E0910024,The house feels empty after visitors leave.,It got quiet fast. What did you enjoy doing together?,想念与道别 / The house feels empty after visitors leave.,生活与情绪,想念与道别,sad,empty
+E0910025,I'm going to miss my camp friends.,Make a camp memory page together before you leave.,想念与道别 / I'm going to miss my camp friends.,生活与情绪,想念与道别,sad,camp
+E0910026,I'm sad my story ended.,Want to imagine what happened the very next morning?,想念与道别 / I'm sad my story ended.,生活与情绪,想念与道别,sad,sad
+E0910027,I've outgrown my favorite shirt.,You could draw a picture of yourself wearing it.,想念与道别 / I've outgrown my favorite shirt.,生活与情绪,想念与道别,sad,outgrown
+E0910028,My snowman melted.,Saying goodbye can be hard. Did your snowman have a name?,想念与道别 / My snowman melted.,生活与情绪,想念与道别,sad,snowman
+E0910029,Today was my last day of kindergarten.,That's a big goodbye. What will you remember most?,想念与道别 / Today was my last day of kindergarten.,生活与情绪,想念与道别,sad,last
+E0910030,Someone threw away my drawing.,That hurts. Ask for a special spot to keep your work.,想念与道别 / Someone threw away my drawing.,生活与情绪,想念与道别,sad,threw
+E0910031,My friend always walks too fast.,"Try asking, ""Can we walk side by side?""",同行与边界 / My friend always walks too fast.,生活与情绪,同行与边界,friend,fast
+E0910032,My friends use a secret language.,Ask if they'll teach you one word to start.,同行与边界 / My friends use a secret language.,生活与情绪,同行与边界,friend,secret
+E0910034,Two friends keep passing notes through me.,"You can say, ""Please give it to them yourself.""",同行与边界 / Two friends keep passing notes through me.,生活与情绪,同行与边界,friend,notes
+E0910035,My friend wants their gift back.,Ask what changed before you decide what to do.,同行与边界 / My friend wants their gift back.,生活与情绪,同行与边界,friend,gift
+E0910036,Do I owe my friend a present?,A thoughtful thank you can be enough.,同行与边界 / Do I owe my friend a present?,生活与情绪,同行与边界,friend,owe
+E0910039,My friend wants me to ignore someone.,You can choose to be friendly to both of them.,同行与边界 / My friend wants me to ignore someone.,生活与情绪,同行与边界,friend,ignore
+E0910040,Can friends take turns being the boss?,Sure. Let each person lead one round.,同行与边界 / Can friends take turns being the boss?,生活与情绪,同行与边界,friend,boss
+E0910041,My classmates keep mixing up us twins.,Try a name tag in a color you picked.,校园小困境 / My classmates keep mixing up us twins.,生活与情绪,校园小困境,class,twins
+E0910042,How do I save my place in line?,"Before stepping away, ask the person behind you.",校园小困境 / How do I save my place in line?,生活与情绪,校园小困境,class,line
+E0910043,My partner wants me to do both parts.,Point to the list and ask which part they'll take.,校园小困境 / My partner wants me to do both parts.,生活与情绪,校园小困境,class,partner
+E0910044,The teacher praised me for someone else's work.,Speak up so the right person gets credit.,校园小困境 / The teacher praised me for someone else's work.,生活与情绪,校园小困境,class,praised
+E0910045,Someone asked my question first.,"Listen for the answer, then add anything they missed.",校园小困境 / Someone asked my question first.,生活与情绪,校园小困境,class,question
+E0910046,I spotted a spelling mistake on the board.,Ask quietly if the teacher could check that word.,校园小困境 / I spotted a spelling mistake on the board.,生活与情绪,校园小困境,class,spelling
+E0910049,Everyone suddenly started laughing.,It might be unrelated to you. Ask someone what happened.,校园小困境 / Everyone suddenly started laughing.,生活与情绪,校园小困境,class,suddenly
+E0910050,I left class with someone else's bag.,Take it to your teacher so you can swap back.,校园小困境 / I left class with someone else's bag.,生活与情绪,校园小困境,class,class
+L0910001,My slippers sound loud downstairs.,Try lifting your feet instead of dragging them.,居家物品 / My slippers sound loud downstairs.,生活与情绪,居家物品,home,slippers
+L0910003,My puzzle piece fell under the couch.,Shine a flashlight along the floor to spot it.,居家物品 / My puzzle piece fell under the couch.,生活与情绪,居家物品,home,couch
+L0910004,How do we tell identical keys apart?,Try different colored tags on the key rings.,居家物品 / How do we tell identical keys apart?,生活与情绪,居家物品,home,keys
+L0910005,Guests keep using my towel.,Set out a separate hand towel for guests.,居家物品 / Guests keep using my towel.,生活与情绪,居家物品,home,towel
+L0910006,Which side of my shirt goes in front?,Check for a tag inside the back of the neck.,居家物品 / Which side of my shirt goes in front?,生活与情绪,居家物品,home,shirt
+L0910007,Why turn printed shirts inside out to wash?,It helps keep the picture from rubbing against other clothes.,居家物品 / Why turn printed shirts inside out to wash?,生活与情绪,居家物品,home,wash
+L0910009,What can mark my spot on the rug?,Try a flat fabric square in your favorite color.,居家物品 / What can mark my spot on the rug?,生活与情绪,居家物品,home,rug
+L0910010,Why put hooks low on a wall?,Kids can reach their own coats.,居家物品 / Why put hooks low on a wall?,生活与情绪,居家物品,home,hooks
+L0910011,I always pour too much cereal.,Start with one small scoop. You can add more.,餐桌与分享 / I always pour too much cereal.,生活与情绪,餐桌与分享,food,pour
+L0910012,I don't want my foods touching.,A divided plate can keep each food in its own spot.,餐桌与分享 / I don't want my foods touching.,生活与情绪,餐桌与分享,food,touching
+L0910013,What could I do with leftover bread crusts?,Ask your grown-up about making crunchy soup toppings.,餐桌与分享 / What could I do with leftover bread crusts?,生活与情绪,餐桌与分享,food,crusts
+L0910014,Can I change my mind about a food?,Sure. Something you disliked before might taste different today.,餐桌与分享 / Can I change my mind about a food?,生活与情绪,餐桌与分享,food,food
+L0910015,How can we split the last pizza slice?,Ask a grown-up to cut it from tip to crust.,餐桌与分享 / How can we split the last pizza slice?,生活与情绪,餐桌与分享,food,pizza
+L0910017,My crackers turn mushy in soup.,Add one just before each bite.,餐桌与分享 / My crackers turn mushy in soup.,生活与情绪,餐桌与分享,food,soup
+L0910019,Can breakfast food be dinner?,Sure! Pancakes can be an evening treat too.,餐桌与分享 / Can breakfast food be dinner?,生活与情绪,餐桌与分享,food,dinner
+L0910022,What's a city block?,An area of buildings or land surrounded by streets.,附近散步 / What's a city block?,生活与情绪,附近散步,walk,block
+L0910024,What can I count on a walk?,Pick one color and count doors that match it.,附近散步 / What can I count on a walk?,生活与情绪,附近散步,walk,walk
+L0910025,What can I see in puddles?,Look for upside down trees and pieces of sky.,附近散步 / What can I see in puddles?,生活与情绪,附近散步,walk,puddles
+L0910026,What's a community garden?,A space where neighbors can grow plants together.,附近散步 / What's a community garden?,生活与情绪,附近散步,walk,garden
+L0910029,What's a little free library?,A small book box where neighbors can exchange books.,附近散步 / What's a little free library?,生活与情绪,附近散步,walk,library
+L0910030,Why does a fence need a gate?,It gives people a way through without climbing.,附近散步 / Why does a fence need a gate?,生活与情绪,附近散步,walk,fence
+L0910034,What does checking out of a hotel mean?,You're leaving and letting the hotel know you're done with the room.,旅行与想象游戏 / What does checking out of a hotel mean?,生活与情绪,旅行与想象游戏,play,hotel
+L0910035,I want to bring a piece of vacation home.,Try drawing a map of your favorite places.,旅行与想象游戏 / I want to bring a piece of vacation home.,生活与情绪,旅行与想象游戏,play,home
+L0910036,Let's pretend the floor is a lake.,Our couch is a ferry. Where should we sail?,旅行与想象游戏 / Let's pretend the floor is a lake.,生活与情绪,旅行与想象游戏,play,pretend
+L0910037,Can we play a pretend flower shop?,"I'd like three daisies for a tiny birthday party, please.",旅行与想象游戏 / Can we play a pretend flower shop?,生活与情绪,旅行与想象游戏,play,shop
+L0910038,What could I say on pretend radio?,Good morning! Today's forecast calls for clouds of popcorn.,旅行与想象游戏 / What could I say on pretend radio?,生活与情绪,旅行与想象游戏,play,radio
+L0910039,My toy bus needs a route.,"How about Pillow Park, Bookshelf Station, then Blanket Beach?",旅行与想象游戏 / My toy bus needs a route.,生活与情绪,旅行与想象游戏,play,bus
+L0910040,How can I tell two puppets apart by sound?,Give one a slow voice and the other a quick one.,旅行与想象游戏 / How can I tell two puppets apart by sound?,生活与情绪,旅行与想象游戏,play,puppets
+S0910001,Can a footprint become a fossil?,Yes. A buried print in mud can harden into rock.,足迹与推断 / Can a footprint become a fossil?,简单科普,足迹与推断,footprint,footprint
+S0910002,Can tracks tell us how many feet walked?,Sometimes. One footprint can cover another.,足迹与推断 / Can tracks tell us how many feet walked?,简单科普,足迹与推断,footprint,feet
+S0910005,Can two shoes leave different patterns?,Yes. The raised parts of each sole stamp their own shapes.,足迹与推断 / Can two shoes leave different patterns?,简单科普,足迹与推断,footprint,shoes
+S0910006,Does every fossil come from a bone?,"No. Shells, leaves and even animal tracks can become fossils.",足迹与推断 / Does every fossil come from a bone?,简单科普,足迹与推断,footprint,fossil
+S0910007,How can a museum show missing bones?,Models can fill gaps in a fossil skeleton.,足迹与推断 / How can a museum show missing bones?,简单科普,足迹与推断,footprint,bones
+S0910008,Did people live with giant dinosaurs?,Those giant dinosaurs disappeared long before humans arrived.,足迹与推断 / Did people live with giant dinosaurs?,简单科普,足迹与推断,footprint,dinosaurs
+S0910009,What can sharp fossil teeth tell us?,They suggest an animal could tear food apart.,足迹与推断 / What can sharp fossil teeth tell us?,简单科普,足迹与推断,footprint,teeth
+S0910010,Can a tail leave a trail?,A dragging tail can make a line between footprints.,足迹与推断 / Can a tail leave a trail?,简单科普,足迹与推断,footprint,tail
+S0910011,Can a lake turn into dry land?,Yes. Sand and mud can slowly fill it in.,身边的水 / Can a lake turn into dry land?,简单科普,身边的水,water,lake
+S0910014,Does a wave carry a whole lake across?,No. The wave travels while most water just rocks nearby.,身边的水 / Does a wave carry a whole lake across?,简单科普,身边的水,water,wave
+S0910015,What happens upstream when a dam blocks water?,Water builds up behind the dam.,身边的水 / What happens upstream when a dam blocks water?,简单科普,身边的水,water,dam
+S0910016,Can a waterfall move backward over time?,Yes. Flowing water can wear away its rocky edge.,身边的水 / Can a waterfall move backward over time?,简单科普,身边的水,water,waterfall
+S0910017,Why does a full bottle slosh less?,There's less room for water to move around.,身边的水 / Why does a full bottle slosh less?,简单科普,身边的水,water,bottle
+S0910020,Why does my face wobble in a puddle?,Ripples tilt the reflecting surface in different directions.,身边的水 / Why does my face wobble in a puddle?,简单科普,身边的水,water,puddle
+S0910021,Why does Earth look flat from here?,We see just a tiny patch of a giant ball.,地球与星空 / Why does Earth look flat from here?,简单科普,地球与星空,space,flat
+S0910022,Do stars in a pattern sit close together?,They may look close but be very far apart.,地球与星空 / Do stars in a pattern sit close together?,简单科普,地球与星空,space,stars
+S0910024,Does starlight take time to get here?,Yes. Even the Sun's light takes about eight minutes.,地球与星空 / Does starlight take time to get here?,简单科普,地球与星空,space,starlight
+S0910025,Can Earth cast a shadow in space?,Yes. Earth blocks sunlight and leaves a shadow behind it.,地球与星空 / Can Earth cast a shadow in space?,简单科普,地球与星空,space,shadow
+S0910027,Which way is down across the world?,Down points toward Earth's center wherever you stand.,地球与星空 / Which way is down across the world?,简单科普,地球与星空,space,down
+S0910028,Can something people made orbit Earth?,Yes. Weather satellites travel around Earth and watch clouds.,地球与星空 / Can something people made orbit Earth?,简单科普,地球与星空,space,orbit
+S0910031,How many pairs can seven socks make?,"Three pairs, with one sock left over.",数感与逻辑 / How many pairs can seven socks make?,简单科普,数感与逻辑,number,pairs
+S0910032,Can two odd numbers make an even sum?,Yes. The two leftovers make one more pair.,数感与逻辑 / Can two odd numbers make an even sum?,简单科普,数感与逻辑,number,odd
+S0910034,Can twelve tens fit in two digits?,No. Twelve tens make a hundred and twenty.,数感与逻辑 / Can twelve tens fit in two digits?,简单科普,数感与逻辑,number,tens
+S0910035,"Which is warmer, zero or minus five degrees?",Zero is warmer on the same scale.,"数感与逻辑 / Which is warmer, zero or minus five degrees?",简单科普,数感与逻辑,number,minus
+S0910036,Can we share three apples equally between two people?,Yes. Each gets one whole apple and half another.,数感与逻辑 / Can we share three apples equally between two people?,简单科普,数感与逻辑,number,apples
+S0910038,Is half a large pizza always one slice?,No. It depends on how you cut the pizza.,数感与逻辑 / Is half a large pizza always one slice?,简单科普,数感与逻辑,number,half
+S0910039,Is twenty closer to ten or thirty?,"It's right in the middle, ten away from each.",数感与逻辑 / Is twenty closer to ten or thirty?,简单科普,数感与逻辑,number,twenty
+S0910040,Does order matter when we subtract?,Yes. Five minus two is different from two minus five.,数感与逻辑 / Does order matter when we subtract?,简单科普,数感与逻辑,number,order
+S0910041,Can I cut off a corner and gain one?,Yes. One straight cut across a square's corner can leave five corners.,形状与测量 / Can I cut off a corner and gain one?,简单科普,形状与测量,shape,corner
+S0910044,Can a short line make a big angle?,Yes. The opening matters more than the length of the sides.,形状与测量 / Can a short line make a big angle?,简单科普,形状与测量,shape,angle
+S0910045,How can I check if two shapes match exactly?,Lay one over the other and see if every edge lines up.,形状与测量 / How can I check if two shapes match exactly?,简单科普,形状与测量,shape,match
+S0910046,Can I measure with a broken ruler?,Start at a clear mark and subtract that number at the end.,形状与测量 / Can I measure with a broken ruler?,简单科普,形状与测量,shape,ruler
+S0910048,Can a bent string have the same length?,Yes. Bending changes its shape without stretching it.,形状与测量 / Can a bent string have the same length?,简单科普,形状与测量,shape,string
+S0910049,Is a taller box always bigger inside?,No. A shorter box might be much wider and deeper.,形状与测量 / Is a taller box always bigger inside?,简单科普,形状与测量,shape,taller
+S0910050,Is a tilted square still a square?,Yes. Turning it keeps its sides and corners the same.,形状与测量 / Is a tilted square still a square?,简单科普,形状与测量,shape,square
+L0910042,Why leave a blank page at the end?,Readers could draw what they think happens next.,小小出版人 / Why leave a blank page at the end?,生活与情绪,小小出版人,book,blank
+L0910044,Can my cover hide the main character?,Yes. A tiny clue could make readers want to peek inside.,小小出版人 / Can my cover hide the main character?,生活与情绪,小小出版人,book,cover
+L0910045,I have two endings for one story.,Let the reader choose which path to follow.,小小出版人 / I have two endings for one story.,生活与情绪,小小出版人,book,endings
+L0910046,Does my story need a villain?,No. Even a lost key could make an adventure.,小小出版人 / Does my story need a villain?,生活与情绪,小小出版人,book,villain
+L0910047,Can I tell a story with one picture?,Show what just happened using clues like muddy boots.,小小出版人 / Can I tell a story with one picture?,生活与情绪,小小出版人,book,picture
+L0910048,What goes in an author note?,You might tell readers what gave you the idea.,小小出版人 / What goes in an author note?,生活与情绪,小小出版人,book,author
+L0910049,Why do some stories have maps?,A map helps readers follow the journey between imaginary places.,小小出版人 / Why do some stories have maps?,生活与情绪,小小出版人,book,maps
+L0910050,How can I show quiet in a comic?,Try one big picture without any speech bubbles.,小小出版人 / How can I show quiet in a comic?,生活与情绪,小小出版人,book,quiet
+L0910051,Our family can't agree on a movie.,Take turns picking from a list everyone approves.,家庭观影 / Our family can't agree on a movie.,生活与情绪,家庭观影,movie,movie
+L0910052,What's a movie spoiler?,A detail that gives away a surprise before you watch.,家庭观影 / What's a movie spoiler?,生活与情绪,家庭观影,movie,spoiler
+L0910054,When should I pause a movie for questions?,Try waiting until one scene ends.,家庭观影 / When should I pause a movie for questions?,生活与情绪,家庭观影,movie,pause
+L0910055,Can one actor play two people?,Yes. Costumes and different voices can help us tell them apart.,家庭观影 / Can one actor play two people?,生活与情绪,家庭观影,movie,actor
+L0910059,How can two actors sound like a crowd?,Record several voices and play them together.,家庭观影 / How can two actors sound like a crowd?,生活与情绪,家庭观影,movie,crowd
+L0910060,Why does the camera follow the ball?,It helps us keep track of the action.,家庭观影 / Why does the camera follow the ball?,生活与情绪,家庭观影,movie,camera
+L0910061,Can I put on a show by myself?,Try telling a story with a puppet on each hand.,扮演与舞台 / Can I put on a show by myself?,生活与情绪,扮演与舞台,show,myself
+L0910062,Why close the curtain between scenes?,It hides the stage while people change the scenery.,扮演与舞台 / Why close the curtain between scenes?,生活与情绪,扮演与舞台,show,curtain
+L0910063,How can I change costumes really fast?,Switch just a hat or scarf between parts.,扮演与舞台 / How can I change costumes really fast?,生活与情绪,扮演与舞台,show,costumes
+L0910064,How can I act like a king?,Stand tall and announce a very silly new rule.,扮演与舞台 / How can I act like a king?,生活与情绪,扮演与舞台,show,king
+L0910065,Can the audience help tell my story?,Ask everyone to make wind sounds when the storm arrives.,扮演与舞台 / Can the audience help tell my story?,生活与情绪,扮演与舞台,show,audience
+L0910066,Why is there tape on the stage floor?,The marks show actors where to stand.,扮演与舞台 / Why is there tape on the stage floor?,生活与情绪,扮演与舞台,show,floor
+L0910067,What can I give an actor besides flowers?,A note about your favorite moment could mean a lot.,扮演与舞台 / What can I give an actor besides flowers?,生活与情绪,扮演与舞台,show,flowers
+L0910068,What does backstage mean?,It's the space behind the scenes where performers get ready.,扮演与舞台 / What does backstage mean?,生活与情绪,扮演与舞台,show,backstage
+L0910069,Do I bow before or after the show?,Performers often bow at the end to thank the audience.,扮演与舞台 / Do I bow before or after the show?,生活与情绪,扮演与舞台,show,bow
+L0910070,How do I make my puppet look surprised?,Have it jump back and stare for a moment.,扮演与舞台 / How do I make my puppet look surprised?,生活与情绪,扮演与舞台,show,puppet
+L0910072,How can I write a tricky riddle?,Give two true clues that point in different directions.,词语游戏 / How can I write a tricky riddle?,生活与情绪,词语游戏,word,riddle
+L0910073,Can two words use exactly the same letters?,Yes. Rearrange the letters in stop to make pots.,词语游戏 / Can two words use exactly the same letters?,生活与情绪,词语游戏,word,letters
+L0910075,Why do some words sound like noises?,Words like buzz imitate the sound they describe.,词语游戏 / Why do some words sound like noises?,生活与情绪,词语游戏,word,words
+L0910077,How can I invent a tongue twister?,Pick two similar sounds and switch between them quickly.,词语游戏 / How can I invent a tongue twister?,生活与情绪,词语游戏,word,tongue
+L0910079,Why do characters have funny names?,A playful name can give a clue about a character.,词语游戏 / Why do characters have funny names?,生活与情绪,词语游戏,word,names
+L0910080,Who puts new words in a dictionary?,Editors study how people use words before adding them.,词语游戏 / Who puts new words in a dictionary?,生活与情绪,词语游戏,word,dictionary
+L0910081,What's baggage claim?,The place where travelers pick up bags after a flight.,机场与行李 / What's baggage claim?,生活与情绪,机场与行李,trip,claim
+L0910083,What does boarding mean at the airport?,Passengers are getting on the plane.,机场与行李 / What does boarding mean at the airport?,生活与情绪,机场与行李,trip,boarding
+L0910085,Do pilots always fly the same plane?,No. They can fly different planes they're trained to use.,机场与行李 / Do pilots always fly the same plane?,生活与情绪,机场与行李,trip,pilots
+L0910086,Can I see clouds from above?,Yes. From a plane they can look like snowy fields.,机场与行李 / Can I see clouds from above?,生活与情绪,机场与行李,trip,clouds
+L0910092,What can I ask a museum guide?,Ask which object has the most surprising story.,博物馆探访 / What can I ask a museum guide?,生活与情绪,博物馆探访,museum,guide
+L0910093,What does replica mean at a museum?,It's a copy made to look like the original.,博物馆探访 / What does replica mean at a museum?,生活与情绪,博物馆探访,museum,replica
+L0910094,Why are some rooms with paintings dim?,Strong light can fade colors over time.,博物馆探访 / Why are some rooms with paintings dim?,生活与情绪,博物馆探访,museum,paintings
+L0910095,How can I find the artist's name?,Look for a small label beside the artwork.,博物馆探访 / How can I find the artist's name?,生活与情绪,博物馆探访,museum,name
+L0910097,How should I look at a sculpture?,Try different sides and notice what changes.,博物馆探访 / How should I look at a sculpture?,生活与情绪,博物馆探访,museum,sculpture
+L0910099,The museum is too big for one day.,Choose three things you most want to see.,博物馆探访 / The museum is too big for one day.,生活与情绪,博物馆探访,museum,museum
+L0910100,Can a photograph be art?,"Yes. The photographer chooses the light, timing and view.",博物馆探访 / Can a photograph be art?,生活与情绪,博物馆探访,museum,photograph
+E0910052,I asked for help and got left alone.,That feels lonely. Is there another trusted person you can ask?,帮忙和接受帮助 / I asked for help and got left alone.,生活与情绪,帮忙和接受帮助,help,alone
+E0910053,Can I ask again if nobody answered?,Yes. Make sure they heard you the first time.,帮忙和接受帮助 / Can I ask again if nobody answered?,生活与情绪,帮忙和接受帮助,help,again
+E0910054,Someone thanked me for the wrong thing.,Tell them what you did and who helped with the rest.,帮忙和接受帮助 / Someone thanked me for the wrong thing.,生活与情绪,帮忙和接受帮助,help,thanked
+E0910055,I tried to be helpful but made a mess.,Owning the mix up is a good start. Can you help clean?,帮忙和接受帮助 / I tried to be helpful but made a mess.,生活与情绪,帮忙和接受帮助,help,helpful
+E0910056,My friend is tired of helping me.,Give them a break and ask your teacher for another idea.,帮忙和接受帮助 / My friend is tired of helping me.,生活与情绪,帮忙和接受帮助,help,helping
+E0910057,How do I offer to carry something?,"Try asking, ""Would you like a hand with that?""",帮忙和接受帮助 / How do I offer to carry something?,生活与情绪,帮忙和接受帮助,help,carry
+E0910058,My partner finished everything before I could help.,Ask if you can check the work together.,帮忙和接受帮助 / My partner finished everything before I could help.,生活与情绪,帮忙和接受帮助,help,finished
+E0910059,A smaller kid wants to help us.,Find a real job you can show them once.,帮忙和接受帮助 / A smaller kid wants to help us.,生活与情绪,帮忙和接受帮助,help,smaller
+E0910060,Do I have to accept every offer?,No. You can thank someone and still say no.,帮忙和接受帮助 / Do I have to accept every offer?,生活与情绪,帮忙和接受帮助,help,offer
+E0910061,My friend says my game is for babies.,You're allowed to like it. What makes it fun for you?,相处与选择 / My friend says my game is for babies.,生活与情绪,相处与选择,play,game
+E0910062,Do best friends need a secret handshake?,Only if you both want one. Friendship has no special test.,相处与选择 / Do best friends need a secret handshake?,生活与情绪,相处与选择,play,secret
+E0910065,My friend changes the rules halfway through.,Agree to save new rules for the next round.,相处与选择 / My friend changes the rules halfway through.,生活与情绪,相处与选择,play,rules
+E0910066,They only play with me when someone leaves.,That can feel lonely. Who makes time for you by choice?,相处与选择 / They only play with me when someone leaves.,生活与情绪,相处与选择,play,play
+E0910067,I'm always waiting for my friend to decide.,Offer two options and agree when you'll choose.,相处与选择 / I'm always waiting for my friend to decide.,生活与情绪,相处与选择,play,waiting
+E0910068,My friend and I like doing nothing together.,It can feel lovely to share quiet time.,相处与选择 / My friend and I like doing nothing together.,生活与情绪,相处与选择,play,together
+E0910069,My friend laughs when I practice.,Tell them what kind of encouragement would help.,相处与选择 / My friend laughs when I practice.,生活与情绪,相处与选择,play,practice
+E0910070,I feel bad winning against my little brother.,You can enjoy your win and notice what he did well.,相处与选择 / I feel bad winning against my little brother.,生活与情绪,相处与选择,play,winning
+E0910071,I only heard the end of a story.,Ask what happened right before the part you heard.,会话修补 / I only heard the end of a story.,生活与情绪,会话修补,talk,heard
+E0910074,I explained the joke and nobody laughed.,Some jokes just land quietly. That's okay.,会话修补 / I explained the joke and nobody laughed.,生活与情绪,会话修补,talk,joke
+E0910075,My friend asked how I am but walked away.,Maybe it was a greeting. Ask to talk later if you want.,会话修补 / My friend asked how I am but walked away.,生活与情绪,会话修补,talk,asked
+E0910076,Someone asked me something with my mouth full.,Give a little nod and finish chewing first.,会话修补 / Someone asked me something with my mouth full.,生活与情绪,会话修补,talk,mouth
+E0910077,How can I get back to our first topic?,"Try saying, ""Can we go back to what you said earlier?""",会话修补 / How can I get back to our first topic?,生活与情绪,会话修补,talk,topic
+E0910078,I forgot my point in the middle.,Repeat the last thing you remember saying.,会话修补 / I forgot my point in the middle.,生活与情绪,会话修补,talk,point
+E0910081,Can I change my vote?,Ask whether the vote is still open.,公平与轮流 / Can I change my vote?,生活与情绪,公平与轮流,fair,vote
+E0910082,Two ideas got the same number of votes.,See if there is a way to combine them.,公平与轮流 / Two ideas got the same number of votes.,生活与情绪,公平与轮流,fair,ideas
+E0910083,I don't know enough to decide yet.,You can ask for more information before choosing.,公平与轮流 / I don't know enough to decide yet.,生活与情绪,公平与轮流,fair,decide
+E0910085,I always get picked last.,That can hurt. Ask if teams can be chosen another way.,公平与轮流 / I always get picked last.,生活与情绪,公平与轮流,fair,last
+E0910086,There's one extra sticker after sharing.,You could save it for the next group activity.,公平与轮流 / There's one extra sticker after sharing.,生活与情绪,公平与轮流,fair,extra
+E0910087,We missed someone when counting votes.,Pause and make sure their choice gets counted too.,公平与轮流 / We missed someone when counting votes.,生活与情绪,公平与轮流,fair,missed
+E0910088,The winner doesn't want the prize.,Ask what they'd like to do with it.,公平与轮流 / The winner doesn't want the prize.,生活与情绪,公平与轮流,fair,winner
+E0910089,Can I be referee and play too?,It's easier to judge fairly when you're watching both sides.,公平与轮流 / Can I be referee and play too?,生活与情绪,公平与轮流,fair,referee
+E0910090,Someone says I lost on purpose.,Tell them what really happened on your turn.,公平与轮流 / Someone says I lost on purpose.,生活与情绪,公平与轮流,fair,lost
+E0910091,Everyone comes to see the new baby.,You deserve attention too. Ask for some time just for you.,家庭变化 / Everyone comes to see the new baby.,生活与情绪,家庭变化,family,baby
+E0910092,I have my own room for the first time.,What would make it feel like your very own place?,家庭变化 / I have my own room for the first time.,生活与情绪,家庭变化,family,room
+E0910093,We are moving before school ends.,Could your class make you a page of goodbye messages?,家庭变化 / We are moving before school ends.,生活与情绪,家庭变化,family,moving
+E0910094,Packing up my room makes me sad.,Each thing holds a memory. Which one will you unpack first?,家庭变化 / Packing up my room makes me sad.,生活与情绪,家庭变化,family,packing
+E0910096,Grandpa keeps asking the same question on calls.,You could answer and then tell him one new thing.,家庭变化 / Grandpa keeps asking the same question on calls.,生活与情绪,家庭变化,family,calls
+E0910097,I don't want our family tradition to change.,Which part would you most like to keep?,家庭变化 / I don't want our family tradition to change.,生活与情绪,家庭变化,family,change
+E0910098,Can I still enjoy my old baby toys?,Of course. Old toys can bring back good memories.,家庭变化 / Can I still enjoy my old baby toys?,生活与情绪,家庭变化,family,baby
+E0910100,I don't like being called the younger one.,Ask your family to use your name instead.,家庭变化 / I don't like being called the younger one.,生活与情绪,家庭变化,family,younger
+E0910101,My teacher will be away for a while.,Ask who will help you while they're gone.,学校中的小变化 / My teacher will be away for a while.,生活与情绪,学校中的小变化,school,teacher
+E0910102,My whole table moved except me.,That sounds unsettling. Who would you like to meet nearby?,学校中的小变化 / My whole table moved except me.,生活与情绪,学校中的小变化,school,table
+E0910103,Everyone finished lunch before me.,Eat at your own pace. Ask how much time is left.,学校中的小变化 / Everyone finished lunch before me.,生活与情绪,学校中的小变化,school,lunch
+E0910104,Two bells rang and I don't know why.,Check with the teacher before moving on.,学校中的小变化 / Two bells rang and I don't know why.,生活与情绪,学校中的小变化,school,bells
+E0910106,My best friend switched buses.,Maybe pick a time to meet once you reach school.,学校中的小变化 / My best friend switched buses.,生活与情绪,学校中的小变化,school,buses
+E0910107,We have a new morning routine.,Try drawing the first three things in order.,学校中的小变化 / We have a new morning routine.,生活与情绪,学校中的小变化,school,routine
+E0910108,I dropped my tray in front of everyone.,"Oh, that can feel embarrassing. Ask the lunch staff for help.",学校中的小变化 / I dropped my tray in front of everyone.,生活与情绪,学校中的小变化,school,dropped
+E0910110,Two classes are on my schedule at once.,Show both entries to your teacher and ask which to follow.,学校中的小变化 / Two classes are on my schedule at once.,生活与情绪,学校中的小变化,school,schedule
+S0910051,How many shoes are in four pairs?,Eight shoes. Count two shoes for each pair.,日常数字推理 / How many shoes are in four pairs?,简单科普,日常数字推理,number,shoes
+S0910052,Will my older brother always be older?,"Yes. Your ages change together, so the gap stays the same.",日常数字推理 / Will my older brother always be older?,简单科普,日常数字推理,number,older
+S0910053,Can two people share a birthday but differ in age?,Yes. They may have been born in different years.,日常数字推理 / Can two people share a birthday but differ in age?,简单科普,日常数字推理,number,birthday
+S0910054,Can fewer coins be worth more money?,Yes. One dime is worth more than three pennies.,日常数字推理 / Can fewer coins be worth more money?,简单科普,日常数字推理,number,coins
+S0910055,Can one roll of two dice give thirteen?,No. Two ordinary dice can give at most twelve.,日常数字推理 / Can one roll of two dice give thirteen?,简单科普,日常数字推理,number,roll
+S0910057,How many cuts make four pieces of ribbon?,"Three cuts, if you cut one piece at a time.",日常数字推理 / How many cuts make four pieces of ribbon?,简单科普,日常数字推理,number,ribbon
+S0910058,Can I reach step nine by jumping in twos?,From zero you'd land on eight and then ten.,日常数字推理 / Can I reach step nine by jumping in twos?,简单科普,日常数字推理,number,step
+S0910059,Why do facing book pages add to odd numbers?,"Their numbers are neighbors, one even and one odd.",日常数字推理 / Why do facing book pages add to odd numbers?,简单科普,日常数字推理,number,pages
+S0910061,Can three square tiles make a bigger square?,Three identical square tiles can't fill a larger square without cutting.,方格与拼图 / Can three square tiles make a bigger square?,简单科普,方格与拼图,shape,tiles
+S0910062,Why do checkerboard corners match across a diagonal?,Each diagonal step lands on the same color.,方格与拼图 / Why do checkerboard corners match across a diagonal?,简单科普,方格与拼图,shape,checkerboard
+S0910064,Can a triangle have two right angles?,No. Together they'd leave no room for the third angle.,方格与拼图 / Can a triangle have two right angles?,简单科普,方格与拼图,shape,triangle
+S0910065,Can I flatten a cube without stretching it?,Cut some edges and unfold its six square faces.,方格与拼图 / Can I flatten a cube without stretching it?,简单科普,方格与拼图,shape,flatten
+S0910066,Can a round fence have corners?,A perfect circle curves all the way around without corners.,方格与拼图 / Can a round fence have corners?,简单科普,方格与拼图,shape,fence
+S0910067,How many right turns bring me back around?,Four right angle turns bring you back to your starting direction.,方格与拼图 / How many right turns bring me back around?,简单科普,方格与拼图,shape,turns
+S0910069,Does every straight slice through a ball look round?,Yes. A flat cut through a solid ball makes a circle.,方格与拼图 / Does every straight slice through a ball look round?,简单科普,方格与拼图,shape,slice
+S0910070,Why do rings fit inside each other?,A smaller ring can fit through a larger opening.,方格与拼图 / Why do rings fit inside each other?,简单科普,方格与拼图,shape,rings
+S0910071,Can the fastest runner finish last?,Yes. A very late start can cost even the fastest runner the race.,时间和速度 / Can the fastest runner finish last?,简单科普,时间和速度,time,runner
+S0910073,How long from eleven at night until one?,Two hours. One before midnight and one after.,时间和速度 / How long from eleven at night until one?,简单科普,时间和速度,time,eleven
+S0910074,Why does tomorrow turn into today?,The names move forward as each new day begins.,时间和速度 / Why does tomorrow turn into today?,简单科普,时间和速度,time,tomorrow
+S0910075,Can a year have more than fifty two weeks?,Yes. Even a regular year has one day left over.,时间和速度 / Can a year have more than fifty two weeks?,简单科普,时间和速度,time,year
+S0910077,"If my speed doubles, what happens to travel time?",The same trip takes half as long without stops.,"时间和速度 / If my speed doubles, what happens to travel time?",简单科普,时间和速度,time,speed
+S0910078,How many seconds pass in two minutes?,One hundred and twenty seconds.,时间和速度 / How many seconds pass in two minutes?,简单科普,时间和速度,time,seconds
+S0910080,Can a shorter trip take longer?,Yes. You might spend extra time waiting along the way.,时间和速度 / Can a shorter trip take longer?,简单科普,时间和速度,time,shorter
+S0910081,Can a potato sprout without seeds?,Yes. New shoots can grow from the little eyes on a potato.,果园与传播 / Can a potato sprout without seeds?,简单科普,果园与传播,plant,sprout
+S0910082,Why does a peach have a hard center?,The stone protects the seed inside.,果园与传播 / Why does a peach have a hard center?,简单科普,果园与传播,plant,peach
+S0910085,Can a pumpkin grow on a vine?,Yes. Its long stem often trails along the ground.,果园与传播 / Can a pumpkin grow on a vine?,简单科普,果园与传播,plant,pumpkin
+S0910087,Can a leaf stay green after it falls?,For a while. Its green color may fade as it breaks down.,果园与传播 / Can a leaf stay green after it falls?,简单科普,果园与传播,plant,leaf
+S0910090,What protects an orange from drying out?,Its thick peel slows water loss.,果园与传播 / What protects an orange from drying out?,简单科普,果园与传播,plant,orange
+S0910091,Why can a stump stay after a storm?,Roots can still anchor the bottom after the trunk breaks.,树林里的线索 / Why can a stump stay after a storm?,简单科普,树林里的线索,tree,stump
+S0910092,How can I recognize a tree in winter?,"Look at the bark, buds and branching pattern.",树林里的线索 / How can I recognize a tree in winter?,简单科普,树林里的线索,tree,winter
+S0910093,Why do woods feel cooler at noon?,Leaves shade the ground and release water into the air.,树林里的线索 / Why do woods feel cooler at noon?,简单科普,树林里的线索,tree,woods
+S0910094,Can wind carry seeds across a road?,Yes. Light seeds can travel far on moving air.,树林里的线索 / Can wind carry seeds across a road?,简单科普,树林里的线索,tree,wind
+S0910096,What makes small holes in fallen leaves?,Tiny animals such as insects may have eaten parts.,树林里的线索 / What makes small holes in fallen leaves?,简单科普,树林里的线索,tree,holes
+S0910097,Are all leaves on one tree identical?,No. They can vary in size and shape.,树林里的线索 / Are all leaves on one tree identical?,简单科普,树林里的线索,tree,identical
+S0910100,Why do trees cast patchy shade?,Sunlight slips through gaps between leaves and branches.,树林里的线索 / Why do trees cast patchy shade?,简单科普,树林里的线索,tree,shade
+S0910101,Do all nests hold eggs?,No. Squirrels build leafy nests for shelter.,动物生活观察 / Do all nests hold eggs?,简单科普,动物生活观察,animal,nests
+S0910103,How can a large herd spot danger?,Many animals can look in different directions at once.,动物生活观察 / How can a large herd spot danger?,简单科普,动物生活观察,animal,herd
+S0910105,Can a white winter coat help animals hide?,It can help an animal blend into snow.,动物生活观察 / Can a white winter coat help animals hide?,简单科普,动物生活观察,animal,winter
+S0910106,Why do some tracks show only three toes?,Some toes may never touch the ground.,动物生活观察 / Why do some tracks show only three toes?,简单科普,动物生活观察,animal,tracks
+S0910107,Can a turtle walk away from its shell?,No. The shell is part of its skeleton.,动物生活观察 / Can a turtle walk away from its shell?,简单科普,动物生活观察,animal,shell
+S0910109,Can fur protect against heat too?,Yes. Thick fur can slow heat moving toward the skin.,动物生活观察 / Can fur protect against heat too?,简单科普,动物生活观察,animal,fur
+S0910112,Is seaweed always green?,No. Some seaweed looks red or brown.,海边的动物 / Is seaweed always green?,简单科普,海边的动物,ocean,seaweed
+S0910114,Can a whale stay underwater forever?,No. It has to come up for air.,海边的动物 / Can a whale stay underwater forever?,简单科普,海边的动物,ocean,whale
+S0910119,Can people see fish from above the water?,Sometimes. Clear water lets light from fish reach us.,海边的动物 / Can people see fish from above the water?,简单科普,海边的动物,ocean,fish
+S0910122,Is an empty cup really empty?,It usually holds air even when there's no drink inside.,空气的力量 / Is an empty cup really empty?,简单科普,空气的力量,air,empty
+S0910123,Does a fan lower the whole room temperature?,Usually it cools people by moving air over their skin.,空气的力量 / Does a fan lower the whole room temperature?,简单科普,空气的力量,air,fan
+S0910124,Why does a paper bag puff up?,Air fills it and pushes its sides apart.,空气的力量 / Why does a paper bag puff up?,简单科普,空气的力量,air,bag
+S0910125,Can air get trapped underwater?,Yes. A bubble is a pocket of gas in water.,空气的力量 / Can air get trapped underwater?,简单科普,空气的力量,air,trapped
+S0910128,Could a sailboat move on a windless day?,A current can carry it even when the sail hangs still.,空气的力量 / Could a sailboat move on a windless day?,简单科普,空气的力量,air,sailboat
+S0910129,Why does dust collect near a fan?,Air carries dust and some sticks to the blades.,空气的力量 / Why does dust collect near a fan?,简单科普,空气的力量,air,dust
+S0910130,Why does a draft slam a door?,Moving air can push one side harder than the other.,空气的力量 / Why does a draft slam a door?,简单科普,空气的力量,air,door
+S0910133,Why does a cup change my voice?,Some sounds grow stronger as air vibrates inside.,声音在生活中 / Why does a cup change my voice?,简单科普,声音在生活中,sound,cup
+S0910136,Can I stop a drum sound by touching it?,A gentle hand can stop the drumhead from vibrating.,声音在生活中 / Can I stop a drum sound by touching it?,简单科普,声音在生活中,sound,drum
+S0910137,Why does a passing train whistle change pitch?,Sound waves reach you closer together as the train approaches.,声音在生活中 / Why does a passing train whistle change pitch?,简单科普,声音在生活中,sound,train
+S0910141,Can the same shirt look different under colored lights?,Yes. The light changes which colors the shirt can reflect.,光线与物体 / Can the same shirt look different under colored lights?,简单科普,光线与物体,light,lights
+S0910142,Why does a rainbow move when I walk?,"From your new spot, different drops send colors to your eyes.",光线与物体 / Why does a rainbow move when I walk?,简单科普,光线与物体,light,rainbow
+S0910145,Why can the sky look orange at sunset?,The long path through air scatters away more blue light.,光线与物体 / Why can the sky look orange at sunset?,简单科普,光线与物体,light,sky
+S0910147,How can two mirrors show so many faces?,Each mirror can reflect the image in the other.,光线与物体 / How can two mirrors show so many faces?,简单科普,光线与物体,light,mirrors
+S0910149,Why do people look tiny in distant photographs?,Faraway people fill a smaller part of the camera's view.,光线与物体 / Why do people look tiny in distant photographs?,简单科普,光线与物体,light,photographs
+S0910153,Why does a loose rope sag?,Gravity pulls the middle down between the supports.,玩耍时的物理 / Why does a loose rope sag?,简单科普,玩耍时的物理,move,rope
+S0910157,Can a toy go uphill without a motor?,A moving toy can roll uphill until it slows down.,玩耍时的物理 / Can a toy go uphill without a motor?,简单科普,玩耍时的物理,move,uphill
+S0910160,Can a small brick weigh more than a pillow?,Yes. Size alone doesn't tell you how heavy something is.,玩耍时的物理 / Can a small brick weigh more than a pillow?,简单科普,玩耍时的物理,move,brick
+S0910161,Can I record a smell without a camera?,Write what it reminds you of and how strong it seems.,观察记录与比较 / Can I record a smell without a camera?,简单科普,观察记录与比较,observe,smell
+S0910162,Can one rainy day tell us the climate?,No. Climate describes patterns over many years.,观察记录与比较 / Can one rainy day tell us the climate?,简单科普,观察记录与比较,observe,climate
+S0910164,What if one result doesn't fit my chart?,Keep the result and check how you measured it.,观察记录与比较 / What if one result doesn't fit my chart?,简单科普,观察记录与比较,observe,chart
+S0910166,Should I write my estimate before I measure?,Yes. Then you can compare your guess with the measurement.,观察记录与比较 / Should I write my estimate before I measure?,简单科普,观察记录与比较,observe,estimate
+S0910167,How can I count moving ducks?,Try counting them in a photo taken at one moment.,观察记录与比较 / How can I count moving ducks?,简单科普,观察记录与比较,observe,count
+S0910168,How can I record where I saw a butterfly?,Mark the spot on a simple garden map.,观察记录与比较 / How can I record where I saw a butterfly?,简单科普,观察记录与比较,observe,butterfly
+S0910169,Can leaves tell me how windy it is?,Fluttering leaves suggest a breeze. Swaying branches suggest stronger wind.,观察记录与比较 / Can leaves tell me how windy it is?,简单科普,观察记录与比较,observe,windy
+S0910170,Is one footprint proof of just one animal?,No. There might be more tracks you haven't found.,观察记录与比较 / Is one footprint proof of just one animal?,简单科普,观察记录与比较,observe,proof
+E0910111,Can I be kind without being best friends?,Yes. A hello and a little space can both be kind.,接纳与和解 / Can I be kind without being best friends?,生活与情绪,接纳与和解,friend,kind
+E0910112,Two cousins want me to choose a favorite.,You can say what you enjoy about each cousin instead.,接纳与和解 / Two cousins want me to choose a favorite.,生活与情绪,接纳与和解,friend,choose
+E0910113,Everyone at the sleepover wants to stay awake.,You can ask the host for a quiet place to sleep.,接纳与和解 / Everyone at the sleepover wants to stay awake.,生活与情绪,接纳与和解,friend,sleepover
+E0910114,My friends fight over who knows me better.,You could invite them to learn something new about each other.,接纳与和解 / My friends fight over who knows me better.,生活与情绪,接纳与和解,friend,fight
+E0910115,My friend hates surprises.,Ask what they'd enjoy before planning anything special.,接纳与和解 / My friend hates surprises.,生活与情绪,接纳与和解,friend,surprises
+E0910116,Can I miss a friend who hurt me?,Yes. You can miss the good moments and still want some distance.,接纳与和解 / Can I miss a friend who hurt me?,生活与情绪,接纳与和解,friend,miss
+E0910117,My friend wants me out of a photo.,That can sting. You might ask for a picture together later.,接纳与和解 / My friend wants me out of a photo.,生活与情绪,接纳与和解,friend,photo
+E0910118,Do I have to prove my friend wrong?,Sometimes a gentle question helps more than winning an argument.,接纳与和解 / Do I have to prove my friend wrong?,生活与情绪,接纳与和解,friend,wrong
+E0910119,My friends all got the same gift except me.,Feeling left out hurts. What did you hope would happen?,接纳与和解 / My friends all got the same gift except me.,生活与情绪,接纳与和解,friend,gift
+E0910120,Can I change who I play with at recess?,Yes. You can enjoy different games with different people.,接纳与和解 / Can I change who I play with at recess?,生活与情绪,接纳与和解,friend,recess
+E0910121,I said it was easy but it wasn't.,You can change your answer. Which part gave you trouble?,学习感受 / I said it was easy but it wasn't.,生活与情绪,学习感受,learn,easy
+E0910122,Why does praise sometimes make me nervous?,Maybe you're worried about doing just as well next time.,学习感受 / Why does praise sometimes make me nervous?,生活与情绪,学习感受,learn,praise
+E0910123,I like practice better than performing.,Practicing can be the fun part all by itself.,学习感受 / I like practice better than performing.,生活与情绪,学习感受,learn,practice
+E0910124,My best friend wants to study in silence.,Try quiet work time followed by a short question break.,学习感受 / My best friend wants to study in silence.,生活与情绪,学习感受,learn,study
+E0910125,I'm great at starting but terrible at finishing.,Pick one small thing to finish before starting something new.,学习感受 / I'm great at starting but terrible at finishing.,生活与情绪,学习感受,learn,finishing
+E0910128,I feel slow when we read out loud.,Take your time. Understanding the words matters too.,学习感受 / I feel slow when we read out loud.,生活与情绪,学习感受,learn,slow
+E0910129,I hide my good grades from friends.,Are you worried about their reactions? Your results can stay private.,学习感受 / I hide my good grades from friends.,生活与情绪,学习感受,learn,hide
+E0910130,I found a mistake after turning in my work.,Ask if you can show your teacher the correction.,学习感受 / I found a mistake after turning in my work.,生活与情绪,学习感受,learn,mistake
+L0910101,What can I do with old concert tickets?,Make a music page with the date and your favorite song.,整理纪念品 / What can I do with old concert tickets?,生活与情绪,整理纪念品,home,tickets
+L0910102,How do I show off my rock collection?,Arrange the rocks by color on a shallow tray.,整理纪念品 / How do I show off my rock collection?,生活与情绪,整理纪念品,home,collection
+L0910103,What do I do with a duplicate sticker?,Offer a trade to someone who's missing that one.,整理纪念品 / What do I do with a duplicate sticker?,生活与情绪,整理纪念品,home,duplicate
+L0910104,My photos don't fit in my album.,Keep bigger pictures in a folder beside the album.,整理纪念品 / My photos don't fit in my album.,生活与情绪,整理纪念品,home,album
+L0910105,I don't know the date of an old picture.,Write what you know and leave room for clues.,整理纪念品 / I don't know the date of an old picture.,生活与情绪,整理纪念品,home,date
+L0910106,How can I sort my seashells?,Try ridges on one side and smooth shells on the other.,整理纪念品 / How can I sort my seashells?,生活与情绪,整理纪念品,home,seashells
+L0910107,I can't save every drawing.,Pick one from each month for a little art show.,整理纪念品 / I can't save every drawing.,生活与情绪,整理纪念品,home,save
+L0910108,My favorite blanket has a hole.,Ask if someone can sew on a patch you choose.,整理纪念品 / My favorite blanket has a hole.,生活与情绪,整理纪念品,home,blanket
+L0910109,How can I send a letter to future me?,Seal it and write an opening date on the envelope.,整理纪念品 / How can I send a letter to future me?,生活与情绪,整理纪念品,home,letter
+L0910110,My poster keeps rolling back up.,Lay it flat under a few books overnight.,整理纪念品 / My poster keeps rolling back up.,生活与情绪,整理纪念品,home,poster
+L0910112,Can we play while waiting for food?,Describe an object on the table without naming it.,餐桌小游戏 / Can we play while waiting for food?,生活与情绪,餐桌小游戏,play,waiting
+L0910113,How can a napkin become a puppet?,Pinch two corners into ears and give your rabbit a voice.,餐桌小游戏 / How can a napkin become a puppet?,生活与情绪,餐桌小游戏,play,napkin
+L0910114,Can we invent a menu for giants?,Start with a mountain of peas and a river of soup.,餐桌小游戏 / Can we invent a menu for giants?,生活与情绪,餐桌小游戏,play,menu
+L0910115,What could we use for pretend money?,Draw coins with different shapes on scraps of paper.,餐桌小游戏 / What could we use for pretend money?,生活与情绪,餐桌小游戏,play,pretend
+L0910117,Help me invent an impossible recipe.,Mix a rainbow with two spoonfuls of thunder.,餐桌小游戏 / Help me invent an impossible recipe.,生活与情绪,餐桌小游戏,play,recipe
+L0910118,How can we guess a mystery word together?,Each person asks one question that needs a yes or no.,餐桌小游戏 / How can we guess a mystery word together?,生活与情绪,餐桌小游戏,play,guess
+L0910119,What can I draw for a table decoration?,Draw a tiny garden on each folded place card.,餐桌小游戏 / What can I draw for a table decoration?,生活与情绪,餐桌小游戏,play,table
+L0910120,Let's invent a snack for a dragon.,How about crunchy clouds with a splash of sunshine?,餐桌小游戏 / Let's invent a snack for a dragon.,生活与情绪,餐桌小游戏,play,snack
+L0910121,How can I write a song about today?,Choose one moment and hum the words you remember.,创作与排练 / How can I write a song about today?,生活与情绪,创作与排练,music,song
+L0910122,Can a song tell a story without words?,Yes. Changing the music can suggest a chase or a quiet ending.,创作与排练 / Can a song tell a story without words?,生活与情绪,创作与排练,music,words
+L0910123,What can a band do without a drummer?,One player can tap a steady beat with a foot.,创作与排练 / What can a band do without a drummer?,生活与情绪,创作与排练,music,band
+L0910124,How can our band end together?,Choose one person to give the final nod.,创作与排练 / How can our band end together?,生活与情绪,创作与排练,music,end
+L0910125,Can I keep a beat without making noise?,Try tapping your thumb against each finger.,创作与排练 / Can I keep a beat without making noise?,生活与情绪,创作与排练,music,beat
+L0910126,How do I find a tune I forgot?,Try saying the first few words in rhythm.,创作与排练 / How do I find a tune I forgot?,生活与情绪,创作与排练,music,tune
+L0910127,Why does a chorus come back so often?,Repeating a favorite part helps listeners join in.,创作与排练 / Why does a chorus come back so often?,生活与情绪,创作与排练,music,chorus
+L0910128,What if my duet partner sings too fast?,Agree on a starting count and breathe together.,创作与排练 / What if my duet partner sings too fast?,生活与情绪,创作与排练,music,duet
+L0910130,Can we play a musical echo game?,One person hums a short tune and the next copies it.,创作与排练 / Can we play a musical echo game?,生活与情绪,创作与排练,music,echo
+E0910131,My chores take longer than everyone else's.,Compare the time each job takes at your next family talk.,家务协商 / My chores take longer than everyone else's.,生活与情绪,家务协商,home,chores
+E0910132,We both want to dry the dishes.,One can dry today and the other tomorrow.,家务协商 / We both want to dry the dishes.,生活与情绪,家务协商,home,dishes
+E0910133,I finished my job but nobody checked.,"Try asking, ""Would you like to see how it turned out?""",家务协商 / I finished my job but nobody checked.,生活与情绪,家务协商,home,job
+E0910134,I always have to be the helper.,It's okay to ask for a turn choosing the activity.,家务协商 / I always have to be the helper.,生活与情绪,家务协商,home,helper
+E0910135,I cleaned up and someone made another mess.,That feels frustrating. Ask them to help put things back.,家务协商 / I cleaned up and someone made another mess.,生活与情绪,家务协商,home,mess
+E0910136,Should I earn money for helping at home?,Families decide that together. What arrangement would you suggest?,家务协商 / Should I earn money for helping at home?,生活与情绪,家务协商,home,earn
+E0910137,Dad and I disagree about what clean means.,Ask him to show you one example of a finished job.,家务协商 / Dad and I disagree about what clean means.,生活与情绪,家务协商,home,clean
+E0910139,I want one weekend without chores.,Could you plan ahead and finish a job earlier?,家务协商 / I want one weekend without chores.,生活与情绪,家务协商,home,weekend

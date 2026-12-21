@@ -1,0 +1,12 @@
+{
+  "replay": {
+    "path": "replay.csv",
+    "sha256": "faf243092519238ba2349f09e11d7d7bb59f48428f65e2459434482463b090f8",
+    "rows": 5000
+  },
+  "revised": {
+    "path": "revised.csv",
+    "sha256": "f971ec226699b665b257b81fe189848d8ac78f415a2dc6a71166b762fecafb47",
+    "rows": 5000
+  }
+}

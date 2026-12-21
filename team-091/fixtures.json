@@ -1,0 +1,162 @@
+[
+  {
+    "sample": 0,
+    "frames": 15,
+    "ctc": "try na aiss",
+    "lm": "try not amiss",
+    "ids": [
+      657,
+      1014,
+      623
+    ],
+    "scores": [
+      -29771488,
+      -31228411,
+      -34967010
+    ]
+  },
+  {
+    "sample": 1,
+    "frames": 18,
+    "ctc": "i'm not done yet",
+    "lm": "i'm not done yet",
+    "ids": [
+      673,
+      622,
+      1002
+    ],
+    "scores": [
+      -31258257,
+      -33054005,
+      -34579288
+    ]
+  },
+  {
+    "sample": 2,
+    "frames": 25,
+    "ctc": "he never had a happy childhood",
+    "lm": "he never had a happy childhood",
+    "ids": [
+      621,
+      4281,
+      671
+    ],
+    "scores": [
+      -56945747,
+      -72073395,
+      -79366699
+    ]
+  },
+  {
+    "sample": 3,
+    "frames": 40,
+    "ctc": "the costt of the dead men will hunt him and drive him me",
+    "lm": "the cost of the dead men will hunt him and drive him ma",
+    "ids": [
+      1033,
+      673,
+      1022
+    ],
+    "scores": [
+      -92908936,
+      -94280685,
+      -94492027
+    ]
+  },
+  {
+    "sample": 4,
+    "frames": 14,
+    "ctc": "sad thing",
+    "lm": "sad thing",
+    "ids": [
+      1011,
+      672,
+      4
+    ],
+    "scores": [
+      -33746914,
+      -33993610,
+      -35039890
+    ]
+  },
+  {
+    "sample": 5,
+    "frames": 14,
+    "ctc": "so happy",
+    "lm": "so happy",
+    "ids": [
+      671,
+      657,
+      1999
+    ],
+    "scores": [
+      -20256153,
+      -32300915,
+      -33403194
+    ]
+  },
+  {
+    "sample": 6,
+    "frames": 49,
+    "ctc": "he did not intend to make any further offering this year",
+    "lm": "he did not intend to make any further offering this year",
+    "ids": [
+      621,
+      2851,
+      4301
+    ],
+    "scores": [
+      -107753113,
+      -111059433,
+      -115086662
+    ]
+  },
+  {
+    "sample": 7,
+    "frames": 49,
+    "ctc": "relationships are also raised by certain stories choicees unique",
+    "lm": "relationships are also raised by certain stories choicees unique",
+    "ids": [
+      4672,
+      4050,
+      1627
+    ],
+    "scores": [
+      -127794334,
+      -139461075,
+      -142028595
+    ]
+  },
+  {
+    "sample": 8,
+    "frames": 49,
+    "ctc": "happy chandler had led opposition to the tax in the legislature",
+    "lm": "happy chandler had led opposition to the tax in the legislature",
+    "ids": [
+      1851,
+      4181,
+      1380
+    ],
+    "scores": [
+      -174847015,
+      -181914352,
+      -182180862
+    ]
+  },
+  {
+    "sample": 9,
+    "frames": 49,
+    "ctc": "he hoped to form a city rival in kyoto as a centre of culture",
+    "lm": "he hoped to form a city rival in kyoto as a centre of culture",
+    "ids": [
+      621,
+      4304,
+      1872
+    ],
+    "scores": [
+      -160745743,
+      -168989166,
+      -170423965
+    ]
+  }
+]

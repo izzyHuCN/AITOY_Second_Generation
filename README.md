@@ -1,18 +1,18 @@
 # AITOY · 二代英文离线玩偶
 
-**[最新研发交接 · 076–080 / Start here](team-080/README.md)** · [实板与离线结果](team-080/RESULTS.md) · [下一步协作](team-080/NEXT.md) · [机器状态](team-080/STATUS.json)
+**[最新研发交接 · 081–091 / Start here](team-091/README.md)** · [实板与离线结果](team-091/RESULTS.md) · [修订版 5000 组问答](team-091/revised.csv) · [315 组增量](team-091/additional.csv) · [对话引擎输入示例](team-091/adapter.py)
 
-2026-12-20 · **阶段一尚未通过。** 074.1 是最近完成逐题实播验收的对话版。单人两组共 40 题，严格正确 27、误答 1、澄清或重说 12。080.1 是临时诊断版，本轮尚未采音。080.2 仅完成编译和模拟。下方为各阶段入口。
+2026-12-21 · **阶段一仍在验证。** O V2 A 流式 ASR 提供原始英文、前三候选和整句声学分数。对话引擎负责语义和回答。请核对题表摘要，091 的实板对照表与本轮修订表有 40 个位置不同。TF 卡仍为 445 段旧测速回答。未验证 5000 组真实对话或陌生用户正确率。
 
 |想做什么|入口|
 |---|---|
-|复核 076–080、运行离线检查|[最新交接与测试命令](team-080/README.md) · [诊断版本差异](team-080/RESULTS.md)|
+|复核 076–080、运行离线检查|[080 交接与测试命令](team-080/README.md) · [诊断版本差异](team-080/RESULTS.md)|
 |复核 075 三线进展|[输入处理、声学训练、语义和声学候选](team-075/README.md) · [下轮协作](team-075/NEXT.md)|
 |复核 074 和未解决问题|[实板及回放](team-074/RESULTS.md) · [逐批复盘](team-074/HISTORY.md) · [协作任务](team-074/REVIEW.md)|
 |历史 043 · 本机体验 F80000 的候选和确认逻辑|[离线桌面自测](team-043/README.md)|
 |检查追问、否定、暂停和改述|[179 个英文情境](team-043/text/README.md)|
 |历史 044 · 训练、识别与延迟|[进展和对照](team-043/RESULTS.md) · [协作清单](team-043/REVIEW.md)|
-|查高频词、知识图谱与内容扩充|[035 内容交接](team-035/README.md) · [当前千句](team-043/bank.jsonl)|
+|查高频词、知识图谱与内容扩充|[035 内容交接](team-035/README.md) · [历史千句](team-043/bank.jsonl)|
 |查历史任务与背景|[历史索引](team-035/INDEX.md) · [早期工程说明](team-043/HISTORY.md)|
 
 新实验从最新 main 建短期分支，验证后发 PR。请仅提交可共享的代码和汇总，不要上传任何私人录音、设备信息、账号资料或私人训练产物。
@@ -22,4 +22,4 @@
 - [2026-12-08 英文工程](https://github.com/izzyHuCN/AITOY_Second_Generation/tree/c4d6b64b88f5ea8ad3edc314ecbc33b76b32528e)
 - [2026-12-16 数据归档](https://github.com/izzyHuCN/AITOY_Second_Generation/tree/231c6104ddd00a20fc9ea9c7cd0ca72f6340889c)
 
-For collaborators or AI agents, begin with [team-080](team-080/README.md). Review the evidence and privacy scope before running experiments. Historical notes describe earlier builds.
+For collaborators or AI agents, begin with [team-091](team-091/README.md). Review the evidence and privacy scope before running experiments. Historical notes describe earlier builds.

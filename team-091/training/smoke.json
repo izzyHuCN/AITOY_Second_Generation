@@ -1,0 +1,38 @@
+[
+  {
+    "name": "smoke_9101_clean",
+    "sha": "bccabd8de505c14db45d73646c6deb11d43b0f93ccb0edbd98400f9627768caf",
+    "steps": 4,
+    "batch": 4,
+    "augmented": 0,
+    "head_changes": 12127,
+    "parameters": 196209
+  },
+  {
+    "name": "smoke_9101_aug",
+    "sha": "6faa24eb32bc10fe45a2904f42ef47c0839ec8890eea5f8f51c2c6955576cba1",
+    "steps": 4,
+    "batch": 4,
+    "augmented": 7,
+    "head_changes": 12025,
+    "parameters": 196209
+  },
+  {
+    "name": "smoke_9102_clean",
+    "sha": "9ffe9fb040a01bec28ae9ef442fe640d016f7cbdf693b55de201e7777b7510d3",
+    "steps": 4,
+    "batch": 4,
+    "augmented": 0,
+    "head_changes": 13307,
+    "parameters": 196209
+  },
+  {
+    "name": "smoke_9102_aug",
+    "sha": "e3722b6842c3d4417622ee26d61e920ae004b3aa522662f7d1824d0b290cfaf4",
+    "steps": 4,
+    "batch": 4,
+    "augmented": 11,
+    "head_changes": 13025,
+    "parameters": 196209
+  }
+]
