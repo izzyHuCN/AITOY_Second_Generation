@@ -1,0 +1,44 @@
+{
+ "S0930040": {
+  "keyword": [
+   "jack-in-the-box",
+   "jack"
+  ]
+ },
+ "S0930096": {
+  "keyword": [
+   "band-aid",
+   "band"
+  ],
+  "root": [
+   "band-aid",
+   "band"
+  ]
+ },
+ "S0930196": {
+  "keyword": [
+   "Earth",
+   "earth"
+  ],
+  "root": [
+   "Earth",
+   "earth"
+  ]
+ },
+ "S0930201": {
+  "root": [
+   "Earth",
+   "earth"
+  ]
+ },
+ "S0930217": {
+  "keyword": [
+   "LEDs",
+   "leds"
+  ],
+  "root": [
+   "LED",
+   "led"
+  ]
+ }
+}

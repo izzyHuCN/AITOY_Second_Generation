@@ -1,0 +1,50 @@
+{
+  "format": "AI093IDX v1",
+  "header_bytes": 512,
+  "entry_bytes": 48,
+  "note": "index body lives on the card; the firmware pins index_header_sha256 and pack_header_sha256",
+  "profiles": [
+    {
+      "profile": "full",
+      "index_file": "A093.IDX",
+      "pack_file": "A093.BIN",
+      "index_bytes": 336512,
+      "index_sha256": "a379726e556784ff4917996be8eab8f94e48ae6bd9483e35be316820c15dd9fd",
+      "index_header_sha256": "29e303140314988db9751fd1746216796047de13e5cc9f1992874c91740c1059",
+      "index_body_sha256": "a9d84a875176498c18f4d6c558db95c711eac55fa9ad7905022627dc936280d6",
+      "entries": 7000,
+      "entry_bytes": 48,
+      "pack_bytes": 979177472,
+      "pack_slots": 7000,
+      "pack_sample_rate": 24000,
+      "pack_header_sha256": "bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1",
+      "pack_header_reserved_zero": true,
+      "pack_first_slot": 1,
+      "pack_last_slot": 7000,
+      "entries_pcm_verified": 7000,
+      "max_clip_bytes": 253074,
+      "slots_sorted_unique": true
+    },
+    {
+      "profile": "sample",
+      "index_file": "A093_SAMPLE.IDX",
+      "pack_file": "A093_SAMPLE.BIN",
+      "index_bytes": 992,
+      "index_sha256": "2b6f8663735805208a85aaa9255fa5522164d6f92afd65a703baad5927ded6d5",
+      "index_header_sha256": "1cfad207ae1407490f1af893782a3f9aa66c87b4b82d4332d50369167f698f36",
+      "index_body_sha256": "a945fa7c565b6ec5bfc01c6cd13497cefa4723dabf9c45353fa41e000b7fca92",
+      "entries": 10,
+      "entry_bytes": 48,
+      "pack_bytes": 1419776,
+      "pack_slots": 10,
+      "pack_sample_rate": 24000,
+      "pack_header_sha256": "30d65ddec627ebe1cefe431929f59012ddd555f47c1bf2e7956e224fb5cc815f",
+      "pack_header_reserved_zero": true,
+      "pack_first_slot": 499,
+      "pack_last_slot": 5981,
+      "entries_pcm_verified": 10,
+      "max_clip_bytes": 253074,
+      "slots_sorted_unique": true
+    }
+  ]
+}

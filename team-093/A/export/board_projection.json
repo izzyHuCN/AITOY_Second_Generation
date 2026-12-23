@@ -1,0 +1,186 @@
+{
+  "summary": {
+    "target_ms": 1800.0,
+    "under_now": 6,
+    "under_projected": 6,
+    "under_projected_upper": 7,
+    "slowest": {
+      "sample": 7,
+      "ready_ms": 2207.9,
+      "must_save_ms": 407.9,
+      "gain_ms": 320,
+      "projected_ready_ms": 1887.9,
+      "projected_must_save_ms": 87.9
+    },
+    "residual_over_target": [
+      {
+        "sample": 6,
+        "over_ms": 252.5
+      },
+      {
+        "sample": 7,
+        "over_ms": 87.9
+      },
+      {
+        "sample": 8,
+        "over_ms": 13.1
+      },
+      {
+        "sample": 9,
+        "over_ms": 12.0
+      }
+    ]
+  },
+  "rows": [
+    {
+      "sample": 0,
+      "frames": 15,
+      "ready_ms": 1248.0,
+      "board_commit_rel_ms": null,
+      "emu_base_rel_ms": null,
+      "emu_early_rel_ms": null,
+      "gain_ms": 0.0,
+      "upper_gain_ms": 0.0,
+      "projected_ready_ms": 1248.0,
+      "projected_ready_upper_ms": 1248.0,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": "no full 16-row chunk on the critical path"
+    },
+    {
+      "sample": 1,
+      "frames": 18,
+      "ready_ms": 1719.5,
+      "board_commit_rel_ms": 440,
+      "emu_base_rel_ms": 440,
+      "emu_early_rel_ms": 80,
+      "gain_ms": 360,
+      "upper_gain_ms": 360,
+      "projected_ready_ms": 1359.5,
+      "projected_ready_upper_ms": 1359.5,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": ""
+    },
+    {
+      "sample": 2,
+      "frames": 25,
+      "ready_ms": 1269.4,
+      "board_commit_rel_ms": 375,
+      "emu_base_rel_ms": -480,
+      "emu_early_rel_ms": -520,
+      "gain_ms": 40,
+      "upper_gain_ms": 895,
+      "projected_ready_ms": 1229.4,
+      "projected_ready_upper_ms": 374.4,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": "emulation baseline differs from the board by 855 ms (inference task busy or discard); projection uncertain"
+    },
+    {
+      "sample": 3,
+      "frames": 40,
+      "ready_ms": 1577.1,
+      "board_commit_rel_ms": 542,
+      "emu_base_rel_ms": -400,
+      "emu_early_rel_ms": -440,
+      "gain_ms": 40,
+      "upper_gain_ms": 982,
+      "projected_ready_ms": 1537.1,
+      "projected_ready_upper_ms": 595.1,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": "emulation baseline differs from the board by 942 ms (inference task busy or discard); projection uncertain"
+    },
+    {
+      "sample": 4,
+      "frames": 14,
+      "ready_ms": 1343.0,
+      "board_commit_rel_ms": null,
+      "emu_base_rel_ms": null,
+      "emu_early_rel_ms": null,
+      "gain_ms": 0.0,
+      "upper_gain_ms": 0.0,
+      "projected_ready_ms": 1343.0,
+      "projected_ready_upper_ms": 1343.0,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": "no full 16-row chunk on the critical path"
+    },
+    {
+      "sample": 5,
+      "frames": 14,
+      "ready_ms": 1243.0,
+      "board_commit_rel_ms": null,
+      "emu_base_rel_ms": null,
+      "emu_early_rel_ms": null,
+      "gain_ms": 0.0,
+      "upper_gain_ms": 0.0,
+      "projected_ready_ms": 1243.0,
+      "projected_ready_upper_ms": 1243.0,
+      "must_save_ms": 0.0,
+      "projected_must_save_ms": 0.0,
+      "note": "no full 16-row chunk on the critical path"
+    },
+    {
+      "sample": 6,
+      "frames": 49,
+      "ready_ms": 2192.5,
+      "board_commit_rel_ms": 814,
+      "emu_base_rel_ms": 300,
+      "emu_early_rel_ms": 160,
+      "gain_ms": 140,
+      "upper_gain_ms": 654,
+      "projected_ready_ms": 2052.5,
+      "projected_ready_upper_ms": 1538.5,
+      "must_save_ms": 392.5,
+      "projected_must_save_ms": 252.5,
+      "note": "emulation baseline differs from the board by 514 ms (inference task busy or discard); projection uncertain"
+    },
+    {
+      "sample": 7,
+      "frames": 49,
+      "ready_ms": 2207.9,
+      "board_commit_rel_ms": 480,
+      "emu_base_rel_ms": 480,
+      "emu_early_rel_ms": 160,
+      "gain_ms": 320,
+      "upper_gain_ms": 320,
+      "projected_ready_ms": 1887.9,
+      "projected_ready_upper_ms": 1887.9,
+      "must_save_ms": 407.9,
+      "projected_must_save_ms": 87.9,
+      "note": ""
+    },
+    {
+      "sample": 8,
+      "frames": 49,
+      "ready_ms": 2073.1,
+      "board_commit_rel_ms": 400,
+      "emu_base_rel_ms": 400,
+      "emu_early_rel_ms": 140,
+      "gain_ms": 260,
+      "upper_gain_ms": 260,
+      "projected_ready_ms": 1813.1,
+      "projected_ready_upper_ms": 1813.1,
+      "must_save_ms": 273.1,
+      "projected_must_save_ms": 13.1,
+      "note": ""
+    },
+    {
+      "sample": 9,
+      "frames": 49,
+      "ready_ms": 2172.0,
+      "board_commit_rel_ms": 480,
+      "emu_base_rel_ms": 480,
+      "emu_early_rel_ms": 120,
+      "gain_ms": 360,
+      "upper_gain_ms": 360,
+      "projected_ready_ms": 1812.0,
+      "projected_ready_upper_ms": 1812.0,
+      "must_save_ms": 372.0,
+      "projected_must_save_ms": 12.0,
+      "note": ""
+    }
+  ]
+}

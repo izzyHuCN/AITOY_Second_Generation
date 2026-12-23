@@ -1,0 +1,99 @@
+id,origin,in_combined,question,answer,issue_type,issue,related_id,suggest
+S0930006,093-H,no,Why does olive oil turn cloudy in the fridge?,Cold makes some fats in the oil harden into crystals.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930111,093-H,no,Why do receipts darken when heated?,Heat makes special chemicals in the paper react.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930228,093-H,no,Why do electric fences click?,Short pulses of current charge the wire many times a minute.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930308,093-H,no,Why do ladybugs release yellow liquid when scared?,It tastes bitter and warns predators to leave them alone.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930311,093-H,no,Why does land rise after glaciers melt?,The crust slowly rebounds after heavy ice disappears.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930312,093-H,no,Why do lakes mix in the fall?,Cooling surface water sinks and mixes with deeper water.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930315,093-H,no,Why is a coast cooler on hot days?,Sea breezes carry cooler ocean air over land.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930335,093-H,no,Why do cities grow beside rivers?,Rivers provide water and easy transport for goods.,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,,核实来源或改写后并入主表
+S0930370,093-H,no,Why do four straight cuts make eight pizza slices?,Each cut through the center adds two slices.,题目/答案科学性与来源待复核,题面“四刀直切得到八片”未说明每刀都过中心；答案“每刀增加两片”对第一刀不精确（第一刀只多一片，之后每刀多两片）；映射来源页只覆盖分数入门，不直接支撑切披萨刀数推理。建议复核后改写或剔除。,,核实来源或改写后并入主表
+L0930210,093-G,no,I'm sad. The waves washed away my sandcastle.,That's a shame. Build a new one a bit farther back.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=37）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+L0930352,093-G,no,I don't like broccoli.,"You can say no thank you, and try a small bite later.",题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=17）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+L0930405,093-G,no,I want to go home early from a playdate.,Tell your friend and their grown-up politely.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=37）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+L0930413,093-G,no,We are hosting a playdate at my home.,Welcome your friend and show them where to play.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=31）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+L0930556,093-G,no,My seatbelt is too tight.,Tell a grown-up so they can check it fits properly.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=19）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+S0930033,093-H,no,Why does playdough dry out?,"Water in it evaporates, leaving it stiff and crumbly.",题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=21）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+S0930061,093-H,no,Why do bobsledders tuck their heads?,Tucking in makes the sled smoother and reduces air drag.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=26）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+S0930241,093-H,no,Why does a Venus flytrap snap shut?,Its trigger hairs trip cells that change shape quickly.,题面含发音前端未收录词,问题文本含词表未收录词（oov=1 len=32）；回答合成不受影响，若题面需朗读或做音素匹配需人工确认,,确认题面是否需要通过读音前端，否则可改写为词表内同义词
+L0930053,093-G,no,Can I jump rope with you?,Ask to join the line and wait for your turn.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930063,093-G,no,Can we play one more round?,Ask nicely and agree to stop when time is up.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930070,093-G,no,Can two more kids join our game?,Ask the group if everyone agrees to add them.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930074,093-G,no,Can we change the game rules?,"Ask everyone first, and agree together on the change.",是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930354,093-G,no,Can I have dessert before dinner?,It's better after the meal. Ask if fruit counts first.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930362,093-G,no,Can I help clear the table?,"Ask where the dishes go, then carry them carefully.",是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930372,093-G,no,Can I choose what we have for dinner?,Ask your family if you can pick one dish.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930422,093-G,no,Can my friend stay for supper?,Ask your grown-up before inviting them to eat.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930504,093-G,no,Can I have this candy at checkout?,"Ask your grown-up first, and accept their answer.",是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930554,093-G,no,Are we there yet?,Ask how many more minutes and then play a quiet game.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930570,093-G,no,Can I have a snack in the car?,Ask your grown-up and choose something not too messy.,是否问句未直接答复,问题为是否问句，回答未以是/否开头，建议人工确认答法是否合适,,补一句直接答复或改写问题
+L0930106,093-G,no,"My friend shares toys, but never with me.","Tell them how that makes you feel, calmly and kindly.",近邻待审,与 L0930406 同为朋友不分享玩具，但本题带“唯独不跟我”的被冷落感受，是否独立需人工定。,L0930406,人工确认是否与近邻合并或改写
+L0930154,093-G,no,I miss my dad who is on a trip.,Draw him something and share it when he calls.,近邻待审,两问都在说想念离家出差的爸爸，旧答案给道别时挥手握手，新答案给画东西在通话时分享，各有实质做法需人工定。,L089073,人工确认是否与近邻合并或改写
+L0930429,093-G,no,The blanket keeps falling off my bed.,Tuck one end under the mattress before you sleep.,近邻待审,两问都是被子从床上滑落，旧答案给居中垂放，新答案给把一端塞进床垫下，两种办法各有用处需人工定去留。,L0900074,人工确认是否与近邻合并或改写
+L0930180,093-G,no,I'm afraid of the dark hallway.,Ask a grown-up to walk with you and leave a light.,近邻待审,两问都是怕黑，旧答案只提留一点光，新答案增加请大人陪着走过走廊并留灯，多出的陪伴细节需人工定去留。,L089111,人工确认是否与近邻合并或改写
+L0930626,093-G,no,I'm starting at a new school today.,"Take a deep breath, smile, and tell your teacher you're new.",近邻待审,两问都是刚到新学校，旧答案让请同学带路熟悉环境，新答案让深呼吸微笑并告诉老师自己是新来的，两种建议各有实质需人工定。,E0900362,人工确认是否与近邻合并或改写
+L0930533,093-G,no,I feel sleepy in the afternoon.,"Tell your teacher, and ask to rest for a minute.",近邻待审,两问都是午后犯困，旧答案建议伸展提神，新答案让告诉老师并请求休息片刻，两种做法各有道理需人工定。,E0900225,人工确认是否与近邻合并或改写
+L0930152,093-G,no,Nobody invited me to play at recess.,Look for someone alone and ask to share a game.,近邻待审,本条说课间没人邀请自己玩，建议寻找落单同伴共享游戏；邻题直接问怎样加入游戏并提供询问句型，两套社交策略各有内容，是否合并需人工定。,L089176,人工确认是否与近邻合并或改写
+L0930641,093-G,no,My new classmate speaks another language.,"Be patient, smile, and play games with fewer words.",近邻待审,本条是新同学说另一种语言，建议耐心微笑并玩少用词的游戏；邻题是同学在学英语，建议用短句并配合手势，两套沟通方法各有用处，是否合并需人工定。,L089196,人工确认是否与近邻合并或改写
+L0930282,093-G,no,We have family game night tonight.,Let everyone pick one game they enjoy.,近邻待审,本条是今晚有家庭游戏夜，答案建议让每人挑一款喜欢的游戏；邻题问家庭游戏夜怎样开场，建议先让一人选个短游戏，一个重人人参与一个重开场，是否合并需人工定。,L0900985,人工确认是否与近邻合并或改写
+S0930503,093-H,no,How can strong wind lift a roof?,"Fast air lowers pressure above the roof, pushing it upward.",近邻待审,与 S0930497 同属伯努利原理且答案几乎相同，但屋顶是真实生活现象，是否保留需人工定。,S0930497,人工确认是否与近邻合并或改写
+L0930142,093-G,no,My friend said something mean by accident.,"Tell them it hurt, and give them a chance to apologize.",近邻待审,言语冒犯与弄坏铅笔同属无意伤害，但对象不同，是否合并需人工定。,L0930127,人工确认是否与近邻合并或改写
+L0930589,093-G,no,The park has too many people.,Stay where you can see your grown-up clearly.,近邻待审,与 L0930382 的安全规则相同，但触发场合是公园人多，是否独立场景需人工定。,L0930382,人工确认是否与近邻合并或改写
+L0930305,093-G,no,My brother doesn't want me around.,"Give him some space, then ask if he wants to play later.",近邻待审,新题是弟弟不想我靠近（先给空间、稍后再问要不要玩），邻题是弟弟不让我独自玩（约定一起玩的时间），两答都落在“稍后再一起玩”，邻题表述含糊需人工定夺。,L089131,人工确认是否与近邻合并或改写
+L0930496,093-G,no,I lost my hair clip at school.,Check your desk and the lost box with your teacher.,近邻待审,与 L0930258 互为最近邻，丢失与被误拿是否同义需人工定。,L0930258,人工确认是否与近邻合并或改写
+L0930159,093-G,no,My grandparents live far away.,Draw them a picture and ask when you can call.,近邻待审,两题都是远亲不在身边要靠手作维系，新答给“画画并问能否打电话”，邻答给“寄手写明信片”，两答各有可用的联系方式，去留需人工定。,L0901017,人工确认是否与近邻合并或改写
+L0930007,093-G,no,They didn't hear my hello.,"Try again a little louder, or give a friendly wave.",近邻待审,与 L0930017 同为问好被冷落，本条多了提高音量或挥手的做法，是否保留需人工定。,L0930017,人工确认是否与近邻合并或改写
+L0930200,093-G,no,I'm afraid to tell the truth.,"Tell a trusted grown-up, even if you feel nervous.",近邻待审,新题是害怕说出真相、邻题是紧张到解释不清，两答都让找信任大人（一劝开口一教写下来），核心接近但说真话场景是否独立需人工定。,E0901192,人工确认是否与近邻合并或改写
+L0930411,093-G,no,I spilled juice at my friend's house.,Tell their grown-up right away and say sorry.,近邻待审,两问都是打翻果汁找大人，新答案强调在朋友家要告知对方家长并道歉，邻答案强调帮忙安全擦拭，各有实质内容需人工定。,L0930264,人工确认是否与近邻合并或改写
+L0930370,093-G,no,My seat is too low for the table.,Ask for a booster cushion so you can reach.,近邻待审,新题是座位太矮够不着餐桌想要坐垫，邻题是觉得椅子太低要请老师检查高度，都指座位高度但两个做法不同，需人工定。,E0900394,人工确认是否与近邻合并或改写
+E0900206,092,yes,I'm proud of being kind.,Who felt better because of your kindness?,近义待审,两问都围绕以善良自豪或被认可，答案侧重不同，合并会丢掉其中一层回应。,E0920135,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920135,092,yes,I want to be known for being kind.,Try noticing someone who hasn't had a turn to speak.,近义待审,两问都围绕以善良自豪或被认可，答案侧重不同，合并会丢掉其中一层回应。,E0900206,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0910115,092,yes,My friend hates surprises.,Ask what they'd enjoy before planning anything special.,近义待审,两问都针对不喜欢惊喜的朋友，一个讲事前问喜好，一个讲把规则讲清，合并会丢掉具体玩法。,L0920540,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0920540,092,yes,How can I play with someone who dislikes surprises?,Explain the whole game and practice a turn together.,近义待审,两问都针对不喜欢惊喜的朋友，一个讲事前问喜好，一个讲把规则讲清，合并会丢掉具体玩法。,E0910115,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920127,092,yes,What if someone remembers my story differently?,You might each have noticed something special.,近义待审,两问都是两人对同一故事记忆不同，一个接纳差异，一个先对齐细节，合并需人工取舍。,L0920597,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0920597,092,yes,What if two storytellers forget different details?,Agree on a quick recap before moving forward.,近义待审,两问都是两人对同一故事记忆不同，一个接纳差异，一个先对齐细节，合并需人工取舍。,E0920127,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920267,092,yes,I want to hear about my parent's childhood.,Ask which games they played when they were your age.,近义待审,两问都问长辈小时候玩什么，答案几乎相同，但合并会丢掉给奶奶打电话这一具体场景。,L089146,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L089146,092,yes,What can I ask Grandma on the phone?,Ask what games she played when she was your age.,近义待审,两问都问长辈小时候玩什么，答案几乎相同，但合并会丢掉给奶奶打电话这一具体场景。,E0920267,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920648,092,yes,Can I invent a special day for our family?,Sure. Choose something you all enjoy doing together.,近义待审,两问都问如何自创节日，方法相同，但家庭真实节日与故事虚构节日语境不同。,L0920557,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0920557,092,yes,How can I invent a holiday for my story?,Choose something the characters love enough to celebrate every year.,近义待审,两问都问如何自创节日，方法相同，但家庭真实节日与故事虚构节日语境不同。,E0920648,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0900922,092,yes,What can go on show tickets?,Draw the show's name and starting time.,近义待审,两问都围绕演出票，一个问票面写什么，一个问用什么当票，合并需人工取舍。,L0920332,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0920332,092,yes,What can we use as pretend tickets?,Draw a seat number and a little plane on paper.,近义待审,两问都围绕演出票，一个问票面写什么，一个问用什么当票，合并需人工取舍。,L0900922,确认是否同义合并；合并需两答案可互换且不丢独立场景
+S0901215,092,yes,What's a fair share?,Each person gets an equal amount.,近义待审,旧答把公平份额定义为等量，新答说公平未必平均，两答案互相矛盾，需人工决定是否改写旧定义。,S0920118,确认是否同义合并；合并需两答案可互换且不丢独立场景
+S0920118,092,yes,Is sharing fairly always sharing equally?,"Sometimes people need different amounts, like shoes in different sizes.",近义待审,旧答把公平份额定义为等量，新答说公平未必平均，两答案互相矛盾，需人工决定是否改写旧定义。,S0901215,确认是否同义合并；合并需两答案可互换且不丢独立场景
+S0901516,092,yes,Why does a snow globe settle?,Tiny pieces slowly sink through the liquid.,近义待审,两问都问悬浮物为何沉底，答案几乎相同，仅载体不同。,S0920257,确认是否同义合并；合并需两答案可互换且不丢独立场景
+S0920257,092,yes,Why does paint settle at the bottom?,Heavy bits of color slowly sink through the liquid.,近义待审,两问都问悬浮物为何沉底，答案几乎相同，仅载体不同。,S0901516,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0900062,092,yes,My best friend made another friend.,You're still important. Plan some time together.,近义待审,A说好友交了新朋友，B说好友叫别人“最好的朋友”，情境相近但A答安慰与安排相处、B答点出称呼刺痛并追问想念，各有内容。,E0920164,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920164,092,yes,My best friend calls someone else best friend.,That label can sting. What do you miss between you?,近义待审,A说好友交了新朋友，B说好友叫别人“最好的朋友”，情境相近但A答安慰与安排相处、B答点出称呼刺痛并追问想念，各有内容。,E0900062,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0900074,092,yes,My friend moved to another class.,Choose a school break when you can catch up.,近义待审,两问都属跨班维持联系，但一为朋友刚转班、一为本来就在别班；被合并一方的答案本身是反问，不宜直接顶替另一问，是否合并需人工定。,E0920160,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920160,092,yes,I'm friends with someone from another class.,When do you get a chance to see each other?,近义待审,两问都属跨班维持联系，但一为朋友刚转班、一为本来就在别班；被合并一方的答案本身是反问，不宜直接顶替另一问，是否合并需人工定。,E0900074,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0900486,092,yes,How do I read a new name?,Ask someone who knows how it's pronounced.,近义待审,A问怎么念新名字，B是广播里有难念的名字，两答都是向本人或知情人确认练习，但B的广播场合可能需独立保留。,E0920654,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920654,092,yes,My announcement has a hard name to pronounce.,Practice it with the person before you go on.,近义待审,A问怎么念新名字，B是广播里有难念的名字，两答都是向本人或知情人确认练习，但B的广播场合可能需独立保留。,E0900486,确认是否同义合并；合并需两答案可互换且不丢独立场景
+E0920621,092,yes,How do I open our class talent show?,Welcome the audience and introduce the first act.,近义待审,前者问如何开场班级才艺表演（欢迎观众并介绍首个节目），后者问如何宣布演出开始（给出开场台词），两问接近但答案侧重不同且难以确定是否重复覆盖。,L0900912,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0900912,092,yes,How do I announce our show?,"Try ""Welcome to our very first performance!""",近义待审,前者问如何开场班级才艺表演（欢迎观众并介绍首个节目），后者问如何宣布演出开始（给出开场台词），两问接近但答案侧重不同且难以确定是否重复覆盖。,E0920621,确认是否同义合并；合并需两答案可互换且不丢独立场景
+L0930151,093-G,no,My best friend is sick at home.,Make them a cheerful card and ask about them later.,新增淘汰,同为朋友生病在家，两问都建议做卡片或画图让对方开心，旧答案已足够。,E0900025,如需保留请改写为独立意图后重审
+L0930478,093-G,no,I put my shirt on backwards.,"Take it off, turn it around, and put it on again.",新增淘汰,与 E0900215 同为衬衫穿反，旧答“找私密处整理”对新问成立且无独立场景丢失。,E0900215,如需保留请改写为独立意图后重审
+L0930228,093-G,no,I'm still excited and can't sleep.,Do a slow stretch and imagine a calm story.,新增淘汰,同为兴奋得睡不着，两答案都是慢慢放松加平静想象，旧答案的安静画面已可替代整个回答。,Q00034,如需保留请改写为独立意图后重审
+L0930628,093-G,no,My new teacher talks very fast.,Ask politely if your teacher can repeat that.,新增淘汰,同是老师说话太快，两答案都是礼貌请老师重复或停顿，换新老师也不改变旧答案的适用性。,E0900427,如需保留请改写为独立意图后重审
+L0930329,093-G,no,The classroom is too noisy for me.,Ask your teacher if you can focus in a quieter spot.,新增淘汰,同是教室太吵无法专心，两答案都只建议向老师请求换到更安静的座位，旧答案已完全覆盖。,E0900452,如需保留请改写为独立意图后重审
+L0930489,093-G,no,The tag in my shirt bothers me.,Tuck it in or ask a grown-up to cut it off.,新增淘汰,同为衬衫标签扎人，旧答案「问大人能否把标签去掉」已能直接回答，新答案只多了把标签塞进去这一小变体。,L089116,如需保留请改写为独立意图后重审
+L0930610,093-G,no,My shoes are too loose for running.,Tell a grown-up so you can tie them tight.,新增淘汰,与 L0930377 同为鞋子太松，答案可互换，保留更通用的一条。,L0930377,如需保留请改写为独立意图后重审
+L0930083,093-G,no,My friend didn't answer my invitation.,"Ask once more later, and let them choose freely.",新增淘汰,同为邀请发出后没有回音，旧答案「确认一次是否收到消息」已能回答，新答案稍后再问并尊重选择只是同一做法。,E0900082,如需保留请改写为独立意图后重审
+L0930330,093-G,no,I don't like my seat.,"Tell your teacher why, and ask about a change.",新增淘汰,同是不喜欢座位想换座，两答案都让把原因告诉老师并请求调整，旧答案已足够。,E0900429,如需保留请改写为独立意图后重审
+L0930479,093-G,no,I can't button my shirt.,Start from the bottom and line up each button.,新增淘汰,同为扣衬衫扣子出问题，两答案都建议从最下面一颗开始往上对齐扣好，旧答案可直接替代。,Q00226,如需保留请改写为独立意图后重审
+L0930346,093-G,no,I didn't bring back my signed paper.,Tell your teacher today and ask about bringing it tomorrow.,新增淘汰,同为把该交的东西忘在家里，旧答案「告诉老师并安排带来」已覆盖新题签字纸的处理，新答案只是明确今天说明天带。,E0900464,如需保留请改写为独立意图后重审
+L0930286,093-G,no,Dad said I can't have a pet.,Ask what you would need to do to care for one.,新增淘汰,同为家长不让养宠物，旧答案已包含询问顾虑和了解照顾所需，新答案只是其中一半，旧答案足够。,Q00340,如需保留请改写为独立意图后重审
+L0930466,093-G,no,The floor has sticky spots.,Ask for a damp cloth and wipe them up.,新增淘汰,都是黏东西要清理、让大人给湿布擦掉，只是地板与书桌的位置差别，旧答案已足够。,E0900919,如需保留请改写为独立意图后重审
+L0930043,093-G,no,Someone asked my favorite color.,"Say the color, and tell why you like it.",新增淘汰,邻题就是被问最喜欢的颜色，旧答案已示范说出颜色并讲理由，新题只是换了说法问同一件事。,L089016,如需保留请改写为独立意图后重审
+L0930546,093-G,no,My eyes feel tired.,Rest them by looking at something far away for a bit.,新增淘汰,同为眼睛疲劳需休息，两答案都是看向远处放松，旧答案已完全覆盖。,E0900227,如需保留请改写为独立意图后重审
+L0930089,093-G,no,I want to invite two friends over.,Ask your grown-up if two guests are okay today.,新增淘汰,同为邀请朋友来家里玩、都要先问家长，旧答案还多给约日子的建议，已覆盖新题的两位朋友情形。,Q00114,如需保留请改写为独立意图后重审
+L0930545,093-G,no,I need to blow my nose.,"Use a clean tissue, then throw it in the trash.",新增淘汰,与 L0930532 同为擤鼻涕，答案实质相同，保留另一条。,L0930532,如需保留请改写为独立意图后重审
+L0930165,093-G,no,I miss my friend who is in another class.,Wave at lunch and agree on a time to play together.,新增淘汰,本条是想念另一个班的朋友，建议午饭时挥手并约时间一起玩；邻题已经给出朋友转到别的班后选课间聚会，二者同属跨班维系友谊且邻题答案足够，新答案没有不可替代内容。,E0900074,如需保留请改写为独立意图后重审
+L0930133,093-G,no,My friend keeps teasing me.,"Tell them to stop, and ask a grown-up for help.",新增淘汰,本条是朋友一直取笑我，做法是叫对方停下并向大人求助；邻题问如何制止取笑，已明确要清楚说停并在持续时告诉信任的大人，旧答案完整覆盖本题且无新增。,Q00042,如需保留请改写为独立意图后重审
+L0930176,093-G,no,I have to read aloud in class.,Practice reading it once at home slowly.,新增淘汰,本条是我要在全班面前朗读，建议在家慢慢先练一遍；邻题是朗读让我紧张，已建议找友善听众练一段，旧答案能直接回应且更具体，新答案没有不可替代内容。,E0900489,如需保留请改写为独立意图后重审
+L0930488,093-G,no,I left my hat on the playground.,Ask your grown-up to help you retrace your steps.,新增淘汰,与 L0930218 同为帽子丢失，答案可互换，保留另一条。,L0930218,如需保留请改写为独立意图后重审
+L0930081,093-G,no,My friend invited me to go swimming.,"Ask your family first, and pack a towel with their help.",新增淘汰,同属“朋友邀我外出、先征得大人同意”的求助，邻答“先问大人再答应朋友”对新题游泳邀请仍成立，新答多出的带毛巾只是细节，不构成独立场景。,L0930077,如需保留请改写为独立意图后重审
+L0930590,093-G,no,My ball rolled into the bushes.,Ask a grown-up to help get it carefully.,新增淘汰,都是球滚出够不着的地方要找大人帮忙，邻答“停下并找大人帮忙”用于灌木丛完全成立，新答“小心取回”没有新增独立场景。,L0901077,如需保留请改写为独立意图后重审
+L0930508,093-G,no,The toy costs more than I thought.,"Check the price again, then pick a smaller item.",新增淘汰,同属想买的玩具太贵，邻答“和大人看看二手货”用于新题仍成立，新答的“再看价格、挑小件”只是同类省钱选项，没有独立场景。,L0900483,如需保留请改写为独立意图后重审
+L0930467,093-G,no,I need to put my shoes away.,Put them in a pair by the door.,新增淘汰,邻题答案已说进门时把双鞋成对放在门边，直接适用于要把鞋放回原处，新答案只是同一做法的重复。,Q00437,如需保留请改写为独立意图后重审
+L0930006,093-G,no,I forgot someone's name.,"Smile and say, I'm sorry, please remind me of your name.",新增淘汰,邻题已给出忘记同学名字时礼貌请对方提醒的说法，同样适用于忘记任何人的名字，新答案只多了微笑与道歉措辞。,L089154,如需保留请改写为独立意图后重审
+L0930015,093-G,no,How do I greet my friends in the morning?,Give a wave and say hi to the group.,新增淘汰,旧题已给出挥手并说友好问候语的通用做法，同样适用于早晨向一群朋友问好，新答案只把对象说成大家。,Q00003,如需保留请改写为独立意图后重审

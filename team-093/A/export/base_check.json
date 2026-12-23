@@ -1,0 +1,392 @@
+[
+  {
+    "sample": 0,
+    "frames": 15,
+    "crop": [
+      12160,
+      31040
+    ],
+    "last_ms": 1780,
+    "n": 46720,
+    "events": 27,
+    "retries": 0,
+    "truth_s": 0.061,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 74,
+        "reuse": 15680,
+        "discard": 0,
+        "seconds": 0.039
+      },
+      {
+        "mode": 1,
+        "visits": 74,
+        "reuse": 15680,
+        "discard": 0,
+        "seconds": 0.04
+      }
+    ],
+    "ids": [
+      657,
+      1014,
+      623
+    ],
+    "scores": [
+      -29771488,
+      -31228411,
+      -34967010
+    ]
+  },
+  {
+    "sample": 1,
+    "frames": 18,
+    "crop": [
+      12480,
+      34560
+    ],
+    "last_ms": 2000,
+    "n": 52800,
+    "events": 32,
+    "retries": 1,
+    "truth_s": 0.07,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 9,
+        "reuse": 18880,
+        "discard": 1,
+        "seconds": 0.055
+      },
+      {
+        "mode": 1,
+        "visits": 9,
+        "reuse": 18880,
+        "discard": 1,
+        "seconds": 0.054
+      }
+    ],
+    "ids": [
+      673,
+      622,
+      1002
+    ],
+    "scores": [
+      -31258257,
+      -33054005,
+      -34579288
+    ]
+  },
+  {
+    "sample": 2,
+    "frames": 25,
+    "crop": [
+      19520,
+      51200
+    ],
+    "last_ms": 3040,
+    "n": 66880,
+    "events": 49,
+    "retries": 0,
+    "truth_s": 0.092,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 272,
+        "reuse": 28480,
+        "discard": 0,
+        "seconds": 0.07
+      },
+      {
+        "mode": 1,
+        "visits": 46,
+        "reuse": 28480,
+        "discard": 0,
+        "seconds": 0.074
+      }
+    ],
+    "ids": [
+      621,
+      4281,
+      671
+    ],
+    "scores": [
+      -56945747,
+      -72073395,
+      -79366699
+    ]
+  },
+  {
+    "sample": 3,
+    "frames": 40,
+    "crop": [
+      8960,
+      59840
+    ],
+    "last_ms": 3580,
+    "n": 79040,
+    "events": 103,
+    "retries": 1,
+    "truth_s": 0.148,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 3345,
+        "reuse": 47680,
+        "discard": 1,
+        "seconds": 0.141
+      },
+      {
+        "mode": 1,
+        "visits": 245,
+        "reuse": 47680,
+        "discard": 1,
+        "seconds": 0.118
+      }
+    ],
+    "ids": [
+      1033,
+      673,
+      1022
+    ],
+    "scores": [
+      -92908936,
+      -94280685,
+      -94492027
+    ]
+  },
+  {
+    "sample": 4,
+    "frames": 14,
+    "crop": [
+      8960,
+      25600
+    ],
+    "last_ms": 1440,
+    "n": 42880,
+    "events": 10,
+    "retries": 0,
+    "truth_s": 0.05,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 8,
+        "reuse": 13440,
+        "discard": 0,
+        "seconds": 0.038
+      },
+      {
+        "mode": 1,
+        "visits": 8,
+        "reuse": 13440,
+        "discard": 0,
+        "seconds": 0.036
+      }
+    ],
+    "ids": [
+      1011,
+      672,
+      4
+    ],
+    "scores": [
+      -33746914,
+      -33993610,
+      -35039890
+    ]
+  },
+  {
+    "sample": 5,
+    "frames": 14,
+    "crop": [
+      8960,
+      26560
+    ],
+    "last_ms": 1500,
+    "n": 42240,
+    "events": 19,
+    "retries": 0,
+    "truth_s": 0.052,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 12,
+        "reuse": 14400,
+        "discard": 0,
+        "seconds": 0.038
+      },
+      {
+        "mode": 1,
+        "visits": 12,
+        "reuse": 14400,
+        "discard": 0,
+        "seconds": 0.037
+      }
+    ],
+    "ids": [
+      671,
+      657,
+      1999
+    ],
+    "scores": [
+      -20256153,
+      -32300915,
+      -33403194
+    ]
+  },
+  {
+    "sample": 6,
+    "frames": 49,
+    "crop": [
+      8960,
+      70720
+    ],
+    "last_ms": 4260,
+    "n": 86720,
+    "events": 133,
+    "retries": 1,
+    "truth_s": 0.186,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 2515,
+        "reuse": 58560,
+        "discard": 1,
+        "seconds": 0.187
+      },
+      {
+        "mode": 1,
+        "visits": 104,
+        "reuse": 58560,
+        "discard": 1,
+        "seconds": 0.196
+      }
+    ],
+    "ids": [
+      621,
+      2851,
+      4301
+    ],
+    "scores": [
+      -107753113,
+      -111059433,
+      -115086662
+    ]
+  },
+  {
+    "sample": 7,
+    "frames": 49,
+    "crop": [
+      8960,
+      70720
+    ],
+    "last_ms": 4260,
+    "n": 89600,
+    "events": 134,
+    "retries": 1,
+    "truth_s": 0.188,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 4728,
+        "reuse": 58560,
+        "discard": 1,
+        "seconds": 0.168
+      },
+      {
+        "mode": 1,
+        "visits": 403,
+        "reuse": 58560,
+        "discard": 1,
+        "seconds": 0.139
+      }
+    ],
+    "ids": [
+      4672,
+      4050,
+      1627
+    ],
+    "scores": [
+      -127794334,
+      -139461075,
+      -142028595
+    ]
+  },
+  {
+    "sample": 8,
+    "frames": 49,
+    "crop": [
+      8640,
+      70720
+    ],
+    "last_ms": 4260,
+    "n": 88320,
+    "events": 111,
+    "retries": 0,
+    "truth_s": 0.194,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 4935,
+        "reuse": 58880,
+        "discard": 0,
+        "seconds": 0.181
+      },
+      {
+        "mode": 1,
+        "visits": 418,
+        "reuse": 58880,
+        "discard": 0,
+        "seconds": 0.142
+      }
+    ],
+    "ids": [
+      1851,
+      4181,
+      1380
+    ],
+    "scores": [
+      -174847015,
+      -181914352,
+      -182180862
+    ]
+  },
+  {
+    "sample": 9,
+    "frames": 49,
+    "crop": [
+      8640,
+      71040
+    ],
+    "last_ms": 4280,
+    "n": 89920,
+    "events": 122,
+    "retries": 0,
+    "truth_s": 0.185,
+    "arms": [
+      {
+        "mode": 0,
+        "visits": 4906,
+        "reuse": 59200,
+        "discard": 0,
+        "seconds": 0.178
+      },
+      {
+        "mode": 1,
+        "visits": 563,
+        "reuse": 59200,
+        "discard": 0,
+        "seconds": 0.145
+      }
+    ],
+    "ids": [
+      621,
+      4304,
+      1872
+    ],
+    "scores": [
+      -160745743,
+      -168989166,
+      -170423965
+    ]
+  }
+]

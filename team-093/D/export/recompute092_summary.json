@@ -1,0 +1,18 @@
+{
+  "arms": [
+    "exp_9101_clean",
+    "exp_9101_aug",
+    "exp_9102_clean",
+    "exp_9102_aug"
+  ],
+  "checks": [
+    {
+      "name": "092 wer.csv/keywords.csv reproduction",
+      "rows": 32,
+      "mismatches": 0,
+      "detail": []
+    }
+  ],
+  "notes": [],
+  "ref_token_mismatch": 0
+}

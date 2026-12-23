@@ -1,0 +1,61 @@
+rejected_no,id,question,answer,reason,nearest_ref,replacement,replacement_id
+R093001,L0930228,I'm too excited to sleep.,Do a quiet stretch and think of a slow story.,与 092 问题规范化完全相同（Q00034），可互换，替换,Q00034,I'm still excited and can't sleep.,L0930228
+R093002,L0930259,My zipper is stuck.,Ask a grown-up to help fix it carefully.,与 092 L089118 问题完全相同，替换,L089118,I need help tying my shoelaces.,L0930259
+R093003,L0930227,I feel like crying.,It's okay to cry. Ask someone for a cozy hug.,与 092 E0900132（in class）近义，改为具体的生朋友气场景,E0900132,My friend got me in trouble and I'm mad.,L0930227
+R093004,L0930650,We moved and I miss my room.,Decorate your new room with one favorite thing.,与 092 E0910022 We moved and I miss my tree 句架近同，替换,E0910022,My new room is smaller than my old one.,L0930650
+R093005,L0930421,It's time to say goodbye to my friend.,"Say thanks for having me, and wave at the door.",与 092 Q00005 Time to say goodbye 过近，替换为具体接人场景,Q00005,My friend's mom is here to pick them up.,L0930421
+R093006,L0930170,I wasn't picked for the team today.,"That hurts. Tell a grown-up, and keep practicing your skills.",与 092 E0901181 My friend wasn't picked for the team 过近，替换,E0901181,My classmate moved away today.,L0930170
+R093007,L0930486,I lost my library book.,Tell the librarian and ask how to find or replace it.,与 092 E0900530 I lost my library card 过近，替换,E0900530,I left my book at my friend's house.,L0930486
+R093008,L0930254,I can't find my classroom.,Ask a teacher or office helper to show you the way.,与 092 E0900363 How do I find my classroom? 近重复，替换,E0900363,I don't know which hallway my class is in.,L0930254
+R093009,L0930210,My tower fell down again.,That's frustrating. Look at which block made it wobble.,与 092 E0900801 My tower fell again 近重复，替换,E0900801,I'm sad. The waves washed away my sandcastle.,L0930210
+R093010,L0930345,My class has a new morning routine.,Check the schedule and ask what comes first.,与 092 E0910107 We have a new morning routine 近重复，替换,E0910107,My classmate borrowed my eraser and forgot to return it.,L0930345
+R093011,L0930462,I forgot my chore again.,Write it on a note where you can see it.,与 092 L089125 I forgot my chores 过近，替换,L089125,I have to vacuum the rug today.,L0930462
+R093012,L0930306,We both want the same chair.,Set a timer so each of you gets five minutes.,与 092 E0900658 We both want the same role 句架重复，改写为具体 Blue chair 情境,E0900658,My sister and I both want the blue chair.,L0930306
+R093013,L0930581,The wind keeps blowing my hat.,Hold it tight or ask for a snugger hat.,与 092 L0901351 My hat keeps blowing off 近重复，替换,L0901351,The wind keeps blowing my hair into my mouth.,L0930581
+R093014,L0930187,My face turns red when I'm nervous.,"It's normal. Take a slow breath, and it will pass.",与 092 L089096 face turns red when people notice me 过近，改写情境,L089096,My cheeks go red at show and tell.,L0930187
+R093015,L0930392,I need the bathroom while we're out.,Tell your grown-up right away and look for a nearby restroom.,与 092 L089207 bathroom while waiting in line 过近，替换,L089207,We are walking and I want a drink of water.,L0930392
+R093016,L0930261,I don't understand what to do.,Ask your teacher to explain the first step again.,与 092 Q00013 I don't understand the rules 过近，改写,Q00013,The directions on the board confuse me.,L0930261
+R093017,L0930582,My shoes got muddy.,Take them off at the door and ask for a cleaning cloth.,与 092 L0901330 My shoes are muddy 近重复，替换,L0901330,The rain stopped. Can we go out now?,L0930582
+R093018,L0930262,Who do I ask when I feel sick?,Tell your teacher or the school nurse how you feel.,与 092 E0900891 Who helps when I feel sick at school? 近重复，替换,E0900891,I need to rest during class.,L0930262
+R093019,L0930500,I can't open my lunchbox clasp.,Ask a grown-up to help you open it safely.,与新增 L0930251 水瓶拧不开 回答过近，改写,L0930251,I lost one of my gloves.,L0930500
+R093020,L0930488,I left my hat on the playground.,Tell a grown-up and check the lost and found.,与新增 L0930258 午餐盒拿错 回答过近（均查失物招领），改写,L0930258,I left my hat on the playground. / Ask your grown-up to help you retrace your steps.,L0930488
+R093021,L0930018,How do I say hi to a shy kid?,"Smile and wave, then wait for them to answer.",与新增 L0930005 句式过近，改写情境,L0930005,A shy kid sits near me.,L0930018
+R093022,L0930005,How do I say hi to a new neighbor?,Introduce yourself and ask what games they enjoy.,与新增 L0930018 句式过近，改写情境,L0930018,A new kid moved in next door.,L0930005
+R093023,L0930101,My friend wants a turn with my toy.,Set a timer so each of you gets equal time.,与新增 L0930306 轮流回答过近，改写,L0930306,"My friend wants a turn with my toy. / Agree on five minutes each, then pass the toy over.",L0930101
+R093024,L0930361,I dropped my spoon on the floor.,Pick it up and ask for a clean one.,与新增 L0930506 硬币掉地上 句式重复，改写,L0930506,My spoon slipped out of my hand.,L0930361
+R093025,L0930532,My nose keeps running.,Grab a tissue and wash your hands afterward.,与新增 L0930545 擤鼻涕 回答过近，改写,L0930545,"My nose keeps running. / Grab a tissue, blow gently, and toss it in the bin.",L0930532
+R093026,L0930171,My friend is in the hospital.,Make them a cheerful card and ask when you can visit.,与新增 L0930151 生病在家 回答过近，改写,L0930151,My friend is in the hospital. / Ask if you can visit and bring a cheerful drawing.,L0930171
+R093027,L0930033,We ran out of things to say.,Ask them about their favorite game or their day.,与新增 L0930160 想见表姐 回答过近，改写,L0930160,We ran out of things to say. / Point out something funny nearby or share a joke.,L0930033
+R093028,L0930422,I want to invite my friend to stay for dinner.,Ask your grown-up before inviting them to eat.,与新增 L0930096 午餐邀请 句式重复，改写,L0930096,Can my friend stay for supper?,L0930422
+R093029,L0930537,My ear hurts.,Tell a grown-up so they can check and help.,与新增 L0930474 碗滑 回答过近，改写,L0930474,My ear hurts. / Tell a grown-up right away and rest quietly.,L0930537
+R093030,L0930476,My books are falling off the shelf.,Stack them flat or ask a grown-up for a bookend.,与 092 Q00330 My books keep falling over on the shelf 近重复，替换,Q00330,My bookshelf is too full of books.,L0930476
+R093031,L0930201,My picnic got cancelled because of rain.,That's disappointing. Try a picnic on the living room floor.,与 092 Q00125 旅行取消→客厅野餐 回答近重复，替换,Q00125,My paper airplane got wet in the rain.,L0930201
+R093032,L0930357,I want to help set the table.,Ask how many plates and forks are needed.,与 092 Q00139 摆餐具 方法过近，改写为主动询问,Q00139,I want to help set the table. / Ask a grown-up what to put out and where.,L0930357
+R093033,L0930560,I need to go to the bathroom in the car.,Tell your grown-up right away so they can find a stop.,与新增 L0930440 夜间上厕所 句式重复且回答套式，改写,L0930440,We're driving and I really need a bathroom.,L0930560
+R093034,L0930069,The neighbor kid is busy right now.,Ask when they might be free to play.,与 092 E0900083 回答过近，改写,E0900083,"The neighbor kid is busy right now. / Say okay, and ask when they can play next.",L0930069
+R093035,L0930199,I'm nervous about my first sleepover.,Bring your favorite pillow and ask to call home.,多个 Im nervous about 句架重复，改写,-,Tonight is my first sleepover.,L0930199
+R093036,L0930194,I'm nervous about the first day at camp.,Pack a comfort item and learn one counselor's name.,多个 Im nervous about 句架重复，改写,-,Tomorrow is my first day at camp.,L0930194
+R093037,L0930186,I'm nervous about my music recital.,Take a deep breath and play for the joy of it.,多个 Im nervous about 句架重复，改写,-,My music recital is today!,L0930186
+R093038,L0930609,I'm nervous about the big match.,Take a few slow breaths and focus on having fun.,多个 Im nervous about 句架重复，改写,-,The big match is today.,L0930609
+R093039,L0930275,Someone is following me.,Go to a busy safe place and tell a trusted adult.,与 092 E0900319 Someone keeps following me at school 过近，替换,E0900319,A stranger asked me to help find their puppy.,L0930275
+R093040,L0930210,One piece of my puzzle is missing.,"Check under the table and in the box, then ask.",与 092 L0920466 puzzle piece missing 过近，替换,L0920466,I'm sad. The waves washed away my sandcastle.,L0930210
+R093041,L0930304,My sister gets to stay up later.,Ask your parents when your own bedtime will change.,与 092 Q00415 older sister stay up later 过近，替换,Q00415,My sister always picks what we watch.,L0930304
+R093042,L0930108,My friend wants to swap lunches.,Only swap if you like both foods and your family agrees.,与 092 E0900611 A friend wants to trade lunches 过近，替换,E0900611,My friend wants to swap seats with me.,L0930108
+R093043,L0930455,I'm too short to reach the top shelf.,Ask a grown-up to reach things or move them lower.,与 092 E0920559 can't reach the top shelf at school 近重复，替换,E0920559,There are crayon marks on the table.,L0930455
+R093044,L0930327,My desk is a mess.,Stack your books neatly and put pencils in their box.,与 092 E0900391 My desk is too crowded 过近，替换,E0900391,Someone drew on my desk with a marker.,L0930327
+R093045,L0930352,My vegetables taste yucky.,Try them with a little sauce or butter to change the taste.,与 092 L0900331 How do I make vegetables taste different 近重复，改为尊重口味,L0900331,I don't like broccoli.,L0930352
+R093046,L0930247,I'm acting silly to hide my nerves.,It's okay to feel nervous. Tell someone how you feel.,与 092 Q00020 回答开头过近，改写,Q00020,I'm acting silly to hide my nerves. / Feeling nervous is okay. Tell someone how you feel.,L0930247
+R093047,L0930028,My friend said guess what.,Answer what? Then listen carefully to their news.,与 092 L089023 Guess what! 近重复，替换,L089023,My friend said they are in the school play.,L0930028
+R093048,L0930486,I left my book at my friend's house.,Ask your friend when you can pick it up.,与新增 L0930110 球还我 回答过近，改写,L0930110,Ask your grown-up to help you collect it tomorrow.,L0930486
+R093049,L0930443,I dropped my cereal on the floor.,Tell a grown-up and help clean up the mess.,与新增 L0930506 硬币掉地 句式重复，改写,L0930506,"Oops, my cereal fell all over the floor.",L0930443
+R093050,L0930545,I need to blow my nose.,"Grab a tissue, blow gently, and throw it away.",与新增 L0930532 流鼻涕 回答过近，改写,L0930532,"Use a clean tissue, then throw it in the trash.",L0930545
+R093051,L0930596,My hands are dirty from gardening.,Wash them with soap and water before eating.,与新增 L0930369 忘洗手 回答过近，改写,L0930369,Go inside and scrub them with soap and warm water.,L0930596
+R093052,L0930264,I spilled juice on the floor.,Tell a grown-up and help wipe it up safely.,与新增 L0930411 朋友家洒果汁 问题过近，改写,L0930411,I tipped over my cup of juice.,L0930264
+R093053,L0930577,It's too cold outside.,"Put on a coat and hat, then decide how long to play.",与多条 It's too hot/windy 句架重复，改写,-,I shiver when I play outside.,L0930577
+R093054,L0930578,It's too hot to play outside.,Play in the shade and drink some water.,与 It's too cold/windy 句架重复，改写,-,Playing outside makes me too hot.,L0930578
+R093055,L0930576,It is too windy to play outside.,Try an indoor game and check the weather again later.,与 It's too cold/hot 句架重复，改写,-,The wind makes it hard to play outside.,L0930576
+R093056,L0930555,I want the front seat.,"Tell your grown-up why, and accept their safety answer.",与新增 L0930504 收银台要糖 回答过近，改写,L0930504,"Tell your grown-up why you want it, then listen.",L0930555
+R093057,L0930251,I can't open my water bottle.,Ask a grown-up nearby to help you open it.,与 092 L003 饭盒打不开 回答过近，改写,L003,"Twist the cap gently, then ask a grown-up if needed.",L0930251
+R093058,L0930219,My sister got a new bike and I didn't.,It's okay to feel let down. Talk with your family.,与 092 E0900819 回答开头过近，改写,E0900819,That's hard. Tell your family how you feel about it.,L0930219
+R093059,L0930201,Our beach trip got canceled.,"I'm sorry, that's disappointing. Let's plan a cozy indoor day.",与 092 Q00125 旅行取消 过近（第二链），再次替换,Q00125,My paper airplane got wet in the rain.,L0930201
+R093060,L0930455,My toy box is too heavy to move.,Ask a grown-up to help or take toys out first.,与 092 L030 This box is too heavy for me 近重复，替换,L030,There are crayon marks on the table.,L0930455

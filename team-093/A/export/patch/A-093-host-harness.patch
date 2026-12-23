@@ -1,0 +1,77 @@
+--- a/host.c
++++ b/host.c
+@@ -1,5 +1,6 @@
+ #include "engine.h"
+ #include "rt84.h"
++#include "trace93.h"
+ #include <time.h>
+ static int polls,fail,tight92;
+ __declspec(dllexport) void choose92(int v){tight92=v;}
+@@ -14,6 +15,7 @@
+ __declspec(dllexport) int host84(const uint8_t *m,const uint8_t*l,const int16_t *x,int n,result83 *r,int mode,int offset,int tail,int step,int cancel){
+     polls=0;fail=cancel;
+     memset(&trace84,0,sizeof(trace84));
++    t93_reset();trace93.epoch_us=clock83();
+     /* This host-only wrapper is used exclusively by the synthetic fixture suite. */
+     trace84.diagnostic=1;trace84.requested92=tight92;
+     if(!worker84_start()||!set84(mode,m,l))return -12;
+--- a/front90.cpp
++++ b/front90.cpp
+@@ -7,6 +7,7 @@
+ }
+ 
+ #include "fw/main/retry91.h"
++#include <cstring>
+ extern "C" __declspec(dllexport) int sequenceFront91(const int16_t*x,int n,int enabled,int*events,int*diag){
+  Front88 f{};Retry91 state;
+  int k=0,seen=0,last_a=-1;
+@@ -24,3 +25,49 @@
+  diag[0]=f.hi*20;diag[1]=f.n*320;diag[2]=state.retry;
+  return k/3;
+ }
++
++// 093-A: same producer policy as sequenceFront91 plus the optional early commit of
++// a stable prefix. times[k] is the capture frame (20 ms unit) that published event k.
++static int chunkSpan93(int avail){
++  if(avail<20520)return 0;
++  const int k=(avail-20520)/20480+1;
++  return 20480*(k-1)+20520;
++}
++extern "C" __declspec(dllexport) int sequenceFront93(const int16_t*x,int n,int enabled,int early,int tail,int*events,int*times,int*diag){
++ Front88 f{};Retry91 state;
++ int k=0,seen=0,last_a=-1,early_n=0,trial_k=-1,trial_a=0,trial_b=0;
++ for(int i=0;i+320<=n&&i<96000;i+=320){
++   if(f.push(x+i))break;
++   state.step(f,enabled);
++   if(tail&&trial_k<0&&f.run==0&&f.n-std::max(f.hi,f.last)>=(9+f.extra/2)&&f.supported()){
++     const int ta=f.begin()/320*320,tb=f.end(f.n*320);
++     if(ta>=0&&tb<=f.n*320&&tb-ta>=640){trial_k=k;trial_a=ta;trial_b=tb;times[k/3]=f.n;events[k++]=ta;events[k++]=tb;events[k++]=2;}
++   }
++   if(state.from<0)continue;
++   int a=state.from,b=state.written;
++   if(early){
++     const int lim=std::min(f.n,f.end(f.n*320)/320);
++     const int need=chunkSpan93(lim*320-a);
++     if(need>0){
++       const int b2=(a+need+319)/320*320;
++       if(b2>b&&b2<=lim*320){b=b2;++early_n;}
++     }
++   }
++   if(b-a>=640&&(b>seen||(enabled&&(a!=last_a||b!=seen)))){
++      if(b>f.n*320||a!=f.begin()||b>f.end(f.n*320))return -1;
++      times[k/3]=f.n;
++      events[k++]=last_a=a;events[k++]=seen=b;events[k++]=0;
++   }
++ }
++ if(!f.supported())return 0;
++ if(trial_k>=0&&(trial_a!=f.begin()||trial_b!=f.end(f.n*320))){
++   // the board would reject this trial in accept89 and recompute from the full span
++   memmove(events+trial_k,events+trial_k+3,sizeof(int)*(k-trial_k-3));
++   memmove(times+trial_k/3,times+trial_k/3+1,sizeof(int)*(k-trial_k-3)/3);
++   k-=3;diag[4]=1;
++ }
++ times[k/3]=f.n;
++ events[k++]=f.begin();events[k++]=f.end(f.n*320);events[k++]=1;
++ diag[0]=f.hi*20;diag[1]=f.n*320;diag[2]=state.retry;diag[3]=early_n;diag[5]=trial_k>=0?1:0;
++ return k/3;
++}

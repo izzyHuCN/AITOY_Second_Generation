@@ -1,0 +1,192 @@
+{
+  "scope": "host emulation only; no board, no card, no microphone, no serial port",
+  "plan": {
+    "images": [
+      "base092",
+      "s5000",
+      "s7000",
+      "n7000"
+    ],
+    "repeats": 3,
+    "samples": 10,
+    "tighter": [
+      0,
+      1
+    ],
+    "note": "cold start and warm-up recorded separately; samples interleaved across images and both tighter settings"
+  },
+  "totals": {
+    "runs": 248,
+    "errors": 0
+  },
+  "cold_start": {
+    "base092": {
+      "errors": [],
+      "host_seconds": 0.7144
+    },
+    "s5000": {
+      "errors": [],
+      "host_seconds": 0.3047
+    },
+    "s7000": {
+      "errors": [],
+      "host_seconds": 0.288
+    },
+    "n7000": {
+      "errors": [],
+      "host_seconds": 0.1942
+    }
+  },
+  "warmup": {
+    "base092": {
+      "errors": [],
+      "host_seconds": 0.3837
+    },
+    "s5000": {
+      "errors": [],
+      "host_seconds": 0.2387
+    },
+    "s7000": {
+      "errors": [],
+      "host_seconds": 0.2131
+    },
+    "n7000": {
+      "errors": [],
+      "host_seconds": 0.1572
+    }
+  },
+  "all_samples": {
+    "base092/tighter0": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 257.5,
+      "host_ready_ms_max": 485.0,
+      "rank_ms_median": 15.0,
+      "visits_max": 4935
+    },
+    "base092/tighter1": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 220.5,
+      "host_ready_ms_max": 450.0,
+      "rank_ms_median": 2.0,
+      "visits_max": 563
+    },
+    "s5000/tighter0": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 260.0,
+      "host_ready_ms_max": 534.0,
+      "rank_ms_median": 13.5,
+      "visits_max": 4935
+    },
+    "s5000/tighter1": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 228.0,
+      "host_ready_ms_max": 448.0,
+      "rank_ms_median": 3.5,
+      "visits_max": 563
+    },
+    "s7000/tighter0": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 270.0,
+      "host_ready_ms_max": 533.0,
+      "rank_ms_median": 15.5,
+      "visits_max": 6818
+    },
+    "s7000/tighter1": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 234.0,
+      "host_ready_ms_max": 475.0,
+      "rank_ms_median": 2.0,
+      "visits_max": 782
+    },
+    "n7000/tighter0": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 267.0,
+      "host_ready_ms_max": 967.0,
+      "rank_ms_median": 13.0,
+      "visits_max": 6818
+    },
+    "n7000/tighter1": {
+      "runs": 30,
+      "errors": 0,
+      "host_ready_ms_median": 227.5,
+      "host_ready_ms_max": 999.0,
+      "rank_ms_median": 2.0,
+      "visits_max": 782
+    }
+  },
+  "four_long_sentences": {
+    "base092/tighter0": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 392.0,
+      "host_ready_ms_max": 452.0,
+      "rank_ms_median": 69.5,
+      "visits_max": 4935
+    },
+    "base092/tighter1": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 299.5,
+      "host_ready_ms_max": 450.0,
+      "rank_ms_median": 7.0,
+      "visits_max": 563
+    },
+    "s5000/tighter0": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 372.0,
+      "host_ready_ms_max": 534.0,
+      "rank_ms_median": 69.5,
+      "visits_max": 4935
+    },
+    "s5000/tighter1": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 307.0,
+      "host_ready_ms_max": 411.0,
+      "rank_ms_median": 7.5,
+      "visits_max": 563
+    },
+    "s7000/tighter0": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 400.0,
+      "host_ready_ms_max": 533.0,
+      "rank_ms_median": 95.5,
+      "visits_max": 6818
+    },
+    "s7000/tighter1": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 296.5,
+      "host_ready_ms_max": 475.0,
+      "rank_ms_median": 10.0,
+      "visits_max": 782
+    },
+    "n7000/tighter0": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 411.0,
+      "host_ready_ms_max": 967.0,
+      "rank_ms_median": 89.5,
+      "visits_max": 6818
+    },
+    "n7000/tighter1": {
+      "runs": 12,
+      "errors": 0,
+      "host_ready_ms_median": 302.5,
+      "host_ready_ms_max": 999.0,
+      "rank_ms_median": 9.5,
+      "visits_max": 782
+    }
+  },
+  "s7000_equals_n7000_results": true,
+  "host_time_note": "asr_us/rank_us are host clock values from the same engine code; they are not board timings and must not be compared with the 1.8 s board target"
+}

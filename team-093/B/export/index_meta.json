@@ -1,0 +1,26 @@
+{
+  "rows": 7000,
+  "tokens": 73756,
+  "longest": 25,
+  "index_bytes": 175516,
+  "starts_type": "uint32_t",
+  "labels_type": "uint16_t",
+  "starts_count": 7001,
+  "labels_count": 73756,
+  "min_label": 1,
+  "max_label": 1022,
+  "first_start": 0,
+  "last_start": 73756,
+  "first_over_65535": 6339,
+  "first_start_value_over_65535": 65553,
+  "baseline5000_matches_frozen_092": false,
+  "sha256": {
+    "index_csv": "fbbbc2bfd8f70ba5102ead73b7885503a62c426c7ade9103affe991f4bc3ea6b",
+    "master_csv": "1d7e0085039431d082d477d68aa0b524605e4354b9cc5f72306ba1b44961b206",
+    "tokenizer": "d9b04033136c5d0413047fe94d2f0ab6cb088d292014bb076ee1700bdac545a9",
+    "lut_source": "d3c1fe5375428aa35739c29c2736ecf6c8b552e746a257241693757cc796a1bc",
+    "slots_csv": "76f2021b73ea72a95d0688b1741058bffe3fd37a38e685db0c547e4398fc1a14",
+    "bank7000": "2a33c8a86a260a4e61f191803546b46826484a86668390637728bae7a2463d92",
+    "bank5000": "f72b3204401c6dc13194d308d8d046156f65516962c89cb26ebfc00d5cc61aa2"
+  }
+}

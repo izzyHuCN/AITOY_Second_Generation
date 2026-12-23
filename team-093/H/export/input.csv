@@ -1,0 +1,601 @@
+id,question,answer,intent,domain,scene,root,keyword
+S0930001,Why does a pot lid rattle while boiling?,Steam pushes the lid up as bubbles burst.,蒸汽顶动锅盖,简单科普,厨房变化,boil,rattle
+S0930002,Why does chopping onions make me cry?,Onions release an irritating gas that makes your eyes water.,洋葱释放刺激物,简单科普,厨房变化,onion,onions
+S0930003,Why does crushed garlic smell stronger?,Crushing mixes compounds that form sharp-smelling new substances.,压碎大蒜产生气味,简单科普,厨房变化,garlic,garlic
+S0930004,Why does food brown in a hot pan?,Heat makes sugars and proteins join into brown crusts.,高温褐变,简单科普,厨房变化,brown,brown
+S0930005,Why does butter burn faster than oil?,Milk solids in butter burn at lower heat than oil.,黄油的乳固体焦化,简单科普,厨房变化,butter,butter
+S0930006,Why does olive oil turn cloudy in the fridge?,Cold makes some fats in the oil harden into crystals.,橄榄油低温变浑,简单科普,厨房变化,oil,olive
+S0930007,Why does salted water boil hotter?,Salt makes it harder for water molecules to escape as vapor.,盐提高沸点,简单科普,厨房变化,salt,salted
+S0930008,Why do cooked noodles stick together?,Sticky starch on their surface glues them where they touch.,面条表面淀粉粘连,简单科普,厨房变化,noodle,noodles
+S0930009,Why does rice get bigger when cooked?,"Grains soak up water and swell, softening the rice.",米吸水膨胀,简单科普,厨房变化,rice,rice
+S0930010,Why does meat shrink when cooked?,Heat squeezes out water and tightens its proteins.,肉受热收缩,简单科普,厨房变化,meat,shrink
+S0930011,Why does hot oil pop when water drips in?,Water turns to steam quickly and bursts through the oil.,水入热油爆溅,简单科普,厨房变化,oil,pop
+S0930012,Why does a boiled egg spin faster?,"A cooked egg is solid inside, so it spins smoothly.",熟鸡蛋内部凝固,简单科普,厨房变化,egg,spin
+S0930013,Why does a kettle whistle?,Steam squeezes through a small opening and vibrates.,水壶哨声原理,简单科普,厨房变化,kettle,whistle
+S0930014,Why does a kettle get white inside?,Minerals in water stick to it as water evaporates.,水垢形成,简单科普,厨房变化,kettle,white
+S0930015,Why does red cabbage turn pink in vinegar?,Natural pigments in red cabbage change color with acidity.,紫甘蓝遇酸变色,简单科普,厨房变化,cabbage,cabbage
+S0930016,Why is bread soft and springy?,Gluten traps gas bubbles in a stretchy network.,面筋网络锁气,简单科普,厨房变化,bread,springy
+S0930017,Why won't sugar mix into oil?,Oil does not attract sugar the way water does.,糖不溶于油,简单科普,厨房变化,sugar,sugar
+S0930018,Why does milk boil over?,Steam bubbles push foam up over the pot's edge.,牛奶沸溢,简单科普,厨房变化,milk,boil
+S0930019,Why does a microwave heat unevenly?,Microwaves heat water in some spots more than others.,微波加热不均,简单科普,厨房变化,heat,microwave
+S0930020,Why can hot glass crack when cooled fast?,Fast cooling shrinks the outside faster and creates stress.,急冷产生热应力,简单科普,厨房变化,glass,crack
+S0930021,Why does water boil lower on mountains?,Less air pressure lets water boil at lower temperatures.,低气压降低沸点,简单科普,厨房变化,water,mountains
+S0930022,Why does food cook faster with a lid?,The lid traps heat and steam inside the pot.,锅盖保温,简单科普,厨房变化,cook,lid
+S0930023,Why does a sharp knife cut better?,A sharp edge presses hard on a tiny area.,锋利边缘压强,简单科普,厨房变化,knife,sharp
+S0930024,Why does stale bread get hard?,Moisture leaves and its starch slowly changes.,面包老化,简单科普,厨房变化,bread,stale
+S0930025,Why does salt keep food longer?,Salt pulls out water so germs cannot grow well.,盐腌抑菌,简单科普,厨房变化,salt,longer
+S0930026,Why does vinegar clean stains?,Vinegar is a mild acid that dissolves some stains.,醋的清洁作用,简单科普,厨房变化,vinegar,vinegar
+S0930027,Why does jam keep longer than fruit?,"Sugar and cooking reduce water, making it hard for germs.",果酱保存原理,简单科普,厨房变化,jam,jam
+S0930028,Why does sugar melt in a hot pan?,Heat breaks the sugar crystals into liquid.,糖受热熔化,简单科普,厨房变化,sugar,sugar
+S0930029,Why does salt melt ice on sidewalks?,"Salt lowers water's freezing point, so ice melts.",盐降低凝固点,简单科普,厨房变化,ice,sidewalks
+S0930030,Why do ice cubes crack in warm water?,The outside warms and expands faster than the cold center.,冰骤热开裂,简单科普,厨房变化,ice,crack
+S0930031,Why does brown sugar get hard?,Moisture escapes and the crystals stick together.,红糖结块,简单科普,厨房变化,sugar,brown
+S0930032,Why do bananas turn brown in the fridge?,"Cold damages the peel, so it browns faster.",香蕉冷害变褐,简单科普,厨房变化,banana,bananas
+S0930033,Why does playdough dry out?,"Water in it evaporates, leaving it stiff and crumbly.",橡皮泥变干,简单科普,玩具,dry,playdough
+S0930034,Why does slime stretch so far?,Long molecules inside slide past each other slowly.,史莱姆延展,简单科普,玩具,stretch,slime
+S0930035,Why does a glow stick glow?,A chemical reaction inside releases light.,荧光棒发光,简单科普,玩具,glow,glow
+S0930036,Why do glow-in-the-dark stickers glow?,They store light energy and release it slowly.,夜光贴蓄光,简单科普,玩具,light,stickers
+S0930037,Why do glow sticks stop glowing?,"The chemicals inside are used up, so the reaction ends.",荧光棒熄灭,简单科普,玩具,glow,glowing
+S0930038,Why does a fidget spinner keep spinning?,Its ball bearings roll with very little friction.,指尖陀螺轴承,简单科普,玩具,spin,spinner
+S0930039,How does a magnetic drawing board erase?,Pulling the knob drags the iron filings away.,磁性画板擦除,简单科普,玩具,magnet,erase
+S0930040,Why does a jack-in-the-box pop up?,"Turning the crank releases the lid, and its spring pushes up.",弹簧玩偶弹出,简单科普,玩具,box,jack-in-the-box
+S0930041,Why does a paper helicopter spin?,Falling air presses its folded blades and turns it.,纸直升机旋转,简单科普,玩具,helicopter,spin
+S0930042,Why does a paper airplane nose dive?,A heavy nose tips the airplane forward.,纸飞机低头,简单科普,玩具,plane,nose
+S0930043,Why does a bent tail steer a glider?,"The bent surface pushes air sideways, turning the glider.",尾舵转向,简单科普,玩具,glider,bent
+S0930044,Why does a hovercraft float on air?,Trapped air underneath reduces friction with the ground.,气垫船原理,简单科普,玩具,air,hovercraft
+S0930045,Why does a boomerang come back?,Its curved wings and spin bend its path through air.,回旋镖返回,简单科普,玩具,boomerang,boomerang
+S0930046,Why does a hula hoop stay up?,You keep pushing it in circles as it moves.,呼啦圈不掉,简单科普,玩具,hoop,hoop
+S0930047,Why does a slinky walk down stairs?,"Its coils stretch, tip forward, and spring back again.",弹簧环下楼梯,简单科普,玩具,slinky,stairs
+S0930048,Why does a toy duck bob upright?,Its light top and heavy bottom keep it balanced.,橡皮鸭直立漂浮,简单科普,玩具,duck,upright
+S0930049,Why does a bubble pop when touched?,The touch breaks the stretched film and air escapes.,肥皂泡破裂,简单科普,玩具,bubble,touched
+S0930050,Why does a spinning coin ring?,It wobbles and hits the table many times fast.,旋转硬币发声,简单科普,玩具,coin,ring
+S0930051,Why does a paper boat get soggy?,Water soaks into the paper fibers and weakens them.,纸船浸水变软,简单科普,玩具,paper,soggy
+S0930052,Why does a kite loop in gusts?,A gust tilts the kite and changes the airflow.,阵风使风筝打转,简单科普,玩具,kite,gusts
+S0930053,Why does a toy balloon shrink in cold?,Cold makes the air inside contract and take less space.,低温气体收缩,简单科普,玩具,balloon,shrink
+S0930054,Why does a skipping rope hum?,"The fast rope stirs the air, creating a humming buzz.",跳绳挥动发声,简单科普,玩具,rope,hum
+S0930055,Why does a whistle with a ball trill?,The little ball vibrates quickly in the rushing air.,球哨颤音,简单科普,玩具,whistle,trill
+S0930056,Why does a rain stick sound like rain?,"Tiny beads fall through pegs, making soft tapping sounds.",雨棍声似下雨,简单科普,玩具,rain,stick
+S0930057,Why does a dropped magnet get weaker?,Jarring shifts its tiny magnetic parts out of line.,磁铁摔后退磁,简单科普,玩具,magnet,weaker
+S0930058,Why does a toy battery get warm?,Some electrical energy leaks out as heat while the motor works.,电池玩具发热,简单科普,玩具,battery,warm
+S0930059,Why does a spinning top hum?,It spins fast and makes the air around it vibrate.,陀螺蜂鸣,简单科普,玩具,top,hum
+S0930060,Why does a kite tail keep it steady?,The tail adds drag that keeps the kite from spinning.,风筝尾巴稳定,简单科普,玩具,kite,tail
+S0930061,Why do bobsledders tuck their heads?,Tucking in makes the sled smoother and reduces air drag.,雪车收头减阻,简单科普,运动科学,sled,tuck
+S0930062,Why do runners lean into turns?,Leaning makes the ground push them inward around the curve.,弯道倾斜,简单科普,运动科学,turn,turns
+S0930063,Why do long jumpers run fast before jumping?,Running builds forward speed that carries them farther.,助跑获得速度,简单科普,运动科学,jump,jumpers
+S0930064,Why do high jumpers arch over the bar?,Arching lets the body pass over the bar without touching it.,背越式过杆,简单科普,运动科学,jump,arch
+S0930065,Why do jumpers bend their knees first?,Bending stretches muscles so they can push up harder.,起跳屈膝,简单科普,运动科学,knee,bend
+S0930066,Why do sprinters dip at the finish?,Dipping a shoulder brings the chest across the line sooner.,终点压线,简单科普,运动科学,finish,dip
+S0930067,Why do cyclists ride closely in a line?,"The front rider blocks wind, making it easier behind.",自行车跟骑减阻,简单科普,运动科学,wind,line
+S0930068,Why do rock climbers use chalk?,Chalk dries sweat so hands grip the rock better.,攀岩用镁粉,简单科普,运动科学,chalk,chalk
+S0930069,Why do basketball shots arc?,Arcing high lets the ball enter the hoop more steeply.,投篮弧线,简单科普,运动科学,arc,arc
+S0930070,Why do quarterbacks throw a spiral?,Spinning keeps the football steady as it flies.,橄榄球螺旋飞行,简单科普,运动科学,spiral,spiral
+S0930071,Why do sprinters use starting blocks?,Blocks give their feet a firm push for a fast start.,起跑器,简单科普,运动科学,start,blocks
+S0930072,Why do runners swing their arms?,Swinging arms balances the twist of their legs.,摆臂平衡,简单科普,运动科学,arm,arms
+S0930073,Why do water polo players tread water?,They kick and scull their arms to stay afloat.,水球踩水漂浮,简单科普,运动科学,water,tread
+S0930074,Why do skiers wax their skis?,Wax helps skis slide smoothly over snow.,雪板打蜡,简单科普,运动科学,ski,wax
+S0930075,Why do hockey sticks get taped?,Tape gives a better grip and protects the stick.,冰球杆缠胶带,简单科普,运动科学,tape,taped
+S0930076,Why do arrows have feathers?,Feathers steady the arrow as it flies.,箭羽稳定,简单科普,运动科学,feather,feathers
+S0930077,Why do javelin throwers run first?,Running adds forward speed to the throw.,标枪助跑,简单科普,运动科学,run,javelin
+S0930078,Why do rowers face backward?,Facing the back lets them pull oars with strong muscles.,赛艇背向划行,简单科普,运动科学,row,backward
+S0930079,Why do helmets have small holes?,Holes let air flow through and cool the head.,头盔通风孔,简单科普,运动科学,vent,holes
+S0930080,Why do athletes wear tight clothes?,"Tight clothes flap less, cutting drag through air or water.",紧身运动服,简单科普,运动科学,tight,tight
+S0930081,Why do climbers tie knots in ropes?,"Rope rubs against itself, and friction holds the knot.",绳结自锁,简单科普,运动科学,knot,knots
+S0930082,Why do skateboards have rough grip tape?,Rough tape grips shoes so feet do not slip.,滑板防滑砂纸,简单科普,运动科学,skateboard,tape
+S0930083,Why do tennis balls come in sealed cans?,Sealed cans keep air pressure so balls stay bouncy.,网球加压罐,简单科普,运动科学,ball,cans
+S0930084,Why do players dribble with fingertips?,Fingertips control the bounce and push the ball down.,指尖运球,简单科普,运动科学,finger,fingertips
+S0930085,Why do swimmers push off the pool wall?,"The wall pushes back, helping them glide away faster.",蹬壁出发,简单科普,运动科学,swim,wall
+S0930086,Why do baseballs have raised stitches?,Raised seams help pitchers grip and steer the ball.,棒球缝线作用,简单科普,运动科学,stitch,stitches
+S0930087,Why do tennis players wear wristbands?,Wristbands absorb sweat so hands stay dry.,网球护腕吸汗,简单科普,运动科学,wristband,wristbands
+S0930088,Why do surfers walk forward on their boards?,Moving forward tips the nose down to catch waves.,冲浪板前移,简单科普,运动科学,surfer,surfers
+S0930089,Why do car windows break into tiny pieces?,Safety glass is designed to crumble into small dull chunks.,安全玻璃碎成小块,简单科普,材料性质,glass,pieces
+S0930090,Why does aluminum not rust like iron?,A thin oxide coat protects the metal underneath.,铝表面氧化膜保护,简单科普,材料性质,aluminum,aluminum
+S0930091,Why does stainless steel not rust?,Chromium in steel forms a protective layer against rust.,不锈钢耐蚀,简单科普,材料性质,steel,stainless
+S0930092,Why does silver turn black over time?,Sulfur compounds in air darken its surface.,银表面变黑,简单科普,材料性质,silver,silver
+S0930093,Why is a diamond so hard?,Its carbon atoms lock in a tight repeating pattern.,金刚石硬度来源,简单科普,材料性质,diamond,diamond
+S0930094,Why do some plastics get brittle in cold?,"Cold slows their molecules, making them stiffer.",塑料低温变脆,简单科普,材料性质,plastic,brittle
+S0930095,Why does a plastic bag stretch before tearing?,Its long molecules slide and line up as it stretches.,塑料袋拉伸取向,简单科普,材料性质,bag,bag
+S0930096,Why does a band-aid stick to skin?,Its sticky layer forms weak bonds with skin.,创可贴粘附,简单科普,材料性质,band-aid,band-aid
+S0930097,Why does a mirror have a metal coat?,The shiny backing bounces light back toward you.,镜子背面金属镀层,简单科普,材料性质,mirror,mirror
+S0930098,Why does glass look green at the edges?,Iron in ordinary glass gives thick edges a green tint.,普通玻璃边缘发绿,简单科普,材料性质,glass,edges
+S0930099,Why do solar panels look dark?,Their dark material absorbs most sunlight.,太阳能板深色吸光,简单科普,材料性质,solar,dark
+S0930100,Why does wood float on water?,Air spaces inside wood make it less dense than water.,木材浮水,简单科普,材料性质,wood,wood
+S0930101,Why does paper turn yellow with age?,"Air and light break down paper, turning it yellow.",纸张老化发黄,简单科普,材料性质,paper,yellow
+S0930102,Why do old photos fade?,Light slowly breaks down the dyes in the picture.,照片褪色,简单科普,材料性质,photo,fade
+S0930103,Why does sunscreen protect my skin?,Sunscreen chemicals soak up or bounce back UV rays.,防晒原理,简单科普,材料性质,skin,sunscreen
+S0930104,Why does a metal spoon bend instead of snapping?,Layers of metal atoms slide past each other when bent.,金属延展性,简单科普,材料性质,metal,bend
+S0930105,Why does paper tear along a crease?,Folding breaks the fibers along that line.,纸张沿折痕撕裂,简单科普,材料性质,paper,crease
+S0930106,Why does wool shrink in hot water?,Heat and rubbing lock its tiny scales tighter.,羊毛缩水,简单科普,材料性质,wool,wool
+S0930107,Why do lens cloths need to be soft?,Soft cloth lifts grit without scratching the lens.,擦镜布防刮,简单科普,材料性质,lens,cloths
+S0930108,Why do car tires contain steel belts?,Steel belts strengthen the tire and hold its shape.,轮胎钢丝带束层,简单科普,材料性质,tire,belts
+S0930109,Why is paper money so strong?,Cotton and linen fibers make it tougher than paper.,纸币结实的原因,简单科普,材料性质,money,money
+S0930110,Why does ink smudge on glossy paper?,Glossy coating keeps ink on top where it dries slowly.,光面纸油墨蹭花,简单科普,材料性质,ink,glossy
+S0930111,Why do receipts darken when heated?,Heat makes special chemicals in the paper react.,热敏纸遇热变黑,简单科普,材料性质,receipt,receipts
+S0930112,Why does a thermos have a silver layer?,The shiny coating reflects heat back into the flask.,保温瓶银色反射层,简单科普,材料性质,thermos,thermos
+S0930113,Why does sandpaper scratch wood?,Hard grains on the paper scrape off tiny bits.,砂纸打磨,简单科普,材料性质,wood,sandpaper
+S0930114,Why does charcoal absorb smells?,Its many tiny pores trap odor molecules.,活性炭吸附异味,简单科普,材料性质,charcoal,charcoal
+S0930115,Why does a shoe sole wear down?,Friction rubs off tiny bits of rubber with every step.,鞋底磨损,简单科普,材料性质,shoe,sole
+S0930116,Why does wind turn an umbrella inside out?,Wind gets under the canopy and pushes it up.,雨伞被风掀翻,简单科普,材料性质,umbrella,umbrella
+S0930117,Why does leather crack when dry?,Dry leather loses oils and its fibers stiffen and split.,皮革干裂,简单科普,材料性质,leather,leather
+S0930118,Why does a cotton shirt wrinkle?,Cotton fibers stay in bent shapes after creasing.,棉衣起皱,简单科普,材料性质,cotton,wrinkle
+S0930119,Why does sticker glue stay on windows?,Part of the adhesive sticks to the glass and stays behind.,胶粘剂残留,简单科普,材料性质,glue,glue
+S0930120,Why does a jar lid pop when opened?,"Cooling jam made a vacuum, so air rushes in noisily.",罐头开盖响声,简单科普,材料性质,lid,pop
+S0930121,Why do my ears pop during takeoff?,Pressure changes push the eardrum until it balances.,起飞时耳朵闷胀,简单科普,声音,ear,ears
+S0930122,Why does a balloon squeal when air escapes?,The stretched neck vibrates as air rushes out.,气球漏气尖叫,简单科普,声音,balloon,squeal
+S0930123,Why does wind howl around corners?,Fast air swirls and makes different vibrating tones.,风过拐角呼啸,简单科普,声音,wind,howl
+S0930124,Why do headphones block outside noise?,Their cups seal the ear from air vibrations.,耳机隔绝噪声,简单科普,声音,head,headphones
+S0930125,Why do loud sounds hurt my ears?,Very strong vibrations can damage tiny hair cells inside.,强噪声损伤耳毛细胞,简单科普,声音,loud,loud
+S0930126,Why do small drums sound higher than big ones?,Smaller drumheads vibrate faster and give higher notes.,大鼓音调低,简单科普,声音,drum,drums
+S0930127,Why does a glass sound lower with more water?,Water adds mass to the glass and slows its vibration.,盛水玻璃杯音调,简单科普,声音,glass,glass
+S0930128,Why can I recognize voices on the phone?,Each voice has its own pattern of tones.,电话中辨认嗓音,简单科普,声音,voice,voices
+S0930129,Why does a wet finger make a glass sing?,Sticking and slipping makes the glass rim vibrate.,玻璃杯唱歌,简单科普,声音,finger,finger
+S0930130,Why does a tuning fork sound pure?,"It vibrates mainly at one frequency, not many.",音叉纯音,简单科普,声音,tuning,tuning
+S0930131,Why do instruments sound different on the same note?,Each instrument mixes its own pattern of extra tones.,音色差异,简单科普,声音,instrument,instruments
+S0930132,Why does a bass beat thump my chest?,Low sound waves vibrate your chest and body.,低音震动胸腔,简单科普,声音,bass,bass
+S0930133,Why do earplugs make sounds muffled?,They block air vibrations from entering the outer ear.,耳塞使声音变闷,简单科普,声音,ear,earplugs
+S0930134,Why does a balloon pop make a bang?,"Stretched rubber snaps back, creating a sudden pressure wave.",气球爆裂声,简单科普,声音,balloon,bang
+S0930135,Why do smoke alarms sound so loud?,Their small horn bends sound into a piercing high tone.,烟雾报警器响,简单科普,声音,alarm,alarms
+S0930136,Why does a phone buzz when it vibrates?,A tiny motor spins an off-center weight.,手机振动马达,简单科普,声音,phone,vibrates
+S0930137,Why does a door creak?,"Hinges stick and slip, making the door vibrate.",门轴吱呀声,简单科普,声音,door,creak
+S0930138,Why does a crow's call sound harsh?,"Its sound organ makes rough, raspy vibrations.",乌鸦叫声沙哑,简单科普,声音,crow,harsh
+S0930139,Why does one tuning fork make another hum?,Vibrations in the air make the second fork resonate.,音叉共鸣,简单科普,声音,fork,hum
+S0930140,Why does a comb buzz when I blow?,Its thin teeth vibrate in the moving air.,梳子蜂鸣,简单科普,声音,comb,comb
+S0930141,Why does a motor whine?,Spinning parts shake the air into a steady high noise.,马达啸叫,简单科普,声音,motor,motor
+S0930142,Why does a kazoo sound funny?,Its thin membrane vibrates and adds a buzzing tone.,卡祖笛发声,简单科普,声音,kazoo,kazoo
+S0930143,Why does a snare drum rattle?,Small wires under the drum buzz against the drumhead.,小军鼓沙响,简单科普,声音,snare,snare
+S0930144,Why do jet engines roar?,Fast exhaust mixing with air creates noisy turbulence.,喷气发动机轰鸣,简单科普,声音,engine,engines
+S0930145,Why does a radio hiss between stations?,Random radio signals are picked up as noise.,收音机沙沙噪声,简单科普,声音,radio,hiss
+S0930146,Why does a mosquito whine?,Its fast wingbeats vibrate the air at high pitch.,蚊子嗡嗡声,简单科普,声音,mosquito,mosquito
+S0930147,Why do crickets call faster on hot days?,Warmth speeds the muscles that make their chirps.,蟋蟀温度与鸣叫,简单科普,声音,cricket,crickets
+S0930148,Why do my ears ring after a concert?,Loud sound can briefly overload hair cells in the ear.,音乐会后的耳鸣,简单科普,声音,ear,concert
+S0930149,Why does a speaker crackle?,Loose wires or torn cones distort the signal.,音箱爆裂杂音,简单科普,声音,speaker,crackle
+S0930150,Why does my heartbeat sound like a thump?,Closing heart valves vibrate the chest.,心跳咚咚声,简单科普,声音,heartbeat,heartbeat
+S0930151,Why does a rubbed balloon squeak?,Sticky rubber slips and vibrates in tiny bursts.,橡胶摩擦吱声,简单科普,声音,balloon,rubbed
+S0930152,Why can't I hear a dog whistle?,Its sound is too high-pitched for human ears.,狗哨超出人耳听力,简单科普,声音,whistle,whistle
+S0930153,Why does a mirror flip left and right?,Mirrors reverse front and back; your brain calls it left-right.,镜面左右反转,简单科普,光,mirror,mirror
+S0930154,Why does a lake look blue?,"Water absorbs red light more, leaving blue to scatter back.",湖水呈蓝色,简单科普,光,water,lake
+S0930155,Why does snow look white?,Clear ice crystals scatter all colors of light.,雪呈白色,简单科普,光,snow,snow
+S0930156,Why does a red car look black in blue light?,Red paint absorbs blue light and reflects almost none.,颜色随光源变化,简单科普,光,color,blue
+S0930157,Why does a swimming pool look shallow?,Refraction bends light so the bottom looks closer than it is.,池水折射显浅,简单科普,光,pool,shallow
+S0930158,Why does a mirror image look far away?,Light reflects as if coming from a matching image behind the mirror.,镜像距离感知,简单科普,光,mirror,image
+S0930159,Why does a white shirt look blue in shade?,"In shade, it reflects mostly blue skylight.",阴影中的白色,简单科普,光,blue,shade
+S0930160,Why does sunburned skin look red?,Extra blood flows near the skin after UV damage.,晒伤发红,简单科普,光,skin,sunburned
+S0930161,Why do eyes look red in flash photos?,The flash reflects off blood vessels at the back of the eye.,闪光红眼,简单科普,光,eye,flash
+S0930162,Why does a flashlight need a reflector?,A curved mirror gathers the bulb's light and aims it forward.,反光杯聚光,简单科普,光,light,reflector
+S0930163,Why does a camera lens look dark?,Dark coatings stop stray light bouncing back out.,镜头镀膜,简单科普,光,lens,lens
+S0930164,Why does glass cast a shadow?,"It bends and blocks some light, making a faint shadow.",玻璃投影,简单科普,光,glass,shadow
+S0930165,Why does a diamond sparkle?,"Its cut facets bounce light in many directions, splitting colors.",钻石闪烁,简单科普,光,diamond,diamond
+S0930166,Why do shadows look blue on snow?,Skylight fills the shadow while sunlight lights the snow.,雪地蓝影,简单科普,光,shadow,snow
+S0930167,Why do my eyes take time to adjust to darkness?,Rod cells need minutes to rebuild light-sensitive pigment.,暗适应,简单科普,光,eye,darkness
+S0930168,Why does bright light make me squint?,Bright light triggers a reflex to narrow your eyes.,强光眯眼,简单科普,光,light,squint
+S0930169,Why should I never stare at the sun?,Intense light can burn the retina at the back of your eye.,直视太阳危险,简单科普,光,sun,sun
+S0930170,Why do some people have blue eyes?,Little brown pigment lets light scatter blue-gray inside the iris.,蓝眼睛颜色,简单科普,光,eye,blue
+S0930171,Why does a flat mirror keep my size?,Flat mirrors bounce rays back at the same angle.,平面镜成像大小,简单科普,光,mirror,mirror
+S0930172,Why does a shadow form behind my hand?,"Light travels straight, so your hand blocks rays from reaching there.",影子形成,简单科普,光,shadow,hand
+S0930173,Why does a candle flame glow?,Hot glowing soot in the flame releases light.,烛焰发光,简单科普,光,candle,candle
+S0930174,Why does smoke rise from a blown-out candle?,Wax vapor from the wick condenses and drifts up as smoke.,吹灭后的白烟,简单科普,光,candle,smoke
+S0930175,Why does a flame flicker in a breeze?,Moving air changes how oxygen reaches the flame.,火焰摇曳,简单科普,光,flame,flicker
+S0930176,Why does a shadow puppet need a bright light?,"A bright light makes a sharper, darker shadow.",皮影光线,简单科普,光,shadow,puppet
+S0930177,Why do I see spots after a camera flash?,Tired eye cells leave a ghost image briefly.,闪光残像,简单科普,光,eye,spots
+S0930178,Why does a light bulb look white?,It gives off many colors that your eyes blend into white.,灯泡白光,简单科普,光,light,bulb
+S0930179,Why do fluorescent lights flicker?,"They switch on and off quickly, usually too fast to notice.",日光灯闪烁,简单科普,光,light,fluorescent
+S0930180,Why does a pinhole show an upside-down picture?,Light rays cross through the tiny hole and flip the image.,针孔倒像,简单科普,光,light,pinhole
+S0930181,Why does paper look bright from every angle?,Rough paper scatters light in all directions.,粗糙表面漫反射,简单科普,光,paper,paper
+S0930182,Why does a green leaf look black in red light?,The leaf reflects green and absorbs the red light.,叶片在红光下,简单科普,光,leaf,leaf
+S0930183,Why does a mirror bounce a flashlight beam?,Light bounces off smooth surfaces at matching angles.,光的反射角,简单科普,光,light,bounce
+S0930184,Why can a shadow be colored?,Blocking one colored light lets other colors fill the shadow.,彩色影子,简单科普,光,shadow,shadow
+S0930185,Why do tail lights look red?,The red cover lets red light through and blocks the rest.,尾灯红色滤光,简单科普,光,light,lights
+S0930186,Why do magnets get weaker when heated?,Heat shakes their tiny magnetic regions out of line.,高温退磁,简单科普,磁力,magnet,heated
+S0930187,Why doesn't a compass point true north?,The magnetic pole is not at the geographic North Pole.,磁偏角,简单科普,磁力,compass,compass
+S0930188,Why can't a magnet pick up a soda can?,"Soda cans are mostly aluminum, which magnets do not attract.",铝罐不被磁吸,简单科普,磁力,magnet,soda
+S0930189,How does a magnetic door lock work?,An electromagnet switches on to hold the door shut.,磁力门锁,简单科普,磁力,lock,lock
+S0930190,Why does a speaker contain a magnet?,The magnet pushes and pulls a coil to move the cone.,扬声器磁体,简单科普,磁力,speaker,magnet
+S0930191,How does a credit card stripe store information?,Tiny magnetic particles on the stripe are arranged in patterns.,磁条存储,简单科普,磁力,card,stripe
+S0930192,Why does an electric motor need magnets?,Magnets and electric current push and pull to spin it.,电动机磁体,简单科普,磁力,motor,magnets
+S0930193,Why do iron filings line up on a magnet?,Each filing becomes a tiny magnet that lines up in the field.,铁屑显示磁场,简单科普,磁力,iron,filings
+S0930194,Why does a magnetic clasp snap shut?,Opposite poles in the clasp attract when they get close.,磁扣吸合,简单科普,磁力,clasp,clasp
+S0930195,Why does an electromagnet stop when switched off?,"Electric current stops, so the magnetic field disappears.",电磁铁断电失磁,简单科普,磁力,magnet,electromagnet
+S0930196,Why does Earth have a magnetic field?,Moving molten iron in the core generates it like a dynamo.,地磁场成因,简单科普,磁力,Earth,Earth
+S0930197,Why does a magnet erase a hotel key card?,Its field scrambles or erases the magnetic stripe data.,磁条卡消磁,简单科普,磁力,card,card
+S0930198,Why do two magnets snap together across a desk?,Their opposite poles pull strongly before they touch.,异极相吸,简单科普,磁力,magnet,magnets
+S0930199,Why do magnetic letters stick to a whiteboard?,The steel sheet behind the paint attracts the magnets.,磁性白板,简单科普,磁力,board,whiteboard
+S0930200,Why does a magnetic screwdriver hold screws?,Its magnetized tip attracts steel screws so they stay attached.,磁性螺丝刀,简单科普,磁力,screwdriver,screwdriver
+S0930201,Why does Earth's magnetic field protect us?,It deflects harmful charged particles around the planet.,地球磁场护盾,简单科普,磁力,Earth,protect
+S0930202,How do animals use Earth's magnetic field?,Some birds and turtles sense it to find direction.,动物地磁导航,简单科普,磁力,animal,animals
+S0930203,Why does a magnet stick to a steel cabinet?,"Steel contains iron, which the magnet pulls toward it.",钢柜吸磁,简单科普,磁力,magnet,cabinet
+S0930204,Does a magnet work through water?,Yes. Water does not block magnetic force.,磁场穿透水,简单科普,磁力,magnet,water
+S0930205,Why does a magnet pick up nails but not wood?,Nails contain iron that magnets attract; wood does not.,铁钉可吸木头不吸,简单科普,磁力,nail,nails
+S0930206,Why does a battery have a bump on top?,The bump marks the positive terminal for correct connection.,电池正极凸起,简单科普,电路与用电,battery,bump
+S0930207,Why do batteries die faster in cold?,Cold slows the chemical reactions inside the battery.,电池低温衰减,简单科普,电路与用电,battery,batteries
+S0930208,Why does a plug have two flat blades?,One blade brings current in; the other completes the path.,插头两插脚,简单科普,电路与用电,plug,plug
+S0930209,Why does a wall outlet have slots?,The slots guide prongs onto the contacts inside.,插座插孔引导,简单科普,电路与用电,outlet,outlet
+S0930210,Why does a wire get warm when current flows?,Moving charges bump atoms and lose energy as heat.,电流热效应,简单科普,电路与用电,wire,warm
+S0930211,Why do power lines hang in curves?,Wires sag so they do not snap when heat expands them.,输电线弧垂,简单科普,电路与用电,line,lines
+S0930212,Why do birds sit safely on power lines?,"Their feet touch only one wire, so current cannot loop through them.",鸟站电线不触电,简单科普,电路与用电,bird,birds
+S0930213,Why does a fuse protect a circuit?,A thin wire inside melts when too much current flows.,保险丝保护,简单科普,电路与用电,fuse,fuse
+S0930214,Why does a short circuit cause sparks?,Current takes a low-resistance path and becomes very large.,短路打火,简单科普,电路与用电,circuit,short
+S0930215,Why do electronics use a circuit board?,A board holds and connects tiny parts without bulky wires.,电路板,简单科普,电路与用电,board,board
+S0930216,Why does touching a door handle spark?,Your charged body releases a tiny spark when close.,静电火花,简单科普,电路与用电,door,handle
+S0930217,Why do LEDs have two legs?,One leg connects to each side of the circuit.,LED两引脚,简单科普,电路与用电,LED,LEDs
+S0930218,Why do old batteries leak in remotes?,Sitting too long lets chemicals corrode the battery seal.,旧电池漏液,简单科普,电路与用电,battery,batteries
+S0930219,Why do electrical wires come in different colors?,Colors help people tell which wire does which job.,电线颜色标识,简单科普,电路与用电,wire,colors
+S0930220,Why does a power strip have a switch?,The switch cuts power to all its outlets at once.,排插总开关,简单科普,电路与用电,power,strip
+S0930221,Why does a charger make a hum?,Tiny parts vibrate as alternating current flows through.,充电器嗡嗡声,简单科普,电路与用电,charger,charger
+S0930222,Why does a lamp dim when a hair dryer starts?,The big current draw briefly lowers voltage on that circuit.,大功率电器致灯变暗,简单科普,电路与用电,lamp,lamp
+S0930223,Why does a flashlight dim over time?,"Weak batteries deliver less current, so the bulb shines dimmer.",手电筒变暗,简单科普,电路与用电,flashlight,flashlight
+S0930224,Why do extension cords have thick wires?,Thicker wires safely carry more current without overheating.,延长线线径,简单科普,电路与用电,cord,cords
+S0930225,Why does a socket have a third hole?,The third hole connects to ground for safety.,三脚插座接地,简单科普,电路与用电,socket,socket
+S0930226,Why is an electric car so quiet?,Its motor has fewer noisy moving parts than a gasoline engine.,电动车安静,简单科普,电路与用电,car,quiet
+S0930227,Why does a switch make a click?,A small spring snaps the contacts together quickly.,开关咔哒声,简单科普,电路与用电,switch,switch
+S0930228,Why do electric fences click?,Short pulses of current charge the wire many times a minute.,电围栏脉冲,简单科普,电路与用电,fence,electric
+S0930229,Why does a phone screen glow?,Tiny lights behind the screen shine through colored dots.,屏幕发光,简单科普,电路与用电,screen,screen
+S0930230,Why do batteries have metal cases?,Metal cases hold the parts together and connect the cells.,电池金属外壳,简单科普,电路与用电,battery,batteries
+S0930231,How does a moving magnet make electricity?,A changing magnetic field pushes electrons through a coil.,电磁感应发电,简单科普,电路与用电,magnet,magnet
+S0930232,Why do router lights blink?,The lights show the router is sending or receiving data.,路由器指示灯,简单科普,电路与用电,router,router
+S0930233,Why does an electric toothbrush charge without wires?,A coil in the charger passes energy by magnetic induction.,电动牙刷无线充电,简单科普,电路与用电,toothbrush,toothbrush
+S0930234,Why do seeds need warmth to sprout?,Warmth speeds the enzymes that start growth.,种子萌发需温度,简单科普,植物,seed,warmth
+S0930235,Why do plant stems have little bumps?,Nodes are where leaves and branches grow from.,茎节,简单科普,植物,stem,bumps
+S0930236,Why do some plants close their leaves at night?,Darkness and daily rhythms fold leaves to save water.,叶片夜合,简单科普,植物,leaf,close
+S0930237,Why do dandelions close on cloudy days?,They close to protect pollen when weather is poor.,蒲公英阴天闭合,简单科普,植物,flower,dandelions
+S0930238,Why do tree rings grow wider in wet years?,Plenty of water lets the tree grow more wood.,湿年树轮较宽,简单科普,植物,tree,wet
+S0930239,Why do shorter days make leaves fall?,Less daylight triggers trees to drop leaves and save water.,秋季落叶,简单科普,植物,tree,leaves
+S0930240,Why do water plants have air spaces?,Air spaces in stems and leaves help them float upright.,水生植物通气组织,简单科普,植物,plant,plants
+S0930241,Why does a Venus flytrap snap shut?,Its trigger hairs trip cells that change shape quickly.,捕蝇草闭合,简单科普,植物,trap,snap
+S0930242,Why do potatoes turn green in sunlight?,Light makes solanine build up as the skin greens.,土豆见光变绿,简单科普,植物,potato,green
+S0930243,Why do some leaves have fuzzy hairs?,Hairs trap air and slow water loss.,叶毛减少失水,简单科普,植物,leaf,fuzzy
+S0930244,Why do tomato plants smell strong?,Crushed hairs release smelly oils that may bother pests.,番茄植株气味,简单科普,植物,tomato,smell
+S0930245,Why do plants need minerals?,Minerals help build chlorophyll and proteins for growth.,植物矿质营养,简单科普,植物,plant,minerals
+S0930246,Why do farmers rotate crops?,Changing crops helps return different nutrients to the soil.,轮作,简单科普,植物,farm,rotate
+S0930247,Why do seeds sprout after rain?,Water softens the seed coat and starts growth.,雨后种子萌发,简单科普,植物,seed,sprout
+S0930248,Why do flower buds open in warm sun?,Warmth and light help petals unfold and grow.,花蕾开放,简单科普,植物,flower,buds
+S0930249,Why do plants die from too much water?,"Waterlogged soil blocks air, so roots suffocate and rot.",积水烂根,简单科普,植物,water,water
+S0930250,Why do leaves drip water in the morning?,Extra water exits tiny leaf openings overnight.,叶片吐水,简单科普,植物,leaf,drip
+S0930251,Why do sunflowers follow the sun?,Young stems grow more on the shaded side to bend toward light.,向日葵追光,简单科普,植物,flower,sunflowers
+S0930252,Why does a sensitive plant fold when touched?,"Touch triggers cells to lose water quickly, folding its leaves.",含羞草触碰闭合,简单科普,植物,plant,sensitive
+S0930253,Why do some seeds need fire to sprout?,Smoke chemicals and heat crack the coat and wake the seed.,火后种子萌发,简单科普,植物,seed,fire
+S0930254,Why do seeds have tiny leaves inside?,Tiny seed leaves store food for the sprout.,种子内的子叶,简单科普,植物,seed,leaves
+S0930255,Why do tree branches leave gaps between them?,"Branches stop growing where they touch, avoiding damage.",树冠羞怯,简单科普,植物,tree,gaps
+S0930256,Why do crushed leaves smell strong?,Crushing cells releases oils into the air.,揉碎叶片散发气味,简单科普,植物,leaf,crushed
+S0930257,How do trees survive cold winters?,They slow growth and live on stored food.,树木越冬,简单科普,植物,tree,winters
+S0930258,Why do nuts have hard shells?,Hard shells protect the seeds inside from harm.,坚果硬壳保护,简单科普,植物,nut,shells
+S0930259,Why do fruits have waxy skins?,Waxy skins reduce water loss and protect the fruit.,果实蜡质果皮,简单科普,植物,fruit,skins
+S0930260,Why do apples float on water?,Air spaces inside apples make them less dense than water.,苹果浮水,简单科普,植物,apple,apples
+S0930261,Why do seeds come in different sizes?,Bigger seeds store more food for the young plant.,种子大小差异,简单科普,植物,seed,sizes
+S0930262,Why do leaves have a waxy surface?,Wax keeps water inside the leaf.,叶面蜡质,简单科普,植物,leaf,waxy
+S0930263,Why do roots grow around rocks?,Roots follow paths of least resistance around obstacles.,根绕障碍,简单科普,植物,root,roots
+S0930264,Why can bamboo grow so fast?,Many growing sections in each stem stretch at the same time.,竹子快速生长,简单科普,植物,bamboo,bamboo
+S0930265,Why do plants scatter their seeds?,"Spreading reduces competition for light, water, and nutrients.",种子传播意义,简单科普,植物,seed,scatter
+S0930266,Why do fern fronds unroll as they grow?,Young fronds stay coiled and unroll while growing longer.,蕨拳卷叶展开,简单科普,植物,fern,unroll
+S0930267,Why do tree trunks have knots?,Knots mark places where branches once grew.,树干节疤,简单科普,植物,tree,knots
+S0930268,Why do rainforest trees have shallow roots?,"Most nutrients sit near the surface, so roots stay shallow.",雨林浅根,简单科普,植物,root,shallow
+S0930269,Why do banana plants have huge leaves?,"Huge leaves catch more sunlight in dim, rainy places.",芭蕉大叶,简单科普,植物,banana,leaves
+S0930270,Why do flamingos stand on one leg?,Standing on one leg reduces heat lost through their feet.,火烈鸟单脚站立,简单科普,动物,bird,flamingos
+S0930271,Why do vultures have bald heads?,Bald heads stay cleaner while feeding on dead animals.,秃鹫秃头,简单科普,动物,bird,vultures
+S0930272,How do woodpeckers hold onto trunks?,Strong toes and stiff tail feathers brace them against bark.,啄木鸟攀树干,简单科普,动物,woodpecker,woodpeckers
+S0930273,Why do seahorses change color?,They change color for camouflage and to signal each other.,海马变色,简单科普,动物,fish,seahorses
+S0930274,Why do octopuses have three hearts?,Two pump blood to gills; one pumps it onward.,章鱼三颗心脏,简单科普,动物,octopus,octopuses
+S0930275,Why do hummingbirds eat so often?,Their tiny bodies use energy very quickly.,蜂鸟常进食,简单科普,动物,bird,hummingbirds
+S0930276,Why do elephants spray themselves?,Spraying cools their skin and helps keep insects away.,大象喷水,简单科普,动物,elephant,elephants
+S0930277,Why do polar bears look white?,"Clear hollow hairs scatter light, making their fur look white.",北极熊白毛,简单科普,动物,bear,polar
+S0930278,How do wood frogs survive winter?,Extra sugars protect their cells while ice forms outside.,林蛙耐冻,简单科普,动物,frog,frogs
+S0930279,Why do cheetahs have spots?,Spots help them hide in grass while hunting.,猎豹斑点,简单科普,动物,cheetah,spots
+S0930280,Why do peacocks spread their feathers?,The bright display attracts mates.,孔雀开屏,简单科普,动物,bird,peacocks
+S0930281,Why do geese honk in flight?,Honks help the flock stay together in the air.,雁群飞行鸣叫,简单科普,动物,bird,geese
+S0930282,Why do dolphins leap out of water?,"Leaping may save energy, spot fish, or signal friends.",海豚跃出水面,简单科普,动物,dolphin,dolphins
+S0930283,Why do sea otters clasp paws?,Holding paws keeps them together while floating and sleeping.,海獭牵手漂浮,简单科普,动物,otter,paws
+S0930284,Why do frogs croak?,Calls attract mates and tell other frogs where they are.,青蛙呱呱叫,简单科普,动物,frog,croak
+S0930285,Why do monarch butterflies migrate?,They fly to warmer places where milkweed grows.,帝王蝶迁徙,简单科普,动物,butterfly,monarch
+S0930286,Why do ladybugs play dead?,Playing dead makes predators think they are not food.,瓢虫假死,简单科普,动物,ladybug,ladybugs
+S0930287,Why do rabbits eat their droppings?,"Soft droppings still hold nutrients, so they digest them again.",兔子食粪,简单科普,动物,rabbit,rabbits
+S0930288,Why do chickens have combs?,Combs help chickens show health and lose heat.,鸡冠功能,简单科普,动物,chicken,combs
+S0930289,Why do dogs tilt their heads?,Tilting helps them hear better and see our faces.,狗歪头,简单科普,动物,dog,tilt
+S0930290,Why do dogs kick grass after pooping?,Glands in their paws leave scent behind.,狗刨草留味,简单科普,动物,dog,grass
+S0930291,Why do cats tuck their paws under?,Tucking paws keeps their toes warm while resting.,猫揣手手,简单科普,动物,cat,paws
+S0930292,Why do cats eat grass?,Grass helps them cough up fur and settle their stomach.,猫吃草,简单科普,动物,cat,grass
+S0930293,Why do birds preen their feathers?,Spreading oil keeps feathers flexible and water-resistant.,鸟类理羽,简单科普,动物,bird,preen
+S0930294,Why do crows drop nuts on roads?,Cars crack hard shells that birds cannot open.,乌鸦丢坚果到路,简单科普,动物,crow,nuts
+S0930295,How do woodpeckers avoid brain injury?,Spongy skull bone and strong muscles absorb the hits.,啄木鸟防脑震荡,简单科普,动物,bird,woodpeckers
+S0930296,Why do seagulls stamp their feet?,"Stamping mimics rain, making worms come up.",海鸥跺脚,简单科普,动物,bird,seagulls
+S0930297,Why do herons stand still?,Standing still helps them stalk fish without startling them.,鹭站立捕鱼,简单科普,动物,bird,herons
+S0930298,Why do penguins slide on their bellies?,Sliding saves energy when traveling across ice.,企鹅滑行,简单科普,动物,penguin,bellies
+S0930299,Why do snakes hiss?,Hissing is a warning when they feel threatened.,蛇嘶嘶声,简单科普,动物,snake,snakes
+S0930300,Why do alligators sit with mouths open?,Open mouths help them cool down in the sun.,短吻鳄张嘴散热,简单科普,动物,alligator,alligators
+S0930301,Why do jellyfish pulse their bells?,Pumping water out of the bell pushes them forward.,水母搏动推进,简单科普,动物,water,pulse
+S0930302,Why do corals lose color in hot water?,"Heat stresses corals, so they expel the algae living inside them.",珊瑚白化,简单科普,动物,water,corals
+S0930303,Why do cicadas sing so loudly?,Males vibrate a membrane on their abdomen to attract mates.,蝉鸣求偶,简单科普,动物,spider,cicadas
+S0930304,How do barnacles stick to boats?,They release a strong glue that hardens underwater.,藤壶附着,简单科普,动物,boat,barnacles
+S0930305,Why do jumping spiders spot prey easily?,They have eight eyes and sharp color vision.,跳蛛视觉,简单科普,动物,spider,jumping
+S0930306,Why can dragonflies hover in place?,They beat four wings independently to stay steady.,蜻蜓悬停,简单科普,动物,fly,dragonflies
+S0930307,Why do butterflies bask in sunshine?,Sun warms their flight muscles before they fly.,蝴蝶晒太阳,简单科普,动物,sun,butterflies
+S0930308,Why do ladybugs release yellow liquid when scared?,It tastes bitter and warns predators to leave them alone.,瓢虫警戒液,简单科普,动物,yellow,ladybugs
+S0930309,Why do female mosquitoes bite people?,They need blood protein to make eggs.,雌蚊吸血,简单科普,动物,bite,mosquitoes
+S0930310,Why do rivers drop their heaviest rocks first?,"Fast water carries big stones, but slowing water lets them settle.",河流沉积大石,简单科普,地理,water,rivers
+S0930311,Why does land rise after glaciers melt?,The crust slowly rebounds after heavy ice disappears.,冰川消退地壳抬升,简单科普,地理,land,glaciers
+S0930312,Why do lakes mix in the fall?,Cooling surface water sinks and mixes with deeper water.,秋季湖水混合,简单科普,地理,lake,lakes
+S0930313,Why is glacier ice blue?,Dense ice absorbs red light and scatters blue light back out.,冰川冰呈蓝,简单科普,地理,blue,ice
+S0930314,Why is one side of a mountain dry?,"Air releases rain on one side, then descends dry.",雨影效应,简单科普,地理,mountain,mountain
+S0930315,Why is a coast cooler on hot days?,Sea breezes carry cooler ocean air over land.,海风降温,简单科普,地理,cool,coast
+S0930316,Why is a hilltop windier than a valley?,Higher ground catches wind that hills would otherwise block.,山顶风更大,简单科普,地理,wind,hilltop
+S0930317,Why do some plateaus stay flat on top?,Hard rock resists erosion while surrounding land wears away.,高原平坦顶部,简单科普,地理,flat,plateaus
+S0930318,Why do sinkholes suddenly open in the ground?,Underground water dissolves rock until the roof collapses.,天坑塌陷,简单科普,地理,ground,sinkholes
+S0930319,Why do geysers shoot hot water up?,Underground steam builds pressure and pushes water out.,间歇泉喷发,简单科普,地理,water,geysers
+S0930320,Why is the ground hot near volcanoes?,Molten rock underground heats the surrounding ground.,火山附近地热,简单科普,地理,hot,volcanoes
+S0930321,Why can volcanic islands sink over time?,They slowly settle as the volcano cools and erodes.,火山岛下沉,简单科普,地理,sink,islands
+S0930322,Why does sea glass look frosted?,"Waves tumble it against sand and rocks, scuffing its surface.",海玻璃磨砂,简单科普,地理,glass,glass
+S0930323,How does a longshore current move sand?,Angled waves push sand along the beach.,沿岸流输沙,简单科普,地理,sand,current
+S0930324,Why do sea walls sometimes make erosion worse?,Waves bounce off the wall and carry sand away from its base.,海堤加剧淘蚀,简单科普,地理,wall,walls
+S0930325,Why do harbors dredge mud from the bottom?,They scoop out mud so deep ships can enter safely.,港口清淤,简单科普,地理,mud,dredge
+S0930326,Why do dams need spillways?,Spillways let extra water pass safely around the dam.,溢洪道泄水,简单科普,地理,water,dams
+S0930327,Why do river banks sometimes collapse?,Running water undermines the bank until the soil slumps.,河岸坍塌,简单科普,地理,river,banks
+S0930328,How do mangroves handle salt water?,Some block salt at their roots or excrete it through leaves.,红树林排盐,简单科普,地理,salt,mangroves
+S0930329,Why do barrier islands move during storms?,Storms wash sand from one side to the other.,障壁岛风暴迁移,简单科普,地理,sand,barrier
+S0930330,Why is the sea level rising?,Melting ice and warming water add to ocean volume.,海平面上升,简单科普,地理,water,rising
+S0930331,Why does thawing permafrost make the ground sink?,Frozen soil loses ice and collapses as it thaws.,冻土消融下沉,简单科普,地理,ground,permafrost
+S0930332,Why does snow melt faster on sunny slopes?,"Sunlight hits those slopes more directly, warming them.",阳坡雪先融,简单科普,地理,sun,snow
+S0930333,Why are valleys colder at night?,Cool air sinks and stays trapped in low places.,山谷夜间冷,简单科普,地理,cold,valleys
+S0930334,Why do salt flats form in dry basins?,Shallow water evaporates and leaves minerals behind.,盐滩形成,简单科普,地理,flat,salt
+S0930335,Why do cities grow beside rivers?,Rivers provide water and easy transport for goods.,城市临河而建,简单科普,地理,city,rivers
+S0930336,Why does clay soil crack when it dries?,"Clay particles shrink as water leaves, creating deep cracks.",黏土干裂,简单科普,水土,soil,clay
+S0930337,Why do puddles form on packed dirt?,"Compacted soil has few pores, so water cannot soak in.",压实土面积水,简单科普,水土,dirt,puddles
+S0930338,Why do earthworms pull leaves into holes?,They drag leaves underground to eat and shelter.,蚯蚓拖叶入洞,简单科普,水土,leaf,earthworms
+S0930339,Why do farmers like loam soil?,It holds water and nutrients yet lets air reach roots.,壤土保水透气,简单科普,水土,soil,loam
+S0930340,Why does a compost pile get warm?,Microbes break down scraps and release heat.,堆肥发热,简单科普,水土,warm,compost
+S0930341,Why do farmers use drip irrigation?,"Drip lines deliver water slowly, so less evaporates or runs off.",滴灌节水,简单科普,水土,water,drip
+S0930342,Why do clay pots keep water cool?,"Water slowly seeps through clay and evaporates, cooling the pot.",陶罐蒸发降温,简单科普,水土,clay,pots
+S0930343,Why do farmers add lime to soil?,Lime reduces acidity and helps plants absorb nutrients.,石灰调酸,简单科普,水土,soil,farmers
+S0930344,Why do farmers test their soil?,Tests show which nutrients and acidity the soil has.,测土配方,简单科普,水土,soil,test
+S0930345,Why do farmers plant trees around fields?,Tree rows block wind and keep soil from blowing.,防风林护土,简单科普,水土,wind,trees
+S0930346,Why do raised garden beds drain well?,"They lift soil above the ground, so extra water flows away.",高床排水,简单科普,水土,bed,beds
+S0930347,Why can some plants grow in sandy soil?,Sand drains quickly and lets air reach roots.,沙土种植物,简单科普,水土,sand,sandy
+S0930348,Why does water stand in a field after heavy rain?,Rain falls faster than the soil can absorb it.,雨后田间积水,简单科普,水土,rain,field
+S0930349,Why do farmers plant clover between crops?,Clover adds nitrogen to soil and prevents erosion.,苜蓿固氮,简单科普,水土,plant,clover
+S0930350,Why does soil freeze from the top down?,"Cold air cools the surface first, and ice forms there.",土壤自上冻结,简单科普,水土,cold,soil
+S0930351,Why does a 3-4-5 triangle make a square corner?,Its sides follow a rule that always forms a right angle.,三四五三角形直角,简单科普,日常数学,corner,triangle
+S0930352,Why can a round manhole cover never fall in?,"Its width is the same in every direction, wider than the hole.",圆井盖不落入井口,简单科普,日常数学,round,manhole
+S0930353,Why must pie chart slices add up to 100 percent?,"The whole circle stands for the whole amount, or 100 percent.",饼图合计100%,简单科普,日常数学,chart,pie
+S0930354,Why should a bar graph start at zero?,Otherwise small differences look much bigger than they are.,柱状图零基线,简单科普,日常数学,zero,graph
+S0930355,Why do prices have two digits after the decimal point?,The first place is dimes and the second is cents.,价格两位小数,简单科普,日常数学,price,decimal
+S0930356,Why do clocks use 60 minutes in an hour?,"Sixty divides evenly by many numbers, making time easy to split.",一小时60分钟,简单科普,日常数学,hour,clocks
+S0930357,Why is an odd number plus an even always odd?,The odd number always leaves one extra when paired.,奇偶相加为奇,简单科普,日常数学,number,odd
+S0930358,Why does multiplying by ten add a zero?,Each digit moves one place value to the left.,乘十添零,简单科普,日常数学,ten,multiplying
+S0930359,Why do decimal points line up when adding?,Matching place values keeps tenths with tenths and ones with ones.,小数对齐相加,简单科普,日常数学,point,decimal
+S0930360,Why do bees build six-sided cells?,Six-sided cells fit tightly and save wax.,蜂巢六边形,简单科普,日常数学,cell,bees
+S0930361,Why can a shadow estimate a tree's height?,Shadows grow in the same proportion as the objects making them.,影子估树高,简单科普,日常数学,tree,shadow
+S0930362,Why average several measurements of the same thing?,Averaging evens out small random errors.,多次测量取平均,简单科普,日常数学,measure,average
+S0930363,Why do hundred charts show rows of ten?,"Each row is one ten, so tens patterns stand out.",百数表每行10,简单科普,日常数学,row,hundred
+S0930364,Why do we put items into equal groups to divide?,Equal groups show how many items fit in each share.,等分除,简单科普,日常数学,divide,equal
+S0930365,Why do a triangle's corners add to 180 degrees?,"Put together, they make a straight line of 180 degrees.",三角形内角和,简单科普,日常数学,angle,corners
+S0930366,Why do rows and columns show multiplication?,"Each row holds the same amount, so you multiply.",行列与乘法,简单科普,日常数学,column,rows
+S0930367,Why can three different books be arranged six ways?,"Pick any of three first, then one of two, then one left.",排列3!=6,简单科普,日常数学,arrange,books
+S0930368,Why does multiplying any number by zero give zero?,Zero groups of that number leave nothing at all.,乘零得零,简单科普,日常数学,multiply,zero
+S0930369,Why do we use a clear rule when sorting?,A clear rule lets everyone sort the same way.,分类需要标准,简单科普,日常数学,rule,sorting
+S0930370,Why do four straight cuts make eight pizza slices?,Each cut through the center adds two slices.,披萨四刀八块,简单科普,日常数学,cut,slices
+S0930371,Why do two identical right triangles make a rectangle?,Their slanted sides join and four right corners form.,两个直角三角形拼矩形,简单科普,日常数学,angle,triangles
+S0930372,Why do algebra problems use letters for numbers?,Letters stand for values we do not know yet.,字母表示未知数,简单科普,日常数学,number,letters
+S0930373,Why can a bar model solve a word problem?,Drawing the parts shows which amount is missing.,条形模型解题,简单科普,日常数学,bar,model
+S0930374,Why is one half written as 0.5?,The five sits in the tenths place: five tenths.,二分之一写作0.5,简单科普,日常数学,decimal,half
+S0930375,Why do math sentences use parentheses?,They group the part you must work out first.,括号分组先算,简单科普,日常数学,group,parentheses
+S0930376,Why do we multiply before adding?,One agreed order keeps everyone getting the same answer.,先乘后加约定,简单科普,日常数学,add,multiply
+S0930377,Why do digits right of a decimal get smaller?,Each place to the right is one tenth the value.,小数点右位更小,简单科普,日常数学,digit,decimal
+S0930378,Why can't I divide a number by zero?,No number multiplied by zero makes a nonzero total.,不能除以零,简单科普,日常数学,zero,divide
+S0930379,Why do math stories use number sentences?,They show the same idea quickly with symbols.,数学算式表达,简单科普,日常数学,number,sentences
+S0930380,Why do bar graphs keep all bars the same width?,Equal widths make the bar heights fair to compare.,柱宽一致,简单科普,日常数学,width,bars
+S0930381,Why sort things before counting them?,Grouping like items makes counting faster and easy to check.,分类计数,简单科普,日常数学,count,sort
+S0930382,Why do six fence posts have only five gaps?,"A gap sits between each pair, with one fewer gap than posts.",栅栏柱与间隔,简单科普,日常数学,fence,posts
+S0930383,Why choose different graphs for different data?,Each graph shows patterns like changes or parts more clearly.,选对图表,简单科普,日常数学,choose,graphs
+S0930384,Why do graph labels need units?,Numbers alone do not say whether you mean grams or cups.,图表坐标带单位,简单科普,日常数学,graph,labels
+S0930385,Why do we read a measuring cup at eye level?,Looking down or up makes the level look slightly off.,视差读数,简单科普,日常数学,level,eye
+S0930386,Why does a fraction bar mean division?,The bar splits the top number by the bottom number.,分数线表示除法,简单科普,日常数学,divide,fraction
+S0930387,Why does a carpenter's level use a bubble?,"The bubble rises to the highest point, showing when it is flat.",水平仪气泡,简单科普,测量,bubble,level
+S0930388,Why does a tape measure stay straight when extended?,Its curved steel shape gives it stiffness.,卷尺弹出挺直,简单科普,测量,straight,tape
+S0930389,Why does a tape measure have a loose hook?,The hook slides to account for its own thickness.,卷尺尺钩松动,简单科普,测量,measure,hook
+S0930390,Why does a bathroom scale read wrong on carpet?,Soft carpet lets the scale sink and tilt unevenly.,地毯上体重秤不准,简单科普,测量,carpet,scale
+S0930391,Why does a fever thermometer have a tiny bend?,The narrow bend stops the liquid from slipping back.,体温计缩口,简单科普,测量,bend,thermometer
+S0930392,Why does a protractor have two number scales?,It lets you measure angles from either direction.,量角器双向刻度,简单科普,测量,scale,protractor
+S0930393,Why do speedometers have two number rings?,"One ring reads miles per hour, the other kilometers per hour.",车速表双圈,简单科普,测量,ring,speedometers
+S0930394,Why do rulers use longer marks for bigger units?,Longer marks make centimeters easier to spot at a glance.,尺子长短刻度,简单科普,测量,mark,rulers
+S0930395,Why wait before reading a thermometer?,The liquid needs time to match the new temperature.,温度计需读数等待,简单科普,测量,wait,thermometer
+S0930396,Why does a longer pendulum tick more slowly?,Longer pendulums take more time to swing back and forth.,摆长影响周期,简单科普,测量,time,pendulum
+S0930397,Why do rain gauges stand away from trees?,Trees and roofs block rain and change the reading.,雨量器远离遮挡,简单科普,测量,rain,gauges
+S0930398,Why do thermometers use colored liquid?,The bright color makes the thin line easy to see.,温度计有色液体,简单科普,测量,color,thermometers
+S0930399,Why do builders hang a weight on a string?,"The weight pulls the string straight down, showing vertical.",铅垂线测垂直,简单科普,测量,string,builders
+S0930400,Why does a car's fuel gauge needle move?,A float in the tank rises and falls with the fuel.,油表浮子,简单科普,测量,fuel,gauge
+S0930401,Why do car seats have headrests?,They support your head and reduce neck jerk in a crash.,头枕防挥鞭伤,简单科普,交通,seat,headrests
+S0930402,Why does a seat belt lock with a sudden pull?,A small weight shifts and locks the reel during sharp movement.,安全带紧急锁止,简单科普,交通,lock,belt
+S0930403,Why do airbags inflate so fast?,A chemical reaction fills the bag in a fraction of a second.,气囊瞬间充气,简单科普,交通,fast,airbags
+S0930404,Why do car brakes sometimes squeak?,Thin pads or glazed surfaces vibrate and make a high squeal.,刹车尖叫,简单科普,交通,squeak,brakes
+S0930405,Why do tires look low on cold mornings?,"Cold air contracts, lowering the pressure inside the tire.",低温胎压下降,简单科普,交通,cold,tires
+S0930406,Why is black ice hard to see?,It is clear and lets the dark road show through.,黑冰难见,简单科普,交通,see,ice
+S0930407,Why can train horns be heard far away?,Low sounds travel far and pass around many obstacles.,火车低音传远,简单科普,交通,far,horns
+S0930408,Why do airplane oxygen masks drop down?,"Thin cabin air cannot supply enough oxygen, so masks help passengers breathe.",客舱氧气面罩,简单科普,交通,mask,oxygen
+S0930409,Why do airplane cabin lights dim at night?,Dim lights help eyes adjust for takeoff and landing.,客舱调暗灯光,简单科普,交通,lights,dim
+S0930410,How do ship stabilizers stop rolling?,Fins push against water to counter the ship's side-to-side roll.,船舶减摇鳍,简单科普,交通,ship,stabilizers
+S0930411,Why are traffic stop lights red?,Red light is visible from far away through haze.,交通红灯为红,简单科普,交通,light,red
+S0930412,Why do cars have catalytic converters?,They help turn harmful exhaust gases into less harmful ones.,三元催化器,简单科普,交通,car,catalytic
+S0930413,Why does a car muffler quiet the engine?,Baffles and chambers make sound waves cancel out.,消音器降噪,简单科普,交通,quiet,muffler
+S0930414,Why do diesel engines not need spark plugs?,Compressing air heats it enough to ignite the fuel.,柴油机压燃,简单科普,交通,engine,diesel
+S0930415,Why can static shocks ignite gas fumes?,A tiny spark carries enough energy to start the fuel burning.,静电点燃油气,简单科普,交通,fuel,static
+S0930416,Why do runways have numbers painted on them?,The number shows which compass direction the runway faces.,跑道编号示向,简单科普,交通,number,runways
+S0930417,Why do crosswalks have bright white stripes?,The stripes stand out clearly against dark road surfaces.,斑马线高对比,简单科普,交通,stripes,crosswalks
+S0930418,Why can trains pull such heavy loads?,Steel wheels on steel rails have very little rolling friction.,列车低滚动摩擦,简单科普,交通,pull,trains
+S0930419,Why do planes land facing the wind?,Wind over the wings slows ground speed for a gentler touchdown.,逆风着陆,简单科普,交通,wind,planes
+S0930420,Why do road tunnels need big fans?,Fans pull in fresh air and clear out car exhaust.,隧道通风,简单科普,交通,tunnel,fans
+S0930421,Why do cable cars grip a moving cable?,A clamp beneath the car grabs the cable to pull it uphill.,缆车夹缆,简单科普,交通,car,cable
+S0930422,Why do bicycles use narrow tires?,Thin tires roll more easily on smooth roads.,自行车窄胎,简单科普,交通,bicycle,tires
+S0930423,Why do scissors have one small and one big loop?,The small loop gives your thumb control while fingers steady the blades.,剪刀大小环,简单科普,生活工具,loop,scissors
+S0930424,Why do hammer claws curve?,The curved claw gives leverage to pull nails out.,羊角锤起钉,简单科普,生活工具,claw,hammer
+S0930425,Why do pizza cutters have a rolling wheel?,A rolling blade presses down hard and rolls smoothly through crust.,披萨滚刀,简单科普,生活工具,wheel,cutters
+S0930426,Why do screwdriver tips come in different shapes?,Each shape fits a different screw head without slipping.,螺丝刀头形制,简单科普,生活工具,shape,screwdriver
+S0930427,Why does a watering can have a sprinkler rose?,Tiny holes spread water gently without washing soil away.,喷壶莲蓬头,简单科普,生活工具,water,watering
+S0930428,Why does a rake have curved tines?,The curved tines spring back and gather leaves neatly.,耙子弯齿,简单科普,生活工具,leaf,rake
+S0930429,Why do pressure cookers cook food faster?,"Trapped steam raises pressure, so water boils hotter.",高压锅加速烹煮,简单科普,生活工具,cook,pressure
+S0930430,Why does a rice cooker button pop up?,A magnet weakens when the water boils away and heat rises.,电饭煲磁控跳闸,简单科普,生活工具,rice,button
+S0930431,Why does a microwave door have a mesh screen?,Tiny holes block microwaves but let light pass through.,微波炉门网,简单科普,生活工具,door,mesh
+S0930432,Why should metal never go in a microwave?,Metal reflects microwaves and can create sparks or fires.,微波炉禁金属,简单科普,生活工具,microwave,metal
+S0930433,Why do hair dryers have a safety thermostat?,It cuts power if the airflow gets too hot.,吹风机过热保护,简单科普,生活工具,dryer,hair
+S0930434,Why do steam irons make steam?,Hot soleplate turns water droplets into steam that relaxes wrinkles.,蒸汽熨斗,简单科普,生活工具,steam,irons
+S0930435,Why does a shower curtain suck inward?,"Warm rising air lowers pressure inside the shower, pulling the curtain in.",浴帘内吸,简单科普,生活工具,shower,curtain
+S0930436,How does a plunger clear a clogged drain?,Pushing and pulling changes water pressure to loosen the clog.,皮搋子通堵,简单科普,生活工具,drain,plunger
+S0930437,Why do faucets have tiny mesh screens?,"They mix air into the water, cutting splashes and saving water.",水龙头起泡器,简单科普,生活工具,screen,faucets
+S0930438,Why does a hose nozzle speed up water?,Squeezing water through a smaller opening makes it flow faster.,水管喷嘴增速,简单科普,生活工具,hose,nozzle
+S0930439,Why does a sprinkler spin around?,Water shooting out sideways pushes the arm backward.,喷灌器反冲旋转,简单科普,生活工具,spin,sprinkler
+S0930440,Why does a door closer shut slowly?,Oil inside the closer slows the spring as it pulls.,闭门器缓闭,简单科普,生活工具,door,closer
+S0930441,Why does a smoke detector chirp?,A low battery makes it beep now and then to warn you.,烟雾报警器低电鸣叫,简单科普,生活工具,chirp,smoke
+S0930442,Why do gas stove flames look blue?,Blue shows the gas is burning hot with plenty of oxygen.,燃气蓝焰,简单科普,生活工具,blue,flames
+S0930443,Why do bendy straws have ridges?,The accordion folds let the bend stretch and stay bent.,弯吸管褶纹,简单科普,生活工具,straw,ridges
+S0930444,Why do nails have flat heads?,A wide head stops the nail from sinking through wood.,铁钉平头,简单科普,生活工具,nail,heads
+S0930445,Why does a mop soak up water?,Water clings to tiny cotton fibers and fills small gaps.,拖把吸水,简单科普,生活工具,soak,mop
+S0930446,Why do ladders have rubber feet?,Rubber feet grip the floor and reduce slipping.,梯脚防滑,简单科普,生活工具,foot,ladders
+S0930447,Why does a salad spinner dry lettuce?,Spinning flings water off the leaves through the holes.,沙拉脱水器,简单科普,生活工具,spin,salad
+S0930448,Why do rubber gloves help grip a jar lid?,Rubber increases friction against the smooth lid.,橡胶手套增摩,简单科普,生活工具,grip,gloves
+S0930449,Why do vacuum cleaners have a beater bar?,The spinning bar shakes dust loose from carpet fibers.,吸尘器滚刷,简单科普,生活工具,clean,vacuum
+S0930450,Why does food get freezer burn?,"Ice slowly evaporates from frozen food, leaving dry pale patches.",冻伤干斑,简单科普,生活工具,burn,freezer
+S0930451,Why does a teapot lid have a small hole?,The hole lets air in so tea pours smoothly.,茶壶盖气孔,简单科普,生活工具,teapot,hole
+S0930452,Why do coffee makers use paper filters?,Tiny paper pores let liquid through but trap coffee grounds.,咖啡滤纸,简单科普,生活工具,filter,coffee
+S0930453,Why do I shiver when I get cold?,Muscles shake quickly to make extra heat.,寒冷颤抖产热,简单科普,身体与感官,cold,shiver
+S0930454,Why does sweat cool my skin?,Evaporating sweat carries heat away from your skin.,汗液蒸发散热,简单科普,身体与感官,cool,sweat
+S0930455,Why do fingers wrinkle in bath water?,Skin on your fingertips swells and forms ridges in water.,手指泡水起皱,简单科普,身体与感官,wrinkle,fingers
+S0930456,Why does ice cream give me brain freeze?,Cold on the roof of your mouth quickly tightens blood vessels.,冰淇淋头痛,简单科普,身体与感官,freeze,brain
+S0930457,Why does a scab form over a cut?,Blood clots dry into a protective crust while skin heals.,伤口结痂,简单科普,身体与感官,cut,scab
+S0930458,Why do bruises change colors as they heal?,Breakdown of trapped blood makes different pigments over time.,淤青变色,简单科普,身体与感官,color,bruises
+S0930459,Why do mosquito bites itch?,Your body releases histamine that causes itching around the bite.,蚊子包发痒,简单科普,身体与感官,itch,mosquito
+S0930460,Why do paper cuts hurt so much?,"Finger nerves are dense, and tiny cuts expose many endings.",纸割伤为何疼,简单科普,身体与感官,cut,paper
+S0930461,Why does spinning make me dizzy?,Fluid in your inner ear keeps swirling after you stop.,旋转致眩晕,简单科普,身体与感官,dizzy,spinning
+S0930462,Why is balancing harder with eyes closed?,"Without sight, your brain has less information to keep you steady.",闭眼难平衡,简单科普,身体与感官,balance,balancing
+S0930463,Why do I cough?,Coughing blasts irritants and mucus out of your airways.,咳嗽清理气道,简单科普,身体与感官,breath,cough
+S0930464,Why does my nose warm and filter air?,Tiny hairs and mucus trap dust while blood warms the air.,鼻加温过滤空气,简单科普,身体与感官,air,nose
+S0930465,Why do I have a belly button?,It marks where the umbilical cord connected you to your mother.,肚脐,简单科普,身体与感官,button,belly
+S0930466,Why do babies have more bones than adults?,Some baby bones fuse together as children grow.,婴儿骨头更多,简单科普,身体与感官,bone,babies
+S0930467,Why do cavities form in teeth?,Bacteria eat sugar and make acid that wears enamel away.,蛀牙成因,简单科普,身体与感官,tooth,cavities
+S0930468,Why do knuckles make a cracking sound?,Tiny gas bubbles in joint fluid pop when pulled apart.,掰关节弹响,简单科普,身体与感官,crack,knuckles
+S0930469,Why do my teeth chatter when cold?,Jaw muscles shiver rapidly to produce extra heat.,冷得牙关打颤,简单科普,身体与感官,chatter,teeth
+S0930470,Why do my fingers get cold first?,Blood vessels near your skin narrow to keep warmth inside.,手指先冷,简单科普,身体与感官,cold,fingers
+S0930471,Why do freckles appear on my skin?,Small patches of skin make extra melanin pigment.,雀斑,简单科普,身体与感官,skin,freckles
+S0930472,Why do healing wounds sometimes itch?,Healing skin releases chemicals that tickle nerve endings.,愈合伤口发痒,简单科普,身体与感官,heal,wounds
+S0930473,Why does boiling water never get hotter?,Extra heat turns water into steam instead of raising temperature.,沸水温度不升,简单科普,热与温度,hot,boiling
+S0930474,Why does steam burn worse than hot water?,Steam releases hidden heat when it condenses on skin.,蒸汽烫伤更重,简单科普,热与温度,burn,steam
+S0930475,Why does a campfire warm your face but not your back?,Heat radiates outward in straight lines from the flames.,篝火辐射热,简单科普,热与温度,warm,campfire
+S0930476,Why do tires get warm after driving?,Bending rubber repeatedly turns some energy into heat.,轮胎行驶生热,简单科普,热与温度,warm,tires
+S0930477,Why does a baked potato stay hot so long?,Its thick skin and moist inside trap heat and release it slowly.,烤土豆保温,简单科普,热与温度,hot,potato
+S0930478,Why does a radiator warm a whole room?,"Warm air rises while cool air sinks, forming a circulating current.",暖气对流,简单科普,热与温度,room,radiator
+S0930479,Why does sand get hotter than the sea?,Land warms faster than water when both get sunlight.,沙地升温更快,简单科普,热与温度,sea,sand
+S0930480,Why does an igloo stay warm inside?,Packed snow traps air and blocks cold wind.,冰屋保温,简单科普,热与温度,warm,igloo
+S0930481,Why do windows fog up in winter?,"Warm, moist indoor air cools and condenses on cold glass.",冬天窗户起雾,简单科普,热与温度,fog,windows
+S0930482,Why does frost form fern patterns on windows?,Ice crystals branch along the glass as water vapor freezes.,窗上冰花,简单科普,热与温度,pattern,frost
+S0930483,Why does ice look cloudy in the middle?,Tiny air bubbles get trapped as water freezes.,冰块中部浑浊,简单科普,热与温度,cloudy,ice
+S0930484,Why do ice cubes stick to your fingers?,Cold fingers freeze a thin layer of moisture between them.,冰块粘手指,简单科普,热与温度,stick,ice
+S0930485,Why does a tight metal lid loosen in hot water?,Hot metal expands faster than the glass jar.,热水松盖,简单科普,热与温度,loosen,lid
+S0930486,Why does salt get damp on humid days?,Salt pulls water from the air and dissolves slightly.,盐受潮,简单科普,热与温度,damp,salt
+S0930487,Why does a metal railing get hot in the sun?,Metal absorbs sunlight and passes heat quickly to your hand.,金属扶手晒热,简单科普,热与温度,metal,railing
+S0930488,Why does water feel colder than air at the same temperature?,Water carries heat away from skin much faster than air.,水感更冷,简单科普,热与温度,cold,water
+S0930489,Why does a car radiator fan switch on in traffic?,"Stopped traffic gives less airflow, so the fan pulls air through.",堵车散热风扇,简单科普,热与温度,radiator,fan
+S0930490,Why do frozen puddles crack when stepped on?,Pressure makes brittle ice crack outward from your foot.,冰面踩裂,简单科普,热与温度,crack,puddles
+S0930491,Why does wind make your skin feel colder?,Moving air strips away the warm layer next to your skin faster.,风感更冷,简单科普,空气与风,cold,wind
+S0930492,Why do snack bags puff up in the mountains?,Lower air pressure outside lets the trapped air push the bag out.,高原零食袋胀,简单科普,空气与风,bag,snack
+S0930493,Why do wind turbines stand high on towers?,Higher in the sky the wind blows stronger and steadier.,风机塔高,简单科普,空气与风,wind,turbines
+S0930494,Why do clothes dry faster on a windy day?,Wind carries water vapor away and speeds evaporation.,大风助干衣,简单科普,空气与风,dry,windy
+S0930495,Why do curtains billow near an open window?,Air flowing past an open window pushes the lightweight curtains.,窗帘飘动,简单科普,空气与风,window,curtains
+S0930496,How does a syringe draw in water?,"Pulling the plunger lowers pressure inside, so outside air pushes water up.",注射器吸水,简单科普,空气与风,draw,syringe
+S0930497,Why does a paper strip rise when you blow across it?,"Fast moving air lowers pressure above, so higher pressure below lifts it.",横吹纸带上升,简单科普,空气与风,rise,paper
+S0930498,Why does a scent spread across a room?,Tiny gas particles move and mix through the air.,气味扩散,简单科普,空气与风,spread,scent
+S0930499,Why does a sealed bottle dent in the freezer?,Cooling air contracts and outside pressure pushes the bottle inward.,冷冻瓶凹陷,简单科普,空气与风,dent,bottle
+S0930500,Why does a spray can feel cold when used?,Gas escaping expands quickly and absorbs heat from the can.,气雾罐变冷,简单科普,热与温度,cold,spray
+S0930501,Why do diver bubbles grow as they rise?,"Water pressure drops near the surface, so trapped gas expands.",潜水气泡上升变大,简单科普,空气与风,diver,bubbles
+S0930502,Why does blowing cool hot soup?,Moving air carries heat away and speeds evaporation.,吹汤降温,简单科普,空气与风,cool,soup
+S0930503,How can strong wind lift a roof?,"Fast air lowers pressure above the roof, pushing it upward.",大风掀屋顶,简单科普,空气与风,wind,roof
+S0930504,Why does soda fizz more on a hot day?,"Warm liquid holds less dissolved gas, so bubbles escape faster.",热天汽水更冒泡,简单科普,空气与风,fizz,soda
+S0930505,Why do kitchens have a range hood?,"A fan pulls up smoke, steam, and greasy air.",厨房抽油烟机,简单科普,空气与风,kitchen,hood
+S0930506,Why do soda bubbles cling to the glass?,Tiny bubbles stick to scratches until they grow big enough to rise.,气泡粘杯壁,简单科普,空气与风,glass,bubbles
+S0930507,Why do ice skaters glide so far?,Skates slide on a thin layer of water with very little friction.,冰刀滑行,简单科普,力与运动,ice,skaters
+S0930508,Why do runners slow down going uphill?,"Gravity pulls them back, so they must push harder.",上坡减速,简单科普,力与运动,slow,uphill
+S0930509,Why do cars skid on wet roads?,Water between tire and road reduces friction and grip.,雨天路滑,简单科普,力与运动,wet,skid
+S0930510,Why do heavy trucks need more time to stop?,More mass means more force is needed to slow them.,重卡难停,简单科普,力与运动,stop,trucks
+S0930511,Why do you feel heavier when an elevator starts up?,The floor pushes harder to accelerate you upward.,电梯上行变重,简单科普,力与运动,heavy,elevator
+S0930512,Why do riders feel light on a roller coaster hill?,"The seat drops away faster, so it pushes less on you.",过山车失重,简单科普,力与运动,light,riders
+S0930513,Why does a whip crack?,Its tip moves faster than sound and creates a small shock wave.,响鞭超音爆,简单科普,力与运动,crack,whip
+S0930514,Why does a spinning frisbee fly steadily?,Its spin keeps it from tipping as it moves through the air.,飞盘旋转稳定,简单科普,力与运动,spin,frisbee
+S0930515,Why do bike chains need oil?,Oil reduces friction between the moving links and gears.,车链润滑,简单科普,力与运动,oil,chains
+S0930516,Why do running tracks feel springy?,Rubber surface bends and returns some energy to your feet.,塑胶跑道弹性,简单科普,力与运动,springy,tracks
+S0930517,Why does a car lean outward on a turn?,Inertia pushes the body outward while the tires grip the road.,汽车转弯外倾,简单科普,力与运动,lean,turn
+S0930518,Why do my feet push backward as I walk?,"Feet push back on the ground, and the ground pushes you forward.",走路蹬地反作用,简单科普,力与运动,walk,feet
+S0930519,How do you make a swing go higher?,You pump your legs in rhythm to add energy each swing.,荡秋千加力,简单科普,力与运动,higher,swing
+S0930520,Why do bowling pins scatter when hit?,The rolling ball transfers its momentum to the pins.,保龄球撞瓶,简单科普,力与运动,pins,bowling
+S0930521,Why does a Newton's cradle click ball after ball?,Each ball passes its momentum to the next in line.,牛顿摆传递动量,简单科普,力与运动,ball,cradle
+S0930522,Why do cars have shock absorbers?,They damp the springs so the car does not keep bouncing.,汽车减震器,简单科普,力与运动,shock,cars
+S0930523,Why do cyclists bend low over their handlebars?,A lower body shape pushes less air out of the way.,骑行趴低减阻,简单科普,力与运动,low,cyclists
+S0930524,Why does a boat move back when you jump off?,"You push the boat back, so it pushes you forward.",跳船反冲,简单科普,力与运动,jump,boat
+S0930525,Why is friction needed for walking?,Your feet need grip to push backward against the ground.,走路需要摩擦,简单科普,力与运动,walk,friction
+S0930526,Why do runners wear spiked shoes?,Spikes grip the track so feet do not slip when pushing off.,跑鞋钉抓地,简单科普,力与运动,shoe,spiked
+S0930527,Why does a speedboat lift its bow as it speeds up?,The hull shape and thrust push the front up over the water.,快艇抬头,简单科普,力与运动,bow,speedboat
+S0930528,Why does a moving bicycle stay upright?,Spinning wheels and tiny steering corrections keep it balanced.,自行车直立,简单科普,力与运动,upright,bicycle
+S0930529,How does a life jacket keep you afloat?,"Trapped air adds volume without much weight, raising buoyancy.",救生衣浮力,简单科普,浮沉与浮力,float,jacket
+S0930530,Why do ships have a painted waterline?,It marks how deep the ship can safely sit in water.,船舶吃水线,简单科普,浮沉与浮力,ship,waterline
+S0930531,Why doesn't melting floating ice raise water level?,Floating ice already pushes aside water equal to its weight.,浮冰融化水位不变,简单科普,浮沉与浮力,level,ice
+S0930532,Why do old eggs float in water?,"Water inside evaporates and air fills the shell, lowering density.",陈蛋浮水,简单科普,浮沉与浮力,float,eggs
+S0930533,Why do many boats have flat bottoms?,A flat hull spreads weight and stays stable in shallow water.,平底船,简单科普,浮沉与浮力,bottom,boats
+S0930534,Why do hot air balloons carry sandbags?,Dropping sand removes weight so the balloon can rise.,热气球沙袋,简单科普,浮沉与浮力,weight,sandbags
+S0930535,Why do scuba divers wear weights?,Weights help them sink because their gear and lungs make them float.,潜水员配重,简单科普,浮沉与浮力,diver,weights
+S0930536,Why do ducks float so well?,Trapped air in feathers and body fat lower their density.,鸭子浮水,简单科普,浮沉与浮力,float,ducks
+S0930537,Why does an empty boat ride higher than a loaded one?,"Less weight pushes aside less water, so the hull sits higher.",空船吃水浅,简单科普,浮沉与浮力,higher,boat
+S0930538,Why is it easier to float in the Dead Sea?,Its very salty water is denser and pushes up harder.,死海易浮,简单科普,浮沉与浮力,sea,float
+S0930539,Why do rocks feel lighter under water?,"Water pushes up on the rock, opposing some of its weight.",水中石头变轻,简单科普,浮沉与浮力,water,rocks
+S0930540,Why does a waterlogged log sink?,"Water fills wood pores, making the log denser than water.",泡水木头下沉,简单科普,浮沉与浮力,sink,log
+S0930541,Why can a paper clip float on water?,It rests on the water's surface skin without breaking it.,回形针表面张力,简单科普,浮沉与浮力,float,clip
+S0930542,Why are hot air balloons so big?,A large envelope holds enough heated air to lift the basket.,热气球体量大,简单科普,浮沉与浮力,big,balloons
+S0930543,Why does a crowbar have a curved end?,The curved end pries up loads like a lever.,撬棍弯曲端杠杆撬物,简单科普,简单机械,crowbar,crowbar
+S0930544,How does a bottle opener pop off a cap?,Its curved hook lifts the cap like a lever.,开瓶器杠杆,简单科普,简单机械,bottle,opener
+S0930545,Why do nutcrackers have long handles?,Long handles give more leverage to crack the shell.,核桃夹杠杆,简单科普,简单机械,shell,nutcrackers
+S0930546,Why do pliers have long handles and short jaws?,Long handles multiply your grip force at the short jaws.,老虎钳增力,简单科普,简单机械,handle,pliers
+S0930547,Why does pressing a brake pedal stop a heavy car?,Liquid pressure spreads and multiplies the force at the brakes.,液压刹车,简单科普,简单机械,brake,pedal
+S0930548,Why can a small car jack lift a heavy car?,Its gearing multiplies the turning force you apply.,千斤顶增力,简单科普,简单机械,lift,jack
+S0930549,How does a pull tab open a soda can?,The tab acts as a lever that pushes the seal inward.,易拉罐拉环,简单科普,简单机械,can,tab
+S0930550,Why do tweezers pinch small things easily?,They work as levers with short jaws that grip tightly.,镊子杠杆,简单科普,简单机械,pinch,tweezers
+S0930551,Why do nail clippers have a lever arm?,The lever pushes the sharp blades together firmly.,指甲刀杠杆,简单科普,简单机械,nail,clippers
+S0930552,Why do wire cutters have long handles?,Long handles multiply your hand force at the short cutting blades.,断线钳增力,简单科普,简单机械,wire,cutters
+S0930553,Why can a small window crank move a big window?,Its gears multiply turning force so the window opens easily.,摇窗曲柄,简单科普,简单机械,window,crank
+S0930554,Why do drill bits have spiral grooves?,The grooves carry shavings out as the bit cuts.,钻头排屑槽,简单科普,简单机械,drill,bits
+S0930555,How does an adjustable wrench change its jaw size?,Turning a small screw slides one jaw along a track.,活动扳手调口,简单科普,简单机械,jaw,wrench
+S0930556,Why do garage doors have big springs?,Springs store energy to help lift the heavy door.,车库门弹簧,简单科普,简单机械,spring,garage
+S0930557,How does a corkscrew pull a cork?,Its screw grips the cork while the lever lifts it.,开瓶器拔塞,简单科普,简单机械,cork,corkscrew
+S0930558,Why do pruning shears have curved blades?,The curved blade holds the branch while cutting it cleanly.,修枝剪弯刃,简单科普,简单机械,blade,shears
+S0930559,Why does a staple remover use two jaws?,The jaws pivot as levers to lift the staple's ends.,起钉器双颚,简单科普,简单机械,staple,remover
+S0930560,Why does a pendulum clock hang weights on chains?,The falling weights turn gears that power the clock.,摆钟重锤驱动,简单科普,简单机械,clock,weights
+S0930561,Why does a mousetrap snap so quickly?,A bent spring stores energy and releases it when the trigger trips.,捕鼠夹弹簧,简单科普,简单机械,spring,mousetrap
+S0930562,Why do escalator handrails move with the steps?,Both are driven by the same motor and wheel system.,扶梯扶手同步,简单科普,简单机械,escalator,handrails
+S0930563,Why do geodes have crystals inside?,Mineral-rich water seeps into rock cavities and slowly grows crystals.,晶洞晶体,简单科普,岩石与地球,crystal,geodes
+S0930564,Why is granite speckled with colors?,"It cooled slowly underground, forming visible crystals of several minerals.",花岗岩斑纹,简单科普,岩石与地球,speckled,granite
+S0930565,Why can quartz scratch glass?,"Quartz is harder than glass, so it cuts a groove.",石英划玻璃,简单科普,岩石与地球,glass,quartz
+S0930566,Why does vinegar fizz on limestone?,Acid reacts with calcium carbonate and releases carbon dioxide bubbles.,石灰岩遇酸起泡,简单科普,岩石与地球,fizz,limestone
+S0930567,Why does marble have colored veins?,Impurities and minerals inside the rock form colored bands.,大理岩彩纹,简单科普,岩石与地球,vein,marble
+S0930568,Why is basalt usually dark?,It is rich in dark iron and magnesium minerals.,玄武岩色深,简单科普,岩石与地球,dark,basalt
+S0930569,Why does sandstone feel gritty?,"Cement holds tiny sand grains together, giving it a rough feel.",砂岩砂粒感,简单科普,岩石与地球,gritty,sandstone
+S0930570,How does amber trap ancient insects?,"Sticky tree resin covers them, then hardens over time.",琥珀包体,简单科普,岩石与地球,insect,amber
+S0930571,Why do agates have colored bands?,Mineral-rich water deposits layers inside a rock cavity.,玛瑙条带,简单科普,岩石与地球,band,agates
+S0930572,Why do some minerals glow under UV light?,"Ultraviolet light excites electrons, which release visible light as they settle.",矿物荧光,简单科普,岩石与地球,glow,minerals
+S0930573,Why are some hot springs rainbow colored?,Heat-loving microbes make colorful pigments in different temperature zones.,彩泉微生物,简单科普,岩石与地球,color,springs
+S0930574,Why do volcanic soils grow good crops?,Weathered lava releases minerals that plants need.,火山土肥沃,简单科普,岩石与地球,soil,volcanic
+S0930575,How does an earthquake cause a tsunami?,The seafloor shifts and pushes a huge column of water upward.,地震海啸,简单科普,岩石与地球,wave,earthquake
+S0930576,Why do soils form different layers?,"Weathering, roots, and decaying plants change soil with depth.",土壤分层,简单科普,岩石与地球,soil,layers
+S0930577,Why do gemstones come in many colors?,Trace elements absorb different colors of light.,宝石成色,简单科普,岩石与地球,color,gemstones
+S0930578,Why do continents look like puzzle pieces?,They once fit together before slow plate movement separated them.,大陆漂移,简单科普,岩石与地球,puzzle,continents
+S0930579,Why does lava turn into rock as it cools?,Cooling lets mineral crystals lock together into solid rock.,熔岩冷却成岩,简单科普,岩石与地球,cool,lava
+S0930580,Why doesn't gold rust like iron?,Gold is unreactive and does not easily combine with oxygen.,黄金不生锈,简单科普,岩石与地球,rust,gold
+S0930581,Why do crystals have flat faces?,Tiny particles pack in a repeating pattern that forms flat faces.,晶体平面,简单科普,岩石与地球,faces,crystals
+S0930582,Why do few dead animals become fossils?,Most rot or get eaten before being buried and protected.,化石稀少,简单科普,岩石与地球,dead,fossils
+S0930583,Why do geologists check a rock's streak?,The powder color shows what the mineral really is.,矿物条痕,简单科普,岩石与地球,rock,streak
+S0930584,Why do earthquakes shake soft soil more?,Soft soil can amplify shaking waves as they pass through.,软土放大地震,简单科普,岩石与地球,shake,soil
+S0930585,Why does toothpaste foam?,Foaming agents help spread the paste and lift food bits.,牙膏起泡,简单科普,清洁卫生,foam,toothpaste
+S0930586,Why does a full vacuum bag clean poorly?,"A full bag blocks airflow, so suction drops.",满袋吸力下降,简单科普,清洁卫生,vacuum,bag
+S0930587,Why do bathroom fans clear mirror fog?,The fan pulls moist air out before it condenses on the mirror.,浴室排风扇,简单科普,清洁卫生,bathroom,fans
+S0930588,How does bleach make stains disappear?,It breaks colored molecules so they no longer absorb the same light.,漂白氧化,简单科普,清洁卫生,stain,bleach
+S0930589,Why does lemon juice help remove rust?,Acid in the juice dissolves some iron rust.,柠檬除锈,简单科普,清洁卫生,lemon,rust
+S0930590,Why do fridges get a baking soda box?,Baking soda absorbs stray food odor molecules from the air.,冰箱小苏打除味,简单科普,清洁卫生,fridge,soda
+S0930591,Why treat stains right away?,Fresh stains have not yet dried and bonded to the fabric.,污渍及时处理,简单科普,清洁卫生,treat,stains
+S0930592,Why does hot water help wash greasy pans?,Heat softens grease so soap and water can lift it.,热水洗油锅,简单科普,清洁卫生,grease,pans
+S0930593,Why does bread mold in a damp bag?,"Warm, moist surfaces help mold spores grow and spread.",面包潮湿发霉,简单科普,清洁卫生,bread,mold
+S0930594,Why wash cutting boards after raw meat?,Raw meat juices can carry germs that spread to other food.,砧板生熟分开,简单科普,清洁卫生,meat,boards
+S0930595,Why do old kitchen sponges smell sour?,Bacteria in trapped food bits make smelly acids.,旧海绵异味,简单科普,清洁卫生,smell,sponges
+S0930596,Why does sunlight kill some germs?,Ultraviolet rays damage the germs' genetic material.,日光杀菌,简单科普,清洁卫生,sunlight,germs
+S0930597,Why do air-dried dishes get water spots?,Tiny mineral deposits stay behind after water droplets evaporate.,餐具水渍,简单科普,清洁卫生,water,spots
+S0930598,Why wash new clothes before wearing them?,"They may carry dyes, factory chemicals, and dust.",新衣先洗,简单科普,清洁卫生,wash,clothes
+S0930599,Why can a dishwasher use less water than hand washing?,It sprays a small amount of water repeatedly over the dishes.,洗碗机省水,简单科普,清洁卫生,water,dishwasher
+S0930600,Why do wet towels start to smell sour?,Bacteria grow in damp fabric and make smelly compounds.,湿毛巾发酸,简单科普,清洁卫生,smell,towels

@@ -1,0 +1,322 @@
+{
+  "role": "I",
+  "batch": "093",
+  "tool": "verify_pack.py",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "read_block_bytes": 8192,
+  "rng_seed": 930093,
+  "phase": "host_only",
+  "full": {
+    "slots": 7000,
+    "pack_bytes": 979177472,
+    "payload_bytes": 977090658,
+    "padding_bytes": 2086302,
+    "sequential_chunks": 122817,
+    "cross_8k_clips": 7000,
+    "start_8192_aligned_clips": 401,
+    "first_slot": {
+      "slot": 1,
+      "id": "Q00001",
+      "offset": 512,
+      "samples": 51480,
+      "bytes": 102960,
+      "sha256": "2b74be07cc927ec1d58ac653d8ef64f85bf55da642255e804ae1022bf8bf162d"
+    },
+    "last_slot": {
+      "slot": 7000,
+      "id": "S0921046",
+      "offset": 979027456,
+      "samples": 74904,
+      "bytes": 149808,
+      "sha256": "0390b53fceb9d5a558c6bf939ec744b5d9cabd94c66cc5db88f4f7e7d9cf32b8"
+    },
+    "random_seed": 930093,
+    "random_order_slots": 7000,
+    "random_chunks": 122817,
+    "source_recheck": [
+      {
+        "slot": 1,
+        "id": "Q00001",
+        "sha256": "2b74be07cc927ec1d58ac653d8ef64f85bf55da642255e804ae1022bf8bf162d",
+        "wav_rel": "listen/Q00001.wav"
+      },
+      {
+        "slot": 14,
+        "id": "Q00014",
+        "sha256": "e7422e38f0f2530f2864deeb720dadec6343bb7592c2b0b88654f5231c376320",
+        "wav_rel": "listen/Q00014.wav"
+      },
+      {
+        "slot": 1941,
+        "id": "L0901049",
+        "sha256": "33b226ce294c4ca9359619539ee54a384d1b52805c99e7f0ea62f10c0728efc7",
+        "wav_rel": "listen/L0901049.wav"
+      },
+      {
+        "slot": 2842,
+        "id": "E0900506",
+        "sha256": "f631a9355ba2ef1b8eb510e1412b5650207dea268761add510b91857eb70c6eb",
+        "wav_rel": "listen/E0900506.wav"
+      },
+      {
+        "slot": 3501,
+        "id": "E0901199",
+        "sha256": "5f61841e3b03a3a8a71615b101057990cd8ea30838cc1619655fcfc9f0840421",
+        "wav_rel": "listen/E0901199.wav"
+      },
+      {
+        "slot": 3798,
+        "id": "S0900295",
+        "sha256": "43771fc9836816144910df4db53b8b7154a525ac2ef8ac5afc98e92c235eef01",
+        "wav_rel": "listen/S0900295.wav"
+      },
+      {
+        "slot": 4626,
+        "id": "S0901252",
+        "sha256": "c1e3a6b998efdc664ff883a4e87a7149a9d293602eadc4abe459e96bc11f1460",
+        "wav_rel": "listen/S0901252.wav"
+      },
+      {
+        "slot": 7000,
+        "id": "S0921046",
+        "sha256": "0390b53fceb9d5a558c6bf939ec744b5d9cabd94c66cc5db88f4f7e7d9cf32b8",
+        "wav_rel": "listen/S0921046.wav"
+      }
+    ],
+    "elapsed_s": 2.413
+  },
+  "sample": {
+    "slots": 10,
+    "pack_bytes": 1419776,
+    "payload_bytes": 1416276,
+    "padding_bytes": 2988,
+    "sequential_chunks": 179,
+    "cross_8k_clips": 10,
+    "start_8192_aligned_clips": 1,
+    "first_slot": {
+      "slot": 499,
+      "id": "Q00499",
+      "offset": 512,
+      "samples": 126537,
+      "bytes": 253074,
+      "sha256": "67a7bc3ec96b51af68b227332bef310facce1f82df67f80d2b12ea9c49360ae7"
+    },
+    "last_slot": {
+      "slot": 5981,
+      "id": "E0920559",
+      "offset": 1278464,
+      "samples": 70506,
+      "bytes": 141012,
+      "sha256": "3b2235b7709aa41810bacf9056eb694822f2224c32c398e854880f7751ff18c1"
+    },
+    "random_seed": 930093,
+    "random_order_slots": 10,
+    "random_chunks": 179,
+    "source_recheck": [
+      {
+        "slot": 499,
+        "id": "Q00499",
+        "sha256": "67a7bc3ec96b51af68b227332bef310facce1f82df67f80d2b12ea9c49360ae7",
+        "wav_rel": "listen/Q00499.wav"
+      },
+      {
+        "slot": 1401,
+        "id": "L0900460",
+        "sha256": "4400a17a103221f016c2771ee65fc74cd77cd5586979aae69cf2d941c4206752",
+        "wav_rel": "listen/L0900460.wav"
+      },
+      {
+        "slot": 2331,
+        "id": "L0901498",
+        "sha256": "5793e3864fe387103a61a127718e82a2ff46faf3eb5bc9ae888bf486faa26b3e",
+        "wav_rel": "listen/L0901498.wav"
+      },
+      {
+        "slot": 2336,
+        "id": "L0901503",
+        "sha256": "2da16b1a5d00389a3a31d99846ec86d3f128eccc58fa675b544c808960a1c26f",
+        "wav_rel": "listen/L0901503.wav"
+      },
+      {
+        "slot": 5434,
+        "id": "L0920158",
+        "sha256": "a99ceeec4b3726dc77a2394a9dea46ebe126f569a41eb1980fff394c5703c1c2",
+        "wav_rel": "listen/L0920158.wav"
+      },
+      {
+        "slot": 5981,
+        "id": "E0920559",
+        "sha256": "3b2235b7709aa41810bacf9056eb694822f2224c32c398e854880f7751ff18c1",
+        "wav_rel": "listen/E0920559.wav"
+      }
+    ],
+    "elapsed_s": 0.005
+  },
+  "negative": [
+    {
+      "name": "corrupt_pcm_first_clip",
+      "detected": true,
+      "expected": "PCM sha256 mismatch",
+      "error": "PCM sha256 mismatch at slot 499 (Q00499)"
+    },
+    {
+      "name": "corrupt_pcm_last_clip",
+      "detected": true,
+      "expected": "PCM sha256 mismatch",
+      "error": "PCM sha256 mismatch at slot 5981 (E0920559)"
+    },
+    {
+      "name": "corrupt_padding_byte",
+      "detected": true,
+      "expected": "non-zero padding",
+      "error": "non-zero padding at slot 499 (offset 253586)"
+    },
+    {
+      "name": "corrupt_header_magic",
+      "detected": true,
+      "expected": "bad magic",
+      "error": "bad magic: b'@I093PCM' (expected b'AI093PCM')"
+    },
+    {
+      "name": "corrupt_header_size",
+      "detected": true,
+      "expected": "header size",
+      "error": "header size 1420288 != file size 1419776"
+    },
+    {
+      "name": "corrupt_header_slots_hash",
+      "detected": true,
+      "expected": "slots.csv sha256 mismatch",
+      "error": "slots.csv sha256 mismatch vs header"
+    },
+    {
+      "name": "corrupt_header_entries_hash",
+      "detected": true,
+      "expected": "entries.json sha256 mismatch",
+      "error": "entries.json sha256 mismatch vs header"
+    },
+    {
+      "name": "reject_when_expected_magic_is_087",
+      "detected": true,
+      "expected": "bad magic",
+      "error": "bad magic: b'AI093PCM' (expected b'AI087PCM')"
+    },
+    {
+      "name": "missing_pack_file",
+      "detected": true,
+      "expected": "missing pack file",
+      "error": "missing pack file: no_such_pack.bin"
+    },
+    {
+      "name": "empty_pack_file",
+      "detected": true,
+      "expected": "empty pack file",
+      "error": "empty pack file (0 bytes)"
+    },
+    {
+      "name": "missing_slot_row",
+      "detected": true,
+      "expected": "slots rows",
+      "error": "slots rows 9 != entries 10"
+    },
+    {
+      "name": "truncate_1_byte",
+      "detected": true,
+      "expected": "header size",
+      "error": "header size 1419776 != file size 1419775"
+    },
+    {
+      "name": "out_of_bounds_last_clip",
+      "detected": true,
+      "expected": "out of bounds",
+      "error": "out of bounds at slot 5981: 1278464+341012 > 1419776"
+    },
+    {
+      "name": "truncate_mid_last_clip",
+      "detected": true,
+      "expected": "out of bounds",
+      "error": "out of bounds at slot 5981: 1278464+141012 > 1419475"
+    },
+    {
+      "name": "short_read_mid_clip",
+      "detected": true,
+      "expected": "short read",
+      "error": "short read at offset 512: got 100 of 8192"
+    },
+    {
+      "name": "id_misaligned_entries",
+      "detected": true,
+      "expected": "slot/entries mismatch (id)",
+      "error": "slot/entries mismatch (id) at row 0: 'S055' != 'Q00499'"
+    },
+    {
+      "name": "id_misaligned_slots",
+      "detected": true,
+      "expected": "duplicate id/answer_id/sha",
+      "error": "duplicate id/answer_id/sha at slot 605"
+    },
+    {
+      "name": "answer_id_wrong",
+      "detected": true,
+      "expected": "slot/entries mismatch (answer_id)",
+      "error": "slot/entries mismatch (answer_id) at row 0: 'A-Q00499' != 'A-Q99999'"
+    },
+    {
+      "name": "sha_swapped_slots",
+      "detected": true,
+      "expected": "slot/entries mismatch (sha256)",
+      "error": "slot/entries mismatch (sha256) at row 0: '67a7bc3ec96b51af68b227332bef310facce1f82df67f80d2b12ea9c49360ae7' != 'fd9ce756774197e29c1a7da6f3c393556d5c0feb8d7b5afd28d9499f8dc98c2f'"
+    },
+    {
+      "name": "slot_zero_in_metadata",
+      "detected": true,
+      "expected": "slot out of range",
+      "error": "slot out of range: 0"
+    },
+    {
+      "name": "slot_order_swapped",
+      "detected": true,
+      "expected": "slots not strictly ascending",
+      "error": "slots not strictly ascending at row 1"
+    },
+    {
+      "name": "lookup_slot_0",
+      "detected": true,
+      "expected": "slot out of range",
+      "error": "slot out of range: 0"
+    },
+    {
+      "name": "lookup_slot_7001",
+      "detected": true,
+      "expected": "slot out of range",
+      "error": "slot out of range: 7001"
+    },
+    {
+      "name": "lookup_slot_-1",
+      "detected": true,
+      "expected": "slot out of range",
+      "error": "slot out of range: -1"
+    },
+    {
+      "name": "lookup_slot_99999",
+      "detected": true,
+      "expected": "slot out of range",
+      "error": "slot out of range: 99999"
+    },
+    {
+      "name": "lookup_unknown_id",
+      "detected": true,
+      "expected": "unknown id",
+      "error": "unknown id: 'Q99999'"
+    },
+    {
+      "name": "lookup_valid_slot_ok",
+      "detected": true,
+      "expected": "valid lookup returns entry",
+      "error": ""
+    }
+  ],
+  "negative_all_ok": true,
+  "elapsed_s": 3.07
+}

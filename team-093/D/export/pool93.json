@@ -1,0 +1,103 @@
+{
+  "base": {
+    "clips": 14795,
+    "order": "new.csv then old.csv",
+    "label_mismatch": 0,
+    "speakers": 10296
+  },
+  "forbidden": {
+    "base_pcm": 14795,
+    "base_sha": 14795,
+    "base_text": 14795,
+    "base_speakers": 10296,
+    "eval_pcm": 770,
+    "eval_text": 385,
+    "pairs_pcm": 770,
+    "pairs_text": 385,
+    "pairs_speakers": 309,
+    "question_text": 14000
+  },
+  "short92": {
+    "rows": 1499,
+    "pcm_bad": 0,
+    "token_bad": 0,
+    "ctc_bad": 0,
+    "speakers": 122
+  },
+  "E_export": {
+    "rows": 1404,
+    "pcm_bad": 0,
+    "token_bad": 0,
+    "ctc_bad": 0,
+    "speakers": 175
+  },
+  "E_holdout": {
+    "rows": 214,
+    "pcm_bad": 0,
+    "token_bad": 0,
+    "ctc_bad": 0,
+    "speakers": 24
+  },
+  "leak_train_add": {
+    "items": 2750,
+    "speakers": 179,
+    "pcm_vs_base": 0,
+    "sha_vs_base": 0,
+    "text_vs_base": 0,
+    "speaker_vs_base": 1410,
+    "pcm_vs_eval": 0,
+    "text_vs_eval": 0,
+    "pcm_vs_pairs": 0,
+    "text_vs_pairs": 0,
+    "speaker_vs_pairs": 0,
+    "text_vs_questions": 0,
+    "pcm_bad": 0,
+    "token_bad": 0,
+    "ctc_bad": 0,
+    "dup_pcm": 0,
+    "dup_sha": 0,
+    "dup_text": 0
+  },
+  "leak_blind": {
+    "items": 367,
+    "speakers": 47,
+    "pcm_vs_base": 0,
+    "sha_vs_base": 0,
+    "text_vs_base": 0,
+    "speaker_vs_base": 0,
+    "pcm_vs_eval": 0,
+    "text_vs_eval": 0,
+    "pcm_vs_pairs": 0,
+    "text_vs_pairs": 0,
+    "speaker_vs_pairs": 0,
+    "text_vs_questions": 0,
+    "pcm_bad": 0,
+    "token_bad": 0,
+    "ctc_bad": 0,
+    "dup_pcm": 0,
+    "dup_sha": 0,
+    "dup_text": 0
+  },
+  "train_add_clean": {
+    "before": 2750,
+    "after": 2750,
+    "dropped": 0
+  },
+  "blind_vs_train_add": {
+    "speakers": 0,
+    "pcm": 0,
+    "text": 0
+  },
+  "summary": {
+    "base_clips": 14795,
+    "add_clips": 2750,
+    "blind_clips": 367,
+    "add_from_short92": 1346,
+    "add_from_E": 1404,
+    "blind_E": 214,
+    "blind_short92": 153,
+    "blind_speakers": 47,
+    "add_speakers": 179,
+    "pool_total": 17545
+  }
+}

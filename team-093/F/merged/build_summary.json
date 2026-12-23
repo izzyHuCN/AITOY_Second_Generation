@@ -1,0 +1,23 @@
+{
+ "old_total": 7000,
+ "old_kept": 6990,
+ "merged_away": 10,
+ "old_rewritten": 0,
+ "new_total": 1250,
+ "new_admitted": 1176,
+ "new_pending": 47,
+ "new_rejected": 27,
+ "combined_rows": 8166,
+ "net_vs_7000": 1166,
+ "admitted_G": 589,
+ "admitted_H": 587,
+ "pending_G": 34,
+ "pending_H": 13,
+ "changes": 18,
+ "pair_decisions": {
+  "保留": 552,
+  "合并": 10,
+  "待审": 12
+ },
+ "near_unjudged_ge_072": 0
+}

@@ -1,0 +1,19 @@
+id,field,old,new,reason
+L0930029,question,My friend said I got an A.,My friend said they got an A.,题面间接引语人称与意图、答案不一致，按意图改写为 they
+L0930030,question,My friend said I'm nervous about the test.,My friend said they're nervous about the test.,题面间接引语人称与意图、答案不一致，按意图改写为 they
+L0930036,question,My friend said I don't know.,My friend said they don't know.,题面间接引语人称与意图、答案不一致，按意图改写为 they
+L0930050,question,Someone said I like your shirt.,Someone said they like my shirt.,题面间接引语人称与意图、答案不一致，按意图改写为 they
+L0930349,question,The teacher didn't hear my hand up.,The teacher didn't see my hand up.,题面间接引语人称与意图、答案不一致，按意图改写为 they
+L0930574,answer,Tell your grown-up so they can adjust your seatbelt.,Tell your grown-up so they can adjust your seat belt.,回答含发音前端未收录词，改写为同义词形以通过读音检查
+L0930593,answer,Ask for help catching it and hold it tighter.,Ask for help catching it and hold it more tightly.,回答含发音前端未收录词，改写为同义词形以通过读音检查
+S0930040,keyword,jack-in-the-box,jack,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930096,keyword,band-aid,band,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930096,root,band-aid,band,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930106,answer,Heat and rubbing lock its tiny scales tighter.,Heat and rubbing lock its tiny scales more tightly.,回答含发音前端未收录词，改写为同义词形以通过读音检查
+S0930196,keyword,Earth,earth,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930196,root,Earth,earth,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930201,root,Earth,earth,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930217,keyword,LEDs,leds,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930217,root,LED,led,与 092 字段惯例对齐（关键词/根词为单个无连字符小写词）
+S0930378,answer,No number multiplied by zero makes a nonzero total.,No number times zero makes a nonzero total.,回答含发音前端未收录词，改写为同义词形以通过读音检查
+S0930575,answer,The seafloor shifts and pushes a huge column of water upward.,The sea floor shifts and pushes a huge column of water upward.,回答含发音前端未收录词，改写为同义词形以通过读音检查

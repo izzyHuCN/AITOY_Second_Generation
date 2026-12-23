@@ -1,0 +1,685 @@
+section,item,count,share,note
+子领域,动物,40,0.0667,unique_intent=40; unique_src=40; unique_root=27; unique_url=37; unique_source_key=37; low<0.64=8; median_sim=0.6895
+子领域,日常数学,36,0.0600,unique_intent=36; unique_src=36; unique_root=31; unique_url=23; unique_source_key=23; low<0.64=13; median_sim=0.6685
+子领域,植物,36,0.0600,unique_intent=36; unique_src=36; unique_root=18; unique_url=27; unique_source_key=27; low<0.64=12; median_sim=0.6549
+子领域,光,33,0.0550,unique_intent=33; unique_src=33; unique_root=18; unique_url=19; unique_source_key=19; low<0.64=13; median_sim=0.6532
+子领域,厨房变化,32,0.0533,unique_intent=32; unique_src=32; unique_root=25; unique_url=27; unique_source_key=27; low<0.64=19; median_sim=0.6272
+子领域,声音,32,0.0533,unique_intent=32; unique_src=32; unique_root=28; unique_url=26; unique_source_key=26; low<0.64=16; median_sim=0.6392
+子领域,材料性质,32,0.0533,unique_intent=32; unique_src=32; unique_root=29; unique_url=30; unique_source_key=30; low<0.64=13; median_sim=0.6586
+子领域,生活工具,30,0.0500,unique_intent=30; unique_src=30; unique_root=28; unique_url=21; unique_source_key=21; low<0.64=18; median_sim=0.6217
+子领域,玩具,28,0.0467,unique_intent=28; unique_src=28; unique_root=25; unique_url=21; unique_source_key=21; low<0.64=14; median_sim=0.6396
+子领域,电路与用电,28,0.0467,unique_intent=28; unique_src=28; unique_root=24; unique_url=17; unique_source_key=17; low<0.64=24; median_sim=0.5812
+子领域,运动科学,28,0.0467,unique_intent=28; unique_src=28; unique_root=27; unique_url=21; unique_source_key=21; low<0.64=12; median_sim=0.6554
+子领域,地理,26,0.0433,unique_intent=26; unique_src=26; unique_root=20; unique_url=20; unique_source_key=20; low<0.64=6; median_sim=0.6891
+子领域,交通,22,0.0367,unique_intent=22; unique_src=22; unique_root=21; unique_url=19; unique_source_key=19; low<0.64=16; median_sim=0.5874
+子领域,力与运动,22,0.0367,unique_intent=22; unique_src=22; unique_root=21; unique_url=14; unique_source_key=14; low<0.64=7; median_sim=0.6583
+子领域,岩石与地球,22,0.0367,unique_intent=22; unique_src=22; unique_root=20; unique_url=20; unique_source_key=20; low<0.64=11; median_sim=0.6394
+子领域,磁力,20,0.0333,unique_intent=20; unique_src=20; unique_root=13; unique_url=13; unique_source_key=13; low<0.64=13; median_sim=0.6310
+子领域,简单机械,20,0.0333,unique_intent=20; unique_src=20; unique_root=19; unique_url=11; unique_source_key=11; low<0.64=9; median_sim=0.6419
+子领域,身体与感官,20,0.0333,unique_intent=20; unique_src=20; unique_root=18; unique_url=17; unique_source_key=17; low<0.64=14; median_sim=0.6012
+子领域,热与温度,19,0.0317,unique_intent=19; unique_src=19; unique_root=15; unique_url=13; unique_source_key=14; low<0.64=9; median_sim=0.6445
+子领域,清洁卫生,16,0.0267,unique_intent=16; unique_src=16; unique_root=14; unique_url=14; unique_source_key=14; low<0.64=9; median_sim=0.6346
+子领域,水土,15,0.0250,unique_intent=15; unique_src=15; unique_root=12; unique_url=10; unique_source_key=10; low<0.64=7; median_sim=0.6540
+子领域,空气与风,15,0.0250,unique_intent=15; unique_src=15; unique_root=14; unique_url=8; unique_source_key=9; low<0.64=4; median_sim=0.6949
+子领域,测量,14,0.0233,unique_intent=14; unique_src=14; unique_root=14; unique_url=6; unique_source_key=6; low<0.64=8; median_sim=0.6293
+子领域,浮沉与浮力,14,0.0233,unique_intent=14; unique_src=14; unique_root=11; unique_url=8; unique_source_key=8; low<0.64=3; median_sim=0.7068
+词长-问句,q_len_4,4,0.0067,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_5,39,0.0650,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_6,143,0.2383,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_7,178,0.2967,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_8,146,0.2433,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_9,59,0.0983,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_10,25,0.0417,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,q_len_11,6,0.0100,按 validate.py 分词口径（小写、去撇号、[a-z0-9]+ 词元）
+词长-问句,合计<=8,510,0.8500,软目标：优先 2-8 词
+词长-问句,合计<=11,600,1.0000,硬上限：最多 11 词
+词长-问句,最小/最大/均值,,,min=4; max=11; mean=7.22; median=7.0
+词长-回答,a_len_5,1,0.0017,按 validate.py 分词口径
+词长-回答,a_len_6,5,0.0083,按 validate.py 分词口径
+词长-回答,a_len_7,36,0.0600,按 validate.py 分词口径
+词长-回答,a_len_8,113,0.1883,按 validate.py 分词口径
+词长-回答,a_len_9,189,0.3150,按 validate.py 分词口径
+词长-回答,a_len_10,150,0.2500,按 validate.py 分词口径
+词长-回答,a_len_11,72,0.1200,按 validate.py 分词口径
+词长-回答,a_len_12,34,0.0567,按 validate.py 分词口径
+词长-回答,合计<=14,600,1.0000,硬上限：最多 14 词
+词长-回答,最小/最大/均值,,,min=5; max=12; mean=9.32; median=9.0
+常用词-092高频对照top100,a,220,0.3667,092_questions=2687; h_root_count=0; h_question_token_count=220; count=题面含该词或root等于该词
+常用词-092高频对照top100,i,10,0.0167,092_questions=1836; h_root_count=0; h_question_token_count=10; count=题面含该词或root等于该词
+常用词-092高频对照top100,do,294,0.4900,092_questions=1420; h_root_count=0; h_question_token_count=294; count=题面含该词或root等于该词
+常用词-092高频对照top100,what,0,0.0000,092_questions=1416; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,how,25,0.0417,092_questions=1303; h_root_count=0; h_question_token_count=25; count=题面含该词或root等于该词
+常用词-092高频对照top100,can,24,0.0400,092_questions=1083; h_root_count=1; h_question_token_count=24; count=题面含该词或root等于该词
+常用词-092高频对照top100,why,574,0.9567,092_questions=1072; h_root_count=0; h_question_token_count=574; count=题面含该词或root等于该词
+常用词-092高频对照top100,my,15,0.0250,092_questions=906; h_root_count=0; h_question_token_count=15; count=题面含该词或root等于该词
+常用词-092高频对照top100,does,246,0.4100,092_questions=848; h_root_count=0; h_question_token_count=246; count=题面含该词或root等于该词
+常用词-092高频对照top100,what's,0,0.0000,092_questions=700; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,the,34,0.0567,092_questions=625; h_root_count=0; h_question_token_count=34; count=题面含该词或root等于该词
+常用词-092高频对照top100,is,18,0.0300,092_questions=501; h_root_count=0; h_question_token_count=18; count=题面含该词或root等于该词
+常用词-092高频对照top100,in,57,0.0950,092_questions=362; h_root_count=0; h_question_token_count=57; count=题面含该词或root等于该词
+常用词-092高频对照top100,to,18,0.0300,092_questions=346; h_root_count=0; h_question_token_count=18; count=题面含该词或root等于该词
+常用词-092高频对照top100,have,70,0.1167,092_questions=280; h_root_count=0; h_question_token_count=70; count=题面含该词或root等于该词
+常用词-092高频对照top100,for,4,0.0067,092_questions=277; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,on,41,0.0683,092_questions=256; h_root_count=0; h_question_token_count=41; count=题面含该词或root等于该词
+常用词-092高频对照top100,me,4,0.0067,092_questions=234; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,we,4,0.0067,092_questions=226; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,are,4,0.0067,092_questions=226; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,where,0,0.0000,092_questions=223; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,an,14,0.0233,092_questions=211; h_root_count=0; h_question_token_count=14; count=题面含该词或root等于该词
+常用词-092高频对照top100,of,6,0.0100,092_questions=193; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,make,21,0.0350,092_questions=187; h_root_count=0; h_question_token_count=21; count=题面含该词或root等于该词
+常用词-092高频对照top100,mean,1,0.0017,092_questions=181; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,if,0,0.0000,092_questions=161; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,friend,0,0.0000,092_questions=159; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,someone,0,0.0000,092_questions=155; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,should,3,0.0050,092_questions=150; h_root_count=0; h_question_token_count=3; count=题面含该词或root等于该词
+常用词-092高频对照top100,at,9,0.0150,092_questions=144; h_root_count=0; h_question_token_count=9; count=题面含该词或root等于该词
+常用词-092高频对照top100,makes,0,0.0000,092_questions=144; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,when,29,0.0483,092_questions=134; h_root_count=0; h_question_token_count=29; count=题面含该词或root等于该词
+常用词-092高频对照top100,from,6,0.0100,092_questions=132; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,keep,8,0.0133,092_questions=124; h_root_count=0; h_question_token_count=8; count=题面含该词或root等于该词
+常用词-092高频对照top100,with,10,0.0167,092_questions=123; h_root_count=0; h_question_token_count=10; count=题面含该词或root等于该词
+常用词-092高频对照top100,our,0,0.0000,092_questions=121; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,two,8,0.0133,092_questions=119; h_root_count=0; h_question_token_count=8; count=题面含该词或root等于该词
+常用词-092高频对照top100,up,15,0.0250,092_questions=112; h_root_count=0; h_question_token_count=15; count=题面含该词或root等于该词
+常用词-092高频对照top100,i'm,0,0.0000,092_questions=107; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,which,0,0.0000,092_questions=97; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,without,1,0.0017,092_questions=97; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,show,3,0.0050,092_questions=96; h_root_count=0; h_question_token_count=3; count=题面含该词或root等于该词
+常用词-092高频对照top100,water,41,0.0683,092_questions=96; h_root_count=15; h_question_token_count=34; count=题面含该词或root等于该词
+常用词-092高频对照top100,tell,0,0.0000,092_questions=93; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,one,6,0.0100,092_questions=89; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,different,7,0.0117,092_questions=88; h_root_count=0; h_question_token_count=7; count=题面含该词或root等于该词
+常用词-092高频对照top100,want,0,0.0000,092_questions=87; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,feel,8,0.0133,092_questions=85; h_root_count=0; h_question_token_count=8; count=题面含该词或root等于该词
+常用词-092高频对照top100,like,6,0.0100,092_questions=84; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,be,4,0.0067,092_questions=84; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,use,17,0.0283,092_questions=83; h_root_count=0; h_question_token_count=17; count=题面含该词或root等于该词
+常用词-092高频对照top100,too,1,0.0017,092_questions=82; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,and,6,0.0100,092_questions=82; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,give,2,0.0033,092_questions=79; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,their,18,0.0300,092_questions=79; h_root_count=0; h_question_token_count=18; count=题面含该词或root等于该词
+常用词-092高频对照top100,some,10,0.0167,092_questions=77; h_root_count=0; h_question_token_count=10; count=题面含该词或root等于该词
+常用词-092高频对照top100,don't,0,0.0000,092_questions=75; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,need,13,0.0217,092_questions=75; h_root_count=0; h_question_token_count=13; count=题面含该词或root等于该词
+常用词-092高频对照top100,many,2,0.0033,092_questions=74; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,about,0,0.0000,092_questions=73; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,help,3,0.0050,092_questions=72; h_root_count=0; h_question_token_count=3; count=题面含该词或root等于该词
+常用词-092高频对照top100,before,6,0.0100,092_questions=72; h_root_count=0; h_question_token_count=6; count=题面含该词或root等于该词
+常用词-092高频对照top100,after,10,0.0167,092_questions=71; h_root_count=0; h_question_token_count=10; count=题面含该词或root等于该词
+常用词-092高频对照top100,look,22,0.0367,092_questions=70; h_root_count=0; h_question_token_count=22; count=题面含该词或root等于该词
+常用词-092高频对照top100,ask,0,0.0000,092_questions=69; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,school,0,0.0000,092_questions=68; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,get,23,0.0383,092_questions=66; h_root_count=0; h_question_token_count=23; count=题面含该词或root等于该词
+常用词-092高频对照top100,out,4,0.0067,092_questions=66; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,paper,12,0.0200,092_questions=65; h_root_count=4; h_question_token_count=12; count=题面含该词或root等于该词
+常用词-092高频对照top100,who,0,0.0000,092_questions=65; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,keeps,0,0.0000,092_questions=63; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,change,3,0.0050,092_questions=62; h_root_count=0; h_question_token_count=3; count=题面含该词或root等于该词
+常用词-092高频对照top100,you,5,0.0083,092_questions=60; h_root_count=0; h_question_token_count=5; count=题面含该词或root等于该词
+常用词-092高频对照top100,class,0,0.0000,092_questions=60; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,go,2,0.0033,092_questions=58; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,it,7,0.0117,092_questions=58; h_root_count=0; h_question_token_count=7; count=题面含该词或root等于该词
+常用词-092高频对照top100,play,1,0.0017,092_questions=57; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,people,2,0.0033,092_questions=57; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,work,2,0.0033,092_questions=57; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,story,0,0.0000,092_questions=56; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,know,0,0.0000,092_questions=56; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,new,1,0.0017,092_questions=53; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,friends,0,0.0000,092_questions=53; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,turn,10,0.0167,092_questions=53; h_root_count=1; h_question_token_count=9; count=题面含该词或root等于该词
+常用词-092高频对照top100,can't,0,0.0000,092_questions=52; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,game,0,0.0000,092_questions=51; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,all,1,0.0017,092_questions=51; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,inside,5,0.0083,092_questions=51; h_root_count=0; h_question_token_count=5; count=题面含该词或root等于该词
+常用词-092高频对照top100,during,2,0.0033,092_questions=51; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,something,0,0.0000,092_questions=50; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,first,4,0.0067,092_questions=50; h_root_count=0; h_question_token_count=4; count=题面含该词或root等于该词
+常用词-092高频对照top100,see,2,0.0033,092_questions=50; h_root_count=1; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,grow,8,0.0133,092_questions=50; h_root_count=0; h_question_token_count=8; count=题面含该词或root等于该词
+常用词-092高频对照top100,find,0,0.0000,092_questions=50; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,food,5,0.0083,092_questions=49; h_root_count=0; h_question_token_count=5; count=题面含该词或root等于该词
+常用词-092高频对照top100,together,2,0.0033,092_questions=48; h_root_count=0; h_question_token_count=2; count=题面含该词或root等于该词
+常用词-092高频对照top100,sound,10,0.0167,092_questions=48; h_root_count=0; h_question_token_count=10; count=题面含该词或root等于该词
+常用词-092高频对照top100,book,0,0.0000,092_questions=47; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,say,0,0.0000,092_questions=46; h_root_count=0; h_question_token_count=0; count=题面含该词或root等于该词
+常用词-092高频对照top100,put,1,0.0017,092_questions=46; h_root_count=0; h_question_token_count=1; count=题面含该词或root等于该词
+常用词-092高频对照top100,092top100未覆盖词,28,0.2800,"未在 H 题面 token 或 root 中出现：what, what's, where, if, friend, someone, makes, our, i'm, which, tell, want, don't, about, ask, school, who, keeps, class, story, know, friends, can't, game, something, find, book, say"
+常用词-H根词频次,water,15,0.0250,input.root 精确值频次
+常用词-H根词频次,light,10,0.0167,input.root 精确值频次
+常用词-H根词频次,bird,10,0.0167,input.root 精确值频次
+常用词-H根词频次,magnet,9,0.0150,input.root 精确值频次
+常用词-H根词频次,glass,8,0.0133,input.root 精确值频次
+常用词-H根词频次,leaf,8,0.0133,input.root 精确值频次
+常用词-H根词频次,cold,8,0.0133,input.root 精确值频次
+常用词-H根词频次,wind,7,0.0117,input.root 精确值频次
+常用词-H根词频次,seed,6,0.0100,input.root 精确值频次
+常用词-H根词频次,tree,6,0.0100,input.root 精确值频次
+常用词-H根词频次,soil,6,0.0100,input.root 精确值频次
+常用词-H根词频次,battery,5,0.0083,input.root 精确值频次
+常用词-H根词频次,color,5,0.0083,input.root 精确值频次
+常用词-H根词频次,spin,4,0.0067,input.root 精确值频次
+常用词-H根词频次,paper,4,0.0067,input.root 精确值频次
+常用词-H根词频次,balloon,4,0.0067,input.root 精确值频次
+常用词-H根词频次,mirror,4,0.0067,input.root 精确值频次
+常用词-H根词频次,door,4,0.0067,input.root 精确值频次
+常用词-H根词频次,eye,4,0.0067,input.root 精确值频次
+常用词-H根词频次,shadow,4,0.0067,input.root 精确值频次
+常用词-H根词频次,plant,4,0.0067,input.root 精确值频次
+常用词-H根词频次,cool,4,0.0067,input.root 精确值频次
+常用词-H根词频次,warm,4,0.0067,input.root 精确值频次
+常用词-H根词频次,number,4,0.0067,input.root 精确值频次
+常用词-H根词频次,float,4,0.0067,input.root 精确值频次
+常用词-H根词频次,oil,3,0.0050,input.root 精确值频次
+常用词-H根词频次,salt,3,0.0050,input.root 精确值频次
+常用词-H根词频次,bread,3,0.0050,input.root 精确值频次
+常用词-H根词频次,sugar,3,0.0050,input.root 精确值频次
+常用词-H根词频次,ice,3,0.0050,input.root 精确值频次
+常用词-H根词频次,glow,3,0.0050,input.root 精确值频次
+常用词-H根词频次,rain,3,0.0050,input.root 精确值频次
+常用词-H根词频次,jump,3,0.0050,input.root 精确值频次
+常用词-H根词频次,skin,3,0.0050,input.root 精确值频次
+常用词-H根词频次,ear,3,0.0050,input.root 精确值频次
+常用词-H根词频次,blue,3,0.0050,input.root 精确值频次
+常用词-H根词频次,sun,3,0.0050,input.root 精确值频次
+常用词-H根词频次,nail,3,0.0050,input.root 精确值频次
+常用词-H根词频次,wire,3,0.0050,input.root 精确值频次
+常用词-H根词频次,car,3,0.0050,input.root 精确值频次
+常用词-H根词频次,flower,3,0.0050,input.root 精确值频次
+常用词-H根词频次,hot,3,0.0050,input.root 精确值频次
+常用词-H根词频次,sand,3,0.0050,input.root 精确值频次
+常用词-H根词频次,cut,3,0.0050,input.root 精确值频次
+常用词-H根词频次,crack,3,0.0050,input.root 精确值频次
+常用词-H根词频次,rice,2,0.0033,input.root 精确值频次
+常用词-H根词频次,meat,2,0.0033,input.root 精确值频次
+常用词-H根词频次,kettle,2,0.0033,input.root 精确值频次
+常用词-H根词频次,cook,2,0.0033,input.root 精确值频次
+常用词-H根词频次,banana,2,0.0033,input.root 精确值频次
+常用词-H根词频次,dry,2,0.0033,input.root 精确值频次
+常用词-H根词频次,air,2,0.0033,input.root 精确值频次
+常用词-H根词频次,bubble,2,0.0033,input.root 精确值频次
+常用词-H根词频次,kite,2,0.0033,input.root 精确值频次
+常用词-H根词频次,whistle,2,0.0033,input.root 精确值频次
+常用词-H根词频次,row,2,0.0033,input.root 精确值频次
+常用词-H根词频次,ball,2,0.0033,input.root 精确值频次
+常用词-H根词频次,finger,2,0.0033,input.root 精确值频次
+常用词-H根词频次,diamond,2,0.0033,input.root 精确值频次
+常用词-H根词频次,bag,2,0.0033,input.root 精确值频次
+常用词-H根词频次,wood,2,0.0033,input.root 精确值频次
+常用词-H根词频次,metal,2,0.0033,input.root 精确值频次
+常用词-H根词频次,lens,2,0.0033,input.root 精确值频次
+常用词-H根词频次,shoe,2,0.0033,input.root 精确值频次
+常用词-H根词频次,crow,2,0.0033,input.root 精确值频次
+常用词-H根词频次,motor,2,0.0033,input.root 精确值频次
+常用词-H根词频次,engine,2,0.0033,input.root 精确值频次
+常用词-H根词频次,speaker,2,0.0033,input.root 精确值频次
+常用词-H根词频次,candle,2,0.0033,input.root 精确值频次
+常用词-H根词频次,lock,2,0.0033,input.root 精确值频次
+常用词-H根词频次,card,2,0.0033,input.root 精确值频次
+常用词-H根词频次,Earth,2,0.0033,input.root 精确值频次
+常用词-H根词频次,board,2,0.0033,input.root 精确值频次
+常用词-H根词频次,fence,2,0.0033,input.root 精确值频次
+常用词-H根词频次,screen,2,0.0033,input.root 精确值频次
+常用词-H根词频次,root,2,0.0033,input.root 精确值频次
+常用词-H根词频次,frog,2,0.0033,input.root 精确值频次
+常用词-H根词频次,dog,2,0.0033,input.root 精确值频次
+常用词-H根词频次,cat,2,0.0033,input.root 精确值频次
+常用词-H根词频次,spider,2,0.0033,input.root 精确值频次
+常用词-H根词频次,flat,2,0.0033,input.root 精确值频次
+常用词-H根词频次,ground,2,0.0033,input.root 精确值频次
+常用词-H根词频次,sink,2,0.0033,input.root 精确值频次
+常用词-H根词频次,zero,2,0.0033,input.root 精确值频次
+常用词-H根词频次,measure,2,0.0033,input.root 精确值频次
+常用词-H根词频次,divide,2,0.0033,input.root 精确值频次
+常用词-H根词频次,angle,2,0.0033,input.root 精确值频次
+常用词-H根词频次,level,2,0.0033,input.root 精确值频次
+常用词-H根词频次,fuel,2,0.0033,input.root 精确值频次
+常用词-H根词频次,ship,2,0.0033,input.root 精确值频次
+常用词-H根词频次,burn,2,0.0033,input.root 精确值频次
+常用词-H根词频次,sea,2,0.0033,input.root 精确值频次
+常用词-H根词频次,window,2,0.0033,input.root 精确值频次
+常用词-H根词频次,diver,2,0.0033,input.root 精确值频次
+常用词-H根词频次,fizz,2,0.0033,input.root 精确值频次
+常用词-H根词频次,walk,2,0.0033,input.root 精确值频次
+常用词-H根词频次,higher,2,0.0033,input.root 精确值频次
+常用词-H根词频次,spring,2,0.0033,input.root 精确值频次
+常用词-H根词频次,smell,2,0.0033,input.root 精确值频次
+常用词-H根词频次,boil,1,0.0017,input.root 精确值频次
+常用词-H根词频次,onion,1,0.0017,input.root 精确值频次
+常用词-H根词频次,garlic,1,0.0017,input.root 精确值频次
+常用词-H根词频次,brown,1,0.0017,input.root 精确值频次
+常用词-H根词频次,butter,1,0.0017,input.root 精确值频次
+常用词-H根词频次,noodle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,egg,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cabbage,1,0.0017,input.root 精确值频次
+常用词-H根词频次,milk,1,0.0017,input.root 精确值频次
+常用词-H根词频次,heat,1,0.0017,input.root 精确值频次
+常用词-H根词频次,knife,1,0.0017,input.root 精确值频次
+常用词-H根词频次,vinegar,1,0.0017,input.root 精确值频次
+常用词-H根词频次,jam,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stretch,1,0.0017,input.root 精确值频次
+常用词-H根词频次,box,1,0.0017,input.root 精确值频次
+常用词-H根词频次,helicopter,1,0.0017,input.root 精确值频次
+常用词-H根词频次,plane,1,0.0017,input.root 精确值频次
+常用词-H根词频次,glider,1,0.0017,input.root 精确值频次
+常用词-H根词频次,boomerang,1,0.0017,input.root 精确值频次
+常用词-H根词频次,hoop,1,0.0017,input.root 精确值频次
+常用词-H根词频次,slinky,1,0.0017,input.root 精确值频次
+常用词-H根词频次,duck,1,0.0017,input.root 精确值频次
+常用词-H根词频次,coin,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rope,1,0.0017,input.root 精确值频次
+常用词-H根词频次,top,1,0.0017,input.root 精确值频次
+常用词-H根词频次,sled,1,0.0017,input.root 精确值频次
+常用词-H根词频次,turn,1,0.0017,input.root 精确值频次
+常用词-H根词频次,knee,1,0.0017,input.root 精确值频次
+常用词-H根词频次,finish,1,0.0017,input.root 精确值频次
+常用词-H根词频次,chalk,1,0.0017,input.root 精确值频次
+常用词-H根词频次,arc,1,0.0017,input.root 精确值频次
+常用词-H根词频次,spiral,1,0.0017,input.root 精确值频次
+常用词-H根词频次,start,1,0.0017,input.root 精确值频次
+常用词-H根词频次,arm,1,0.0017,input.root 精确值频次
+常用词-H根词频次,ski,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tape,1,0.0017,input.root 精确值频次
+常用词-H根词频次,feather,1,0.0017,input.root 精确值频次
+常用词-H根词频次,run,1,0.0017,input.root 精确值频次
+常用词-H根词频次,vent,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tight,1,0.0017,input.root 精确值频次
+常用词-H根词频次,knot,1,0.0017,input.root 精确值频次
+常用词-H根词频次,skateboard,1,0.0017,input.root 精确值频次
+常用词-H根词频次,swim,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stitch,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wristband,1,0.0017,input.root 精确值频次
+常用词-H根词频次,surfer,1,0.0017,input.root 精确值频次
+常用词-H根词频次,aluminum,1,0.0017,input.root 精确值频次
+常用词-H根词频次,steel,1,0.0017,input.root 精确值频次
+常用词-H根词频次,silver,1,0.0017,input.root 精确值频次
+常用词-H根词频次,plastic,1,0.0017,input.root 精确值频次
+常用词-H根词频次,band-aid,1,0.0017,input.root 精确值频次
+常用词-H根词频次,solar,1,0.0017,input.root 精确值频次
+常用词-H根词频次,photo,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wool,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tire,1,0.0017,input.root 精确值频次
+常用词-H根词频次,money,1,0.0017,input.root 精确值频次
+常用词-H根词频次,ink,1,0.0017,input.root 精确值频次
+常用词-H根词频次,receipt,1,0.0017,input.root 精确值频次
+常用词-H根词频次,thermos,1,0.0017,input.root 精确值频次
+常用词-H根词频次,charcoal,1,0.0017,input.root 精确值频次
+常用词-H根词频次,umbrella,1,0.0017,input.root 精确值频次
+常用词-H根词频次,leather,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cotton,1,0.0017,input.root 精确值频次
+常用词-H根词频次,glue,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lid,1,0.0017,input.root 精确值频次
+常用词-H根词频次,head,1,0.0017,input.root 精确值频次
+常用词-H根词频次,loud,1,0.0017,input.root 精确值频次
+常用词-H根词频次,drum,1,0.0017,input.root 精确值频次
+常用词-H根词频次,voice,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tuning,1,0.0017,input.root 精确值频次
+常用词-H根词频次,instrument,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bass,1,0.0017,input.root 精确值频次
+常用词-H根词频次,alarm,1,0.0017,input.root 精确值频次
+常用词-H根词频次,phone,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fork,1,0.0017,input.root 精确值频次
+常用词-H根词频次,comb,1,0.0017,input.root 精确值频次
+常用词-H根词频次,kazoo,1,0.0017,input.root 精确值频次
+常用词-H根词频次,snare,1,0.0017,input.root 精确值频次
+常用词-H根词频次,radio,1,0.0017,input.root 精确值频次
+常用词-H根词频次,mosquito,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cricket,1,0.0017,input.root 精确值频次
+常用词-H根词频次,heartbeat,1,0.0017,input.root 精确值频次
+常用词-H根词频次,snow,1,0.0017,input.root 精确值频次
+常用词-H根词频次,pool,1,0.0017,input.root 精确值频次
+常用词-H根词频次,flame,1,0.0017,input.root 精确值频次
+常用词-H根词频次,compass,1,0.0017,input.root 精确值频次
+常用词-H根词频次,iron,1,0.0017,input.root 精确值频次
+常用词-H根词频次,clasp,1,0.0017,input.root 精确值频次
+常用词-H根词频次,screwdriver,1,0.0017,input.root 精确值频次
+常用词-H根词频次,animal,1,0.0017,input.root 精确值频次
+常用词-H根词频次,plug,1,0.0017,input.root 精确值频次
+常用词-H根词频次,outlet,1,0.0017,input.root 精确值频次
+常用词-H根词频次,line,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fuse,1,0.0017,input.root 精确值频次
+常用词-H根词频次,circuit,1,0.0017,input.root 精确值频次
+常用词-H根词频次,LED,1,0.0017,input.root 精确值频次
+常用词-H根词频次,power,1,0.0017,input.root 精确值频次
+常用词-H根词频次,charger,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lamp,1,0.0017,input.root 精确值频次
+常用词-H根词频次,flashlight,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cord,1,0.0017,input.root 精确值频次
+常用词-H根词频次,socket,1,0.0017,input.root 精确值频次
+常用词-H根词频次,switch,1,0.0017,input.root 精确值频次
+常用词-H根词频次,router,1,0.0017,input.root 精确值频次
+常用词-H根词频次,toothbrush,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stem,1,0.0017,input.root 精确值频次
+常用词-H根词频次,trap,1,0.0017,input.root 精确值频次
+常用词-H根词频次,potato,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tomato,1,0.0017,input.root 精确值频次
+常用词-H根词频次,farm,1,0.0017,input.root 精确值频次
+常用词-H根词频次,nut,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fruit,1,0.0017,input.root 精确值频次
+常用词-H根词频次,apple,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bamboo,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fern,1,0.0017,input.root 精确值频次
+常用词-H根词频次,woodpecker,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fish,1,0.0017,input.root 精确值频次
+常用词-H根词频次,octopus,1,0.0017,input.root 精确值频次
+常用词-H根词频次,elephant,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bear,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cheetah,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dolphin,1,0.0017,input.root 精确值频次
+常用词-H根词频次,otter,1,0.0017,input.root 精确值频次
+常用词-H根词频次,butterfly,1,0.0017,input.root 精确值频次
+常用词-H根词频次,ladybug,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rabbit,1,0.0017,input.root 精确值频次
+常用词-H根词频次,chicken,1,0.0017,input.root 精确值频次
+常用词-H根词频次,penguin,1,0.0017,input.root 精确值频次
+常用词-H根词频次,snake,1,0.0017,input.root 精确值频次
+常用词-H根词频次,alligator,1,0.0017,input.root 精确值频次
+常用词-H根词频次,boat,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fly,1,0.0017,input.root 精确值频次
+常用词-H根词频次,yellow,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bite,1,0.0017,input.root 精确值频次
+常用词-H根词频次,land,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lake,1,0.0017,input.root 精确值频次
+常用词-H根词频次,mountain,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wall,1,0.0017,input.root 精确值频次
+常用词-H根词频次,mud,1,0.0017,input.root 精确值频次
+常用词-H根词频次,river,1,0.0017,input.root 精确值频次
+常用词-H根词频次,city,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dirt,1,0.0017,input.root 精确值频次
+常用词-H根词频次,clay,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bed,1,0.0017,input.root 精确值频次
+常用词-H根词频次,corner,1,0.0017,input.root 精确值频次
+常用词-H根词频次,round,1,0.0017,input.root 精确值频次
+常用词-H根词频次,chart,1,0.0017,input.root 精确值频次
+常用词-H根词频次,price,1,0.0017,input.root 精确值频次
+常用词-H根词频次,hour,1,0.0017,input.root 精确值频次
+常用词-H根词频次,ten,1,0.0017,input.root 精确值频次
+常用词-H根词频次,point,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cell,1,0.0017,input.root 精确值频次
+常用词-H根词频次,column,1,0.0017,input.root 精确值频次
+常用词-H根词频次,arrange,1,0.0017,input.root 精确值频次
+常用词-H根词频次,multiply,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rule,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bar,1,0.0017,input.root 精确值频次
+常用词-H根词频次,decimal,1,0.0017,input.root 精确值频次
+常用词-H根词频次,group,1,0.0017,input.root 精确值频次
+常用词-H根词频次,add,1,0.0017,input.root 精确值频次
+常用词-H根词频次,digit,1,0.0017,input.root 精确值频次
+常用词-H根词频次,width,1,0.0017,input.root 精确值频次
+常用词-H根词频次,count,1,0.0017,input.root 精确值频次
+常用词-H根词频次,choose,1,0.0017,input.root 精确值频次
+常用词-H根词频次,graph,1,0.0017,input.root 精确值频次
+常用词-H根词频次,straight,1,0.0017,input.root 精确值频次
+常用词-H根词频次,carpet,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bend,1,0.0017,input.root 精确值频次
+常用词-H根词频次,scale,1,0.0017,input.root 精确值频次
+常用词-H根词频次,ring,1,0.0017,input.root 精确值频次
+常用词-H根词频次,mark,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wait,1,0.0017,input.root 精确值频次
+常用词-H根词频次,time,1,0.0017,input.root 精确值频次
+常用词-H根词频次,string,1,0.0017,input.root 精确值频次
+常用词-H根词频次,seat,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fast,1,0.0017,input.root 精确值频次
+常用词-H根词频次,squeak,1,0.0017,input.root 精确值频次
+常用词-H根词频次,see,1,0.0017,input.root 精确值频次
+常用词-H根词频次,far,1,0.0017,input.root 精确值频次
+常用词-H根词频次,mask,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lights,1,0.0017,input.root 精确值频次
+常用词-H根词频次,quiet,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stripes,1,0.0017,input.root 精确值频次
+常用词-H根词频次,pull,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tunnel,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bicycle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,loop,1,0.0017,input.root 精确值频次
+常用词-H根词频次,claw,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wheel,1,0.0017,input.root 精确值频次
+常用词-H根词频次,shape,1,0.0017,input.root 精确值频次
+常用词-H根词频次,microwave,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dryer,1,0.0017,input.root 精确值频次
+常用词-H根词频次,steam,1,0.0017,input.root 精确值频次
+常用词-H根词频次,shower,1,0.0017,input.root 精确值频次
+常用词-H根词频次,drain,1,0.0017,input.root 精确值频次
+常用词-H根词频次,hose,1,0.0017,input.root 精确值频次
+常用词-H根词频次,chirp,1,0.0017,input.root 精确值频次
+常用词-H根词频次,straw,1,0.0017,input.root 精确值频次
+常用词-H根词频次,soak,1,0.0017,input.root 精确值频次
+常用词-H根词频次,foot,1,0.0017,input.root 精确值频次
+常用词-H根词频次,grip,1,0.0017,input.root 精确值频次
+常用词-H根词频次,clean,1,0.0017,input.root 精确值频次
+常用词-H根词频次,teapot,1,0.0017,input.root 精确值频次
+常用词-H根词频次,filter,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wrinkle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,freeze,1,0.0017,input.root 精确值频次
+常用词-H根词频次,itch,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dizzy,1,0.0017,input.root 精确值频次
+常用词-H根词频次,balance,1,0.0017,input.root 精确值频次
+常用词-H根词频次,breath,1,0.0017,input.root 精确值频次
+常用词-H根词频次,button,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bone,1,0.0017,input.root 精确值频次
+常用词-H根词频次,tooth,1,0.0017,input.root 精确值频次
+常用词-H根词频次,chatter,1,0.0017,input.root 精确值频次
+常用词-H根词频次,heal,1,0.0017,input.root 精确值频次
+常用词-H根词频次,room,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fog,1,0.0017,input.root 精确值频次
+常用词-H根词频次,pattern,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cloudy,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stick,1,0.0017,input.root 精确值频次
+常用词-H根词频次,loosen,1,0.0017,input.root 精确值频次
+常用词-H根词频次,damp,1,0.0017,input.root 精确值频次
+常用词-H根词频次,radiator,1,0.0017,input.root 精确值频次
+常用词-H根词频次,draw,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rise,1,0.0017,input.root 精确值频次
+常用词-H根词频次,spread,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dent,1,0.0017,input.root 精确值频次
+常用词-H根词频次,kitchen,1,0.0017,input.root 精确值频次
+常用词-H根词频次,slow,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wet,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stop,1,0.0017,input.root 精确值频次
+常用词-H根词频次,heavy,1,0.0017,input.root 精确值频次
+常用词-H根词频次,springy,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lean,1,0.0017,input.root 精确值频次
+常用词-H根词频次,pins,1,0.0017,input.root 精确值频次
+常用词-H根词频次,shock,1,0.0017,input.root 精确值频次
+常用词-H根词频次,low,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bow,1,0.0017,input.root 精确值频次
+常用词-H根词频次,upright,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bottom,1,0.0017,input.root 精确值频次
+常用词-H根词频次,weight,1,0.0017,input.root 精确值频次
+常用词-H根词频次,big,1,0.0017,input.root 精确值频次
+常用词-H根词频次,crowbar,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bottle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,shell,1,0.0017,input.root 精确值频次
+常用词-H根词频次,handle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,brake,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lift,1,0.0017,input.root 精确值频次
+常用词-H根词频次,can,1,0.0017,input.root 精确值频次
+常用词-H根词频次,pinch,1,0.0017,input.root 精确值频次
+常用词-H根词频次,drill,1,0.0017,input.root 精确值频次
+常用词-H根词频次,jaw,1,0.0017,input.root 精确值频次
+常用词-H根词频次,cork,1,0.0017,input.root 精确值频次
+常用词-H根词频次,blade,1,0.0017,input.root 精确值频次
+常用词-H根词频次,staple,1,0.0017,input.root 精确值频次
+常用词-H根词频次,clock,1,0.0017,input.root 精确值频次
+常用词-H根词频次,escalator,1,0.0017,input.root 精确值频次
+常用词-H根词频次,crystal,1,0.0017,input.root 精确值频次
+常用词-H根词频次,speckled,1,0.0017,input.root 精确值频次
+常用词-H根词频次,vein,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dark,1,0.0017,input.root 精确值频次
+常用词-H根词频次,gritty,1,0.0017,input.root 精确值频次
+常用词-H根词频次,insect,1,0.0017,input.root 精确值频次
+常用词-H根词频次,band,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wave,1,0.0017,input.root 精确值频次
+常用词-H根词频次,puzzle,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rust,1,0.0017,input.root 精确值频次
+常用词-H根词频次,faces,1,0.0017,input.root 精确值频次
+常用词-H根词频次,dead,1,0.0017,input.root 精确值频次
+常用词-H根词频次,rock,1,0.0017,input.root 精确值频次
+常用词-H根词频次,shake,1,0.0017,input.root 精确值频次
+常用词-H根词频次,foam,1,0.0017,input.root 精确值频次
+常用词-H根词频次,vacuum,1,0.0017,input.root 精确值频次
+常用词-H根词频次,bathroom,1,0.0017,input.root 精确值频次
+常用词-H根词频次,stain,1,0.0017,input.root 精确值频次
+常用词-H根词频次,lemon,1,0.0017,input.root 精确值频次
+常用词-H根词频次,fridge,1,0.0017,input.root 精确值频次
+常用词-H根词频次,treat,1,0.0017,input.root 精确值频次
+常用词-H根词频次,grease,1,0.0017,input.root 精确值频次
+常用词-H根词频次,sunlight,1,0.0017,input.root 精确值频次
+常用词-H根词频次,wash,1,0.0017,input.root 精确值频次
+高频问句词top80,water,34,0.0567,出现次数=35; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,look,22,0.0367,出现次数=22; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,hot,20,0.0333,出现次数=20; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,need,13,0.0217,出现次数=13; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,paper,12,0.0200,出现次数=12; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,car,11,0.0183,出现次数=12; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,warm,10,0.0167,出现次数=10; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,sound,10,0.0167,出现次数=10; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,after,10,0.0167,出现次数=10; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,turn,9,0.0150,出现次数=9; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,ice,9,0.0150,出现次数=9; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,cold,9,0.0150,出现次数=9; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,magnet,9,0.0150,出现次数=9; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,leaves,9,0.0150,出现次数=9; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,faster,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,stick,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,pop,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,glass,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,keep,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,magnetic,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,air,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,plants,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,grow,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,feel,8,0.0133,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,red,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,float,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,stay,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,blue,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,light,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,form,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,farmers,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,soil,7,0.0117,出现次数=7; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,lid,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,white,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,crack,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,dry,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,glow,6,0.0100,出现次数=8; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,stop,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,come,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,before,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,bar,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,skin,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,metal,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,mirror,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,wind,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,flat,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,seeds,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,sea,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,move,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,number,6,0.0100,出现次数=6; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,smell,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,food,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,oil,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,inside,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,hard,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,salt,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,spinning,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,wear,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,time,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,door,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,days,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,shadow,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,lights,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,colored,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,soda,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,open,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,trees,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,stand,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,pull,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,heavy,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,cars,5,0.0083,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,fast,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,longer,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,melt,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,far,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,dark,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,balloon,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,hum,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,rain,4,0.0067,出现次数=5; 含该词的题数占比即 share（去停用词后统计）
+高频问句词top80,top,4,0.0067,出现次数=4; 含该词的题数占比即 share（去停用词后统计）
+近邻分布-相似阈值,阈值说明,,,"h=max(q_sim, a_sim-0.055, j_sim)，MiniLM 教师对 092 combined.csv 7000 行取最高；阈值仅作自查，不等同于逐条语义验收"
+近邻分布-相似阈值,>=0.72,81,0.1350,max_score 达到该阈值的题数
+近邻分布-相似阈值,>=0.70,128,0.2133,max_score 达到该阈值的题数
+近邻分布-相似阈值,>=0.68,187,0.3117,max_score 达到该阈值的题数
+近邻分布-相似阈值,>=0.64,322,0.5367,max_score 达到该阈值的题数
+近邻分布-相似阈值,>=0.60,456,0.7600,max_score 达到该阈值的题数
+近邻分布-相似阈值,>=0.55,545,0.9083,max_score 达到该阈值的题数
+旧题缺口-合计,max_score<0.70,472,0.7867,低于关注线；仅作旧题覆盖缺口代理，仍可能有同义改写
+旧题缺口-合计,max_score<0.64,278,0.4633,低相似带；仅作旧题覆盖缺口代理，不等同于事实审核
+旧题缺口-合计,max_score<0.60,144,0.2400,低相似带
+旧题缺口-按场景,动物,8,0.2000,场景题数=40; max_score<0.70=23; 中位相似度=0.6895; share=该场景<0.64占比
+旧题缺口-按场景,日常数学,13,0.3611,场景题数=36; max_score<0.70=23; 中位相似度=0.6685; share=该场景<0.64占比
+旧题缺口-按场景,植物,12,0.3333,场景题数=36; max_score<0.70=25; 中位相似度=0.6549; share=该场景<0.64占比
+旧题缺口-按场景,光,13,0.3939,场景题数=33; max_score<0.70=26; 中位相似度=0.6532; share=该场景<0.64占比
+旧题缺口-按场景,厨房变化,19,0.5938,场景题数=32; max_score<0.70=26; 中位相似度=0.6272; share=该场景<0.64占比
+旧题缺口-按场景,声音,16,0.5000,场景题数=32; max_score<0.70=29; 中位相似度=0.6392; share=该场景<0.64占比
+旧题缺口-按场景,材料性质,13,0.4062,场景题数=32; max_score<0.70=24; 中位相似度=0.6586; share=该场景<0.64占比
+旧题缺口-按场景,生活工具,18,0.6000,场景题数=30; max_score<0.70=27; 中位相似度=0.6217; share=该场景<0.64占比
+旧题缺口-按场景,玩具,14,0.5000,场景题数=28; max_score<0.70=24; 中位相似度=0.6396; share=该场景<0.64占比
+旧题缺口-按场景,电路与用电,24,0.8571,场景题数=28; max_score<0.70=28; 中位相似度=0.5812; share=该场景<0.64占比
+旧题缺口-按场景,运动科学,12,0.4286,场景题数=28; max_score<0.70=24; 中位相似度=0.6554; share=该场景<0.64占比
+旧题缺口-按场景,地理,6,0.2308,场景题数=26; max_score<0.70=15; 中位相似度=0.6891; share=该场景<0.64占比
+旧题缺口-按场景,交通,16,0.7273,场景题数=22; max_score<0.70=20; 中位相似度=0.5874; share=该场景<0.64占比
+旧题缺口-按场景,力与运动,7,0.3182,场景题数=22; max_score<0.70=17; 中位相似度=0.6583; share=该场景<0.64占比
+旧题缺口-按场景,岩石与地球,11,0.5000,场景题数=22; max_score<0.70=17; 中位相似度=0.6394; share=该场景<0.64占比
+旧题缺口-按场景,磁力,13,0.6500,场景题数=20; max_score<0.70=18; 中位相似度=0.6310; share=该场景<0.64占比
+旧题缺口-按场景,简单机械,9,0.4500,场景题数=20; max_score<0.70=18; 中位相似度=0.6419; share=该场景<0.64占比
+旧题缺口-按场景,身体与感官,14,0.7000,场景题数=20; max_score<0.70=18; 中位相似度=0.6012; share=该场景<0.64占比
+旧题缺口-按场景,热与温度,9,0.4737,场景题数=19; max_score<0.70=18; 中位相似度=0.6445; share=该场景<0.64占比
+旧题缺口-按场景,清洁卫生,9,0.5625,场景题数=16; max_score<0.70=15; 中位相似度=0.6346; share=该场景<0.64占比
+旧题缺口-按场景,水土,7,0.4667,场景题数=15; max_score<0.70=11; 中位相似度=0.6540; share=该场景<0.64占比
+旧题缺口-按场景,空气与风,4,0.2667,场景题数=15; max_score<0.70=8; 中位相似度=0.6949; share=该场景<0.64占比
+旧题缺口-按场景,测量,8,0.5714,场景题数=14; max_score<0.70=11; 中位相似度=0.6293; share=该场景<0.64占比
+旧题缺口-按场景,浮沉与浮力,3,0.2143,场景题数=14; max_score<0.70=7; 中位相似度=0.7068; share=该场景<0.64占比
+独立可观察现象-合计,all,600,1.0000,unique_intent=600; unique_src=599; unique_root=380; scenes=24
+独立可观察现象-按场景,动物,40,0.0667,unique_intent=40; unique_src=40; unique_root=27
+独立可观察现象-按场景,日常数学,36,0.0600,unique_intent=36; unique_src=36; unique_root=31
+独立可观察现象-按场景,植物,36,0.0600,unique_intent=36; unique_src=36; unique_root=18
+独立可观察现象-按场景,光,33,0.0550,unique_intent=33; unique_src=33; unique_root=18
+独立可观察现象-按场景,厨房变化,32,0.0533,unique_intent=32; unique_src=32; unique_root=25
+独立可观察现象-按场景,声音,32,0.0533,unique_intent=32; unique_src=32; unique_root=28
+独立可观察现象-按场景,材料性质,32,0.0533,unique_intent=32; unique_src=32; unique_root=29
+独立可观察现象-按场景,生活工具,30,0.0500,unique_intent=30; unique_src=30; unique_root=28
+独立可观察现象-按场景,玩具,28,0.0467,unique_intent=28; unique_src=28; unique_root=25
+独立可观察现象-按场景,电路与用电,28,0.0467,unique_intent=28; unique_src=28; unique_root=24
+独立可观察现象-按场景,运动科学,28,0.0467,unique_intent=28; unique_src=28; unique_root=27
+独立可观察现象-按场景,地理,26,0.0433,unique_intent=26; unique_src=26; unique_root=20
+独立可观察现象-按场景,交通,22,0.0367,unique_intent=22; unique_src=22; unique_root=21
+独立可观察现象-按场景,力与运动,22,0.0367,unique_intent=22; unique_src=22; unique_root=21
+独立可观察现象-按场景,岩石与地球,22,0.0367,unique_intent=22; unique_src=22; unique_root=20
+独立可观察现象-按场景,磁力,20,0.0333,unique_intent=20; unique_src=20; unique_root=13
+独立可观察现象-按场景,简单机械,20,0.0333,unique_intent=20; unique_src=20; unique_root=19
+独立可观察现象-按场景,身体与感官,20,0.0333,unique_intent=20; unique_src=20; unique_root=18
+独立可观察现象-按场景,热与温度,19,0.0317,unique_intent=19; unique_src=19; unique_root=15
+独立可观察现象-按场景,清洁卫生,16,0.0267,unique_intent=16; unique_src=16; unique_root=14
+独立可观察现象-按场景,水土,15,0.0250,unique_intent=15; unique_src=15; unique_root=12
+独立可观察现象-按场景,空气与风,15,0.0250,unique_intent=15; unique_src=15; unique_root=14
+独立可观察现象-按场景,测量,14,0.0233,unique_intent=14; unique_src=14; unique_root=14
+独立可观察现象-按场景,浮沉与浮力,14,0.0233,unique_intent=14; unique_src=14; unique_root=11
+来源统计,unique_url_used,377,,600 行映射后的唯一 URL 数
+来源统计,unique_source_key_used,378,,mapping.py 中实际被题命中的键数
+来源统计,rows_B_level,592,0.9867,检索结果标题/摘要命中（未逐页全文核验）
+来源统计,rows_C_level,8,0.0133,已存检索结果未命中，主题背景链接待复核
+来源统计,unique_url_B,371,,B 级唯一 URL 数
+来源统计,unique_url_C,6,,C 级唯一 URL 数
+来源统计,distinct_queries_saved,604,,已落盘检索结果中的去重查询数；其中 site: 限定=562；另有少量早期补充检索未单独落盘（见 REPORT 局限）
+来源统计,result_blocks_saved,875,,已落盘检索结果块数（含空结果块）
+来源-发布者,Encyclopaedia Britannica (百科),534,0.8900,unique_url=341
+来源-发布者,Khan Academy (教学网站),24,0.0400,unique_url=15
+来源-发布者,NOAA (政府/科研机构),9,0.0150,unique_url=6
+来源-发布者,U.S. Geological Survey (政府/科研机构),9,0.0150,unique_url=6
+来源-发布者,NIST (政府/科研机构),7,0.0117,unique_url=1
+来源-发布者,USDA (政府/科研机构),5,0.0083,unique_url=2
+来源-发布者,The Physics Classroom (教学网站),5,0.0083,unique_url=2
+来源-发布者,U.S. Department of Energy (政府/科研机构),4,0.0067,unique_url=1
+来源-发布者,U.S. Bureau of Reclamation (政府/科研机构),1,0.0017,unique_url=1
+来源-发布者,U.S. National Park Service (政府/科研机构),1,0.0017,unique_url=1
+来源-发布者,FDA (政府/科研机构),1,0.0017,unique_url=1

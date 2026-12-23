@@ -1,0 +1,1630 @@
+{
+  "ten_truth": {
+    "samples": 10,
+    "identical": true
+  },
+  "span_policy": {
+    "early0": [
+      {
+        "sample": 0,
+        "frames": 15,
+        "events": 28,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 27,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 1256000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 12160,
+          "cur_b": 31040,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 15,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              12160,
+              31040
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 35000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 1300000
+          }
+        ],
+        "reuse": 15680,
+        "discard": 0
+      },
+      {
+        "sample": 1,
+        "frames": 18,
+        "events": 33,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 2,
+          "spans": 32,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 1302000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 12480,
+          "cur_b": 34560,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              12480,
+              34560
+            ],
+            "publish_ms_rel": 440,
+            "enc_us": 34000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 1346000
+          },
+          {
+            "index": 16,
+            "rows": 2,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              12480,
+              34560
+            ],
+            "publish_ms_rel": 440,
+            "enc_us": 10000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 5000,
+            "wait_us": 0,
+            "done_us": 1356000
+          }
+        ],
+        "reuse": 18880,
+        "discard": 1
+      },
+      {
+        "sample": 2,
+        "frames": 25,
+        "events": 50,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 2,
+          "spans": 49,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 1358000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 19520,
+          "cur_b": 51200,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              19520,
+              40320
+            ],
+            "publish_ms_rel": -480,
+            "enc_us": 35000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 1401000
+          },
+          {
+            "index": 16,
+            "rows": 9,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              19520,
+              51200
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 23000,
+            "front_us": 3000,
+            "dec_us": 2000,
+            "sync_us": 14000,
+            "wait_us": 0,
+            "done_us": 1427000
+          }
+        ],
+        "reuse": 28480,
+        "discard": 0
+      },
+      {
+        "sample": 3,
+        "frames": 40,
+        "events": 104,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 3,
+          "spans": 103,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 1430000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 59840,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              29760
+            ],
+            "publish_ms_rel": -1680,
+            "enc_us": 31000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 1471000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -400,
+            "enc_us": 33000,
+            "front_us": 7000,
+            "dec_us": 4000,
+            "sync_us": 10000,
+            "wait_us": 0,
+            "done_us": 1511000
+          },
+          {
+            "index": 32,
+            "rows": 8,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              59840
+            ],
+            "publish_ms_rel": 500,
+            "enc_us": 21000,
+            "front_us": 3000,
+            "dec_us": 2000,
+            "sync_us": 5000,
+            "wait_us": 0,
+            "done_us": 1535000
+          }
+        ],
+        "reuse": 47680,
+        "discard": 1
+      },
+      {
+        "sample": 4,
+        "frames": 14,
+        "events": 11,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 10,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 1553000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 25600,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 14,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              25600
+            ],
+            "publish_ms_rel": 380,
+            "enc_us": 28000,
+            "front_us": 5000,
+            "dec_us": 2000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 1588000
+          }
+        ],
+        "reuse": 13440,
+        "discard": 0
+      },
+      {
+        "sample": 5,
+        "frames": 14,
+        "events": 20,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 19,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 1590000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 26560,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 14,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              26560
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 27000,
+            "front_us": 6000,
+            "dec_us": 1000,
+            "sync_us": 7000,
+            "wait_us": 0,
+            "done_us": 1624000
+          }
+        ],
+        "reuse": 14400,
+        "discard": 0
+      },
+      {
+        "sample": 6,
+        "frames": 49,
+        "events": 134,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 133,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 1626000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 70720,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 1,
+          "disc_us": 40000
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              46720
+            ],
+            "publish_ms_rel": -1300,
+            "enc_us": 36000,
+            "front_us": 5000,
+            "dec_us": 4000,
+            "sync_us": 8000,
+            "wait_us": 0,
+            "done_us": 1714000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -1080,
+            "enc_us": 31000,
+            "front_us": 6000,
+            "dec_us": 2000,
+            "sync_us": 6000,
+            "wait_us": 0,
+            "done_us": 1751000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 300,
+            "enc_us": 33000,
+            "front_us": 7000,
+            "dec_us": 3000,
+            "sync_us": 6000,
+            "wait_us": 0,
+            "done_us": 1791000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 300,
+            "enc_us": 6000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 0,
+            "wait_us": 0,
+            "done_us": 1797000
+          }
+        ],
+        "reuse": 58560,
+        "discard": 1
+      },
+      {
+        "sample": 7,
+        "frames": 49,
+        "events": 135,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 134,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 1814000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 70720,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              29760
+            ],
+            "publish_ms_rel": -2360,
+            "enc_us": 32000,
+            "front_us": 6000,
+            "dec_us": 2000,
+            "sync_us": 10000,
+            "wait_us": 0,
+            "done_us": 1858000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -1080,
+            "enc_us": 34000,
+            "front_us": 6000,
+            "dec_us": 2000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 1898000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 480,
+            "enc_us": 36000,
+            "front_us": 5000,
+            "dec_us": 5000,
+            "sync_us": 13000,
+            "wait_us": 0,
+            "done_us": 1939000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 480,
+            "enc_us": 6000,
+            "front_us": 1000,
+            "dec_us": 0,
+            "sync_us": 4000,
+            "wait_us": 0,
+            "done_us": 1946000
+          }
+        ],
+        "reuse": 58560,
+        "discard": 1
+      },
+      {
+        "sample": 8,
+        "frames": 49,
+        "events": 112,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 111,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 1978000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8640,
+          "cur_b": 70720,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              29440
+            ],
+            "publish_ms_rel": -2380,
+            "enc_us": 35000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2022000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              50880
+            ],
+            "publish_ms_rel": -1040,
+            "enc_us": 37000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 15000,
+            "wait_us": 0,
+            "done_us": 2065000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              70720
+            ],
+            "publish_ms_rel": 400,
+            "enc_us": 39000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2110000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              70720
+            ],
+            "publish_ms_rel": 400,
+            "enc_us": 7000,
+            "front_us": 1000,
+            "dec_us": 1000,
+            "sync_us": 4000,
+            "wait_us": 0,
+            "done_us": 2118000
+          }
+        ],
+        "reuse": 58880,
+        "discard": 0
+      },
+      {
+        "sample": 9,
+        "frames": 49,
+        "events": 123,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 122,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 2156000,
+          "capture_us": 0,
+          "early": 0,
+          "wake": 0,
+          "cur_a": 8640,
+          "cur_b": 71040,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              29440
+            ],
+            "publish_ms_rel": -2400,
+            "enc_us": 34000,
+            "front_us": 5000,
+            "dec_us": 3000,
+            "sync_us": 6000,
+            "wait_us": 0,
+            "done_us": 2197000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              49920
+            ],
+            "publish_ms_rel": -1120,
+            "enc_us": 39000,
+            "front_us": 7000,
+            "dec_us": 7000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 2243000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              71040
+            ],
+            "publish_ms_rel": 480,
+            "enc_us": 39000,
+            "front_us": 6000,
+            "dec_us": 5000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2288000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              71040
+            ],
+            "publish_ms_rel": 480,
+            "enc_us": 7000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 2000,
+            "wait_us": 0,
+            "done_us": 2295000
+          }
+        ],
+        "reuse": 59200,
+        "discard": 0
+      }
+    ],
+    "early1": [
+      {
+        "sample": 0,
+        "frames": 15,
+        "events": 28,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 27,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 2333000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 12160,
+          "cur_b": 31040,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 15,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              12160,
+              31040
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 36000,
+            "front_us": 7000,
+            "dec_us": 3000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2377000
+          }
+        ],
+        "reuse": 15680,
+        "discard": 0
+      },
+      {
+        "sample": 1,
+        "frames": 18,
+        "events": 34,
+        "early_commits": 61,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 2,
+          "spans": 33,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 2379000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 12480,
+          "cur_b": 34560,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              12480,
+              33280
+            ],
+            "publish_ms_rel": 80,
+            "enc_us": 36000,
+            "front_us": 8000,
+            "dec_us": 4000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2426000
+          },
+          {
+            "index": 16,
+            "rows": 2,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              12480,
+              34560
+            ],
+            "publish_ms_rel": 440,
+            "enc_us": 9000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 6000,
+            "wait_us": 0,
+            "done_us": 2435000
+          }
+        ],
+        "reuse": 20800,
+        "discard": 1
+      },
+      {
+        "sample": 2,
+        "frames": 25,
+        "events": 50,
+        "early_commits": 2,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 2,
+          "spans": 49,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 2437000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 19520,
+          "cur_b": 51200,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              19520,
+              40320
+            ],
+            "publish_ms_rel": -520,
+            "enc_us": 32000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 8000,
+            "wait_us": 0,
+            "done_us": 2477000
+          },
+          {
+            "index": 16,
+            "rows": 9,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              19520,
+              51200
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 25000,
+            "front_us": 3000,
+            "dec_us": 3000,
+            "sync_us": 10000,
+            "wait_us": 0,
+            "done_us": 2505000
+          }
+        ],
+        "reuse": 28480,
+        "discard": 0
+      },
+      {
+        "sample": 3,
+        "frames": 40,
+        "events": 100,
+        "early_commits": 4,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 3,
+          "spans": 99,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 2507000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 59840,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              29760
+            ],
+            "publish_ms_rel": -1720,
+            "enc_us": 34000,
+            "front_us": 7000,
+            "dec_us": 4000,
+            "sync_us": 6000,
+            "wait_us": 0,
+            "done_us": 2552000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -440,
+            "enc_us": 38000,
+            "front_us": 7000,
+            "dec_us": 7000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 2597000
+          },
+          {
+            "index": 32,
+            "rows": 8,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              59840
+            ],
+            "publish_ms_rel": 500,
+            "enc_us": 19000,
+            "front_us": 2000,
+            "dec_us": 1000,
+            "sync_us": 5000,
+            "wait_us": 0,
+            "done_us": 2619000
+          }
+        ],
+        "reuse": 47680,
+        "discard": 1
+      },
+      {
+        "sample": 4,
+        "frames": 14,
+        "events": 11,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 10,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 2639000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 25600,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 14,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              25600
+            ],
+            "publish_ms_rel": 380,
+            "enc_us": 35000,
+            "front_us": 4000,
+            "dec_us": 2000,
+            "sync_us": 10000,
+            "wait_us": 0,
+            "done_us": 2680000
+          }
+        ],
+        "reuse": 13440,
+        "discard": 0
+      },
+      {
+        "sample": 5,
+        "frames": 14,
+        "events": 20,
+        "early_commits": 0,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 1,
+          "spans": 19,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 2682000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 26560,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 14,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8960,
+              26560
+            ],
+            "publish_ms_rel": 280,
+            "enc_us": 32000,
+            "front_us": 5000,
+            "dec_us": 2000,
+            "sync_us": 10000,
+            "wait_us": 0,
+            "done_us": 2722000
+          }
+        ],
+        "reuse": 14400,
+        "discard": 0
+      },
+      {
+        "sample": 6,
+        "frames": 49,
+        "events": 134,
+        "early_commits": 58,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 132,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 2724000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 70720,
+          "cur_kind": 0,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 1,
+          "disc_us": 42000
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              46720
+            ],
+            "publish_ms_rel": -1300,
+            "enc_us": 34000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 14000,
+            "wait_us": 0,
+            "done_us": 2812000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -1120,
+            "enc_us": 37000,
+            "front_us": 6000,
+            "dec_us": 2000,
+            "sync_us": 16000,
+            "wait_us": 0,
+            "done_us": 2855000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 160,
+            "enc_us": 36000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 2897000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 160,
+            "enc_us": 6000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 3000,
+            "wait_us": 0,
+            "done_us": 2903000
+          }
+        ],
+        "reuse": 61760,
+        "discard": 1
+      },
+      {
+        "sample": 7,
+        "frames": 49,
+        "events": 132,
+        "early_commits": 63,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 130,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 1,
+          "epoch_us": 2920000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8960,
+          "cur_b": 70720,
+          "cur_kind": 0,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              29760
+            ],
+            "publish_ms_rel": -2400,
+            "enc_us": 33000,
+            "front_us": 6000,
+            "dec_us": 2000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 2965000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              50240
+            ],
+            "publish_ms_rel": -1120,
+            "enc_us": 34000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 3005000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 160,
+            "enc_us": 39000,
+            "front_us": 10000,
+            "dec_us": 6000,
+            "sync_us": 21000,
+            "wait_us": 0,
+            "done_us": 3054000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8960,
+              70720
+            ],
+            "publish_ms_rel": 160,
+            "enc_us": 7000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 0,
+            "wait_us": 0,
+            "done_us": 3061000
+          }
+        ],
+        "reuse": 61760,
+        "discard": 1
+      },
+      {
+        "sample": 8,
+        "frames": 49,
+        "events": 111,
+        "early_commits": 63,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 110,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 3094000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8640,
+          "cur_b": 70720,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              29440
+            ],
+            "publish_ms_rel": -2420,
+            "enc_us": 39000,
+            "front_us": 6000,
+            "dec_us": 4000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 3141000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              49920
+            ],
+            "publish_ms_rel": -1140,
+            "enc_us": 35000,
+            "front_us": 6000,
+            "dec_us": 5000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 3182000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              70400
+            ],
+            "publish_ms_rel": 140,
+            "enc_us": 36000,
+            "front_us": 6000,
+            "dec_us": 5000,
+            "sync_us": 9000,
+            "wait_us": 0,
+            "done_us": 3224000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              70720
+            ],
+            "publish_ms_rel": 400,
+            "enc_us": 7000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 5000,
+            "wait_us": 0,
+            "done_us": 3231000
+          }
+        ],
+        "reuse": 61760,
+        "discard": 0
+      },
+      {
+        "sample": 9,
+        "frames": 49,
+        "events": 120,
+        "early_commits": 65,
+        "trial": 1,
+        "trial_rejected": 0,
+        "head": {
+          "blocks": 4,
+          "spans": 119,
+          "early_commits": 0,
+          "wakeups": 0,
+          "resets": 0,
+          "epoch_us": 3269000,
+          "capture_us": 0,
+          "early": 1,
+          "wake": 0,
+          "cur_a": 8640,
+          "cur_b": 71040,
+          "cur_kind": 1,
+          "acc_wait_us": 0,
+          "acc_front_us": 0,
+          "disc_blocks": 0,
+          "disc_us": 0
+        },
+        "chunks": [
+          {
+            "index": 0,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              29440
+            ],
+            "publish_ms_rel": -2440,
+            "enc_us": 36000,
+            "front_us": 6000,
+            "dec_us": 3000,
+            "sync_us": 13000,
+            "wait_us": 0,
+            "done_us": 3314000
+          },
+          {
+            "index": 16,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              49920
+            ],
+            "publish_ms_rel": -1160,
+            "enc_us": 37000,
+            "front_us": 7000,
+            "dec_us": 5000,
+            "sync_us": 12000,
+            "wait_us": 0,
+            "done_us": 3358000
+          },
+          {
+            "index": 32,
+            "rows": 16,
+            "kind": 0,
+            "reason": 0,
+            "span": [
+              8640,
+              70400
+            ],
+            "publish_ms_rel": 120,
+            "enc_us": 34000,
+            "front_us": 7000,
+            "dec_us": 4000,
+            "sync_us": 11000,
+            "wait_us": 0,
+            "done_us": 3399000
+          },
+          {
+            "index": 48,
+            "rows": 1,
+            "kind": 1,
+            "reason": 0,
+            "span": [
+              8640,
+              71040
+            ],
+            "publish_ms_rel": 480,
+            "enc_us": 6000,
+            "front_us": 0,
+            "dec_us": 0,
+            "sync_us": 4000,
+            "wait_us": 0,
+            "done_us": 3406000
+          }
+        ],
+        "reuse": 61760,
+        "discard": 0
+      }
+    ],
+    "identical_results": true
+  },
+  "frame_boundaries": {
+    "15": {
+      "frames": 15,
+      "applied": 0,
+      "greedy": ""
+    },
+    "16": {
+      "frames": 16,
+      "applied": 0,
+      "greedy": ""
+    },
+    "17": {
+      "frames": 17,
+      "applied": 0,
+      "greedy": ""
+    },
+    "31": {
+      "frames": 31,
+      "applied": 1,
+      "greedy": ""
+    },
+    "32": {
+      "frames": 32,
+      "applied": 1,
+      "greedy": ""
+    },
+    "33": {
+      "frames": 33,
+      "applied": 1,
+      "greedy": ""
+    },
+    "47": {
+      "frames": 47,
+      "applied": 1,
+      "greedy": ""
+    },
+    "48": {
+      "frames": 48,
+      "applied": 1,
+      "greedy": ""
+    },
+    "49": {
+      "frames": 49,
+      "applied": 1,
+      "greedy": ""
+    }
+  },
+  "silence_and_short_read": {
+    "400": {
+      "frames": 1,
+      "lm": ""
+    },
+    "1279": {
+      "frames": 1,
+      "lm": ""
+    },
+    "1280": {
+      "frames": 2,
+      "lm": ""
+    },
+    "1281": {
+      "frames": 2,
+      "lm": ""
+    },
+    "10240": {
+      "frames": 9,
+      "lm": ""
+    },
+    "20480": {
+      "frames": 17,
+      "lm": ""
+    },
+    "32000": {
+      "frames": 26,
+      "lm": ""
+    },
+    "96000": {
+      "frames": 76,
+      "lm": ""
+    }
+  },
+  "start_shift": {
+    "sample": 8,
+    "ok": true
+  },
+  "tail_append": {
+    "cases": [
+      [
+        400,
+        0
+      ],
+      [
+        640,
+        0
+      ],
+      [
+        1280,
+        0
+      ],
+      [
+        8000,
+        0
+      ],
+      [
+        20480,
+        0
+      ],
+      [
+        62080,
+        320
+      ],
+      [
+        62080,
+        0
+      ]
+    ],
+    "ok": true
+  },
+  "failed_tail_wiped": true,
+  "cancel_then_next_round": {
+    "points": [
+      1,
+      3,
+      12,
+      40,
+      65,
+      110,
+      2208,
+      4410,
+      4417
+    ],
+    "ok": true
+  }
+}

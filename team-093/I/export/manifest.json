@@ -1,0 +1,494 @@
+{
+  "batch": "093",
+  "role": "I",
+  "phase": "host_only",
+  "generated_utc": "2026-12-21T13:58:48+00:00",
+  "generator": {
+    "script": "manifest.py",
+    "python": "3.12.10",
+    "python_executable": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "summary": {
+    "mapping_rows": 7000,
+    "unique_pcm": 7000,
+    "pcm_bytes": 977090658,
+    "total_samples": 488545329,
+    "seconds": 20356.055375,
+    "shortest_samples": 26206,
+    "longest_samples": 126537,
+    "resample": "none: 092/voice WAV PCM16 is copied byte-for-byte; no WAV header in pack; source sha == pack sha, samples unchanged",
+    "pack": "A093.BIN",
+    "old_pack": "087/voice/A087.BIN (445 slots, read-only, unchanged)",
+    "b_crosscheck": "pending_B_not_delivered",
+    "hardware_touched": false,
+    "deployed": false
+  },
+  "baseline_inputs": [
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/content/combined.csv",
+      "bytes": 1231085,
+      "sha256": "1d7e0085039431d082d477d68aa0b524605e4354b9cc5f72306ba1b44961b206",
+      "mtime_ns": 1797859114495137600,
+      "expected_sha256": "1d7e0085039431d082d477d68aa0b524605e4354b9cc5f72306ba1b44961b206",
+      "matches_expected": true
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/voice/index.csv",
+      "bytes": 1965017,
+      "sha256": "fbbbc2bfd8f70ba5102ead73b7885503a62c426c7ade9103affe991f4bc3ea6b",
+      "mtime_ns": 1797859160676235300,
+      "expected_sha256": "fbbbc2bfd8f70ba5102ead73b7885503a62c426c7ade9103affe991f4bc3ea6b",
+      "matches_expected": true
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/voice/pack.json",
+      "bytes": 942,
+      "sha256": "844059218cdcde565e68d4dfde54a4ea38b490d4d9e696cb1bc312afcfefd485",
+      "mtime_ns": 1797859161145019000
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/voice/说明.md",
+      "bytes": 1449,
+      "sha256": "5d6fbff00b18ccc9c62aa7b944ea57408c0567b1d6d3358ac29cc276e8f90ae0",
+      "mtime_ns": 1797859194665934600
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/voice/verify92.py",
+      "bytes": 2912,
+      "sha256": "493742a6aebc2bc13f7f05f076b29a9eb3b00786e550d041500de504cd550eea",
+      "mtime_ns": 1797859013471506200
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/092/board/fw/main/card87.inc",
+      "bytes": 2215,
+      "sha256": "0462d4b8e6af8b42cb301e20f77a91640ff38c4e4ee835ec95e925a66ba7321c",
+      "mtime_ns": 1797857307592326600
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/087/voice/pack.json",
+      "bytes": 330,
+      "sha256": "97d4ff42ea61f7d9ac0456e272a3bddf08214a58062cfc542b2b0ab26a9aaccf",
+      "mtime_ns": 1797832866897180200
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/087/voice/pack.py",
+      "bytes": 2321,
+      "sha256": "b9009e373de24fe40fa545ffd65713093a633077ad2edaca6d9b991297b22104",
+      "mtime_ns": 1797832859616275200
+    },
+    {
+      "path": "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/087/voice/A087.BIN",
+      "bytes": 77886464,
+      "sha256": "cb381fd170ac649537e4596f52f901e414b07e82c004d3f596377a95aa0e3c26",
+      "mtime_ns": 1797832866304866400,
+      "expected_sha256": "cb381fd170ac649537e4596f52f901e414b07e82c004d3f596377a95aa0e3c26",
+      "matches_expected": true
+    }
+  ],
+  "mapping": {
+    "file": {
+      "path": "slots.csv",
+      "bytes": 805514,
+      "sha256": "89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9"
+    },
+    "columns": [
+      "slot",
+      "id",
+      "answer_id",
+      "sha256",
+      "samples",
+      "wav_rel"
+    ],
+    "wav_rel_base": "092/voice",
+    "sha256_scope": "raw PCM bytes (samples*2, excludes WAV header)",
+    "row_count": 7000,
+    "exact_summary": {
+      "verified": 7000,
+      "unique_pcm": 7000,
+      "total_samples": 488545329,
+      "pcm_bytes": 977090658,
+      "seconds": 20356.055375,
+      "shortest_samples": 26206,
+      "longest_samples": 126537,
+      "longest_bytes": 253074,
+      "slots_csv_sha256": "89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9",
+      "slots_csv_bytes": 805514,
+      "index_sha256": "fbbbc2bfd8f70ba5102ead73b7885503a62c426c7ade9103affe991f4bc3ea6b",
+      "master_sha256": "1d7e0085039431d082d477d68aa0b524605e4354b9cc5f72306ba1b44961b206",
+      "elapsed_s": 55.15
+    }
+  },
+  "pack_format": {
+    "doc": "FORMAT.md",
+    "magic": "AI093PCM",
+    "header_bytes": 512,
+    "alignment_bytes": 512,
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "bit_depth": 16,
+    "byte_order": "little-endian signed (int16 LE)",
+    "pcm_only_no_wav_header": true,
+    "offset_type": "uint32 LE (512-aligned, >=512)",
+    "max_supported_file_bytes": 4294967295,
+    "header_layout": {
+      "bytes_0_7": "magic ASCII AI093PCM",
+      "bytes_8_11": "slot_count uint32 LE = 7000 (sample pack: 10)",
+      "bytes_12_15": "sample_rate uint32 LE = 24000",
+      "bytes_16_19": "file_size bytes uint32 LE",
+      "bytes_20_51": "sha256(slots.csv raw bytes) 32 bytes",
+      "bytes_52_83": "sha256(entries.json raw bytes) 32 bytes",
+      "bytes_84_511": "zero padding"
+    },
+    "entries_fields": [
+      "slot",
+      "id",
+      "answer_id",
+      "offset",
+      "samples",
+      "bytes",
+      "peak",
+      "sha256"
+    ],
+    "checksum_boundary": "per-clip sha256 = SHA-256(PCM bytes [offset, offset+samples*2)); excludes 512B header, WAV header and 512B padding",
+    "header_sha256": "bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1",
+    "header_prefix84_hex": "414930393350434d581b0000c05d000000105d3a89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9493942f79aca2d61318b1a388669ad79526f5968e789d9ac37f5808be13b37dc"
+  },
+  "full_pack": {
+    "path": "A093.BIN",
+    "bytes": 979177472,
+    "sha256": "a6f5051bb6ad94045aede0a7fbb4d000f367786f02dcae1ddeed44ce0d8515fb",
+    "format_magic": "AI093PCM",
+    "slots": 7000,
+    "header_sha256": "bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1",
+    "payload_bytes": 977090658,
+    "padding_bytes": 2086302,
+    "max_clip_bytes": 253074,
+    "entries_json": {
+      "path": "entries.json",
+      "bytes": 1352236,
+      "sha256": "493942f79aca2d61318b1a388669ad79526f5968e789d9ac37f5808be13b37dc"
+    },
+    "entries_csv": {
+      "path": "entries.csv",
+      "bytes": 827286,
+      "sha256": "38748dbf131b90b0371360646bbf288c9ccdb61658ece8c8814ca1a005eb93a8"
+    }
+  },
+  "sample_pack": {
+    "path": "A093_SAMPLE.BIN",
+    "bytes": 1419776,
+    "sha256": "48aa46b614026aa67dd363a0472241f7dbfa682944ecd757c8243b697463e9e8",
+    "format_magic": "AI093PCM",
+    "slots": 10,
+    "header_sha256": "30d65ddec627ebe1cefe431929f59012ddd555f47c1bf2e7956e224fb5cc815f",
+    "payload_bytes": 1416276,
+    "padding_bytes": 2988,
+    "max_clip_bytes": 253074,
+    "original_slots": [
+      499,
+      605,
+      1337,
+      1401,
+      2331,
+      2336,
+      4025,
+      5147,
+      5434,
+      5981
+    ],
+    "purpose": "10-clip subset pack for host format/negative tests and byte-exact small-pack estimate; not a deployable business pack",
+    "slots_csv": {
+      "path": "sample_slots.csv",
+      "bytes": 1182,
+      "sha256": "820627755820b01e847a32f6c4c86ec431437a19f4a765c1b00ec4d9d32298d4"
+    },
+    "entries_json": {
+      "path": "sample_entries.json",
+      "bytes": 1896,
+      "sha256": "566ff2e73768e4342671ff99ea0ca5f3303655bc2a0020d435ef29eff6063fd8"
+    },
+    "entries_csv": {
+      "path": "sample_entries.csv",
+      "bytes": 1196,
+      "sha256": "8cceade1b3c02db25fc1c2b5e5a72bdddc24ce0cba285ff05d84e286543702b6"
+    }
+  },
+  "verification": {
+    "file": {
+      "path": "verification.json",
+      "bytes": 9544,
+      "sha256": "485bb2ae1d8df1e4f0105354f98effb3a7224d56f71657a1c883cf47c8b14d17"
+    },
+    "host_only": true,
+    "read_block_bytes": 8192,
+    "rng_seed": 930093,
+    "full": {
+      "sequential_chunks": 122817,
+      "random_order_slots": 7000,
+      "random_chunks": 122817,
+      "cross_8k_clips": 7000,
+      "first_slot": {
+        "slot": 1,
+        "id": "Q00001",
+        "offset": 512,
+        "samples": 51480,
+        "bytes": 102960,
+        "sha256": "2b74be07cc927ec1d58ac653d8ef64f85bf55da642255e804ae1022bf8bf162d"
+      },
+      "last_slot": {
+        "slot": 7000,
+        "id": "S0921046",
+        "offset": 979027456,
+        "samples": 74904,
+        "bytes": 149808,
+        "sha256": "0390b53fceb9d5a558c6bf939ec744b5d9cabd94c66cc5db88f4f7e7d9cf32b8"
+      },
+      "source_recheck_slots": [
+        1,
+        14,
+        1941,
+        2842,
+        3501,
+        3798,
+        4626,
+        7000
+      ],
+      "elapsed_s": 2.413
+    },
+    "sample": {
+      "sequential_chunks": 179,
+      "random_order_slots": 10,
+      "cross_8k_clips": 10
+    },
+    "negative_total": 27,
+    "negative_all_ok": true
+  },
+  "capacity": {
+    "file": {
+      "path": "capacity.json",
+      "bytes": 2424,
+      "sha256": "57c546b96f4c44347689a4325be698b68543f03d02afd6a8f2f2ac909933c117"
+    },
+    "summary": {
+      "file": "A093.BIN",
+      "slots": 7000,
+      "bytes": 979177472,
+      "MB_decimal": 979.177,
+      "MiB_binary": 933.816,
+      "blocks_512": 1912456,
+      "blocks_8192": 119529,
+      "payload_bytes": 977090658,
+      "padding_bytes": 2086302,
+      "max_clip_bytes": 253074,
+      "max_clip_memory_bound": "read whole clip into RAM: max 253,074 bytes + 8 KiB block buffer (as in old blockRead87)"
+    },
+    "sample": {
+      "file": "A093_SAMPLE.BIN",
+      "slots": 10,
+      "bytes": 1419776,
+      "MB_decimal": 1.42,
+      "MiB_binary": 1.354,
+      "blocks_512": 2773,
+      "blocks_8192": 174,
+      "payload_bytes": 1416276,
+      "padding_bytes": 2988,
+      "max_clip_bytes": 253074,
+      "slots_list": [
+        499,
+        605,
+        1337,
+        1401,
+        2331,
+        2336,
+        4025,
+        5147,
+        5434,
+        5981
+      ]
+    },
+    "transfer_estimates": {
+      "notice": "Estimates only. Not measured on hardware; no protocol/framing/ACK/file-system/mount overhead included.",
+      "serial_CH340_2000000baud_8N1": {
+        "assumption": "10 bits per byte (8N1), no block headers/ACK/retries",
+        "max_payload_bytes_per_s": 200000.0,
+        "full_s": 4895.89,
+        "full_min": 81.6,
+        "sample_s": 7.099
+      },
+      "card_reader_rates": [
+        {
+          "rate_MBps": 1,
+          "full_s": 979.18,
+          "full_min": 16.32,
+          "sample_s": 1.42
+        },
+        {
+          "rate_MBps": 2,
+          "full_s": 489.59,
+          "full_min": 8.16,
+          "sample_s": 0.71
+        },
+        {
+          "rate_MBps": 5,
+          "full_s": 195.84,
+          "full_min": 3.26,
+          "sample_s": 0.284
+        },
+        {
+          "rate_MBps": 10,
+          "full_s": 97.92,
+          "full_min": 1.63,
+          "sample_s": 0.142
+        },
+        {
+          "rate_MBps": 20,
+          "full_s": 48.96,
+          "full_min": 0.82,
+          "sample_s": 0.071
+        },
+        {
+          "rate_MBps": 30,
+          "full_s": 32.64,
+          "full_min": 0.54,
+          "sample_s": 0.047
+        }
+      ],
+      "linear_from_087_board_verify": {
+        "basis": "087.4 measured 38.031 s whole-pack 8 KiB block read+verify of 77,886,464 bytes; linear byte scaling only, not a 093 board measurement",
+        "derived_bytes_per_s": 2047973.1,
+        "full_s_linear": 478.1,
+        "full_min_linear": 8.0
+      }
+    }
+  },
+  "b_crosscheck": {
+    "file": {
+      "path": "b_crosscheck.json",
+      "bytes": 845,
+      "sha256": "5cba1ca7b76a164189dbeb2e8cf294ef7f1da836a6120aa6e38a99e82b0b67ca"
+    },
+    "status": "pending_B_not_delivered",
+    "mismatch_csv": {
+      "path": "b_mismatch.csv",
+      "bytes": 24,
+      "sha256": "2a48c1b3eb570f76ef210fe0379d87113f1116306c4f27c90ffbdc59da06b7e4"
+    }
+  },
+  "artifacts": {
+    "A093.BIN": {
+      "path": "A093.BIN",
+      "bytes": 979177472,
+      "sha256": "a6f5051bb6ad94045aede0a7fbb4d000f367786f02dcae1ddeed44ce0d8515fb"
+    },
+    "A093_SAMPLE.BIN": {
+      "path": "A093_SAMPLE.BIN",
+      "bytes": 1419776,
+      "sha256": "48aa46b614026aa67dd363a0472241f7dbfa682944ecd757c8243b697463e9e8"
+    },
+    "b_crosscheck.json": {
+      "path": "b_crosscheck.json",
+      "bytes": 845,
+      "sha256": "5cba1ca7b76a164189dbeb2e8cf294ef7f1da836a6120aa6e38a99e82b0b67ca"
+    },
+    "b_mismatch.csv": {
+      "path": "b_mismatch.csv",
+      "bytes": 24,
+      "sha256": "2a48c1b3eb570f76ef210fe0379d87113f1116306c4f27c90ffbdc59da06b7e4"
+    },
+    "build_slots.py": {
+      "path": "build_slots.py",
+      "bytes": 4773,
+      "sha256": "8e60a080640114017143303dabe994c2d20db785fdf0dff2025773d37599ab9c"
+    },
+    "capacity.json": {
+      "path": "capacity.json",
+      "bytes": 2424,
+      "sha256": "57c546b96f4c44347689a4325be698b68543f03d02afd6a8f2f2ac909933c117"
+    },
+    "crosscheck_b.py": {
+      "path": "crosscheck_b.py",
+      "bytes": 4868,
+      "sha256": "73b49ed9e95fa7c7ea689e3e491532f72437e4bf6b9060818a11e0350c254b27"
+    },
+    "entries.csv": {
+      "path": "entries.csv",
+      "bytes": 827286,
+      "sha256": "38748dbf131b90b0371360646bbf288c9ccdb61658ece8c8814ca1a005eb93a8"
+    },
+    "entries.json": {
+      "path": "entries.json",
+      "bytes": 1352236,
+      "sha256": "493942f79aca2d61318b1a388669ad79526f5968e789d9ac37f5808be13b37dc"
+    },
+    "estimate.py": {
+      "path": "estimate.py",
+      "bytes": 4745,
+      "sha256": "81b4874e2972e6913dff96b02d507291559827bcaafb5e02a881b4cdf6cf2333"
+    },
+    "FORMAT.md": {
+      "path": "FORMAT.md",
+      "bytes": 8265,
+      "sha256": "000a88d8a939873634e2c75902ba9cf0079d012db8de62202dd1b5e8e9cc030e"
+    },
+    "manifest.py": {
+      "path": "manifest.py",
+      "bytes": 10149,
+      "sha256": "83e875a3665533bacde434d926215a6b130ad05f188d3c189a05acc26b6f83ec"
+    },
+    "pack93.py": {
+      "path": "pack93.py",
+      "bytes": 7581,
+      "sha256": "7534768d64db3529646ea34e517a8b291002d9d8ccf208f1763610fd2894ad59"
+    },
+    "sample_entries.csv": {
+      "path": "sample_entries.csv",
+      "bytes": 1196,
+      "sha256": "8cceade1b3c02db25fc1c2b5e5a72bdddc24ce0cba285ff05d84e286543702b6"
+    },
+    "sample_entries.json": {
+      "path": "sample_entries.json",
+      "bytes": 1896,
+      "sha256": "566ff2e73768e4342671ff99ea0ca5f3303655bc2a0020d435ef29eff6063fd8"
+    },
+    "sample_slots.csv": {
+      "path": "sample_slots.csv",
+      "bytes": 1182,
+      "sha256": "820627755820b01e847a32f6c4c86ec431437a19f4a765c1b00ec4d9d32298d4"
+    },
+    "slots.csv": {
+      "path": "slots.csv",
+      "bytes": 805514,
+      "sha256": "89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9"
+    },
+    "verification.json": {
+      "path": "verification.json",
+      "bytes": 9544,
+      "sha256": "485bb2ae1d8df1e4f0105354f98effb3a7224d56f71657a1c883cf47c8b14d17"
+    },
+    "verify_pack.py": {
+      "path": "verify_pack.py",
+      "bytes": 23416,
+      "sha256": "b44cb3bbd3d2445fc7bc0914e7d8f2e6874537d17d27541794a45f2c9c97003d"
+    }
+  },
+  "reproduce": {
+    "note": "在 D0（真人定向采集）下用本机 Python 3.12 执行；先跑 build_slots 再 pack93 再 verify_pack 再 estimate/crosscheck/manifest。不要运行旧批刷机/串口/云脚本。",
+    "python_executable": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "commands": [
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/build_slots.py",
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/pack93.py",
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/verify_pack.py",
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/estimate.py",
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/crosscheck_b.py",
+      "& \"<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B 093/I/export/manifest.py"
+    ]
+  },
+  "limitations": [
+    "仅主机离线：未接触串口、TF 卡、实板、烧录、录音或外放；A093.BIN 只是 I/export 下的候选包。",
+    "未做逐条人工听审、适龄审核或体验验收。",
+    "B 的 slots.csv 尚未交付，交叉核对状态为 pending；C 可在 B 到齐后运行 crosscheck_b.py 复核。",
+    "传输时间为估算（整包/小样本包字节数精确），非实测；未测实卡带宽、冷启动打开耗时或板端播放。",
+    "A093.BIN 未在板上读取；旧固件按 A087.BIN/cache87.h 读取 445 槽，不能直接读本包，需 C 按 FORMAT.md 接入。"
+  ]
+}

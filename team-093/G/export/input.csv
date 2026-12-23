@@ -1,0 +1,651 @@
+id,question,answer,intent,domain,scene,root,keyword
+L0930001,My neighbor waved at me.,Wave back and say hello. That's a friendly start.,打招呼与回应 / 回应邻居的挥手问候,生活与情绪,打招呼与回应,meet,waved
+L0930002,My friend asked what's up.,"Say not much, thanks! Then ask how they are.",打招呼与回应 / 回应朋友随意的 What's up 问候,生活与情绪,打招呼与回应,talk,asked
+L0930003,Someone asked how it's going.,"Say pretty good, thanks! Then ask about their day.",打招呼与回应 / 回应 How's it going 问候,生活与情绪,打招呼与回应,talk,going
+L0930004,I saw my teacher at the store.,"Smile and say hello, then let your teacher shop.",打招呼与回应 / 在校外偶遇老师时问好,生活与情绪,打招呼与回应,meet,saw
+L0930005,A new kid moved in next door.,Introduce yourself and ask what games they enjoy.,打招呼与回应 / 隔壁搬来了新小孩,生活与情绪,打招呼与回应,meet,moved
+L0930006,I forgot someone's name.,"Smile and say, I'm sorry, please remind me of your name.",打招呼与回应 / 忘了对方名字时再次问好,生活与情绪,打招呼与回应,name,forgot
+L0930007,They didn't hear my hello.,"Try again a little louder, or give a friendly wave.",打招呼与回应 / 问候没被听见怎么办,生活与情绪,打招呼与回应,name,hello
+L0930008,I'm late to class. What do I say?,"Knock, say good morning, and hand your teacher the note.",打招呼与回应 / 迟到进教室时怎么打招呼,生活与情绪,打招呼与回应,name,late
+L0930009,How do I answer the phone?,"Pick up and say hello, then ask who's calling.",打招呼与回应 / 接电话时怎么问好,生活与情绪,打招呼与回应,talk,phone
+L0930010,My friend said have a nice day.,"Say thanks, you too! A small smile helps.",打招呼与回应 / 回应一路顺风的祝福,生活与情绪,打招呼与回应,thanks,nice
+L0930011,Someone said see you later.,"Wave and answer, See you later! Have a good time.",打招呼与回应 / 回应稍后见,生活与情绪,打招呼与回应,name,later
+L0930012,I'm leaving for school. What do I say?,"Say bye, and tell your family you'll see them later.",打招呼与回应 / 上学出门前和家人告别,生活与情绪,打招呼与回应,name,leaving
+L0930013,My teacher said good afternoon.,"Answer good afternoon, with a smile and eye contact.",打招呼与回应 / 回应下午好的问候,生活与情绪,打招呼与回应,meet,afternoon
+L0930014,Someone asked how I am. I'm tired.,"Say I'm a little tired, thanks, and they will understand.",打招呼与回应 / 别人问我怎么样时我有点累,生活与情绪,打招呼与回应,talk,tired
+L0930015,How do I greet my friends in the morning?,Give a wave and say hi to the group.,打招呼与回应 / 早晨进教室跟一群同学问好,生活与情绪,打招呼与回应,name,greet
+L0930016,My friend looks down today.,Say hi gently and ask if they want company.,打招呼与回应 / 朋友今天看起来很低落,生活与情绪,打招呼与回应,name,looks
+L0930017,I said hi but got ignored.,They may not have heard you. Try once more later.,打招呼与回应 / 打招呼却没人理,生活与情绪,打招呼与回应,meet,hi
+L0930018,A shy kid sits near me.,"Smile and say hi, then give them time.",打招呼与回应 / 害羞的小朋友坐我旁边,生活与情绪,打招呼与回应,meet,sits
+L0930019,What do I call my friend's dad?,Ask your friend what the family prefers you to say.,打招呼与回应 / 该怎样称呼朋友的爸爸,生活与情绪,打招呼与回应,name,dad
+L0930020,My aunt says I grew so tall.,Say thank you and smile. She is being friendly.,打招呼与回应 / 回应长辈说我长高了,生活与情绪,打招呼与回应,thanks,aunt
+L0930021,My coach said good luck to me.,Say thanks! Then go out there and do your best.,打招呼与回应 / 回应教练的祝好运,生活与情绪,打招呼与回应,thanks,luck
+L0930022,How do I tell a new kid my name?,"Say hi, smile, and tell them what you are called.",打招呼与回应 / 告诉新认识的孩子我的名字,生活与情绪,打招呼与回应,name,kid
+L0930023,A neighbor said nice to see you.,"Say nice to see you too, and smile back.",打招呼与回应 / 回应好久不见,生活与情绪,打招呼与回应,thanks,nice
+L0930024,How do I talk to a kid at the park?,"Say hi, then ask about the game they are playing.",打招呼与回应 / 在公园主动和小朋友打招呼,生活与情绪,打招呼与回应,meet,park
+L0930025,My neighbor said hi to my mom.,"Say I will tell her, thank you! Then pass it on.",打招呼与回应 / 替邻居向妈妈转达问候,生活与情绪,打招呼与回应,meet,hi
+L0930026,My friend told a joke. I don't get it.,"Ask them to explain the funny part, and laugh kindly.",接话与闲聊 / 朋友讲笑话但我没听懂,生活与情绪,接话与闲聊,say,told
+L0930027,My friend told me big news.,"Say wow, that's exciting! Ask what happened next.",接话与闲聊 / 朋友告诉我一个好消息,生活与情绪,接话与闲聊,say,told
+L0930028,My friend said they are in the school play.,Say cool! Ask which part they will play.,接话与闲聊 / 朋友说他要上台表演了,生活与情绪,接话与闲聊,say,said
+L0930029,My friend said I got an A.,"Cheer for them! Say that's great, you worked hard.",接话与闲聊 / 朋友说他考试得了满分,生活与情绪,接话与闲聊,say,said
+L0930030,My friend said I'm nervous about the test.,"Say I believe in you, and sit with them.",接话与闲聊 / 朋友说考试前很紧张,生活与情绪,接话与闲聊,say,said
+L0930031,Everyone is talking. How do I join in?,"Wait for a pause, then say your thought.",接话与闲聊 / 大伙正在聊天怎么加入,生活与情绪,接话与闲聊,ask,talking
+L0930032,My friend stopped talking. What now?,Ask a small question about what they just said.,接话与闲聊 / 朋友说完话我不知道怎么接,生活与情绪,接话与闲聊,ask,stopped
+L0930033,We ran out of things to say.,Point out something funny nearby or share a joke.,接话与闲聊 / 聊天没话题了,生活与情绪,接话与闲聊,say,ran
+L0930034,My friend talks too fast for me.,Ask them to slow down a little so you can understand.,接话与闲聊 / 朋友说话太快我跟不上,生活与情绪,接话与闲聊,listen,talks
+L0930035,My friend said never mind.,"It means they dropped the subject, so let it go.",接话与闲聊 / Never mind 是什么意思,生活与情绪,接话与闲聊,say,never
+L0930036,My friend said I don't know.,"Say that's okay, let's figure it out together.",接话与闲聊 / 朋友说不知道时怎么回应,生活与情绪,接话与闲聊,say,said
+L0930037,I thanked my friend and they said no problem.,Answer with a smile. They were happy to help.,接话与闲聊 / 朋友帮我后我说没关系,生活与情绪,接话与闲聊,say,thanked
+L0930038,My friend says they are bored.,Suggest a quick game like I spy together.,接话与闲聊 / 朋友抱怨好无聊,生活与情绪,接话与闲聊,say,bored
+L0930039,My mom asked how school was today.,Share one good thing and one hard thing.,接话与闲聊 / 妈妈问今天学校怎么样,生活与情绪,接话与闲聊,ask,mom
+L0930040,Dad is on the phone and I want to talk.,"Wait until he hangs up, or write him a short note.",接话与闲聊 / 爸爸打电话时我想跟他说话,生活与情绪,接话与闲聊,listen,dad
+L0930041,Someone interrupted my story.,"Say please let me finish, then keep going.",接话与闲聊 / 我说着说着别人插嘴,生活与情绪,接话与闲聊,say,interrupted
+L0930042,My dad said tell me about your day.,Pick one fun moment at school to share.,接话与闲聊 / 爸爸让我讲讲今天,生活与情绪,接话与闲聊,say,dad
+L0930043,Someone asked my favorite color.,"Say the color, and tell why you like it.",接话与闲聊 / 别人问我最喜欢的颜色,生活与情绪,接话与闲聊,ask,asked
+L0930044,They asked what games I like.,"Name one game you enjoy, and invite them to play.",接话与闲聊 / 别人问我喜欢玩什么,生活与情绪,接话与闲聊,ask,games
+L0930045,Someone asked if I have a pet.,"Answer yes or no, then ask about their pet.",接话与闲聊 / 别人问我有没有养宠物,生活与情绪,接话与闲聊,ask,asked
+L0930046,Someone asked what I want to be.,"Share one idea, or say you haven't decided yet.",接话与闲聊 / 别人问我长大想做什么,生活与情绪,接话与闲聊,ask,asked
+L0930047,My friend showed me their new toy.,Say cool! Ask how it works or where to play.,接话与闲聊 / 朋友向我炫耀新玩具,生活与情绪,接话与闲聊,say,showed
+L0930048,My friend is busy on their tablet.,"Wait, then ask if they have a minute to talk.",接话与闲聊 / 朋友忙着玩平板没空理我,生活与情绪,接话与闲聊,say,busy
+L0930049,I don't know what to say to Grandma.,Tell her one thing you did this week at school.,接话与闲聊 / 不知道和奶奶聊什么,生活与情绪,接话与闲聊,say,grandma
+L0930050,Someone said I like your shirt.,Say thank you! They gave you a compliment.,接话与闲聊 / 别人夸我的衣服好看,生活与情绪,接话与闲聊,say,said
+L0930051,Two kids are drawing. Can I join?,Ask if you can add a picture to their scene.,想一起玩 / 想加入正在画画的同伴,生活与情绪,想一起玩,turn,kids
+L0930052,They are building a tower. Can I help?,Ask where you can add your own special block.,想一起玩 / 想帮同伴一起搭积木,生活与情绪,想一起玩,game,tower
+L0930053,Can I jump rope with you?,Ask to join the line and wait for your turn.,想一起玩 / 看到有人跳绳想一起玩,生活与情绪,想一起玩,game,rope
+L0930054,They need one more player for soccer.,Raise your hand and say you would love to play.,想一起玩 / 踢球缺人主动补位,生活与情绪,想一起玩,game,player
+L0930055,I want to play with a classmate.,"Ask, Want to play after lunch? Give a nice smile.",想一起玩 / 想约同学午饭后一起玩,生活与情绪,想一起玩,friend,classmate
+L0930056,My friend said no to my game.,"Say that's okay, and ask someone else to play.",想一起玩 / 同伴拒绝了我的游戏,生活与情绪,想一起玩,game,said
+L0930057,They said maybe later.,"Say okay, I'll ask again after lunch.",想一起玩 / 同伴说也许晚点,生活与情绪,想一起玩,turn,maybe
+L0930058,They are playing a two person game.,Ask if you can be the next player in line.,想一起玩 / 想加入双人游戏,生活与情绪,想一起玩,turn,playing
+L0930059,The slide is crowded. What do I do?,Wait in line and count slowly to be patient.,想一起玩 / 滑梯挤满了人,生活与情绪,想一起玩,turn,crowded
+L0930060,They are playing a game I don't know.,Ask them to explain one step at a time.,想一起玩 / 不会玩同伴的游戏,生活与情绪,想一起玩,game,playing
+L0930061,I want to lead a new game.,Ask the group if they want to learn your game.,想一起玩 / 我想带大家玩新游戏,生活与情绪,想一起玩,game,lead
+L0930062,Nobody wants to play my game.,"Ask what game they like, and try joining that.",想一起玩 / 没人愿意玩我的游戏,生活与情绪,想一起玩,game,nobody
+L0930063,Can we play one more round?,Ask nicely and agree to stop when time is up.,想一起玩 / 想再玩一轮,生活与情绪,想一起玩,turn,round
+L0930064,My brother is playing alone. Can I join?,"Knock first, then ask if he wants company.",想一起玩 / 想和哥哥一起玩,生活与情绪,想一起玩,friend,playing
+L0930065,"My friend is reading, but I want to play.",Ask if they want to play when the chapter ends.,想一起玩 / 朋友在看书我却想玩,生活与情绪,想一起玩,friend,reading
+L0930066,My friends are playing separate games.,Ask if they want to bring their games together.,想一起玩 / 两个朋友各玩各的,生活与情绪,想一起玩,turn,playing
+L0930067,I want to play but I'm too shy to ask.,"Practice one sentence, then say it to the group.",想一起玩 / 太害羞不敢开口加入,生活与情绪,想一起玩,turn,shy
+L0930068,They keep saying I can't play.,Tell a grown-up if it happens again and again.,想一起玩 / 他们一直说不带我玩,生活与情绪,想一起玩,turn,saying
+L0930069,The neighbor kid is busy right now.,"Say okay, and ask when they can play next.",想一起玩 / 邻居小孩现在没空,生活与情绪,想一起玩,friend,neighbor
+L0930070,Can two more kids join our game?,Ask the group if everyone agrees to add them.,想一起玩 / 多两个人想加入游戏,生活与情绪,想一起玩,turn,kids
+L0930071,My friend wants to go home now.,"Say thanks for playing, and walk them to the door.",想一起玩 / 玩伴想先回家了,生活与情绪,想一起玩,friend,now
+L0930072,Someone is using the toy I want.,Ask if you can have the next turn with it.,想一起玩 / 想要的玩具被人占着,生活与情绪,想一起玩,friend,using
+L0930073,My friends are playing cards without me.,Ask if there is room for one more player.,想一起玩 / 朋友们在打牌没叫我,生活与情绪,想一起玩,game,playing
+L0930074,Can we change the game rules?,"Ask everyone first, and agree together on the change.",想一起玩 / 想改一下游戏规则,生活与情绪,想一起玩,game,rules
+L0930075,I want to play with just one friend today.,Say kindly that you want a quiet game for two.,想一起玩 / 今天只想和一个朋友玩,生活与情绪,想一起玩,friend,today
+L0930076,They said I can play after them.,"Say thanks, and wait nearby for your turn.",想一起玩 / 同伴说轮完他再轮我,生活与情绪,想一起玩,turn,said
+L0930077,My friend invited me to their house.,"Check with your grown-up, then tell your friend yes.",邀请与婉拒 / 接受去朋友家玩前先问家长,生活与情绪,邀请与婉拒,friend,invited
+L0930078,I want to invite a friend to my house.,"Ask your grown-up first, then tell your friend the plan.",邀请与婉拒 / 想邀请朋友来家里,生活与情绪,邀请与婉拒,friend,invite
+L0930079,My friend can't come over today.,That's too bad. Ask if another day works for them.,邀请与婉拒 / 朋友今天不能来,生活与情绪,邀请与婉拒,no,today
+L0930080,"My friend wants to play, but I'm tired.",Say you are tired and hope to play together tomorrow.,邀请与婉拒 / 累了不想跟朋友玩,生活与情绪,邀请与婉拒,no,tired
+L0930081,My friend invited me to go swimming.,"Ask your family first, and pack a towel with their help.",邀请与婉拒 / 朋友约我去游泳,生活与情绪,邀请与婉拒,play,swimming
+L0930082,I don't want to go to a friend's party.,Thank them and say you hope the party is fun.,邀请与婉拒 / 不想去朋友的聚会,生活与情绪,邀请与婉拒,no,party
+L0930083,My friend didn't answer my invitation.,"Ask once more later, and let them choose freely.",邀请与婉拒 / 发出的邀请没有回音,生活与情绪,邀请与婉拒,friend,invitation
+L0930084,A classmate invited me to play.,Say yes! Tell them which game you would enjoy.,邀请与婉拒 / 同学邀请我一起玩,生活与情绪,邀请与婉拒,play,invited
+L0930085,How do I ask a friend to play at recess?,"Say, Let's meet by the slide at break.",邀请与婉拒 / 约朋友课间一起玩,生活与情绪,邀请与婉拒,play,recess
+L0930086,My friend said they're too busy to play.,"Say okay, maybe we can play another time.",邀请与婉拒 / 朋友说太忙不能玩,生活与情绪,邀请与婉拒,no,busy
+L0930087,"I said no, but I really wanted to go.",Tell your friend you changed your mind if you're allowed.,邀请与婉拒 / 拒绝后我又后悔了,生活与情绪,邀请与婉拒,no,wanted
+L0930088,My friend invited a new kid too.,Great! Make room for both and suggest a group game.,邀请与婉拒 / 朋友还请了新同学,生活与情绪,邀请与婉拒,friend,invited
+L0930089,I want to invite two friends over.,Ask your grown-up if two guests are okay today.,邀请与婉拒 / 想同时邀请两个朋友,生活与情绪,邀请与婉拒,friend,invite
+L0930090,My friend asked me to sleep over.,"Ask your family first, then talk about bedtime plans.",邀请与婉拒 / 朋友邀我去他家过夜,生活与情绪,邀请与婉拒,friend,asked
+L0930091,My friend wants me to come over now.,Tell them you need to ask your family first.,邀请与婉拒 / 朋友临时让我现在过去,生活与情绪,邀请与婉拒,friend,now
+L0930092,My teacher invited me to the reading club.,"Say thank you, and ask when the first meeting is.",邀请与婉拒 / 老师邀请我参加读书会,生活与情绪,邀请与婉拒,play,invited
+L0930093,"I promised to come, but now I can't.","Tell them early, say sorry, and suggest a new day.",邀请与婉拒 / 答应了却去不了,生活与情绪,邀请与婉拒,no,promised
+L0930094,How do I invite my grandparents for dinner?,"Ask your grown-ups, then write a warm invitation together.",邀请与婉拒 / 想请爷爷奶奶来吃饭,生活与情绪,邀请与婉拒,friend,grandparents
+L0930095,A classmate I barely know invited me over.,Ask who will be there and check with your family.,邀请与婉拒 / 不太熟的同学请我去他家,生活与情绪,邀请与婉拒,no,barely
+L0930096,I want to invite my friend to lunch.,Ask them to sit with you and share the table.,邀请与婉拒 / 想请朋友一起吃午饭,生活与情绪,邀请与婉拒,play,invite
+L0930097,I invited my friend but they said no.,It's okay to feel sad. Thank them for telling you.,邀请与婉拒 / 邀请被拒心里难受,生活与情绪,邀请与婉拒,no,invited
+L0930098,My friend asked if I want to draw.,"Say yes, and ask what you should draw together.",邀请与婉拒 / 朋友问我要不要一起画画,生活与情绪,邀请与婉拒,play,asked
+L0930099,I don't want the snack my friend offers.,"Say no thank you, I'm full, with a smile.",邀请与婉拒 / 不想吃朋友递来的零食,生活与情绪,邀请与婉拒,no,offers
+L0930100,My friend asked if I'm free Saturday.,"Check your family plans, then tell them honestly.",邀请与婉拒 / 朋友问我周六有没有空,生活与情绪,邀请与婉拒,friend,saturday
+L0930101,My friend wants a turn with my toy.,"Agree on five minutes each, then pass the toy over.",分享与轮流 / 朋友想玩我手里的玩具,生活与情绪,分享与轮流,turn,wants
+L0930102,There is only one swing and lots of kids.,Line up and count ten pushes for each person.,分享与轮流 / 只有一个秋千很多孩子想玩,生活与情绪,分享与轮流,turn,lots
+L0930103,I want the first turn every time.,"Try letting a friend go first, then switch next game.",分享与轮流 / 我每次都想第一个玩,生活与情绪,分享与轮流,turn,time
+L0930104,How do we split one cookie?,Ask a grown-up to break it into two equal pieces.,分享与轮流 / 一块饼干怎么分,生活与情绪,分享与轮流,fair,cookie
+L0930105,My friend always takes the biggest piece.,Talk together about making pieces fair before eating.,分享与轮流 / 朋友总拿最大块,生活与情绪,分享与轮流,fair,biggest
+L0930106,"My friend shares toys, but never with me.","Tell them how that makes you feel, calmly and kindly.",分享与轮流 / 朋友总不和我分享,生活与情绪,分享与轮流,fair,shares
+L0930107,I lent my book and they bent a page.,Tell them how it got damaged and ask what they can do.,分享与轮流 / 借出的书被折了页,生活与情绪,分享与轮流,borrow,lent
+L0930108,My friend wants to swap seats with me.,"Ask your teacher first, then decide together.",分享与轮流 / 朋友想和我换座位,生活与情绪,分享与轮流,share,swap
+L0930109,I borrowed a game and lost a piece.,"Tell your friend, say sorry, and help search for it.",分享与轮流 / 借来的游戏丢了一块,生活与情绪,分享与轮流,borrow,borrowed
+L0930110,When do I get my ball back?,Ask your friend when you can pick it up after school.,分享与轮流 / 我的球还在朋友那里,生活与情绪,分享与轮流,borrow,ball
+L0930111,Sharing a book with my sister is hard.,"Decide who turns each page, then switch every other page.",分享与轮流 / 和姐姐共用一本书,生活与情绪,分享与轮流,borrow,sharing
+L0930112,I want to share my apple at lunch.,Ask a grown-up to help cut it into pieces to share.,分享与轮流 / 想把苹果分给同学,生活与情绪,分享与轮流,fair,apple
+L0930113,My friend lent me a jacket.,"Say thanks, keep it clean, and return it tomorrow.",分享与轮流 / 朋友借我外套我很喜欢,生活与情绪,分享与轮流,borrow,lent
+L0930114,We fight over who sits by the window.,Agree to switch seats halfway through the trip.,分享与轮流 / 旅途中争靠窗的位置,生活与情绪,分享与轮流,share,sits
+L0930115,We share a room and both want the desk.,Pick a time for each of you to use the desk.,分享与轮流 / 两人共用一张书桌,生活与情绪,分享与轮流,fair,desk
+L0930116,I forgot to bring back a borrowed book.,"Give it back today, and say sorry for the delay.",分享与轮流 / 忘还借来的书,生活与情绪,分享与轮流,borrow,borrowed
+L0930117,My brother uses my things all the time.,"Put your special things away, and agree on what's shared.",分享与轮流 / 弟弟老拿我的东西,生活与情绪,分享与轮流,share,uses
+L0930118,I want to share half my snack.,Ask if they want to share your snack today.,分享与轮流 / 想分一半零食给朋友,生活与情绪,分享与轮流,fair,snack
+L0930119,We are sharing one pair of scissors.,"Pass the scissors carefully, handles first, after each cut.",分享与轮流 / 共用一把剪刀,生活与情绪,分享与轮流,share,scissors
+L0930120,My friend doesn't wait for their turn.,"Remind them gently, and let the group pick the order.",分享与轮流 / 朋友不等轮到自己,生活与情绪,分享与轮流,turn,wait
+L0930121,How do I ask for a turn on the bike?,Ask the rider how many laps before it's your turn.,分享与轮流 / 想骑一下别人的车,生活与情绪,分享与轮流,turn,bike
+L0930122,My cousin took my toys to his house.,Ask your grown-up to help you get them back.,分享与轮流 / 表弟带走我的玩具,生活与情绪,分享与轮流,share,took
+L0930123,"We traded stickers, but she wants them back.","Trades are for keeps, but you can choose to swap back.",分享与轮流 / 交换贴纸后朋友想换回,生活与情绪,分享与轮流,borrow,traded
+L0930124,Both of us want to steer the toy car.,Take turns steering for one minute each.,分享与轮流 / 两人都想掌舵玩具车,生活与情绪,分享与轮流,turn,steer
+L0930125,My friend pushed me in line.,"Tell them firmly to stop, and move back a step.",冲突与修复 / 排队时被同伴推了一下,生活与情绪,冲突与修复,mad,pushed
+L0930126,I called my friend a mean name.,"Say sorry for the name, and ask what made it hurt.",冲突与修复 / 我给朋友起了难听的外号,生活与情绪,冲突与修复,feel,called
+L0930127,My friend broke my pencil by accident.,"Tell them you feel upset, and thank them for saying sorry.",冲突与修复 / 朋友不小心弄断了我的铅笔,生活与情绪,冲突与修复,repair,accident
+L0930128,We both want to play different games.,"Play yours first, then theirs, so it's fair.",冲突与修复 / 我们想玩不同的游戏,生活与情绪,冲突与修复,feel,games
+L0930129,My friend said I cheated at cards.,"Calmly explain what you did, or say sorry if true.",冲突与修复 / 朋友说我在纸牌游戏作弊,生活与情绪,冲突与修复,mad,cheated
+L0930130,I lost my temper with my sister.,"Take a breath, then tell her sorry for shouting.",冲突与修复 / 我对妹妹发了脾气,生活与情绪,冲突与修复,mad,temper
+L0930131,My friend won't talk to me after a fight.,"Give them some space, then ask to talk calmly.",冲突与修复 / 吵架后朋友不理我,生活与情绪,冲突与修复,mad,fight
+L0930132,I said sorry but they're still mad.,Let them feel mad for a while and show kindness later.,冲突与修复 / 我道了歉朋友还在生气,生活与情绪,冲突与修复,feel,sorry
+L0930133,My friend keeps teasing me.,"Tell them to stop, and ask a grown-up for help.",冲突与修复 / 朋友老是取笑我,生活与情绪,冲突与修复,mad,teasing
+L0930134,I laughed when my friend messed up.,"Say sorry for laughing, and tell them everyone slips.",冲突与修复 / 朋友出错时我笑了,生活与情绪,冲突与修复,repair,messed
+L0930135,They say I started the fight.,"Tell what really happened, and apologize for your part.",冲突与修复 / 他们说是我先挑起的,生活与情绪,冲突与修复,mad,fight
+L0930136,My brother and I fight over the remote.,Use a timer so you both get a turn.,冲突与修复 / 和弟弟抢遥控器吵架,生活与情绪,冲突与修复,mad,remote
+L0930137,We had a fight and I miss my friend.,Tell them you miss them and want to make up.,冲突与修复 / 吵架后我很想念朋友,生活与情绪,冲突与修复,feel,fight
+L0930138,My friend called me a baby.,"Tell them that hurt your feelings, and ask them to stop.",冲突与修复 / 朋友叫我小宝宝,生活与情绪,冲突与修复,mad,baby
+L0930139,We both said sorry but still feel odd.,Spend time doing something fun together to rebuild trust.,冲突与修复 / 都道歉了但感觉怪怪的,生活与情绪,冲突与修复,feel,sorry
+L0930140,I broke my sister's toy by mistake.,"Tell her right away, say sorry, and help fix it.",冲突与修复 / 我不小心弄坏了姐姐的玩具,生活与情绪,冲突与修复,repair,broke
+L0930141,I made a mess of my friend's project.,Offer to help put the pieces back together.,冲突与修复 / 我弄乱了朋友的手工作品,生活与情绪,冲突与修复,mad,mess
+L0930142,My friend said something mean by accident.,"Tell them it hurt, and give them a chance to apologize.",冲突与修复 / 朋友无意间说了伤人的话,生活与情绪,冲突与修复,feel,accident
+L0930143,My brother always gets me in trouble.,Talk to a grown-up when you are both calm.,冲突与修复 / 哥哥总让我挨批评,生活与情绪,冲突与修复,mad,trouble
+L0930144,We both got in trouble and I blamed my friend.,"Tell the grown-up your own part, and apologize to your friend.",冲突与修复 / 我们都挨批了我怪朋友,生活与情绪,冲突与修复,mad,blamed
+L0930145,I doodled on my friend's picture.,Say sorry and ask how you can help fix it.,冲突与修复 / 我在朋友画上乱涂了,生活与情绪,冲突与修复,repair,doodled
+L0930146,My friend cries because of my words.,"Sit nearby, say sorry, and listen without arguing.",冲突与修复 / 我的话让朋友哭了,生活与情绪,冲突与修复,feel,cries
+L0930147,I want to say sorry with a card.,Write what you did and one thing to make it better.,冲突与修复 / 我想做张卡道歉,生活与情绪,冲突与修复,repair,sorry
+L0930148,My friend apologized but I'm still hurt.,It's okay to need time before you feel better.,冲突与修复 / 朋友道歉了我还难过,生活与情绪,冲突与修复,feel,apologized
+L0930149,My friend thinks I told on them.,"Explain why you told a grown-up, and keep it private.",冲突与修复 / 朋友以为我告了他的状,生活与情绪,冲突与修复,mad,told
+L0930150,"We're friends again, but I feel shy.",Start with a small game you both liked before.,冲突与修复 / 和好了但我有点害羞,生活与情绪,冲突与修复,feel,shy
+L0930151,My best friend is sick at home.,Make them a cheerful card and ask about them later.,孤单与想念 / 最好的朋友生病在家,生活与情绪,孤单与想念,friend,sick
+L0930152,Nobody invited me to play at recess.,Look for someone alone and ask to share a game.,孤单与想念 / 课间没人邀我玩,生活与情绪,孤单与想念,lonely,invited
+L0930153,My friends are away for the weekend.,"Plan something fun at home, like building a fort.",孤单与想念 / 朋友们周末都不在,生活与情绪,孤单与想念,friend,weekend
+L0930154,I miss my dad who is on a trip.,Draw him something and share it when he calls.,孤单与想念 / 爸爸出差我很想他,生活与情绪,孤单与想念,miss,dad
+L0930155,I want a friend to play with right now.,Ask a family member if they have time to play.,孤单与想念 / 现在就想找人玩,生活与情绪,孤单与想念,friend,now
+L0930156,My little brother is napping and I'm bored.,Pick a quiet activity like coloring or a puzzle.,孤单与想念 / 弟弟在午睡我好无聊,生活与情绪,孤单与想念,friend,napping
+L0930157,I feel alone even with my friends.,"Tell a trusted adult how you feel, because you matter.",孤单与想念 / 有朋友在也还是觉得孤单,生活与情绪,孤单与想念,friend,even
+L0930158,My friend moved far away.,Write them letters and draw pictures to send.,孤单与想念 / 朋友搬到很远的地方,生活与情绪,孤单与想念,friend,moved
+L0930159,My grandparents live far away.,Draw them a picture and ask when you can call.,孤单与想念 / 爷爷奶奶住得很远,生活与情绪,孤单与想念,miss,grandparents
+L0930160,I wish my cousin could come over.,Call them and ask about their favorite game today.,孤单与想念 / 希望表姐能来家里,生活与情绪,孤单与想念,friend,cousin
+L0930161,I am waiting for my mom to come home.,Draw her a welcome picture while you wait.,孤单与想念 / 等妈妈下班回家,生活与情绪,孤单与想念,miss,waiting
+L0930162,Everyone has a best friend but me.,"You can have special friends, and they come in time.",孤单与想念 / 别人都有最好的朋友,生活与情绪,孤单与想念,friend,best
+L0930163,My friend walked off with someone else.,"Tell them you felt left out, and plan a game together.",孤单与想念 / 朋友和别的小朋友走开了,生活与情绪,孤单与想念,friend,walked
+L0930164,I miss my old house.,Draw a picture of your favorite spot there.,孤单与想念 / 我想念以前的房子,生活与情绪,孤单与想念,miss,house
+L0930165,I miss my friend who is in another class.,Wave at lunch and agree on a time to play together.,孤单与想念 / 想念隔壁班的玩伴,生活与情绪,孤单与想念,friend,another
+L0930166,I want someone to talk to.,Go to a grown-up nearby and say you want company.,孤单与想念 / 我想找人说说话,生活与情绪,孤单与想念,lonely,talk
+L0930167,The house is quiet and I feel lonely.,Ask your grown-up for company or start a fun craft.,孤单与想念 / 家里很安静我觉得寂寞,生活与情绪,孤单与想念,miss,lonely
+L0930168,My friends left me out at lunch.,"Sit near kind classmates, and tell your teacher how you feel.",孤单与想念 / 午饭时朋友没叫我一起,生活与情绪,孤单与想念,friend,left
+L0930169,I miss Mom when she works late.,Write her a goodnight note to read when she's home.,孤单与想念 / 妈妈加班我很想她,生活与情绪,孤单与想念,miss,mom
+L0930170,My classmate moved away today.,Write them a goodbye card before they go.,孤单与想念 / 同学今天转学了,生活与情绪,孤单与想念,friend,moved
+L0930171,My friend is in the hospital.,Ask if you can visit and bring a cheerful drawing.,孤单与想念 / 朋友住院了,生活与情绪,孤单与想念,friend,hospital
+L0930172,I want to hug my friend.,"Ask if they want a hug, or wave from across the room.",孤单与想念 / 我想抱抱我的朋友们,生活与情绪,孤单与想念,friend,hug
+L0930173,I'm sad because my sister went to camp.,Pick a fun activity to look forward to when she's back.,孤单与想念 / 姐姐去夏令营了,生活与情绪,孤单与想念,miss,camp
+L0930174,I wish my dad wasn't working.,Tell him you miss him and plan a special game later.,孤单与想念 / 爸爸老是在工作,生活与情绪,孤单与想念,miss,working
+L0930175,My friend only plays with me sometimes.,Enjoy the times you play and try other games too.,孤单与想念 / 朋友只是偶尔和我玩,生活与情绪,孤单与想念,friend,plays
+L0930176,I have to read aloud in class.,Practice reading it once at home slowly.,紧张与害怕 / 要在全班面前朗读,生活与情绪,紧张与害怕,worry,aloud
+L0930177,My hands shake before a speech.,Take a slow breath and hold your notes tight.,紧张与害怕 / 上台演讲前手发抖,生活与情绪,紧张与害怕,worry,speech
+L0930178,I'm scared to sleep alone.,Ask your family for a night light and a bedtime routine.,紧张与害怕 / 不敢一个人睡,生活与情绪,紧张与害怕,calm,alone
+L0930179,I hear thunder and feel scared.,Find a grown-up and wrap up in a cozy blanket.,紧张与害怕 / 打雷让我害怕,生活与情绪,紧张与害怕,calm,thunder
+L0930180,I'm afraid of the dark hallway.,Ask a grown-up to walk with you and leave a light.,紧张与害怕 / 害怕黑黑的走廊,生活与情绪,紧张与害怕,calm,hallway
+L0930181,I have to go to the dentist.,Tell the dentist you're nervous and agree on a stop signal.,紧张与害怕 / 要去看牙医了,生活与情绪,紧张与害怕,feel,dentist
+L0930182,I don't want to get a shot.,Hold your grown-up's hand and think of a happy place.,紧张与害怕 / 害怕打针,生活与情绪,紧张与害怕,feel,shot
+L0930183,I'm nervous to talk to new kids.,Start with one simple question about their favorite game.,紧张与害怕 / 不敢和新同学说话,生活与情绪,紧张与害怕,brave,kids
+L0930184,I'm scared of dogs.,Stay near a grown-up and ask before petting any dog.,紧张与害怕 / 我害怕狗,生活与情绪,紧张与害怕,feel,scared
+L0930185,I'm afraid to raise my hand.,Try raising it once for an easy question today.,紧张与害怕 / 不敢举手回答问题,生活与情绪,紧张与害怕,brave,raise
+L0930186,My music recital is today!,Take a deep breath and play for the joy of it.,紧张与害怕 / 今天有音乐表演,生活与情绪,紧张与害怕,worry,recital
+L0930187,My cheeks go red at show and tell.,"It's normal. Take a slow breath, and it will pass.",紧张与害怕 / 展示时脸会红,生活与情绪,紧张与害怕,feel,cheeks
+L0930188,I'm scared of the school play tryouts.,"Practice your part once, then join in with a friend.",紧张与害怕 / 害怕试镜学校话剧,生活与情绪,紧张与害怕,worry,tryouts
+L0930189,I'm afraid to ask the teacher a question.,Write your question down and read it aloud.,紧张与害怕 / 不敢问老师问题,生活与情绪,紧张与害怕,feel,afraid
+L0930190,What if nobody talks to me at the party?,Find one friendly kid and ask about their snack.,紧张与害怕 / 怕聚会上没人理我,生活与情绪,紧张与害怕,worry,talks
+L0930191,I worry about my parents coming late.,Ask your grown-up when they expect to arrive.,紧张与害怕 / 担心爸妈来接太晚,生活与情绪,紧张与害怕,worry,coming
+L0930192,I'm worried I'll forget my lines.,Practice three times and take a big slow breath.,紧张与害怕 / 怕忘词,生活与情绪,紧张与害怕,worry,worried
+L0930193,I'm scared of monsters under my bed.,Look together with a grown-up and use a night light.,紧张与害怕 / 怕床底下有怪物,生活与情绪,紧张与害怕,calm,monsters
+L0930194,Tomorrow is my first day at camp.,Pack a comfort item and learn one counselor's name.,紧张与害怕 / 明天夏令营第一天,生活与情绪,紧张与害怕,feel,camp
+L0930195,I feel sick when I have to perform.,Focus on a friendly face and take tiny breaths.,紧张与害怕 / 一表演就不舒服,生活与情绪,紧张与害怕,worry,perform
+L0930196,I'm scared of taking a bath alone.,Ask a grown-up to sit close while you bathe.,紧张与害怕 / 不敢一个人洗澡,生活与情绪,紧张与害怕,calm,bath
+L0930197,I'm afraid I'll mess up the cake.,Follow the steps one at a time and enjoy trying.,紧张与害怕 / 害怕蛋糕做砸,生活与情绪,紧张与害怕,worry,mess
+L0930198,I'm scared to answer the phone.,"Let a grown-up answer, or practice your hello first.",紧张与害怕 / 不敢接电话,生活与情绪,紧张与害怕,brave,phone
+L0930199,Tonight is my first sleepover.,Bring your favorite pillow and ask to call home.,紧张与害怕 / 今晚第一次去朋友家过夜,生活与情绪,紧张与害怕,calm,tonight
+L0930200,I'm afraid to tell the truth.,"Tell a trusted grown-up, even if you feel nervous.",紧张与害怕 / 不敢说真话,生活与情绪,紧张与害怕,feel,truth
+L0930201,My paper airplane got wet in the rain.,"Oh no! Let it dry, then fold a fresh one.",失望与落空 / 纸飞机被雨淋湿了,生活与情绪,失望与落空,hope,airplane
+L0930202,I didn't get the part in the play.,It's okay to feel sad. Ask about another way to help.,失望与落空 / 话剧角色没选上,生活与情绪,失望与落空,hope,part
+L0930203,My ice cream fell on the floor.,"Oh no! Take a breath, and see if a grown-up can help.",失望与落空 / 冰淇淋掉地上了,生活与情绪,失望与落空,lost,fell
+L0930204,My friend couldn't come to my party.,It's okay to feel sad. Enjoy the friends who are there.,失望与落空 / 朋友来不了我的聚会,生活与情绪,失望与落空,hope,party
+L0930205,The movie was not as good as I hoped.,That happens sometimes. Pick something else fun next time.,失望与落空 / 电影没想象中好看,生活与情绪,失望与落空,hope,hoped
+L0930206,I saved my money but the toy is gone.,That's really disappointing. Ask the store when more arrive.,失望与落空 / 存够钱玩具却卖完了,生活与情绪,失望与落空,hope,saved
+L0930207,My drawing didn't win the contest.,Your drawing still matters. Ask if it can hang at home.,失望与落空 / 画画比赛没有得奖,生活与情绪,失望与落空,hope,contest
+L0930208,My balloon popped.,Oh no! That's disappointing. Maybe we can blow another one.,失望与落空 / 我的气球破了,生活与情绪,失望与落空,lost,popped
+L0930209,I wanted to be line leader.,Maybe there's another day for you. Be a helper today too.,失望与落空 / 想当领队却没轮到我,生活与情绪,失望与落空,hope,wanted
+L0930210,I'm sad. The waves washed away my sandcastle.,That's a shame. Build a new one a bit farther back.,失望与落空 / 沙堡被海浪冲走,生活与情绪,失望与落空,feel,sandcastle
+L0930211,My teacher didn't pick my answer.,Your idea may still be right. Share it later or ask.,失望与落空 / 老师没叫到我的答案,生活与情绪,失望与落空,hope,pick
+L0930212,The cake burned in the oven.,That's a sad surprise. Laugh together and try a simple snack.,失望与落空 / 烤蛋糕烤糊了,生活与情绪,失望与落空,lost,burned
+L0930213,My friend said my drawing is ugly.,That hurts. Tell them how it made you feel.,失望与落空 / 朋友说我的画很丑,生活与情绪,失望与落空,hope,ugly
+L0930214,I practiced but still lost the race.,Your effort is real. Tell someone how much you practiced.,失望与落空 / 我练了还是跑输了,生活与情绪,失望与落空,hope,practiced
+L0930215,My favorite cup broke.,I'm sorry. Ask a grown-up if it can be fixed safely.,失望与落空 / 最喜欢的杯子碎了,生活与情绪,失望与落空,lost,broke
+L0930216,The plant I grew died.,"That's sad. Remember the care you gave it, then try again.",失望与落空 / 我种的植物枯了,生活与情绪,失望与落空,hope,grew
+L0930217,I didn't get invited to the sleepover.,Feeling left out hurts. Tell a grown-up how you feel.,失望与落空 / 没被邀请去朋友的 sleepover,生活与情绪,失望与落空,hope,invited
+L0930218,I lost my new hat at the park.,We can retrace our steps and ask the front desk.,失望与落空 / 新帽子在公园丢了,生活与情绪,失望与落空,lost,hat
+L0930219,My sister got a new bike and I didn't.,That's hard. Tell your family how you feel about it.,失望与落空 / 姐姐得到新自行车我没有,生活与情绪,失望与落空,hope,sister
+L0930220,I dropped my cookie in the mud.,"It's ruined, and that's okay to be sad about.",失望与落空 / 饼干掉进泥里了,生活与情绪,失望与落空,lost,cookie
+L0930221,Nobody liked my idea.,That's hard to hear. Share it with someone who might.,失望与落空 / 没人喜欢我的主意,生活与情绪,失望与落空,feel,liked
+L0930222,I wanted more time at the playground.,Leaving is hard. Ask your grown-up when you can come back.,失望与落空 / 还想在游乐场多玩一会,生活与情绪,失望与落空,hope,wanted
+L0930223,My homemade card got wet.,The love in it is still there. Make a fresh one together.,失望与落空 / 我做的贺卡被雨淋湿了,生活与情绪,失望与落空,lost,homemade
+L0930224,My friend said maybe but never came.,Waiting and not getting an answer is disappointing.,失望与落空 / 朋友说也许来却没来,生活与情绪,失望与落空,hope,maybe
+L0930225,I'm so angry I want to shout.,"Stomp your feet twice, then take three slow breaths.",情绪平复 / 气得想大喊,生活与情绪,情绪平复,mad,shout
+L0930226,My little brother ruins everything.,"Take a break in your room, then tell him calmly.",情绪平复 / 弟弟把一切都弄乱了,生活与情绪,情绪平复,mad,ruins
+L0930227,My friend got me in trouble and I'm mad.,"Take a breath, then calmly tell a grown-up your side.",情绪平复 / 朋友连累我一起挨批,生活与情绪,情绪平复,mad,trouble
+L0930228,I'm still excited and can't sleep.,Do a slow stretch and imagine a calm story.,情绪平复 / 兴奋得睡不着,生活与情绪,情绪平复,calm,excited
+L0930229,I'm jealous of my friend's new bike.,Tell your friend you feel jealous and still happy for them.,情绪平复 / 嫉妒朋友的新车,生活与情绪,情绪平复,mad,jealous
+L0930230,I'm in a bad mood today.,"Move your body outside, or draw how you feel.",情绪平复 / 今天心情不好,生活与情绪,情绪平复,sad,mood
+L0930231,I feel grumpy after school.,Have a snack and a quiet rest before you talk.,情绪平复 / 放学回家脾气很差,生活与情绪,情绪平复,mad,grumpy
+L0930232,My tummy feels tight when I'm mad.,Place a hand on it and breathe out slowly.,情绪平复 / 生气时肚子发紧,生活与情绪,情绪平复,mad,tummy
+L0930233,I want to hit the wall.,Squeeze a pillow or stomp safely instead of hitting.,情绪平复 / 生气想打墙,生活与情绪,情绪平复,mad,hit
+L0930234,I'm nervous and can't sit still.,Try slow counting from one to ten in your head.,情绪平复 / 紧张得坐不住,生活与情绪,情绪平复,calm,sit
+L0930235,I'm embarrassed and want to hide.,Everyone makes mistakes. Take a breath and join again.,情绪平复 / 出丑了想躲起来,生活与情绪,情绪平复,sad,embarrassed
+L0930236,My friend ignored me at lunch.,Tell them how you feel instead of guessing why.,情绪平复 / 午饭时朋友不理我,生活与情绪,情绪平复,mad,ignored
+L0930237,I can't stop thinking about the fight.,Count things you see around you to calm your mind.,情绪平复 / 我不停回想那次吵架,生活与情绪,情绪平复,mad,thinking
+L0930238,I feel better after a good cry.,That's great. Take a sip of water and rest a minute.,情绪平复 / 大哭之后感觉好多了,生活与情绪,情绪平复,sad,cry
+L0930239,I'm upset and don't know why.,Sit quietly and name three things you notice right now.,情绪平复 / 我很难过但不知道原因,生活与情绪,情绪平复,sad,upset
+L0930240,I'm scared and my heart races.,Put your hand on your chest and breathe slowly.,情绪平复 / 害怕时心跳很快,生活与情绪,情绪平复,sad,races
+L0930241,I'm happy but too loud.,Take a big breath and share your good news calmly.,情绪平复 / 太高兴了声音太大,生活与情绪,情绪平复,mad,loud
+L0930242,My parents told me no and I'm mad.,It's okay to be mad. Ask them about the reason.,情绪平复 / 爸妈说不行我很生气,生活与情绪,情绪平复,mad,told
+L0930243,I'm restless before a big day.,Try drawing or reading quietly to help your body settle.,情绪平复 / 大日子前坐立不安,生活与情绪,情绪平复,calm,restless
+L0930244,I want to slam the door.,"Close it gently, then say what made you angry.",情绪平复 / 生气想摔门,生活与情绪,情绪平复,mad,slam
+L0930245,I'm stressed about my homework.,"Pick one small part to start, then take a break.",情绪平复 / 作业让我压力很大,生活与情绪,情绪平复,calm,stressed
+L0930246,I'm disappointed and want to be alone.,"Take some quiet time, and tell someone you'll be back.",情绪平复 / 我失望得想一个人待着,生活与情绪,情绪平复,sad,disappointed
+L0930247,I'm acting silly to hide my nerves.,Feeling nervous is okay. Tell someone how you feel.,情绪平复 / 我故意耍宝掩饰紧张,生活与情绪,情绪平复,sad,acting
+L0930248,I feel calm when I breathe slowly.,That's wonderful. Use slow breathing whenever you need calm.,情绪平复 / 慢慢呼吸让我平静,生活与情绪,情绪平复,calm,calm
+L0930249,I'm tired and everything annoys me.,Rest for a bit with a book or quiet music.,情绪平复 / 一累就什么都烦,生活与情绪,情绪平复,mad,annoys
+L0930250,I'm angry at my friend for winning.,It's okay to feel mad. Cheer for them and try again.,情绪平复 / 朋友赢了我很生气,生活与情绪,情绪平复,mad,winning
+L0930251,I can't open my water bottle.,"Twist the cap gently, then ask a grown-up if needed.",求助与安全 / 水瓶拧不开,生活与情绪,求助与安全,find,bottle
+L0930252,I fell and scraped my knee.,"Tell a grown-up, then wash it gently and cover it.",求助与安全 / 摔了一跤膝盖擦伤,生活与情绪,求助与安全,safe,scraped
+L0930253,I'm lost in the store.,Find a store worker and tell them your grown-up's name.,求助与安全 / 在商店里走散了,生活与情绪,求助与安全,find,store
+L0930254,I don't know which hallway my class is in.,Ask an adult in the hallway to point the way.,求助与安全 / 不知道教室在哪个走廊,生活与情绪,求助与安全,safe,hallway
+L0930255,My friend fell on the playground.,Call a grown-up right away and stay with your friend.,求助与安全 / 朋友在操场摔倒了,生活与情绪,求助与安全,safe,fell
+L0930256,I see a kid crying alone.,"Ask if they are okay, then bring a grown-up.",求助与安全 / 看到有小孩独自在哭,生活与情绪,求助与安全,safe,crying
+L0930257,A stranger offered me candy.,Don't take it. Tell a trusted grown-up right away.,求助与安全 / 有陌生人给我糖,生活与情绪,求助与安全,safe,stranger
+L0930258,Someone took my lunchbox by mistake.,Tell your teacher and check the lost and found.,求助与安全 / 有人拿错了我的午餐盒,生活与情绪,求助与安全,tell,lunchbox
+L0930259,I need help tying my shoelaces.,"Ask a grown-up to show you slowly, step by step.",求助与安全 / 需要帮忙系鞋带,生活与情绪,求助与安全,ask,tying
+L0930260,I can't reach the sink.,"Use a step stool, or ask a grown-up for help.",求助与安全 / 够不到水池,生活与情绪,求助与安全,find,sink
+L0930261,The directions on the board confuse me.,Ask your teacher to explain the first step again.,求助与安全 / 黑板上的指令看不懂,生活与情绪,求助与安全,safe,confuse
+L0930262,I need to rest during class.,Tell your teacher and ask where you can lie down.,求助与安全 / 上课时想躺下休息,生活与情绪,求助与安全,ask,rest
+L0930263,I can't find my seat on the bus.,Ask the bus driver which row is yours.,求助与安全 / 在校车上找不到座位,生活与情绪,求助与安全,find,seat
+L0930264,I tipped over my cup of juice.,Tell a grown-up and help wipe it up safely.,求助与安全 / 果汁杯倒了,生活与情绪,求助与安全,safe,tipped
+L0930265,I feel dizzy and scared.,Sit down and tell the nearest adult right away.,求助与安全 / 头晕心里发慌,生活与情绪,求助与安全,safe,dizzy
+L0930266,I need to tell a grown-up something worrying.,Choose someone you trust and say what happened.,求助与安全 / 有件担心的事需要告诉大人,生活与情绪,求助与安全,safe,worrying
+L0930267,A bigger kid took my ball.,Tell a grown-up nearby and say what happened.,求助与安全 / 大孩子抢走了我的球,生活与情绪,求助与安全,tell,took
+L0930268,I can't find my mom in the park.,Go to a safe adult who works there and ask.,求助与安全 / 在公园找不到妈妈,生活与情绪,求助与安全,find,mom
+L0930269,I'm locked out of the house.,Go to a trusted neighbor and ask them to call family.,求助与安全 / 被锁在门外了,生活与情绪,求助与安全,safe,locked
+L0930270,I can't find my homework.,"Check your folder and cubby, then ask your teacher.",求助与安全 / 找不到作业,生活与情绪,求助与安全,tell,homework
+L0930271,The door handle is too hard to turn.,Ask a grown-up standing nearby for a hand.,求助与安全 / 门把手拧不动,生活与情绪,求助与安全,ask,handle
+L0930272,I hear a loud noise and feel unsafe.,Find a grown-up you trust and stay close.,求助与安全 / 听到巨响觉得不安全,生活与情绪,求助与安全,safe,unsafe
+L0930273,I accidentally broke a window.,"Tell a grown-up right away, and stay clear of glass.",求助与安全 / 不小心打破了窗玻璃,生活与情绪,求助与安全,safe,accidentally
+L0930274,I can't lift my backpack.,Ask a grown-up to help carry it safely.,求助与安全 / 书包太重提不动,生活与情绪,求助与安全,find,lift
+L0930275,A stranger asked me to help find their puppy.,Don't go with them. Find a grown-up you trust.,求助与安全 / 陌生人让我帮他找小狗,生活与情绪,求助与安全,safe,stranger
+L0930276,I need help but the teacher looks busy.,"Say excuse me, and tell them it's important.",求助与安全 / 老师看起来很忙,生活与情绪,求助与安全,ask,busy
+L0930277,Mom is tired today.,Ask if she wants a glass of water or quiet time.,家庭日常 / 妈妈今天看起来很累,生活与情绪,家庭日常,care,mom
+L0930278,Dad is busy with work.,Draw him a note and save your story for later.,家庭日常 / 爸爸忙工作没空陪我,生活与情绪,家庭日常,help,busy
+L0930279,My parents are arguing.,"Tell a grown-up how you feel, or ask for a hug.",家庭日常 / 爸妈在吵架,生活与情绪,家庭日常,care,arguing
+L0930280,I want to help Mom cook.,Ask what safe job you can do in the kitchen.,家庭日常 / 我想帮妈妈做饭,生活与情绪,家庭日常,home,cook
+L0930281,Grandpa tells long stories.,Pick one part you like and ask about it.,家庭日常 / 爷爷爱讲很长的故事,生活与情绪,家庭日常,talk,grandpa
+L0930282,We have family game night tonight.,Let everyone pick one game they enjoy.,家庭日常 / 今晚是家庭游戏夜,生活与情绪,家庭日常,home,tonight
+L0930283,My family watches TV at dinner.,Ask if you can turn it off to talk together.,家庭日常 / 吃饭时大家总开电视,生活与情绪,家庭日常,home,watches
+L0930284,I want to tell my parents about school.,"Pick a calm time, like dinner or bedtime, to talk.",家庭日常 / 我想跟爸妈说学校的事,生活与情绪,家庭日常,talk,parents
+L0930285,My grandma lives with us now.,Ask her to show you a favorite old photo.,家庭日常 / 奶奶搬来和我们住了,生活与情绪,家庭日常,care,grandma
+L0930286,Dad said I can't have a pet.,Ask what you would need to do to care for one.,家庭日常 / 爸爸说不能养宠物,生活与情绪,家庭日常,help,dad
+L0930287,We are having a family meeting.,Think of one idea you want to share kindly.,家庭日常 / 家里要开家庭会议,生活与情绪,家庭日常,talk,having
+L0930288,My mom laughs at my jokes.,Say I made Mom laugh! Share the joke with her.,家庭日常 / 妈妈被我的笑话逗笑了,生活与情绪,家庭日常,talk,jokes
+L0930289,I want a hug from Dad.,"Say may I have a hug, then hold on tight.",家庭日常 / 我想抱抱爸爸,生活与情绪,家庭日常,care,hug
+L0930290,My parents said no screen time today.,Find a fun craft or game to try instead.,家庭日常 / 爸妈说今天不能看屏幕,生活与情绪,家庭日常,home,parents
+L0930291,I want to help my family more.,Ask everyone what small chore you could do.,家庭日常 / 我想为家里多做点事,生活与情绪,家庭日常,help,more
+L0930292,Dad is sick in bed.,Make him a get well card and keep your voice low.,家庭日常 / 爸爸生病卧床,生活与情绪,家庭日常,home,sick
+L0930293,My family is planning a trip.,Share one place or activity you'd love to try.,家庭日常 / 全家在计划一次旅行,生活与情绪,家庭日常,help,planning
+L0930294,I feel like nobody listens at home.,Tell a grown-up you need a few quiet minutes.,家庭日常 / 在家觉得没人听我说话,生活与情绪,家庭日常,home,listens
+L0930295,Mom always picks my clothes.,Ask if you can choose between two outfits today.,家庭日常 / 妈妈总是替我挑衣服,生活与情绪,家庭日常,home,picks
+L0930296,My parents work from home.,Ask when they can take a short play break.,家庭日常 / 爸妈在家办公,生活与情绪,家庭日常,home,parents
+L0930297,We are making dinner together.,Pick one simple job like setting the table.,家庭日常 / 我们一起做晚饭,生活与情绪,家庭日常,home,making
+L0930298,I miss having breakfast with Dad.,Ask if you can eat together once this week.,家庭日常 / 怀念和爸爸一起吃早餐,生活与情绪,家庭日常,home,having
+L0930299,My aunt is visiting today.,Think of a question you'd like to ask her.,家庭日常 / 姑姑今天要来做客,生活与情绪,家庭日常,care,aunt
+L0930300,My family says I talk too much.,Ask them what part they'd like to hear most.,家庭日常 / 家人说我话太多,生活与情绪,家庭日常,talk,says
+L0930301,My brother ate my snack.,Tell him how you feel and ask a grown-up for help.,兄弟姐妹日常 / 哥哥吃了我的零食,生活与情绪,兄弟姐妹日常,share,ate
+L0930302,My sister says I'm too little to play.,Ask her to teach you a simple part you can do.,兄弟姐妹日常 / 姐姐嫌我太小不带我玩,生活与情绪,兄弟姐妹日常,fair,sister
+L0930303,I have to share a room with my brother.,Use a curtain or boxes to make your own cozy corner.,兄弟姐妹日常 / 和弟弟共住一间房,生活与情绪,兄弟姐妹日常,share,brother
+L0930304,My sister always picks what we watch.,Take turns choosing shows so it's fair to both.,兄弟姐妹日常 / 姐姐总霸占遥控器选节目,生活与情绪,兄弟姐妹日常,share,picks
+L0930305,My brother doesn't want me around.,"Give him some space, then ask if he wants to play later.",兄弟姐妹日常 / 弟弟不想让我跟着,生活与情绪,兄弟姐妹日常,fair,brother
+L0930306,My sister and I both want the blue chair.,Set a timer so each of you gets five minutes.,兄弟姐妹日常 / 姐弟俩都要坐蓝椅子,生活与情绪,兄弟姐妹日常,share,chair
+L0930307,My baby sister keeps crying.,Ask your grown-up how you can help them.,兄弟姐妹日常 / 妹妹一直哭,生活与情绪,兄弟姐妹日常,share,crying
+L0930308,My brother tells on me for everything.,Talk to him calmly about why it bothers you.,兄弟姐妹日常 / 弟弟什么事都告状,生活与情绪,兄弟姐妹日常,fair,tells
+L0930309,My sister is my best friend.,"Tell her that, and plan something special together.",兄弟姐妹日常 / 姐姐是我最好的朋友,生活与情绪,兄弟姐妹日常,share,best
+L0930310,My sister wears my shoes without asking.,"Tell her to ask first, and share if you feel like it.",兄弟姐妹日常 / 妹妹没问就穿我的鞋,生活与情绪,兄弟姐妹日常,share,wears
+L0930311,My brother gets scared during movies.,Hold his hand or whisper that the scary part will pass.,兄弟姐妹日常 / 弟弟看吓人的电影时害怕,生活与情绪,兄弟姐妹日常,play,movies
+L0930312,My twin and I are in different classes.,Meet at lunch and share one story from each class.,兄弟姐妹日常 / 双胞胎分开上不同的班,生活与情绪,兄弟姐妹日常,fair,classes
+L0930313,My brother is older and stronger.,"Ask him to teach you, and enjoy the things you do well.",兄弟姐妹日常 / 哥哥比我大也比我壮,生活与情绪,兄弟姐妹日常,fair,stronger
+L0930314,My sister leaves a mess in our room.,Agree on a quick tidy-up time before bed.,兄弟姐妹日常 / 妹妹把房间弄得乱糟糟,生活与情绪,兄弟姐妹日常,share,mess
+L0930315,I want to play with my baby brother.,Pick a safe toy and make a silly face for him.,兄弟姐妹日常 / 我想陪小弟弟玩,生活与情绪,兄弟姐妹日常,play,brother
+L0930316,My little sister wants to help me draw.,Give her one simple job like picking the colors.,兄弟姐妹日常 / 妹妹想帮我画画,生活与情绪,兄弟姐妹日常,share,sister
+L0930317,My brother says he hates me.,Tell a grown-up how you feel and give him space.,兄弟姐妹日常 / 弟弟说讨厌我,生活与情绪,兄弟姐妹日常,fair,hates
+L0930318,My sister is crying because of me.,"Ask what happened, then say sorry and sit with her.",兄弟姐妹日常 / 姐姐被我弄哭了,生活与情绪,兄弟姐妹日常,share,crying
+L0930319,We have to walk to school together.,Agree on how fast you'll walk and stick together.,兄弟姐妹日常 / 我们要一起走路去学校,生活与情绪,兄弟姐妹日常,fair,walk
+L0930320,My brother broke my model plane.,"Tell him it made you sad, and ask him to help fix it.",兄弟姐妹日常 / 弟弟弄坏了我的模型飞机,生活与情绪,兄弟姐妹日常,fair,plane
+L0930321,My sister keeps giving me hugs.,"Tell her when you want space, then hug her later.",兄弟姐妹日常 / 姐姐老是要抱我,生活与情绪,兄弟姐妹日常,share,hugs
+L0930322,My brother got a new game and won't share.,Ask for a turn after his game ends.,兄弟姐妹日常 / 弟弟有新游戏不给我玩,生活与情绪,兄弟姐妹日常,share,brother
+L0930323,My sister laughs at my bedtime music.,Tell her it helps you sleep and she can choose tomorrow.,兄弟姐妹日常 / 姐姐嘲笑我的睡前音乐,生活与情绪,兄弟姐妹日常,fair,laughs
+L0930324,My brother and I both want the top bunk.,Switch every month so you both get a turn.,兄弟姐妹日常 / 我们都想睡上铺,生活与情绪,兄弟姐妹日常,share,bunk
+L0930325,I'm late for school and my bag isn't packed.,Grab one thing at a time and ask a grown-up for help.,上学与课堂 / 上学迟到书包还没收拾,生活与情绪,上学与课堂,teacher,packed
+L0930326,I forgot my pencil case.,Ask your teacher kindly for a spare pencil.,上学与课堂 / 忘带铅笔盒,生活与情绪,上学与课堂,ask,case
+L0930327,Someone drew on my desk with a marker.,Tell your teacher so it can be cleaned off.,上学与课堂 / 有人用马克笔在我的课桌上乱画,生活与情绪,上学与课堂,teacher,drew
+L0930328,A classmate keeps tapping my chair.,"Ask them to stop, then move seats if it continues.",上学与课堂 / 同学一直敲我的椅子,生活与情绪,上学与课堂,teacher,tapping
+L0930329,The classroom is too noisy for me.,Ask your teacher if you can focus in a quieter spot.,上学与课堂 / 教室太吵我无法专心,生活与情绪,上学与课堂,teacher,noisy
+L0930330,I don't like my seat.,"Tell your teacher why, and ask about a change.",上学与课堂 / 我不喜欢现在的座位,生活与情绪,上学与课堂,teacher,seat
+L0930331,Our teacher changed the seating plan.,Find your new seat and greet your neighbor nicely.,上学与课堂 / 老师换了全班座位,生活与情绪,上学与课堂,teacher,seating
+L0930332,I read slower than everyone else.,Take your time. Ask for extra minutes if needed.,上学与课堂 / 我读得比别人慢,生活与情绪,上学与课堂,learn,slower
+L0930333,I finished my work early.,Ask your teacher what fun activity you can try next.,上学与课堂 / 我很早就写完作业了,生活与情绪,上学与课堂,teacher,early
+L0930334,I spilled glue on my worksheet.,"Wipe it gently, then ask your teacher what to do.",上学与课堂 / 胶水洒在作业纸上了,生活与情绪,上学与课堂,teacher,spilled
+L0930335,My teacher is speaking too softly.,Raise your hand and say you can't hear.,上学与课堂 / 老师说话声音太小,生活与情绪,上学与课堂,teacher,softly
+L0930336,My group members won't let me talk.,Ask your teacher to help everyone take turns.,上学与课堂 / 小组里的人不让我说话,生活与情绪,上学与课堂,teacher,members
+L0930337,I forgot my reading book.,Tell your teacher honestly and ask what to use.,上学与课堂 / 忘带阅读书,生活与情绪,上学与课堂,learn,reading
+L0930338,The substitute teacher does things differently.,Ask politely about the new routine and adjust slowly.,上学与课堂 / 代课老师的做法不一样,生活与情绪,上学与课堂,teacher,substitute
+L0930339,I want to be the class pet helper.,Tell your teacher you'd like a turn to help.,上学与课堂 / 我想当班级宠物小帮手,生活与情绪,上学与课堂,teacher,helper
+L0930340,The school bell rang before I finished.,Put your work away neatly and ask your teacher later.,上学与课堂 / 下课铃响时我还没写完,生活与情绪,上学与课堂,work,rang
+L0930341,My friend wants me to cheat on a test.,"Say no, and tell a trusted adult what happened.",上学与课堂 / 朋友考试时想让我给他看答案,生活与情绪,上学与课堂,teacher,cheat
+L0930342,I can't find my locker.,Ask a teacher or classmate to help you find it.,上学与课堂 / 找不到自己的储物柜,生活与情绪,上学与课堂,work,locker
+L0930343,My lunch is too messy to eat at my desk.,Ask your teacher where you can wipe your hands.,上学与课堂 / 午饭太乱没法在课桌上吃,生活与情绪,上学与课堂,work,messy
+L0930344,I have a question in the middle of the test.,Raise your hand and ask quietly.,上学与课堂 / 考试时我有个问题,生活与情绪,上学与课堂,teacher,middle
+L0930345,My classmate borrowed my eraser and forgot to return it.,Ask them nicely to give it back when they finish.,上学与课堂 / 同学借的橡皮忘还了,生活与情绪,上学与课堂,class,eraser
+L0930346,I didn't bring back my signed paper.,Tell your teacher today and ask about bringing it tomorrow.,上学与课堂 / 家长签字的纸忘交了,生活与情绪,上学与课堂,teacher,signed
+L0930347,My hands are cold in the classroom.,Tell your teacher or ask if you can wear a sweater.,上学与课堂 / 教室里我的手很冷,生活与情绪,上学与课堂,class,cold
+L0930348,I'm bored because the lesson is too easy.,Ask your teacher for a harder challenge to try.,上学与课堂 / 课太简单我觉得无聊,生活与情绪,上学与课堂,learn,bored
+L0930349,The teacher didn't hear my hand up.,Try raising your hand higher and wait patiently.,上学与课堂 / 老师没看到我举手,生活与情绪,上学与课堂,teacher,hand
+L0930350,I ran out of time on my worksheet.,"Do a few more problems, then ask for more time.",上学与课堂 / 练习纸来不及写完,生活与情绪,上学与课堂,teacher,worksheet
+L0930351,I don't want to try the new food.,Try one tiny bite. You can say if you don't like it.,用餐时光 / 不想尝新食物,生活与情绪,用餐时光,food,try
+L0930352,I don't like broccoli.,"You can say no thank you, and try a small bite later.",用餐时光 / 我不喜欢吃西兰花,生活与情绪,用餐时光,food,broccoli
+L0930353,I'm not hungry right now.,Tell a grown-up kindly and ask to save your plate.,用餐时光 / 现在还不饿,生活与情绪,用餐时光,food,hungry
+L0930354,Can I have dessert before dinner?,It's better after the meal. Ask if fruit counts first.,用餐时光 / 想先吃甜点,生活与情绪,用餐时光,food,dessert
+L0930355,My brother always grabs the bread first.,Ask him to pass it around instead of grabbing.,用餐时光 / 弟弟总先抓面包,生活与情绪,用餐时光,food,grabs
+L0930356,I spilled soup on my shirt.,Wipe it up and tell a grown-up; change your shirt later.,用餐时光 / 汤洒在衣服上了,生活与情绪,用餐时光,food,spilled
+L0930357,I want to help set the table.,Ask a grown-up what to put out and where.,用餐时光 / 想帮忙摆餐具,生活与情绪,用餐时光,help,set
+L0930358,I take forever to finish eating.,Take one bite at a time and chat in between.,用餐时光 / 我吃饭特别慢,生活与情绪,用餐时光,food,eating
+L0930359,I'm allergic to some foods.,Tell a grown-up and check before you eat any new food.,用餐时光 / 我对某些食物过敏,生活与情绪,用餐时光,food,allergic
+L0930360,My friend doesn't like my lunch.,Your lunch is for you. Ask what they enjoy eating.,用餐时光 / 朋友说他讨厌我的午餐,生活与情绪,用餐时光,meal,lunch
+L0930361,My spoon slipped out of my hand.,Pick it up and ask for a clean one.,用餐时光 / 勺子从手里滑掉了,生活与情绪,用餐时光,food,slipped
+L0930362,Can I help clear the table?,"Ask where the dishes go, then carry them carefully.",用餐时光 / 我想帮忙收拾餐桌,生活与情绪,用餐时光,help,clear
+L0930363,The food is too hot to eat.,"Wait a minute, or blow on it gently first.",用餐时光 / 菜太烫了,生活与情绪,用餐时光,food,hot
+L0930364,I want to eat at the table with my sister.,Ask if you can sit together and chat nicely.,用餐时光 / 想和姐姐坐一起吃饭,生活与情绪,用餐时光,food,sister
+L0930365,My food tastes too salty.,Tell a grown-up politely and ask for some water.,用餐时光 / 菜太咸了,生活与情绪,用餐时光,food,tastes
+L0930366,I want to eat my snack slowly.,That's fine. Sit at the table and enjoy each bite.,用餐时光 / 我想慢慢吃零食,生活与情绪,用餐时光,food,slowly
+L0930367,My food is cut too small.,Ask a grown-up if you can have bigger pieces.,用餐时光 / 菜切得太小了,生活与情绪,用餐时光,food,cut
+L0930368,We are having a picnic lunch.,Pack something easy to eat with your hands.,用餐时光 / 今天中午要野餐,生活与情绪,用餐时光,food,having
+L0930369,I forgot to wash my hands.,Wash them with soap before you start eating.,用餐时光 / 忘了洗手,生活与情绪,用餐时光,help,wash
+L0930370,My seat is too low for the table.,Ask for a booster cushion so you can reach.,用餐时光 / 椅子太矮够不着桌子,生活与情绪,用餐时光,food,low
+L0930371,I always drink too fast.,Put your cup down between sips and count to three.,用餐时光 / 我总是喝得太快,生活与情绪,用餐时光,food,drink
+L0930372,Can I choose what we have for dinner?,Ask your family if you can pick one dish.,用餐时光 / 我能决定晚饭吃什么吗,生活与情绪,用餐时光,meal,dinner
+L0930373,I don't like eating alone.,Ask a family member to sit with you.,用餐时光 / 我不喜欢一个人吃饭,生活与情绪,用餐时光,food,eating
+L0930374,My sister sits too close while eating.,Ask her nicely to give your elbows some room.,用餐时光 / 吃饭时妹妹坐得太近,生活与情绪,用餐时光,food,sits
+L0930375,I dropped my fork at the restaurant.,Tell the waiter kindly and ask for a clean fork.,用餐时光 / 在餐馆叉子掉了,生活与情绪,用餐时光,food,fork
+L0930376,We are leaving soon. What should I bring?,"Ask where you are going, then bring what you need.",出门与路上 / 马上要出门带什么,生活与情绪,出门与路上,trip,leaving
+L0930377,My shoes keep slipping off.,Ask a grown-up to help you tie them tightly.,出门与路上 / 鞋子老掉,生活与情绪,出门与路上,trip,slipping
+L0930378,I forgot my jacket when we left.,"Tell your grown-up right away, and ask what to do.",出门与路上 / 出门忘拿外套了,生活与情绪,出门与路上,trip,jacket
+L0930379,We are walking to the library.,Stay on the sidewalk and hold your grown-up's hand.,出门与路上 / 我们走路去图书馆,生活与情绪,出门与路上,walk,walking
+L0930380,How do I cross the street safely?,"Stop at the corner, look both ways, and listen first.",出门与路上 / 怎么安全过马路,生活与情绪,出门与路上,trip,safely
+L0930381,The crosswalk light is flashing.,Wait on the sidewalk until it shows the walking person.,出门与路上 / 人行灯在闪,生活与情绪,出门与路上,walk,flashing
+L0930382,I want to run ahead.,Stay close so your grown-up can see you.,出门与路上 / 我想跑在前面,生活与情绪,出门与路上,walk,ahead
+L0930383,The walk is taking too long.,Play a quiet game like counting red cars.,出门与路上 / 路走得太久了,生活与情绪,出门与路上,walk,taking
+L0930384,My feet hurt from walking.,Tell a grown-up and ask if you can rest briefly.,出门与路上 / 走路走得脚疼,生活与情绪,出门与路上,walk,walking
+L0930385,I dropped my glove on the path.,Tell your grown-up and walk back together to look.,出门与路上 / 手套掉在路上了,生活与情绪,出门与路上,walk,glove
+L0930386,A dog is walking toward us.,"Stay calm, stay near your grown-up, and don't touch it.",出门与路上 / 一只狗朝我们走来,生活与情绪,出门与路上,walk,toward
+L0930387,We're going to the store. Who will push the cart?,Ask your grown-up nicely if you can help.,出门与路上 / 去商店谁推购物车,生活与情绪,出门与路上,trip,push
+L0930388,I see a broken bottle on the sidewalk.,Point it out to your grown-up and walk around it.,出门与路上 / 人行道上有个破瓶子,生活与情绪,出门与路上,walk,sidewalk
+L0930389,The sun is too bright on our walk.,Ask your grown-up for a hat or sunglasses.,出门与路上 / 太阳照得我睁不开眼,生活与情绪,出门与路上,walk,bright
+L0930390,My grown-up walks too fast for me.,Ask them to slow down so you can keep up.,出门与路上 / 大人走得太快我跟不上,生活与情绪,出门与路上,walk,walks
+L0930391,We have to wait at the intersection.,Look for the walk sign and wait patiently.,出门与路上 / 我们得在路口等,生活与情绪,出门与路上,trip,intersection
+L0930392,We are walking and I want a drink of water.,Ask your grown-up for water and take a short break.,出门与路上 / 散步时口渴了,生活与情绪,出门与路上,walk,walking
+L0930393,My friend is walking me home.,Tell your grown-up that a friend will walk with you.,出门与路上 / 朋友要陪我走回家,生活与情绪,出门与路上,walk,walking
+L0930394,We are going to a big park.,Agree on a meeting spot before you start playing.,出门与路上 / 我们要去一个很大的公园,生活与情绪,出门与路上,trip,going
+L0930395,Grandma walks slowly with her cane.,Walk beside her and match her slow pace.,出门与路上 / 奶奶拄拐杖走得慢,生活与情绪,出门与路上,walk,cane
+L0930396,My new shoes hurt my toes.,Tell a grown-up so you can adjust or change them.,出门与路上 / 新鞋磨脚趾,生活与情绪,出门与路上,trip,toes
+L0930397,We missed the bus stop.,Tell your grown-up or driver right away.,出门与路上 / 我们坐过站了,生活与情绪,出门与路上,trip,bus
+L0930398,The elevator is full.,Wait for the next one or take the stairs.,出门与路上 / 电梯挤满了人,生活与情绪,出门与路上,trip,elevator
+L0930399,I want to press the crossing button.,Ask your grown-up if you may press it.,出门与路上 / 我想按过马路按钮,生活与情绪,出门与路上,trip,press
+L0930400,The park gate is locked.,Check the sign for opening hours and plan another visit.,出门与路上 / 公园门锁着,生活与情绪,出门与路上,trip,locked
+L0930401,I'm going to a friend's house for the first time.,Bring a small gift and ask what games they like.,做客与待客 / 第一次去朋友家玩,生活与情绪,做客与待客,visit,going
+L0930402,My friend's house is very quiet.,Speak softly and ask if you should take off shoes.,做客与待客 / 朋友家特别安静,生活与情绪,做客与待客,visit,house
+L0930403,I don't know what to do at my friend's house.,Ask your friend what they like to play there.,做客与待客 / 在朋友家不知道做什么,生活与情绪,做客与待客,visit,house
+L0930404,My friend's parent is talking to me.,"Look at them, listen, and answer their question politely.",做客与待客 / 朋友的爸爸在跟我说话,生活与情绪,做客与待客,visit,parent
+L0930405,I want to go home early from a playdate.,Tell your friend and their grown-up politely.,做客与待客 / 我想早点从朋友家回来,生活与情绪,做客与待客,play,playdate
+L0930406,My friend won't share her toys with me.,"Ask nicely, and accept it if they say no.",做客与待客 / 朋友不让我玩他的玩具,生活与情绪,做客与待客,play,toys
+L0930407,I'm staying at my cousin's house tonight.,Ask where to put your things and when bedtime is.,做客与待客 / 今晚住姑姑家,生活与情绪,做客与待客,visit,staying
+L0930408,My friend's dog keeps barking at night.,Tell your friend's grown-up so they can help.,做客与待客 / 朋友家的狗夜里叫,生活与情绪,做客与待客,visit,barking
+L0930409,I want a snack at my friend's house.,Ask your friend's grown-up politely for a snack.,做客与待客 / 在朋友家想吃点心,生活与情绪,做客与待客,visit,snack
+L0930410,My friend has a pet I'm scared of.,Tell your friend how you feel and keep some space.,做客与待客 / 我害怕朋友家的宠物,生活与情绪,做客与待客,visit,scared
+L0930411,I spilled juice at my friend's house.,Tell their grown-up right away and say sorry.,做客与待客 / 在朋友家把果汁洒了,生活与情绪,做客与待客,visit,spilled
+L0930412,I want to help clean up after playing.,Ask where the toys belong and put them back.,做客与待客 / 玩完想帮忙收拾,生活与情绪,做客与待客,play,playing
+L0930413,We are hosting a playdate at my home.,Welcome your friend and show them where to play.,做客与待客 / 今天朋友来我家玩,生活与情绪,做客与待客,play,hosting
+L0930414,My guest doesn't like the snacks I have.,Ask what they like and offer a simple choice.,做客与待客 / 客人不喜欢我准备的零食,生活与情绪,做客与待客,thanks,snacks
+L0930415,My friend is shy around my mom.,Introduce them and stay nearby until they warm up.,做客与待客 / 朋友在我妈妈面前很害羞,生活与情绪,做客与待客,visit,shy
+L0930416,My guest wants to leave already.,Say thanks for coming and tell them you'll play soon.,做客与待客 / 客人这么早就想走,生活与情绪,做客与待客,home,guest
+L0930417,My cousin is sleeping in my room.,Give them a pillow and choose a calm bedtime story.,做客与待客 / 表妹今晚睡我家,生活与情绪,做客与待客,visit,sleeping
+L0930418,We don't know what game to play inside.,Pick three choices and let your guest choose one.,做客与待客 / 在家不知道玩什么,生活与情绪,做客与待客,play,game
+L0930419,Someone at the visit won't include me.,"Ask if you can join, and tell a grown-up if not.",做客与待客 / 去做客有人不让我加入,生活与情绪,做客与待客,visit,include
+L0930420,My friend's grandmother lives there too.,Say hello nicely and stay quiet when she rests.,做客与待客 / 朋友的奶奶也住那儿,生活与情绪,做客与待客,visit,grandmother
+L0930421,My friend's mom is here to pick them up.,Walk your friend to the door and say bye.,做客与待客 / 朋友妈妈来接他回家,生活与情绪,做客与待客,visit,mom
+L0930422,Can my friend stay for supper?,Ask your grown-up before inviting them to eat.,做客与待客 / 朋友能留下吃晚饭吗,生活与情绪,做客与待客,visit,supper
+L0930423,My sleepover ends tomorrow morning.,Ask where your clothes are so you can pack.,做客与待客 / 明早就要结束 sleepover 了,生活与情绪,做客与待客,visit,sleepover
+L0930424,I'm visiting Grandma and feel shy.,Sit near her and show her something you made.,做客与待客 / 去外婆家我有点害羞,生活与情绪,做客与待客,visit,visiting
+L0930425,I don't want to go to bed yet.,"Ask for one more story, then say goodnight.",睡前与早晨 / 还不想上床睡觉,生活与情绪,睡前与早晨,bed,yet
+L0930426,My brother won't stop talking at bedtime.,Tell him you need quiet time now.,睡前与早晨 / 哥哥睡前说个不停,生活与情绪,睡前与早晨,bed,bedtime
+L0930427,I'm afraid of a bad dream tonight.,Think of a happy ending as you fall asleep.,睡前与早晨 / 害怕今晚做噩梦,生活与情绪,睡前与早晨,bed,tonight
+L0930428,There's a weird shadow on my wall.,Ask a grown-up to check what makes it.,睡前与早晨 / 墙上有个奇怪的影子,生活与情绪,睡前与早晨,bed,weird
+L0930429,The blanket keeps falling off my bed.,Tuck one end under the mattress before you sleep.,睡前与早晨 / 被子老是从床上掉下去,生活与情绪,睡前与早晨,bed,falling
+L0930430,I want water before bed.,Ask a grown-up for a small cup before brushing teeth.,睡前与早晨 / 睡前想喝水,生活与情绪,睡前与早晨,bed,bed
+L0930431,My alarm goes off too early.,Ask if you can set it a little later on weekends.,睡前与早晨 / 闹钟响得太早,生活与情绪,睡前与早晨,morning,alarm
+L0930432,I can't wake up in the morning.,Ask a grown-up to open the curtains first.,睡前与早晨 / 早上起不来,生活与情绪,睡前与早晨,morning,wake
+L0930433,I slept through my alarm.,Tell a grown-up right away and get ready fast.,睡前与早晨 / 闹钟响了我还睡着,生活与情绪,睡前与早晨,morning,slept
+L0930434,My pajamas are too warm.,Ask for lighter pajamas or use a thinner blanket.,睡前与早晨 / 睡衣太热了,生活与情绪,睡前与早晨,bed,pajamas
+L0930435,I forgot to brush my teeth before bed.,"Go brush them now, and remind yourself tomorrow.",睡前与早晨 / 睡前忘了刷牙,生活与情绪,睡前与早晨,bed,brush
+L0930436,I want a night light on.,Ask your family to leave a small light glowing.,睡前与早晨 / 我想开着小夜灯睡,生活与情绪,睡前与早晨,bed,night
+L0930437,I want to help make breakfast.,Ask what quick job is safe for you.,睡前与早晨 / 想帮忙做早餐,生活与情绪,睡前与早晨,morning,breakfast
+L0930438,I don't want to stop playing for bed.,Set a timer and pick one last calm activity.,睡前与早晨 / 我不想停下来去睡觉,生活与情绪,睡前与早晨,bed,playing
+L0930439,I have to share a bed with my sibling.,Put a pillow between you and make room.,睡前与早晨 / 要和妹妹挤一张床,生活与情绪,睡前与早晨,bed,sibling
+L0930440,I need to go to the bathroom at night.,Turn on a small light and walk slowly.,睡前与早晨 / 晚上要去厕所,生活与情绪,睡前与早晨,bed,bathroom
+L0930441,My hair is tangled after my bath.,Ask a grown-up to help brush it gently.,睡前与早晨 / 洗完澡头发打结了,生活与情绪,睡前与早晨,bed,tangled
+L0930442,I forgot to put my cup in the sink.,Take it to the sink before you go out.,睡前与早晨 / 杯子忘了放进水槽,生活与情绪,睡前与早晨,morning,sink
+L0930443,"Oops, my cereal fell all over the floor.",Tell a grown-up and help clean up the mess.,睡前与早晨 / 麦片撒了一地,生活与情绪,睡前与早晨,morning,oops
+L0930444,The bus is coming and I can't find my coat.,Tell your grown-up and grab a sweater instead.,睡前与早晨 / 巴士快来了却找不到外套,生活与情绪,睡前与早晨,morning,coming
+L0930445,I want to sleep a little longer.,"Ask for five more minutes, then get up gently.",睡前与早晨 / 我想再多睡一会儿,生活与情绪,睡前与早晨,bed,sleep
+L0930446,It's dark when I wake up.,Turn on a lamp and stretch your arms awake.,睡前与早晨 / 醒来时天还黑着,生活与情绪,睡前与早晨,bed,wake
+L0930447,I'm not sleepy yet.,Read quietly or listen to soft music for a bit.,睡前与早晨 / 我还一点都不困,生活与情绪,睡前与早晨,bed,sleepy
+L0930448,My feet are cold in bed.,Wear cozy socks and tuck your blanket in.,睡前与早晨 / 被窝里脚很冷,生活与情绪,睡前与早晨,bed,bed
+L0930449,I want to say goodnight to my parents.,Give hugs and say goodnight before you climb in.,睡前与早晨 / 想和爸妈说晚安,生活与情绪,睡前与早晨,bed,goodnight
+L0930450,Morning sun is in my eyes.,Ask for curtains to be closed a little.,睡前与早晨 / 早上的阳光晃眼,生活与情绪,睡前与早晨,morning,sun
+L0930451,My room is such a mess.,"Start with one pile, like books, and put them away.",家务与收拾 / 房间乱成一团,生活与情绪,家务与收拾,home,such
+L0930452,I don't want to clean my room.,Ask for a small timer and do five minutes first.,家务与收拾 / 不想打扫房间,生活与情绪,家务与收拾,home,clean
+L0930453,Where do I put my dirty clothes?,Put them in the laundry basket by the door.,家务与收拾 / 脏衣服该放哪,生活与情绪,家务与收拾,find,dirty
+L0930454,I can't find my toy after tidying.,"Check the last box you put away, calmly.",家务与收拾 / 收拾完找不到玩具,生活与情绪,家务与收拾,find,tidying
+L0930455,There are crayon marks on the table.,Tell a grown-up and ask which cleaner is safe.,家务与收拾 / 桌上有蜡笔印,生活与情绪,家务与收拾,help,crayon
+L0930456,I broke a plate while helping.,"Tell a grown-up, step back, and let them clean it.",家务与收拾 / 帮忙时打碎了盘子,生活与情绪,家务与收拾,help,plate
+L0930457,I dropped crumbs all over the couch.,Vacuum or brush them off with a grown-up's help.,家务与收拾 / 饼干渣掉满了沙发,生活与情绪,家务与收拾,home,couch
+L0930458,Mom asked me to fold laundry.,"Match socks first, then fold towels in neat squares.",家务与收拾 / 妈妈让我叠衣服,生活与情绪,家务与收拾,help,mom
+L0930459,My little brother won't help clean up.,Give him one easy job like picking up blocks.,家务与收拾 / 弟弟不肯帮忙收拾,生活与情绪,家务与收拾,help,brother
+L0930460,I don't know where to put this toy.,Find a box that fits and label it with a picture.,家务与收拾 / 不知道玩具该放哪,生活与情绪,家务与收拾,find,toy
+L0930461,Cleaning takes too much time.,"Do a quick tidy for five minutes, then check together.",家务与收拾 / 打扫花太多时间,生活与情绪,家务与收拾,help,cleaning
+L0930462,I have to vacuum the rug today.,Do one small section first and ask for help.,家务与收拾 / 今天轮到我吸地毯,生活与情绪,家务与收拾,help,vacuum
+L0930463,My room still smells strange.,Ask a grown-up to help open a window and check.,家务与收拾 / 房间还是有股怪味,生活与情绪,家务与收拾,home,smells
+L0930464,I want to help do the dishes.,"Ask if you can dry the safe, non-breakable ones.",家务与收拾 / 我想帮忙洗碗,生活与情绪,家务与收拾,help,dishes
+L0930465,I dropped the trash bag.,Tell a grown-up and wash your hands afterward.,家务与收拾 / 垃圾袋掉了,生活与情绪,家务与收拾,help,trash
+L0930466,The floor has sticky spots.,Ask for a damp cloth and wipe them up.,家务与收拾 / 地板上有黏黏的地方,生活与情绪,家务与收拾,home,sticky
+L0930467,I need to put my shoes away.,Put them in a pair by the door.,家务与收拾 / 要把鞋子放回原处,生活与情绪,家务与收拾,find,shoes
+L0930468,My blanket has a big wrinkle.,Smooth it out with your hands from the top down.,家务与收拾 / 毯子上有一道大褶皱,生活与情绪,家务与收拾,home,wrinkle
+L0930469,We have a big family chore day.,Ask which job suits your age and work together.,家务与收拾 / 家里今天大扫除,生活与情绪,家务与收拾,help,chore
+L0930470,I don't want to throw away my old drawing.,Put it in a special folder you can keep.,家务与收拾 / 舍不得扔掉旧画,生活与情绪,家务与收拾,find,throw
+L0930471,The trash can is full.,Tell a grown-up and ask where to take the bag.,家务与收拾 / 垃圾桶满了,生活与情绪,家务与收拾,help,trash
+L0930472,I'm helping Dad in the garage.,Keep away from sharp tools and follow his instructions.,家务与收拾 / 我在车库帮爸爸,生活与情绪,家务与收拾,help,garage
+L0930473,I don't know which drawer my socks go in.,"Ask your grown-up, then tape a picture on the drawer.",家务与收拾 / 不知道袜子放哪个抽屉,生活与情绪,家务与收拾,help,drawer
+L0930474,The dishes still feel slippery.,Tell a grown-up so they can check they are clean.,家务与收拾 / 碗洗了还是滑滑的,生活与情绪,家务与收拾,help,slippery
+L0930475,I want to help water the plants.,Ask a grown-up how much water each plant needs.,家务与收拾 / 我想帮忙浇花,生活与情绪,家务与收拾,help,plants
+L0930476,My bookshelf is too full of books.,Put the extra books in a neat box beside it.,家务与收拾 / 书架塞满了书,生活与情绪,家务与收拾,find,bookshelf
+L0930477,My shirt feels itchy.,Put on a soft shirt or wash this one first.,穿衣与物品 / 衬衫穿着扎人,生活与情绪,穿衣与物品,clothes,itchy
+L0930478,I put my shirt on backwards.,"Take it off, turn it around, and put it on again.",穿衣与物品 / 衬衫穿反了,生活与情绪,穿衣与物品,clothes,backwards
+L0930479,I can't button my shirt.,Start from the bottom and line up each button.,穿衣与物品 / 扣不好衬衫扣子,生活与情绪,穿衣与物品,clothes,button
+L0930480,My shoe is on the wrong foot.,Switch them and check that the arch feels right.,穿衣与物品 / 鞋穿错脚了,生活与情绪,穿衣与物品,clothes,foot
+L0930481,I can't find my favorite shirt.,Check the laundry basket and yesterday's clothes pile.,穿衣与物品 / 找不到最喜欢的衣服,生活与情绪,穿衣与物品,clothes,shirt
+L0930482,I got my coat dirty.,Tell a grown-up and put it in the laundry.,穿衣与物品 / 外套弄脏了,生活与情绪,穿衣与物品,clothes,dirty
+L0930483,My socks are wet.,Change into dry socks before your feet get cold.,穿衣与物品 / 袜子湿了,生活与情绪,穿衣与物品,clothes,socks
+L0930484,I want to wear my rain boots today.,Ask a grown-up if rain is coming before you wear them.,穿衣与物品 / 今天想穿雨靴,生活与情绪,穿衣与物品,clothes,boots
+L0930485,My hair keeps falling in my face.,Use a clip or headband to keep it tidy.,穿衣与物品 / 头发老挡在脸前,生活与情绪,穿衣与物品,clothes,falling
+L0930486,I left my book at my friend's house.,Ask your grown-up to help you collect it tomorrow.,穿衣与物品 / 书落在朋友家了,生活与情绪,穿衣与物品,lost,house
+L0930487,My backpack has a hole.,Ask a grown-up if it can be mended or replaced.,穿衣与物品 / 书包破了个洞,生活与情绪,穿衣与物品,lost,hole
+L0930488,I left my hat on the playground.,Ask your grown-up to help you retrace your steps.,穿衣与物品 / 帽子落在操场上了,生活与情绪,穿衣与物品,lost,hat
+L0930489,The tag in my shirt bothers me.,Tuck it in or ask a grown-up to cut it off.,穿衣与物品 / 衣服标签扎得慌,生活与情绪,穿衣与物品,clothes,bothers
+L0930490,I want to pick my own outfit.,Choose clothes that fit the weather and match school rules.,穿衣与物品 / 我想自己挑今天的衣服,生活与情绪,穿衣与物品,clothes,outfit
+L0930491,My sweater unraveled at the cuff.,Tell a grown-up so they can mend it before it grows.,穿衣与物品 / 毛衣袖口脱线了,生活与情绪,穿衣与物品,clothes,unraveled
+L0930492,I can't find my pencil in my bag.,Empty one pocket at a time and check carefully.,穿衣与物品 / 书包里找不到铅笔,生活与情绪,穿衣与物品,lost,bag
+L0930493,I got paint on my new pants.,Tell a grown-up and put them in to soak.,穿衣与物品 / 新裤子沾了颜料,生活与情绪,穿衣与物品,clothes,pants
+L0930494,My pants are too tight.,Tell a grown-up so you can find a better fit.,穿衣与物品 / 裤子太紧了,生活与情绪,穿衣与物品,clothes,pants
+L0930495,I want to carry my own umbrella.,Hold the handle firmly and watch where the tip points.,穿衣与物品 / 我想自己拿伞,生活与情绪,穿衣与物品,clothes,umbrella
+L0930496,I lost my hair clip at school.,Check your desk and the lost box with your teacher.,穿衣与物品 / 发卡在学校丢了,生活与情绪,穿衣与物品,clothes,clip
+L0930497,I spilled milk on my book.,Wipe it gently and keep the pages separate to dry.,穿衣与物品 / 牛奶洒在书上了,生活与情绪,穿衣与物品,wash,spilled
+L0930498,My umbrella is inside out.,Turn it back the right way when the wind stops.,穿衣与物品 / 雨伞翻过来了,生活与情绪,穿衣与物品,clothes,umbrella
+L0930499,My sports shoes smell bad.,Tell a grown-up to air them out or wash them.,穿衣与物品 / 运动鞋有味道,生活与情绪,穿衣与物品,clothes,sports
+L0930500,I lost one of my gloves.,Check your pockets and your bag again.,穿衣与物品 / 丢了一只手套,生活与情绪,穿衣与物品,lost,gloves
+L0930501,I want this toy so much!,Ask your grown-up and check the price tag together.,买东西与等候 / 我特别想要这个玩具,生活与情绪,买东西与等候,store,much
+L0930502,I don't have enough money for this.,You can save more or choose something smaller today.,买东西与等候 / 钱不够买这个,生活与情绪,买东西与等候,money,enough
+L0930503,The line at the store is so long.,Play I spy with things on the shelf while waiting.,买东西与等候 / 结账队伍好长,生活与情绪,买东西与等候,wait,store
+L0930504,Can I have this candy at checkout?,"Ask your grown-up first, and accept their answer.",买东西与等候 / 想在收银台拿糖,生活与情绪,买东西与等候,wait,candy
+L0930505,My friend is buying a toy and I want one too.,It's okay to want one. Write it on your wish list.,买东西与等候 / 朋友买玩具我也想要,生活与情绪,买东西与等候,store,buying
+L0930506,I dropped my coin on the floor.,"Pick it up, and ask for help if it rolled away.",买东西与等候 / 硬币掉地上了,生活与情绪,买东西与等候,money,coin
+L0930507,I want to pay by myself.,Ask your grown-up if you may hand the money first.,买东西与等候 / 我想自己付钱,生活与情绪,买东西与等候,money,pay
+L0930508,The toy costs more than I thought.,"Check the price again, then pick a smaller item.",买东西与等候 / 玩具比我想的贵,生活与情绪,买东西与等候,money,costs
+L0930509,I'm next in line.,Step up when the cashier waves and wait politely.,买东西与等候 / 轮到我了,生活与情绪,买东西与等候,wait,next
+L0930510,I need to wait for my mom to finish shopping.,Stay nearby and look at a book while you wait.,买东西与等候 / 等妈妈买完东西,生活与情绪,买东西与等候,wait,mom
+L0930511,The store is closing soon.,Ask your grown-up what is left to buy quickly.,买东西与等候 / 商店快关门了,生活与情绪,买东西与等候,wait,closing
+L0930512,I want to choose a gift for my friend.,"Think what they like, then look within your budget.",买东西与等候 / 想给朋友挑礼物,生活与情绪,买东西与等候,money,gift
+L0930513,The cashier asked me a question.,Look at them and answer in your clearest voice.,买东西与等候 / 收银员阿姨在问我,生活与情绪,买东西与等候,store,cashier
+L0930514,I'm bored at the bank with Mom.,Ask if you can read a book or count people quietly.,买东西与等候 / 在银行陪妈妈排队很无聊,生活与情绪,买东西与等候,wait,bored
+L0930515,I can't decide between two books.,Read the first page of each to see what you like.,买东西与等候 / 两本书我选不出来,生活与情绪,买东西与等候,plan,decide
+L0930516,My little brother runs away in the store.,Help your grown-up call him back and hold his hand.,买东西与等候 / 弟弟在店里乱跑,生活与情绪,买东西与等候,store,runs
+L0930517,I want to save money for a big toy.,Put some coins in a jar every week.,买东西与等候 / 我想存钱买大玩具,生活与情绪,买东西与等候,money,money
+L0930518,I want to help carry the groceries.,Ask for a light bag you can safely carry.,买东西与等候 / 想帮忙拿购物袋,生活与情绪,买东西与等候,plan,groceries
+L0930519,I dropped the shopping list in the store.,Tell your grown-up and make a new list together.,买东西与等候 / 购物清单掉在店里了,生活与情绪,买东西与等候,money,dropped
+L0930520,My friend got a toy but I didn't.,You can feel sad. Ask when you could save for one.,买东西与等候 / 朋友有新玩具我没有,生活与情绪,买东西与等候,store,got
+L0930521,I'm scared I'll drop the money.,Hold the coins in your palm and pass them slowly.,买东西与等候 / 我怕把钱弄丢,生活与情绪,买东西与等候,money,drop
+L0930522,People are pushing at the checkout.,Stay close to your grown-up and wait your turn.,买东西与等候 / 结账时有人推来推去,生活与情绪,买东西与等候,wait,pushing
+L0930523,I want to open my new toy in the car.,Wait until you are home so no pieces get lost.,买东西与等候 / 想在车上拆新玩具,生活与情绪,买东西与等候,store,car
+L0930524,The price tag is missing.,Ask a store worker to check the price for you.,买东西与等候 / 价格标签不见了,生活与情绪,买东西与等候,money,tag
+L0930525,I want to look at the display window.,Ask your grown-up if you can stop and look together.,买东西与等候 / 我想先看看橱窗里的东西,生活与情绪,买东西与等候,store,display
+L0930526,My tummy hurts.,Tell a grown-up and sit quietly while you wait.,身体不舒服 / 肚子疼,生活与情绪,身体不舒服,hurt,tummy
+L0930527,My head hurts.,"Tell a grown-up, rest, and tell them if it gets worse.",身体不舒服 / 头疼,生活与情绪,身体不舒服,hurt,hurts
+L0930528,I feel very hot all over.,Tell a grown-up and drink some water slowly.,身体不舒服 / 全身发热,生活与情绪,身体不舒服,hurt,hot
+L0930529,My throat hurts when I swallow.,Tell a grown-up and drink warm water or juice.,身体不舒服 / 咽口水喉咙疼,生活与情绪,身体不舒服,hurt,throat
+L0930530,I got a splinter in my finger.,Tell a grown-up so they can help remove it safely.,身体不舒服 / 手指扎了木刺,生活与情绪,身体不舒服,hurt,splinter
+L0930531,I bit my tongue and it hurts.,Suck on a cold drink or an ice cube.,身体不舒服 / 咬到舌头好疼,生活与情绪,身体不舒服,hurt,bit
+L0930532,My nose keeps running.,"Grab a tissue, blow gently, and toss it in the bin.",身体不舒服 / 一直流鼻涕,生活与情绪,身体不舒服,hurt,nose
+L0930533,I feel sleepy in the afternoon.,"Tell your teacher, and ask to rest for a minute.",身体不舒服 / 下午很困,生活与情绪,身体不舒服,feel,afternoon
+L0930534,I cut my finger on paper.,"Tell a grown-up, wash it, and put a bandage on.",身体不舒服 / 手指被纸划伤了,生活与情绪,身体不舒服,hurt,finger
+L0930535,I have a loose tooth.,Let it wiggle on its own and tell a grown-up.,身体不舒服 / 我的牙齿松了,生活与情绪,身体不舒服,hurt,tooth
+L0930536,I don't want to take my medicine.,Tell a grown-up it tastes bad and ask for water.,身体不舒服 / 不想吃药,生活与情绪,身体不舒服,care,medicine
+L0930537,My ear hurts.,Tell a grown-up right away and rest quietly.,身体不舒服 / 耳朵疼,生活与情绪,身体不舒服,hurt,ear
+L0930538,I can't stop coughing.,Drink a little water and tell a grown-up.,身体不舒服 / 我一直咳嗽,生活与情绪,身体不舒服,hurt,coughing
+L0930539,I brushed too hard and my gums hurt.,"Tell a grown-up, and brush more gently next time.",身体不舒服 / 刷牙太用力牙龈疼,生活与情绪,身体不舒服,hurt,gums
+L0930540,I caught a cold and have to stay home.,"Rest, drink water, and tell your teacher you'll miss class.",身体不舒服 / 感冒了要在家休息,生活与情绪,身体不舒服,hurt,caught
+L0930541,My legs hurt after all that running.,Rest and massage them gently; tell a grown-up if it continues.,身体不舒服 / 跑完步腿很酸,生活与情绪,身体不舒服,hurt,running
+L0930542,I feel better now.,That's good! Tell your grown-up and take it slow.,身体不舒服 / 我现在感觉好多了,生活与情绪,身体不舒服,care,better
+L0930543,I cut my knee and it's bleeding.,Press a clean cloth on it and tell a grown-up now.,身体不舒服 / 膝盖破了在流血,生活与情绪,身体不舒服,hurt,bleeding
+L0930544,I want to skip brushing teeth.,"Brush quickly anyway, so your teeth stay happy.",身体不舒服 / 我不想刷牙,生活与情绪,身体不舒服,care,brushing
+L0930545,I need to blow my nose.,"Use a clean tissue, then throw it in the trash.",身体不舒服 / 我想擤鼻涕,生活与情绪,身体不舒服,hurt,blow
+L0930546,My eyes feel tired.,Rest them by looking at something far away for a bit.,身体不舒服 / 眼睛好累,生活与情绪,身体不舒服,hurt,tired
+L0930547,I bumped my head.,"Tell a grown-up right away, even if it feels okay.",身体不舒服 / 我撞到头了,生活与情绪,身体不舒服,hurt,bumped
+L0930548,I've got a sore blister on my heel.,Tell a grown-up and cover it with a soft bandage.,身体不舒服 / 脚后跟起水泡了,生活与情绪,身体不舒服,hurt,sore
+L0930549,I feel weak and tired today.,Tell a grown-up so you can rest and drink water.,身体不舒服 / 今天又虚弱又累,生活与情绪,身体不舒服,hurt,weak
+L0930550,I'm afraid to tell Mom I'm sick.,Tell her anyway. She can help you feel better.,身体不舒服 / 不敢告诉妈妈我不舒服,生活与情绪,身体不舒服,care,sick
+L0930551,I feel sick in the car.,"Tell a grown-up, look out the window, and breathe slowly.",乘车途中 / 坐车开始晕车,生活与情绪,乘车途中,go,sick
+L0930552,My brother keeps kicking my seat.,Ask him to stop and tell a grown-up if he won't.,乘车途中 / 弟弟一直踢我座椅,生活与情绪,乘车途中,go,kicking
+L0930553,The car ride is so boring.,Count passing trucks or play a word game together.,乘车途中 / 坐车好无聊,生活与情绪,乘车途中,wait,boring
+L0930554,Are we there yet?,Ask how many more minutes and then play a quiet game.,乘车途中 / 还没到吗,生活与情绪,乘车途中,wait,yet
+L0930555,I want the front seat.,"Tell your grown-up why you want it, then listen.",乘车途中 / 我想坐前座,生活与情绪,乘车途中,go,front
+L0930556,My seatbelt is too tight.,Tell a grown-up so they can check it fits properly.,乘车途中 / 安全带太紧,生活与情绪,乘车途中,go,seatbelt
+L0930557,The car is too hot inside.,Ask your grown-up to turn the air on cooler.,乘车途中 / 车内太热,生活与情绪,乘车途中,go,hot
+L0930558,I dropped my toy under the car seat.,Ask your grown-up to stop safely before reaching.,乘车途中 / 玩具掉到座椅下面,生活与情绪,乘车途中,go,dropped
+L0930559,We are stuck in traffic.,Play I spy or tell each other silly jokes.,乘车途中 / 路上堵车了,生活与情绪,乘车途中,wait,traffic
+L0930560,We're driving and I really need a bathroom.,Tell your grown-up quickly so they can find a restroom.,乘车途中 / 开车途中急着上厕所,生活与情绪,乘车途中,wait,driving
+L0930561,I can't see out of the window.,Ask if you can sit a little taller in your seat.,乘车途中 / 我被窗框挡住看不见风景,生活与情绪,乘车途中,go,window
+L0930562,My friend and I argue about the music.,"Take turns choosing songs, one each.",乘车途中 / 和朋友为放什么歌争执,生活与情绪,乘车途中,play,argue
+L0930563,The baby is crying in the car.,Ask a grown-up if you can help sing to the baby.,乘车途中 / 宝宝在车里哭,生活与情绪,乘车途中,go,crying
+L0930564,I'm scared on the highway.,"Tell your grown-up, hold your toy, and breathe slowly.",乘车途中 / 上高速我有点怕,生活与情绪,乘车途中,go,highway
+L0930565,My ears pop in the car.,Yawn or swallow to help your ears feel better.,乘车途中 / 坐车耳朵发闷,生活与情绪,乘车途中,go,pop
+L0930566,We need to leave for the trip early.,Pick your travel bag the night before.,乘车途中 / 要很早出发旅行,生活与情绪,乘车途中,wait,trip
+L0930567,I can't sleep in the car.,Lean on a pillow and close your eyes for rest.,乘车途中 / 我在车上睡不着,生活与情绪,乘车途中,go,sleep
+L0930568,My sister took my side of the seat.,Ask the grown-up to help you share the space fairly.,乘车途中 / 姐姐占了我这边的座位,生活与情绪,乘车途中,go,took
+L0930569,The bus is very crowded.,Hold the rail and stay near your grown-up.,乘车途中 / 公交挤满了人,生活与情绪,乘车途中,go,crowded
+L0930570,Can I have a snack in the car?,Ask your grown-up and choose something not too messy.,乘车途中 / 能车上吃零食吗,生活与情绪,乘车途中,go,snack
+L0930571,We have to wait for the train.,Look for the platform number and play a quiet game.,乘车途中 / 要等火车来了,生活与情绪,乘车途中,wait,wait
+L0930572,I forgot my car activity bag.,Ask a grown-up for a small game you can play together.,乘车途中 / 忘了带车上玩的包,生活与情绪,乘车途中,go,activity
+L0930573,I saw a big truck pass us.,Say wow and tell your grown-up what you saw.,乘车途中 / 有辆大卡车超过我们了,生活与情绪,乘车途中,play,truck
+L0930574,The car seat buckle hurts.,Tell your grown-up so they can adjust your seatbelt.,乘车途中 / 安全座椅扣着疼,生活与情绪,乘车途中,go,buckle
+L0930575,It's starting to rain.,Head inside or open the umbrella with your grown-up.,户外与变天 / 开始下雨了,生活与情绪,户外与变天,trip,starting
+L0930576,The wind makes it hard to play outside.,Try an indoor game and check the weather again later.,户外与变天 / 风大得没法在外面玩,生活与情绪,户外与变天,trip,outside
+L0930577,I shiver when I play outside.,"Put on a coat and hat, then decide how long to play.",户外与变天 / 冷得我直发抖,生活与情绪,户外与变天,trip,shiver
+L0930578,Playing outside makes me too hot.,Play in the shade and drink some water.,户外与变天 / 在外面玩太热了,生活与情绪,户外与变天,trip,playing
+L0930579,My kite is stuck in a tree.,Tell a grown-up and don't climb to reach it.,户外与变天 / 风筝卡在树上了,生活与情绪,户外与变天,park,kite
+L0930580,There is lightning in the sky.,Go inside right away and stay away from windows.,户外与变天 / 天上有闪电,生活与情绪,户外与变天,trip,lightning
+L0930581,The wind keeps blowing my hair into my mouth.,Tie it back or wear a hat to keep it neat.,户外与变天 / 风把头发吹进嘴里,生活与情绪,户外与变天,trip,blowing
+L0930582,The rain stopped. Can we go out now?,Ask your grown-up if the ground is dry enough.,户外与变天 / 雨停了想出去玩,生活与情绪,户外与变天,trip,stopped
+L0930583,There are puddles everywhere.,Wear boots and jump in puddles only with permission.,户外与变天 / 到处都是水坑,生活与情绪,户外与变天,trip,puddles
+L0930584,The slide is wet from rain.,Tell a grown-up and wait for it to dry.,户外与变天 / 滑梯被雨淋湿了,生活与情绪,户外与变天,park,slide
+L0930585,I want to play in the snow.,Ask your grown-up to help you bundle up first.,户外与变天 / 我想玩雪,生活与情绪,户外与变天,trip,snow
+L0930586,Snow is getting in my gloves.,Tell a grown-up and ask for warm dry gloves.,户外与变天 / 手套里进雪了,生活与情绪,户外与变天,trip,gloves
+L0930587,The sun is too hot for me.,Find some shade and take a water break.,户外与变天 / 太阳晒得我太热,生活与情绪,户外与变天,trip,sun
+L0930588,My friend wants to leave the park.,"Tell them bye, and go find your grown-up.",户外与变天 / 朋友想离开公园了,生活与情绪,户外与变天,park,park
+L0930589,The park has too many people.,Stay where you can see your grown-up clearly.,户外与变天 / 公园里人太多,生活与情绪,户外与变天,park,park
+L0930590,My ball rolled into the bushes.,Ask a grown-up to help get it carefully.,户外与变天 / 球滚进灌木丛了,生活与情绪,户外与变天,park,bushes
+L0930591,I'm getting tired of the playground.,Tell your grown-up and pick a quiet thing to do.,户外与变天 / 游乐场我玩累了,生活与情绪,户外与变天,park,playground
+L0930592,It got dark very fast.,Go inside and stay near a grown-up right away.,户外与变天 / 天很快黑了,生活与情绪,户外与变天,trip,dark
+L0930593,The wind blew my paper away.,Ask for help catching it and hold it tighter.,户外与变天 / 风把纸吹跑了,生活与情绪,户外与变天,trip,blew
+L0930594,The sprinkler is on at the park.,Ask a grown-up if you may play in the water.,户外与变天 / 公园的洒水器开了,生活与情绪,户外与变天,park,sprinkler
+L0930595,I want to climb the tall tree.,Ask a grown-up and only climb with their permission.,户外与变天 / 我想爬那棵大树,生活与情绪,户外与变天,park,climb
+L0930596,My hands are dirty from gardening.,Go inside and scrub them with soap and warm water.,户外与变天 / 园艺后手很脏,生活与情绪,户外与变天,trip,gardening
+L0930597,The sky is getting gray.,Ask your grown-up if it might rain soon.,户外与变天 / 天变灰了,生活与情绪,户外与变天,trip,gray
+L0930598,A bee is flying near me.,"Stay calm, move slowly, and don't swat at it.",户外与变天 / 有只蜜蜂飞近我,生活与情绪,户外与变天,trip,flying
+L0930599,We had to come inside early.,It's sad to stop playing. Pick a fun indoor game.,户外与变天 / 我们不得不提前进屋,生活与情绪,户外与变天,trip,early
+L0930600,The garden has a big puddle.,"Ask before playing in it, and wear boots.",户外与变天 / 花园里有个大水坑,生活与情绪,户外与变天,trip,puddle
+L0930601,We lost the game today.,It's okay to feel sad. Say good game to the other team.,运动与输赢 / 我们队今天输了比赛,生活与情绪,运动与输赢,game,lost
+L0930602,My teammate missed the goal.,"Say it's okay, let's try again together.",运动与输赢 / 队友射门没进,生活与情绪,运动与输赢,game,teammate
+L0930603,I don't want to play sports.,"You can choose a fun way to move, like dancing.",运动与输赢 / 我不想参加体育运动,生活与情绪,运动与输赢,game,sports
+L0930604,Everyone is better than me at soccer.,Practice one skill today and cheer for others too.,运动与输赢 / 踢球时大家都比我强,生活与情绪,运动与输赢,try,soccer
+L0930605,I got taken out of the game.,That's disappointing. Ask your coach what to practice.,运动与输赢 / 我被换下场了,生活与情绪,运动与输赢,game,taken
+L0930606,My team keeps blaming each other.,Suggest a fresh start and one kind thing each.,运动与输赢 / 我们队互相责怪,生活与情绪,运动与输赢,game,blaming
+L0930607,I made the winning shot!,Way to go! Celebrate with your whole team.,运动与输赢 / 我踢进了制胜球,生活与情绪,运动与输赢,game,shot
+L0930608,I won the race!,Great job! Tell your family how hard you practiced.,运动与输赢 / 我赢了赛跑,生活与情绪,运动与输赢,game,race
+L0930609,The big match is today.,Take a few slow breaths and focus on having fun.,运动与输赢 / 重要比赛就在今天,生活与情绪,运动与输赢,game,match
+L0930610,My shoes are too loose for running.,Tell a grown-up so you can tie them tight.,运动与输赢 / 鞋子太松没法跑步,生活与情绪,运动与输赢,game,running
+L0930611,I missed the ball and feel silly.,Everyone misses sometimes. Keep your eyes on the ball.,运动与输赢 / 没接到球我觉得很丢脸,生活与情绪,运动与输赢,try,silly
+L0930612,The other team won easily.,That's tough. Tell yourself you'll keep learning and try.,运动与输赢 / 对方轻而易举就赢了,生活与情绪,运动与输赢,game,easily
+L0930613,Coach says I need to be faster.,Practice a little each day and celebrate small steps.,运动与输赢 / 教练说我需要更快,生活与情绪,运动与输赢,game,coach
+L0930614,I'm scared to go on the diving board.,Start with a smaller jump and ask your coach.,运动与输赢 / 不敢跳上跳水板,生活与情绪,运动与输赢,try,diving
+L0930615,My team won but I didn't play.,It's okay to feel mixed. Cheer for your team.,运动与输赢 / 我们队赢了但我没上场,生活与情绪,运动与输赢,game,team
+L0930616,I feel left out when we pick teams.,Ask your teacher to help make choices fair.,运动与输赢 / 分组挑人时我被剩下,生活与情绪,运动与输赢,game,teams
+L0930617,My friend bragged after winning.,Tell them how it felt and ask them to be kind.,运动与输赢 / 朋友赢了以后炫耀,生活与情绪,运动与输赢,game,bragged
+L0930618,I fell during the race.,"Check if you're okay, then get up and keep going.",运动与输赢 / 赛跑时我摔倒了,生活与情绪,运动与输赢,game,fell
+L0930619,I want to quit the team.,Tell a grown-up how you feel before deciding.,运动与输赢 / 我想退出运动队,生活与情绪,运动与输赢,game,quit
+L0930620,We tied the game.,A tie means you all played hard and shared the win.,运动与输赢 / 我们打成了平局,生活与情绪,运动与输赢,game,tied
+L0930621,I can't play because I have a cast.,Follow your doctor's rules and cheer from the bench.,运动与输赢 / 医生说我打着石膏不能上场,生活与情绪,运动与输赢,game,because
+L0930622,My coach yelled at us.,That can feel scary. Tell a grown-up you trust.,运动与输赢 / 教练冲我们大喊,生活与情绪,运动与输赢,game,yelled
+L0930623,I keep losing at checkers.,Play for fun and ask your friend for a tip.,运动与输赢 / 我跳棋总输,生活与情绪,运动与输赢,game,checkers
+L0930624,I don't like losing.,Losing feels bad. Try saying good game anyway.,运动与输赢 / 我讨厌输,生活与情绪,运动与输赢,game,losing
+L0930625,I want to be a good winner.,Say good game and give everyone a cheer.,运动与输赢 / 我想做个有风度的赢家,生活与情绪,运动与输赢,game,winner
+L0930626,I'm starting at a new school today.,"Take a deep breath, smile, and tell your teacher you're new.",初到新环境 / 今天转到新学校,生活与情绪,初到新环境,school,starting
+L0930627,I don't know anyone in my new class.,Start with one kid sitting nearby and say hi.,初到新环境 / 新班里我一个人也不认识,生活与情绪,初到新环境,school,anyone
+L0930628,My new teacher talks very fast.,Ask politely if your teacher can repeat that.,初到新环境 / 新老师说话很快,生活与情绪,初到新环境,school,talks
+L0930629,Where do I sit in my new classroom?,Ask your teacher where your seat is.,初到新环境 / 新教室我该坐哪,生活与情绪,初到新环境,school,classroom
+L0930630,My new class has different rules.,Watch what others do and ask when unsure.,初到新环境 / 新班级的规矩不一样,生活与情绪,初到新环境,school,rules
+L0930631,I have to move to a new house.,Pack a comfort box first with your favorite things.,初到新环境 / 我们要搬新家了,生活与情绪,初到新环境,home,house
+L0930632,My new neighbor has a dog.,Say hi and ask if you can pet the dog.,初到新环境 / 新邻居养了一只狗,生活与情绪,初到新环境,meet,neighbor
+L0930633,We moved to a new town.,Visit a park with your family and look for fun spots.,初到新环境 / 我们搬到了新的镇上,生活与情绪,初到新环境,home,moved
+L0930634,I joined a new club today.,Smile and ask another kid what they enjoy about it.,初到新环境 / 我今天加入了一个新社团,生活与情绪,初到新环境,school,joined
+L0930635,Everyone else knows the song.,Listen closely and hum along until you learn it.,初到新环境 / 别人都会唱这首新歌,生活与情绪,初到新环境,meet,knows
+L0930636,I'm joining a new team today.,Tell the coach you're new and ask about the warm up.,初到新环境 / 今天加入新球队,生活与情绪,初到新环境,school,joining
+L0930637,I don't know the names in my group.,Introduce yourself to one person and ask their name.,初到新环境 / 小组里的人我一个都不认识,生活与情绪,初到新环境,school,names
+L0930638,My first day at a summer camp starts now.,Ask the counselor where your group meets and say hi.,初到新环境 / 夏令营今天开始了,生活与情绪,初到新环境,school,camp
+L0930639,The new kid sits alone at lunch.,Ask if you can sit with them and introduce yourself.,初到新环境 / 新同学一个人吃午饭,生活与情绪,初到新环境,school,sits
+L0930640,I feel nervous on my first day of dance class.,Wear comfy clothes and smile at one classmate.,初到新环境 / 第一次上舞蹈课很紧张,生活与情绪,初到新环境,school,dance
+L0930641,My new classmate speaks another language.,"Be patient, smile, and play games with fewer words.",初到新环境 / 新同学说另一种语言,生活与情绪,初到新环境,school,language
+L0930642,We just moved and I don't know the bus route.,Ask your parents to show you the bus stop.,初到新环境 / 刚搬家我不知道公交路线,生活与情绪,初到新环境,school,moved
+L0930643,I'm the only new kid at lunch.,Ask a kind-looking kid if you can sit nearby.,初到新环境 / 午饭时只有我是新来的,生活与情绪,初到新环境,school,kid
+L0930644,My new room is still full of boxes.,Unpack one box with your favorite things first.,初到新环境 / 新房间还堆满箱子,生活与情绪,初到新环境,home,boxes
+L0930645,I have a new babysitter tonight.,Ask their name and what games they like to play.,初到新环境 / 今晚来了新保姆,生活与情绪,初到新环境,home,babysitter
+L0930646,I'm starting a new after school program.,Ask your grown-up who will pick you up and when.,初到新环境 / 我要参加新的课后班,生活与情绪,初到新环境,school,program
+L0930647,Someone at my new school invited me to play.,Say yes and thank them for including you.,初到新环境 / 新学校有人邀我一起玩,生活与情绪,初到新环境,school,invited
+L0930648,I feel shy on the first day of art camp.,Try one simple art project and talk about your drawing.,初到新环境 / 艺术夏令营第一天我很害羞,生活与情绪,初到新环境,school,camp
+L0930649,The new teacher has a different voice.,Listen quietly for a bit and ask if you miss a word.,初到新环境 / 新老师声音和以前不一样,生活与情绪,初到新环境,school,voice
+L0930650,My new room is smaller than my old one.,Place your favorite things to make it feel cozy.,初到新环境 / 新房间比原来的小,生活与情绪,初到新环境,home,smaller

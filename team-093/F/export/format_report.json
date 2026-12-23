@@ -1,0 +1,490 @@
+{
+ "092": {
+  "rows": 7000,
+  "cols_ok": true,
+  "cols": [
+   "id",
+   "question",
+   "answer",
+   "intent",
+   "domain",
+   "scene",
+   "root",
+   "keyword"
+  ],
+  "id_unique": true,
+  "norm_q_unique": true,
+  "norm_a_unique": true,
+  "intent_unique": true,
+  "domains": {
+   "生活与情绪": 4213,
+   "简单科普": 2727,
+   "圣诞与万圣": 60
+  },
+  "q_words": {
+   "1": 5,
+   "2": 40,
+   "3": 359,
+   "4": 805,
+   "5": 1225,
+   "6": 1632,
+   "7": 1500,
+   "8": 1004,
+   "9": 373,
+   "10": 53,
+   "11": 4
+  },
+  "a_words": {
+   "2": 18,
+   "3": 39,
+   "4": 111,
+   "5": 400,
+   "6": 940,
+   "7": 1470,
+   "8": 1448,
+   "9": 1073,
+   "10": 830,
+   "11": 460,
+   "12": 181,
+   "13": 28,
+   "14": 2
+  },
+  "top_frames3": [
+   [
+    "how do i",
+    524
+   ],
+   [
+    "how can i",
+    228
+   ],
+   [
+    "why does a",
+    130
+   ],
+   [
+    "how does a",
+    129
+   ],
+   [
+    "what is a",
+    123
+   ],
+   [
+    "what does a",
+    114
+   ],
+   [
+    "what can i",
+    92
+   ],
+   [
+    "what makes a",
+    72
+   ]
+  ],
+  "frames4_repeat>=3": [
+   [
+    "how do i make",
+    48
+   ],
+   [
+    "how do i ask",
+    29
+   ],
+   [
+    "how can i make",
+    28
+   ],
+   [
+    "what can i do",
+    25
+   ],
+   [
+    "how do i tell",
+    21
+   ],
+   [
+    "how can i tell",
+    20
+   ],
+   [
+    "how do i keep",
+    20
+   ],
+   [
+    "how do i know",
+    20
+   ],
+   [
+    "how do i find",
+    17
+   ],
+   [
+    "how do we play",
+    17
+   ],
+   [
+    "how do i remember",
+    14
+   ],
+   [
+    "how do i draw",
+    13
+   ],
+   [
+    "whats the difference between",
+    13
+   ],
+   [
+    "how can i show",
+    13
+   ],
+   [
+    "what can i use",
+    13
+   ],
+   [
+    "do i have to",
+    12
+   ],
+   [
+    "how do i show",
+    12
+   ],
+   [
+    "i dont want to",
+    10
+   ],
+   [
+    "what if i dont",
+    9
+   ],
+   [
+    "how do i spot",
+    9
+   ]
+  ],
+  "flag_counts": {
+   "no_content_overlap": 4999,
+   "answer_is_question": 209,
+   "yn_question_non_yn_answer": 426,
+   "keyword_not_in_question": 120,
+   "long_answer_word": 302,
+   "keyword_is_stopword": 19,
+   "rare_words>=2": 20,
+   "q_words_soft>8": 430,
+   "adult_word": 75,
+   "root_not_single_lower": 10,
+   "wh_question_yn_answer": 4,
+   "a_words<4": 57
+  }
+ },
+ "G": {
+  "rows": 650,
+  "cols_ok": true,
+  "cols": [
+   "id",
+   "question",
+   "answer",
+   "intent",
+   "domain",
+   "scene",
+   "root",
+   "keyword"
+  ],
+  "id_unique": true,
+  "norm_q_unique": true,
+  "norm_a_unique": true,
+  "intent_unique": true,
+  "domains": {
+   "生活与情绪": 650
+  },
+  "q_words": {
+   "3": 4,
+   "4": 26,
+   "5": 91,
+   "6": 160,
+   "7": 192,
+   "8": 108,
+   "9": 48,
+   "10": 20,
+   "11": 1
+  },
+  "a_words": {
+   "6": 2,
+   "7": 10,
+   "8": 72,
+   "9": 209,
+   "10": 208,
+   "11": 116,
+   "12": 30,
+   "13": 3
+  },
+  "top_frames3": [
+   [
+    "i want to",
+    44
+   ],
+   [
+    "my friend said",
+    12
+   ],
+   [
+    "i dont want",
+    10
+   ],
+   [
+    "how do i",
+    8
+   ],
+   [
+    "i dont know",
+    7
+   ],
+   [
+    "my friend wants",
+    7
+   ],
+   [
+    "i cant find",
+    7
+   ],
+   [
+    "my friend is",
+    6
+   ]
+  ],
+  "frames4_repeat>=3": [
+   [
+    "i dont want to",
+    9
+   ],
+   [
+    "i want to help",
+    8
+   ],
+   [
+    "i cant find my",
+    7
+   ],
+   [
+    "i want to play",
+    5
+   ],
+   [
+    "my friend wants to",
+    4
+   ],
+   [
+    "my friend said i",
+    3
+   ],
+   [
+    "i want to invite",
+    3
+   ]
+  ],
+  "flag_counts": {
+   "no_content_overlap": 485,
+   "q_words_soft>8": 69,
+   "yn_question_non_yn_answer": 11,
+   "rare_words>=2": 30,
+   "long_answer_word": 5,
+   "adult_word": 3
+  }
+ },
+ "H": {
+  "rows": 600,
+  "cols_ok": true,
+  "cols": [
+   "id",
+   "question",
+   "answer",
+   "intent",
+   "domain",
+   "scene",
+   "root",
+   "keyword"
+  ],
+  "id_unique": true,
+  "norm_q_unique": true,
+  "norm_a_unique": true,
+  "intent_unique": true,
+  "domains": {
+   "简单科普": 600
+  },
+  "q_words": {
+   "4": 4,
+   "5": 39,
+   "6": 143,
+   "7": 178,
+   "8": 146,
+   "9": 59,
+   "10": 25,
+   "11": 6
+  },
+  "a_words": {
+   "5": 1,
+   "6": 5,
+   "7": 36,
+   "8": 113,
+   "9": 189,
+   "10": 150,
+   "11": 72,
+   "12": 34
+  },
+  "top_frames3": [
+   [
+    "why does a",
+    142
+   ],
+   [
+    "how does a",
+    11
+   ],
+   [
+    "why can a",
+    8
+   ],
+   [
+    "why do some",
+    7
+   ],
+   [
+    "why do farmers",
+    7
+   ],
+   [
+    "why do my",
+    6
+   ],
+   [
+    "why does an",
+    5
+   ],
+   [
+    "why do runners",
+    4
+   ]
+  ],
+  "frames4_repeat>=3": [
+   [
+    "why does a paper",
+    4
+   ],
+   [
+    "why does a mirror",
+    4
+   ],
+   [
+    "why does a toy",
+    3
+   ],
+   [
+    "why does a spinning",
+    3
+   ],
+   [
+    "why does a magnet",
+    3
+   ],
+   [
+    "why does a car",
+    3
+   ]
+  ],
+  "flag_counts": {
+   "q_words_soft>8": 90,
+   "rare_words>=2": 72,
+   "no_content_overlap": 228,
+   "long_answer_word": 29,
+   "keyword_not_in_question": 2,
+   "root_not_single_lower": 3,
+   "wh_question_yn_answer": 1,
+   "adult_word": 3
+  }
+ },
+ "phon_checked": 2500,
+ "phon_bad": [
+  [
+   "G",
+   "L0930574",
+   "answer",
+   "oov=1 len=43"
+  ],
+  [
+   "G",
+   "L0930593",
+   "answer",
+   "oov=1 len=41"
+  ],
+  [
+   "H",
+   "S0930106",
+   "answer",
+   "oov=1 len=41"
+  ],
+  [
+   "H",
+   "S0930378",
+   "answer",
+   "oov=1 len=48"
+  ],
+  [
+   "H",
+   "S0930575",
+   "answer",
+   "oov=1 len=57"
+  ],
+  [
+   "G",
+   "L0930210",
+   "question",
+   "oov=1 len=37"
+  ],
+  [
+   "G",
+   "L0930352",
+   "question",
+   "oov=1 len=17"
+  ],
+  [
+   "G",
+   "L0930405",
+   "question",
+   "oov=1 len=37"
+  ],
+  [
+   "G",
+   "L0930413",
+   "question",
+   "oov=1 len=31"
+  ],
+  [
+   "G",
+   "L0930556",
+   "question",
+   "oov=1 len=19"
+  ],
+  [
+   "H",
+   "S0930033",
+   "question",
+   "oov=1 len=21"
+  ],
+  [
+   "H",
+   "S0930061",
+   "question",
+   "oov=1 len=26"
+  ],
+  [
+   "H",
+   "S0930241",
+   "question",
+   "oov=1 len=32"
+  ]
+ ],
+ "phon_bad_count": 13
+}

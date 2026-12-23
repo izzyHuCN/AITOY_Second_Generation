@@ -1,0 +1,165 @@
+{
+  "application_slot": {
+    "start": "0x10000",
+    "end": "0x110000",
+    "bytes": 1048576
+  },
+  "partition_table_changed": false,
+  "images": {
+    "base092": {
+      "arm": "092 源码，仅路径重定位（构建环境对照）",
+      "project": "o092",
+      "image_file": "images/base092/o092.bin",
+      "image_bytes": 481136,
+      "image_sha256": "ca586f2638f99ac0b6c992d5459edc0ebc900eddb5e9e14272100f9c5194751d",
+      "elf_sha256": "eca41f95f051ee52d87ab5a608616f22aa5d3e7ad916fb7b6c08a21934d3c0a9",
+      "map_sha256": "61c250606aca64bf03606ad58a03d82be5719344729b81851928c5f28b482911",
+      "map_file": "images/base092/o092.map",
+      "fits_application_slot": true,
+      "headroom_bytes": 567440,
+      "bank_symbol_bytes": {
+        "exp83": 5124,
+        "soft83": 3588,
+        "labels83": 99240,
+        "starts83": 10002
+      },
+      "bank_bytes_total": 117954
+    },
+    "s5000": {
+      "arm": "原流式 + 5000 库 + A 打点 + C 卡端/播放",
+      "project": "o093a",
+      "image_file": "images/s5000/o093a.bin",
+      "image_bytes": 546416,
+      "image_sha256": "e93775eb5f20a58fd78e633422ad01210ec87ee0c03d4f905091ba6073708c75",
+      "elf_sha256": "3cae133419e1d7910f85d9b515e3c2b68989d394f867fd137f116ff329e2ba16",
+      "map_sha256": "e9151599426dc9d2a9083e5cb519a8b022530f4504a2558b7a500191ba6c1337",
+      "map_file": "images/s5000/o093a.map",
+      "fits_application_slot": true,
+      "headroom_bytes": 502160,
+      "bank_symbol_bytes": {
+        "exp83": 5124,
+        "soft83": 3588,
+        "labels83": 99240,
+        "starts83": 10002
+      },
+      "bank_bytes_total": 117954
+    },
+    "s7000": {
+      "arm": "原流式 + 7000 库 + A 打点 + C 卡端/播放",
+      "project": "o093b",
+      "image_file": "images/s7000/o093b.bin",
+      "image_bytes": 612880,
+      "image_sha256": "988922adaaa4ddfb7c8d69d6d7463c83b4a9212c400aad145f74513b996b7594",
+      "elf_sha256": "d7d52f1c2f7f6575fc1f908b59fa9e8c670240d757863334981a9eee6e00ebc2",
+      "map_sha256": "b6830bfd66dce8fc3686362b5b5d71018358966865f850886317cd8774d7c6b0",
+      "map_file": "images/s7000/o093b.map",
+      "fits_application_slot": true,
+      "headroom_bytes": 435696,
+      "bank_symbol_bytes": {
+        "exp83": 5124,
+        "soft83": 3588,
+        "labels83": 147512,
+        "starts83": 28004
+      },
+      "bank_bytes_total": 184228
+    },
+    "n7000": {
+      "arm": "新流式 + 7000 库 + A 打点 + C 卡端/播放",
+      "project": "o093c",
+      "image_file": "images/n7000/o093c.bin",
+      "image_bytes": 612880,
+      "image_sha256": "bc1f873123d2c68231cdef190745529216f244c75ceae52337175a7edb0121a1",
+      "elf_sha256": "7130839fa9a68ad5f61f96612a2617bec99ca41097e55539eb54c13c94244e67",
+      "map_sha256": "bc54f7c50a9ba22e5075326fc9246247a3e07d9965739b317d5c55276bb8f968",
+      "map_file": "images/n7000/o093c.map",
+      "fits_application_slot": true,
+      "headroom_bytes": 435696,
+      "bank_symbol_bytes": {
+        "exp83": 5124,
+        "soft83": 3588,
+        "labels83": 147512,
+        "starts83": 28004
+      },
+      "bank_bytes_total": 184228
+    }
+  },
+  "base092_vs_092_image": {
+    "reference_image_sha256": "3cb5b9c63ed050348d5a5424e85cb5c992272f506329c6e228a7fa3060c28f16",
+    "reference_image_bytes": 481136,
+    "same_length": true,
+    "differing_bytes": 70,
+    "differing_ranges": [
+      [
+        "0x71",
+        "0x71"
+      ],
+      [
+        "0x73",
+        "0x74"
+      ],
+      [
+        "0x76",
+        "0x77"
+      ],
+      [
+        "0xb0",
+        "0xcf"
+      ],
+      [
+        "0x7574f",
+        "0x7576f"
+      ]
+    ],
+    "explanation": "只有 esp_app_desc 的构建时间戳、由此派生的 app_elf_sha256 与映像尾部摘要不同"
+  },
+  "size_and_split": {
+    "card_index_body_bytes": 336000,
+    "card_index_file_bytes": 336512,
+    "if_both_banks_in_one_image_bytes": 730644,
+    "if_both_banks_in_one_image_fits": true,
+    "if_both_banks_plus_7000_index_body_bytes": 1066644,
+    "if_both_banks_plus_7000_index_body_fits": false,
+    "decision": "分映像：每个映像只带一套库；7000 索引体与答案包留在 TF 卡，映像只钉索引头与包头哈希；未改分区表"
+  },
+  "weights": {
+    "model": {
+      "address": "0x200000",
+      "raw_bytes": 7705504,
+      "padded_bytes": 7708672,
+      "sha256": "401db1f5e7789cef76c2953c108778539eb668aef9524e82bff7ea3e265c07ef"
+    },
+    "lm": {
+      "address": "0xa00000",
+      "raw_bytes": 1288852,
+      "padded_bytes": 1290240,
+      "sha256": "8329a4c94992653f6d1592be1d7747f2d3009473767d0d25c81c17a72af91283"
+    }
+  },
+  "card": {
+    "full": {
+      "idx_name": "A093.IDX",
+      "pack_name": "A093.BIN",
+      "entries": 7000,
+      "pack_bytes": 979177472,
+      "pack_slots": 7000,
+      "idx_header_sha": "29e303140314988db9751fd1746216796047de13e5cc9f1992874c91740c1059",
+      "pack_header_sha": "bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1",
+      "body_sha": "a9d84a875176498c18f4d6c558db95c711eac55fa9ad7905022627dc936280d6"
+    },
+    "sample": {
+      "idx_name": "A093_SAMPLE.IDX",
+      "pack_name": "A093_SAMPLE.BIN",
+      "entries": 10,
+      "pack_bytes": 1419776,
+      "pack_slots": 10,
+      "idx_header_sha": "1cfad207ae1407490f1af893782a3f9aa66c87b4b82d4332d50369167f698f36",
+      "pack_header_sha": "30d65ddec627ebe1cefe431929f59012ddd555f47c1bf2e7956e224fb5cc815f",
+      "body_sha": "a945fa7c565b6ec5bfc01c6cd13497cefa4723dabf9c45353fa41e000b7fca92"
+    }
+  },
+  "crosscheck_bi": {
+    "status": "matched",
+    "joined_slots": 7000,
+    "mismatched_slots": 0
+  }
+}

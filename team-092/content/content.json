@@ -1,0 +1,92 @@
+{
+  "all": {
+    "size": 7000,
+    "domains": {
+      "生活与情绪": 4213,
+      "简单科普": 2727,
+      "圣诞与万圣": 60
+    },
+    "roots": 224,
+    "scenes": 789,
+    "keywords": 3855,
+    "words": 5006,
+    "q_max": 11,
+    "a_max": 14
+  },
+  "extra": {
+    "size": 1685,
+    "domains": {
+      "生活与情绪": 1000,
+      "简单科普": 685
+    },
+    "roots": 69,
+    "scenes": 210,
+    "keywords": 1400,
+    "words": 2442,
+    "q_max": 11,
+    "a_max": 14
+  },
+  "daily": {
+    "size": 1000,
+    "domains": {
+      "生活与情绪": 1000
+    },
+    "roots": 38,
+    "scenes": 128,
+    "keywords": 844,
+    "words": 1475,
+    "q_max": 11,
+    "a_max": 12
+  },
+  "science": {
+    "size": 685,
+    "domains": {
+      "简单科普": 685
+    },
+    "roots": 34,
+    "scenes": 82,
+    "keywords": 608,
+    "words": 1478,
+    "q_max": 11,
+    "a_max": 14
+  },
+  "oov": [
+    "S0920491",
+    "S0920589",
+    "S0920736",
+    "S0920965"
+  ],
+  "max_phone_tokens": 85,
+  "excluded": {
+    "相近": 543,
+    "编辑暂存": 59,
+    "question": 11,
+    "answer": 2,
+    "句长": 1,
+    "发音": 4,
+    "后备": 23
+  },
+  "review": {
+    "优先复核": 190,
+    "一般": 186
+  },
+  "max_score": 0.71758,
+  "scanned": 7643,
+  "scanned_pairs": 29203903,
+  "final_pairs": 24496500,
+  "sha256": {
+    "combined.csv": "1d7e0085039431d082d477d68aa0b524605e4354b9cc5f72306ba1b44961b206",
+    "additional.csv": "9540b99fe29d17b82b8359877890bc3686ce61802f7a0d81c72709ba6112a002",
+    "excluded.csv": "84eba8b5d1915ea5add32b8e1bc0f6e75c448e9fc7067816e1c428930f3e5d6d",
+    "pool.csv": "746a6ac848f26ab5cf1c1d08e57780ad997b45c5a04b6c9732d48999dab7c616",
+    "additional_review.csv": "52ec4a77703295536ce326a2068d2e98be7b8d77edb4c68d6a69db715421feef",
+    "phones.csv": "9c55c9780c356e1adf937b35b9560496635e532629c7e04a185cc0abd2705df7",
+    "daily.txt": "5bea9293d005e211bbd2c12b6206f4130f1cfca4da3ec05c2b4adea709343c6c",
+    "social.txt": "5240e587ca093569377080c8cdf4a39c75cb2e4694747657fec7e5a30d2618db",
+    "school.txt": "cfdc824eb2b92de605b3bf449c026db149ce12ce192a835ca8ec7b8dbf7d604c",
+    "games.txt": "ac240d3098f4e1cee438e4828e6676151117f6350dcd251fdbc8bbc11528eb04",
+    "extra.txt": "59da9f3f7e9c65d512bc5d1391724bb20cc11b9858cffddbb05000cc059c3be5",
+    "../science/input.csv": "87cf68bf598591821f367df90c8aba48bea700fec6ea62b329c611f37873e413",
+    "../../091/content/combined.csv": "e81cd50d032af4ca935fbaffffa32d3b0e584080015cb45f57c5939090334e5a"
+  }
+}

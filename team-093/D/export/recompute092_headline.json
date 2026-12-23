@@ -1,0 +1,372 @@
+{
+  "greedy_dev_normal": {
+    "base_err": 58,
+    "trial_err": [
+      59,
+      62,
+      61,
+      63
+    ],
+    "base_sub": 44,
+    "base_ins": 7,
+    "base_del": 7,
+    "trial_sub": [
+      45,
+      46,
+      47,
+      48
+    ],
+    "trial_ins": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "trial_del": [
+      8,
+      9,
+      6,
+      6
+    ],
+    "base_kw": 16,
+    "trial_kw": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "base_exact": 48,
+    "trial_exact": [
+      48,
+      46,
+      46,
+      46
+    ]
+  },
+  "greedy_dev_weak_noise": {
+    "base_err": 144,
+    "trial_err": [
+      143,
+      143,
+      144,
+      142
+    ],
+    "base_sub": 99,
+    "base_ins": 22,
+    "base_del": 23,
+    "trial_sub": [
+      101,
+      99,
+      100,
+      100
+    ],
+    "trial_ins": [
+      22,
+      22,
+      24,
+      23
+    ],
+    "trial_del": [
+      20,
+      22,
+      20,
+      19
+    ],
+    "base_kw": 10,
+    "trial_kw": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "base_exact": 20,
+    "trial_exact": [
+      22,
+      21,
+      21,
+      21
+    ]
+  },
+  "greedy_ext_normal": {
+    "base_err": 603,
+    "trial_err": [
+      595,
+      601,
+      589,
+      599
+    ],
+    "base_sub": 483,
+    "base_ins": 40,
+    "base_del": 80,
+    "trial_sub": [
+      477,
+      477,
+      475,
+      485
+    ],
+    "trial_ins": [
+      40,
+      39,
+      37,
+      38
+    ],
+    "trial_del": [
+      78,
+      85,
+      77,
+      76
+    ],
+    "base_kw": 269,
+    "trial_kw": [
+      274,
+      274,
+      272,
+      273
+    ],
+    "base_exact": 66,
+    "trial_exact": [
+      70,
+      71,
+      71,
+      70
+    ]
+  },
+  "greedy_ext_weak_noise": {
+    "base_err": 1374,
+    "trial_err": [
+      1386,
+      1377,
+      1393,
+      1397
+    ],
+    "base_sub": 1041,
+    "base_ins": 73,
+    "base_del": 260,
+    "trial_sub": [
+      1048,
+      1034,
+      1069,
+      1065
+    ],
+    "trial_ins": [
+      70,
+      70,
+      80,
+      82
+    ],
+    "trial_del": [
+      268,
+      273,
+      244,
+      250
+    ],
+    "base_kw": 188,
+    "trial_kw": [
+      199,
+      201,
+      190,
+      192
+    ],
+    "base_exact": 14,
+    "trial_exact": [
+      13,
+      14,
+      15,
+      14
+    ]
+  },
+  "lm_dev_normal": {
+    "base_err": 46,
+    "trial_err": [
+      53,
+      48,
+      50,
+      53
+    ],
+    "base_sub": 34,
+    "base_ins": 6,
+    "base_del": 6,
+    "trial_sub": [
+      40,
+      34,
+      39,
+      40
+    ],
+    "trial_ins": [
+      6,
+      6,
+      5,
+      7
+    ],
+    "trial_del": [
+      7,
+      8,
+      6,
+      6
+    ],
+    "base_kw": 16,
+    "trial_kw": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "base_exact": 56,
+    "trial_exact": [
+      52,
+      55,
+      52,
+      51
+    ]
+  },
+  "lm_dev_weak_noise": {
+    "base_err": 126,
+    "trial_err": [
+      129,
+      124,
+      126,
+      129
+    ],
+    "base_sub": 86,
+    "base_ins": 15,
+    "base_del": 25,
+    "trial_sub": [
+      90,
+      91,
+      87,
+      89
+    ],
+    "trial_ins": [
+      16,
+      14,
+      15,
+      16
+    ],
+    "trial_del": [
+      23,
+      19,
+      24,
+      24
+    ],
+    "base_kw": 11,
+    "trial_kw": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "base_exact": 28,
+    "trial_exact": [
+      27,
+      30,
+      28,
+      28
+    ]
+  },
+  "lm_ext_normal": {
+    "base_err": 503,
+    "trial_err": [
+      500,
+      501,
+      501,
+      508
+    ],
+    "base_sub": 399,
+    "base_ins": 38,
+    "base_del": 66,
+    "trial_sub": [
+      397,
+      393,
+      407,
+      409
+    ],
+    "trial_ins": [
+      36,
+      36,
+      38,
+      37
+    ],
+    "trial_del": [
+      67,
+      72,
+      56,
+      62
+    ],
+    "base_kw": 276,
+    "trial_kw": [
+      279,
+      281,
+      282,
+      278
+    ],
+    "base_exact": 96,
+    "trial_exact": [
+      93,
+      92,
+      90,
+      90
+    ]
+  },
+  "lm_ext_weak_noise": {
+    "base_err": 1263,
+    "trial_err": [
+      1257,
+      1265,
+      1276,
+      1275
+    ],
+    "base_sub": 888,
+    "base_ins": 55,
+    "base_del": 320,
+    "trial_sub": [
+      887,
+      899,
+      921,
+      927
+    ],
+    "trial_ins": [
+      56,
+      54,
+      67,
+      63
+    ],
+    "trial_del": [
+      314,
+      312,
+      288,
+      285
+    ],
+    "base_kw": 197,
+    "trial_kw": [
+      205,
+      206,
+      208,
+      205
+    ],
+    "base_exact": 16,
+    "trial_exact": [
+      17,
+      16,
+      17,
+      17
+    ]
+  },
+  "mechanism_totals_over_4_arms": {
+    "greedy_kw_up_err": -49,
+    "greedy_kw_down_err": 9,
+    "greedy_flat_worse_err": 425,
+    "greedy_flat_better_err": -347,
+    "greedy_changed": 1507,
+    "greedy_kw_up_rows": 55,
+    "greedy_broke": 45,
+    "greedy_fixed": 62,
+    "lm_kw_up_err": -90,
+    "lm_kw_down_err": 20,
+    "lm_flat_worse_err": 406,
+    "lm_flat_better_err": -293,
+    "lm_changed": 1218,
+    "lm_kw_up_rows": 71,
+    "lm_broke": 64,
+    "lm_fixed": 35
+  }
+}

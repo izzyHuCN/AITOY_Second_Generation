@@ -1,0 +1,45 @@
+{
+  "rows": 52,
+  "samples": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "early_modes": [
+    0,
+    1
+  ],
+  "chunks": [
+    0,
+    16,
+    32,
+    48
+  ],
+  "negative_or_unordered": 0,
+  "problems": [],
+  "fields": [
+    "wait_us",
+    "xfer_us",
+    "front_us",
+    "enc_us",
+    "dec_us",
+    "sync_us",
+    "ready_us",
+    "submit_us",
+    "done_us",
+    "avail_us",
+    "index",
+    "rows",
+    "span_a",
+    "span_b",
+    "kind",
+    "reason"
+  ]
+}

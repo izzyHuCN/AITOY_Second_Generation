@@ -1,0 +1,432 @@
+--- a/main/engine.c
++++ b/main/engine.c
+@@ -74,6 +74,7 @@
+     }
+     return 1;
+ }
++#include "trace93.h"
+ #include "stream_engine89.inc"
+ static int run83(const uint8_t *model,const uint8_t *lm,const int16_t *pcm,int n,result83 *out){
+     int64_t t0=clock83();
+--- a/main/rt84.cpp
++++ b/main/rt84.cpp
+@@ -1,4 +1,5 @@
+ #include "rt84.h"
++#include "trace93.h"
+ #include "engine.h"
+ #include <atomic>
+ #include <cstring>
+@@ -20,6 +21,67 @@
+ #include <thread>
+ #endif
+ Trace84 trace84{};
++Trace93 trace93{};
++int t93_early = 0, t93_wake = 0;
++extern "C" void t93_reset(void){
++  Trace93 keep=trace93;
++  trace93=Trace93{};
++  (void)keep;
++}
++extern "C" void t93_switch(int early,int wake){t93_early=early?1:0;t93_wake=wake?1:0;}
++extern "C" void t93_span(int a,int b,int kind,int64_t ready_us,int64_t submit_us){
++  ++trace93.spans;
++  trace93.cur_a=a;trace93.cur_b=b;trace93.cur_kind=kind;
++  trace93.cur_ready_us=ready_us;trace93.cur_submit_us=submit_us;trace93.cur_open=1;
++}
++extern "C" void t93_add_wait(int64_t us){trace93.acc_wait_us+=us;}
++extern "C" void t93_add_xfer(int64_t us){trace93.acc_xfer_us+=us;}
++extern "C" void t93_add_front(int64_t us){trace93.acc_front_us+=us;}
++extern "C" void t93_add_sync(int64_t us){trace93.acc_sync_us+=us;}
++extern "C" void t93_chunk(int first,int rows,int64_t total_us,int64_t enc_us,int64_t dec_us,int64_t done_us){
++  if(trace93.blocks>=T93_BLOCKS)return;
++  t93_block &k=trace93.blk[trace93.blocks++];
++  k.index=first;k.rows=rows;k.span_a=trace93.cur_a;k.span_b=trace93.cur_b;k.kind=trace93.cur_kind;
++  k.reason=0;k.ready_us=trace93.cur_ready_us;k.submit_us=trace93.cur_submit_us;
++  k.wait_us=trace93.acc_wait_us;k.xfer_us=trace93.acc_xfer_us;
++  /* front_us = mel/conv0/im2col/conv2 charged to this chunk + the sub/stack projection
++     that precedes the encoder call.  dec_us and sync_us are measured INSIDE enc_us,
++     so they are reported separately but never subtracted from it. */
++  k.front_us=trace93.acc_front_us+(total_us-enc_us);
++  k.enc_us=enc_us;k.dec_us=dec_us;k.sync_us=trace93.acc_sync_us;k.done_us=done_us;k.avail_us=0;
++  trace93.acc_wait_us=trace93.acc_xfer_us=trace93.acc_front_us=trace93.acc_sync_us=0;
++}
++extern "C" void t93_invalidate(int reason){
++  ++trace93.resets;
++  for(int i=0;i<trace93.blocks;i++)if(!trace93.blk[i].reason){
++    trace93.blk[i].reason=reason;
++    ++trace93.disc_blocks;
++    trace93.disc_us+=trace93.blk[i].enc_us+trace93.blk[i].front_us;   /* dec/sync are inside enc */
++  }
++  trace93.blocks=0;
++  trace93.acc_wait_us=trace93.acc_xfer_us=trace93.acc_front_us=trace93.acc_sync_us=0;
++  trace93.cur_open=0;
++}
++extern "C" void t93_avail(int64_t us){
++  for(int i=0;i<trace93.blocks;i++)if(!trace93.blk[i].reason)trace93.blk[i].avail_us=us;
++}
++extern "C" int t93_dump(int i,int64_t *out,int n){
++  if(i<0||i>=trace93.blocks||n<T93_FIELDS)return 0;
++  const t93_block &k=trace93.blk[i];
++  out[0]=k.index;out[1]=k.rows;out[2]=k.span_a;out[3]=k.span_b;out[4]=k.kind;out[5]=k.reason;
++  out[6]=k.ready_us;out[7]=k.submit_us;out[8]=k.wait_us;out[9]=k.xfer_us;out[10]=k.front_us;
++  out[11]=k.enc_us;out[12]=k.dec_us;out[13]=k.sync_us;out[14]=k.done_us;out[15]=k.avail_us;
++  return T93_FIELDS;
++}
++extern "C" int t93_head(int64_t *out,int n){
++  if(n<T93_HEAD)return 0;
++  out[0]=trace93.blocks;out[1]=trace93.spans;out[2]=trace93.early_commits;out[3]=trace93.wakeups;
++  out[4]=trace93.resets;out[5]=trace93.epoch_us;out[6]=trace93.capture_us;out[7]=t93_early;
++  out[8]=t93_wake;out[9]=trace93.cur_a;out[10]=trace93.cur_b;out[11]=trace93.cur_kind;
++  out[12]=trace93.acc_wait_us;out[13]=trace93.acc_front_us;
++  out[14]=trace93.disc_blocks;out[15]=trace93.disc_us;
++  return T93_HEAD;
++}
+ namespace {
+ constexpr size_t PREFIX=2304*1024;
+ constexpr size_t CACHE=PREFIX+LM83_BYTES;
+@@ -117,6 +179,7 @@
+   join(id);
+   auto us=unsigned(clock83()-t);
+   if(us>trace84.maxwait_us)trace84.maxwait_us=us;
++  t93_add_sync((int64_t)us);
+   job={};
+ }
+ extern "C" void stage84(int n){trace84.mark[n]=clock83();}
+--- a/main/stream_engine89.inc
++++ b/main/stream_engine89.inc
+@@ -3,6 +3,7 @@
+ #ifdef ESP_PLATFORM
+ extern int accept89(int a,int b);
+ extern int pull88(int *a,int *b);
++extern int64_t spanTime88(void);
+ #else
+ static int hoststep88=320;
+ static int events91[302][3],count91,index91;
+@@ -43,11 +44,14 @@
+     while(!done){
+         check83();
+         int a=0,b=n;
++        int64_t ready93=clock83(),pull93=0;
+ #ifdef ESP_PLATFORM
+         int64_t t=clock83();
+         done=pull88(&a,&b);
+-        wait_us+=clock83()-t;
++        pull93=clock83()-t;
++        wait_us+=pull93;
+         if(done<0)return -9;
++        ready93=spanTime88();
+ #else
+         if(count91){
+             if(index91>=count91)return -15;
+@@ -56,11 +60,13 @@
+         else if(hoststep88>0&&pos+hoststep88<n)b=pos+hoststep88;else done=1;
+ #endif
+         if(a<0||a>=b||b>n)return -10;
++        t93_add_wait(pull93);
+         if(from!=a||pos>b){
+             if(from>=0){
+                 int64_t before91=clock83();
+                 tasr_nemo_stream_reset(s);
+                 discard91(1,from,pos,decoded,work91,clock83()-before91);
++                t93_invalidate(from!=a?1:2);
+                 work91=0;
+                 ++trace84.hot;
+                 decoded=0;
+@@ -71,6 +77,7 @@
+         }
+         if(pos<b){
+             int prev88=decoded;
++            t93_span(a,b,done==2?1:(done?2:0),ready93,clock83());
+             int64_t feed91=clock83();
+             decoded=tasr_nemo_stream_feed(s,pcm+pos,b-pos);
+             work91+=clock83()-feed91;
+@@ -95,6 +102,7 @@
+        int64_t t=clock83();
+        int match=accept89(from,pos);
+        wait_us+=clock83()-t;
++       t93_add_wait(clock83()-t);
+        if(match<0)return -9;
+        if(!match){
+           if(++retried>2)return -11;
+@@ -103,6 +111,7 @@
+           WIPE(logits,76*1025*sizeof(float));
+           WIPE(out,sizeof(*out));
+           discard91(2,from,pos,nf,work91,clock83()-reset91);
++          t93_invalidate(3);
+           work91=0;
+           decoded=done=pos=0;from=-1;
+           trace84.staged=trace84.reused=0;
+@@ -113,6 +122,7 @@
+     }
+     trace84.ahead_us=wait_us;
+     stage84(3);
++    t93_avail(clock83());
+     trace84.stage_us[1]=trace84.mark[3]-trace84.mark[1]-wait_us-trace84.stage_us[0];
+     if(nf<1||nf>76||nf!=(pos-from)/1280+1)return -6;
+     tasr_nemo_stream_free(s);
+--- a/main/tasr_nemo.c
++++ b/main/tasr_nemo.c
+@@ -12,6 +12,8 @@
+ #include "tinyasr.h"
+ #include "tinyasr_lm.h"
+ #include "rt84.h"
++#include "trace93.h"
++static int64_t t93_dec_us = 0;   /* emit/decoder time of the chunk being encoded */
+ 
+ #define NMEL 80
+ #define NBIN 257
+@@ -1654,7 +1656,9 @@
+     s_qlin_rows(s, &m->head, x, n, d, s->lg, m->V + 1);
+     NE(thd, N_HEAD);
+     NB(tde);
++    const int64_t tde93 = clock83();
+     for (int t = 0; t < n; t++) s_emit(s, s->lg + (size_t)t * (m->V + 1));   // log-softmax, greedy path, beam search with the LM
++    t93_dec_us = clock83() - tde93;
+     NE(tde, N_DEC);
+     s->t_chunk += n;
+ }
+@@ -1726,6 +1730,9 @@
+ {
+     const tasr_nemo_t *m = s->m;
+     if (!s->nflat) return;
++    const int first93 = s->t_chunk;
++    const int rows93 = m->stack == 2 ? (s->nflat + 1) / 2 : s->nflat;
++    const int64_t tq93 = clock83();
+     int8_t *save = s->W.xq;
+     float *save_s = s->W.xs;
+     int ld = s->W.ldq;
+@@ -1750,17 +1757,23 @@
+         s->x = s->x2;
+         int64_t tc=clock83();
+         s_encode_chunk(s, n);
+-        trace84.stage_us[0]+=clock83()-tc;
++        const int64_t te93 = clock83();
++        trace84.stage_us[0]+=te93-tc;
+         s->x = sx;
++        t93_chunk(first93, rows93, te93 - tq93, te93 - tc, t93_dec_us, te93);
+         return;
+     }
++    const int64_t tc93 = clock83();
+     s_encode_chunk(s, n);
++    const int64_t te93 = clock83();
++    t93_chunk(first93, rows93, te93 - tq93, te93 - tc93, t93_dec_us, te93);
+ }
+ // advance the front end as far as the available audio allows (or to the end after finish)
+ static void s_advance(struct tasr_nemo_stream *s)
+ {
+     const tasr_nemo_t *m = s->m;
+     const int f2 = m->f2;
++    int64_t ta93 = clock83();   /* front-end time is charged to the chunk it completes */
+     // mel frames whose samples are all present
+     {
+         int tend = s->finished ? s->T0 - 1 : (int)((s->n_samp - 200) / HOP) + 1;  // frames [mel_t, tend)
+@@ -1799,8 +1812,13 @@
+         s->t2_next++;
+         const int C2B = RB / f2 < 1 ? 1 : RB / f2;
+         if (++s->nbat == C2B || s->nflat + s->nbat == s->Cs) s_flush_conv2(s);
+-        if (s->nflat == s->Cs) s_run_chunk(s);
+-    }
++        if (s->nflat == s->Cs) {
++            t93_add_front(clock83() - ta93);
++            s_run_chunk(s);
++            ta93 = clock83();
++        }
++    }
++    t93_add_front(clock83() - ta93);
+ }
+ 
+ tasr_nemo_stream_t *tasr_nemo_stream_new(const tasr_nemo_t *m, int chunk, int left, tasr_decoder_t *dec)
+@@ -1946,8 +1964,10 @@
+     if (s->finished) return s->frames;
+     for (int o = 0; o < n; o += SSLICE) {
+         const int k = n - o < SSLICE ? n - o : SSLICE;
++        const int64_t tx93 = clock83();
+         for (int i = 0; i < k; i++) s->ring[(s->n_samp + i) & (SRING - 1)] = pcm[o + i];
+         s->n_samp += k;
++        t93_add_xfer(clock83() - tx93);
+         s_advance(s);
+     }
+     return s->frames;
+--- a/main/live89.inc
++++ b/main/live89.inc
+@@ -12,6 +12,17 @@
+ static int earlyMs89;
+ static int64_t tailStart89,tailFinish89,closed89;
+ constexpr uint32_t tail89=1u<<31;
++static std::atomic<int64_t> spanTime89{0};
++static TaskHandle_t inferTask89=nullptr;
++// Encoder chunk j completes once the stream holds 20480*j+20520 samples from its
++// start (mel rows 4*t2+3 for t2=32j+31). Return the samples that complete every
++// chunk the audio already covers, so a stable prefix can be committed early.
++static int chunkSpan93(int avail){
++ if(avail<20520)return 0;
++ const int k=(avail-20520)/20480+1;
++ return 20480*(k-1)+20520;
++}
++extern "C" int64_t spanTime88(void){return spanTime89.load(std::memory_order_acquire);}
+ static void publish88(const Front88& f,const Retry91& p){
+  uint32_t msg=0;
+  if(f.run==0&&f.n-std::max(f.hi,f.last)>=(trace84.mode==2?9+f.extra/2:18)&&f.supported()){
+@@ -19,9 +30,19 @@
+    if(a>=0&&b<=f.n&&b-a>=2)msg=tail89|(unsigned(a)<<10)|unsigned(b);
+  }else if(p.from>=0){
+    int a=p.from/320,b=p.written/320;
++   if(t93_early&&a>=0){
++     const int lim=std::min(f.n,f.end(f.n*320)/320);
++     const int need=chunkSpan93(lim*320-a*320);
++     if(need>0){
++       const int b2=(a*320+need+319)/320;
++       if(b2>b&&b2<=lim){b=b2;++trace93.early_commits;}
++     }
++   }
+    if(a>=0&&b<=f.n&&b-a>=2)msg=(unsigned(a)<<10)|unsigned(b);
+  }
+  span89.store(msg,std::memory_order_release);
++ spanTime89.store(clock83(),std::memory_order_release);
++ if(t93_wake&&inferTask89)xTaskNotifyGive(inferTask89);
+ }
+ static void clear89(){
+  ended88.store(false);span89.store(0);seen88=0;seenFrom91=-1;
+@@ -29,6 +50,8 @@
+ }
+ static inline bool end89(){return abort041()||clock83()>=deadline;}
+ extern "C" int pull88(int*a,int*b){
++ static bool init89=false;
++ if(!init89){inferTask89=xTaskGetCurrentTaskHandle();init89=true;}
+  for(;;){
+    if(end89())return -1;
+    if(replay88){
+@@ -57,7 +80,8 @@
+        *a=lo;*b=seen88=hi;return 0;
+      }
+    }
+-   vTaskDelay(1);
++   if(t93_wake){if(ulTaskNotifyTake(pdTRUE,1))++trace93.wakeups;}
++   else vTaskDelay(1);
+  }
+ }
+ // Returns 1 for an exact final span, 0 to re-decode, -1 for silence/error.
+@@ -80,6 +104,7 @@
+          ++miss89;seen88=0;return 0;
+       }
+    }
+-   vTaskDelay(1);
++   if(t93_wake){if(ulTaskNotifyTake(pdTRUE,1))++trace93.wakeups;}
++   else vTaskDelay(1);
+  }
+ }
+--- a/main/app.cpp
++++ b/main/app.cpp
+@@ -164,6 +164,7 @@
+   int64_t start=0,energy=0;
+ };
+ #include "parallel86.inc"
++#include "trace93.h"
+ #include "live89.inc"
+ // No path to hardware capture. Replay only the ten approved public inputs.
+ bool record(Capture& c){
+@@ -217,6 +218,8 @@
+   trace84={};trace84.mode=mode;trace84.vad=vad;trace84.cache_bytes=bytes;
+   trace84.old_quiet=trace84.test_quiet=-1;
+   trace84.requested92=useBound92;
++  t93_reset();trace93.epoch_us=clock83();
++  t93_switch(T93_EARLY_DEFAULT,T93_WAKE_DEFAULT);   /* both default to 0: 092 baseline path */
+   token=(token==INT32_MAX)?1:token+1;
+   Capture c;
+   clear89();
+@@ -302,6 +305,25 @@
+   int64_t asr=result->asr_us,score=result->rank_us;
+   lastTime={token,trace84,asr,worker84_stack(),c.raw_last,c.front_last};hasTime=true;
+   clear();
++  {
++    int64_t head[T93_HEAD];
++    trace93.capture_us=mic?c.start:epoch88;   /* capture-side anchor for the A93 stamps */
++    if(t93_head(head,T93_HEAD)){
++      printf("A93 HEAD %d %d %d %d %d %d %lld %lld %d %d %d %d %d %lld %lld %d %lld %lld\n",token,
++        int(head[0]),int(head[1]),int(head[2]),int(head[3]),int(head[4]),
++        (long long)head[5],(long long)head[6],int(head[7]),int(head[8]),int(head[9]),
++        int(head[10]),int(head[11]),(long long)head[12],(long long)head[13],
++        int(head[14]),(long long)head[15],(long long)start);
++      for(int i=0;i<int(head[0]);i++){
++        int64_t q[T93_FIELDS];
++        if(!t93_dump(i,q,T93_FIELDS))continue;
++        printf("A93 BLK %d %d %d %d %d %d %d %d %lld %lld %lld %lld %lld %lld %lld %lld %lld %lld\n",
++          token,i,int(q[0]),int(q[1]),int(q[2]),int(q[3]),int(q[4]),int(q[5]),
++          (long long)q[6],(long long)q[7],(long long)q[8],(long long)q[9],(long long)q[10],
++          (long long)q[11],(long long)q[12],(long long)q[13],(long long)q[14],(long long)q[15]);
++      }
++    }
++  }
+   printf("A83 DONE %d %d %d %d %d %lld %lld %lld %u %u %u\n",token,count,nf,a,b,elapsed,asr,score,
+     unsigned(uxTaskGetStackHighWaterMark(nullptr)),unsigned(heap_caps_get_minimum_free_size(hot)),unsigned(heap_caps_get_minimum_free_size(caps)));
+ }
+--- /dev/null
++++ b/main/trace93.h
+@@ -0,0 +1,67 @@
++#pragma once
++/* 093-A per-chunk diagnostics. Additive only: no field of Trace84 moves and
++   no inference result depends on anything declared here. Every stamp uses the
++   monotonic clock83(); nothing is printed inside a hot loop. */
++#include <stdint.h>
++#ifdef ESP_PLATFORM
++#define T93_API
++#else
++#define T93_API __declspec(dllexport)
++#endif
++/* Build-time defaults of the two interventions; 0 keeps the 092 baseline path.
++   Override with -DT93_EARLY_DEFAULT=1 / -DT93_WAKE_DEFAULT=1, or call t93_switch(). */
++#ifndef T93_EARLY_DEFAULT
++#define T93_EARLY_DEFAULT 0
++#endif
++#ifndef T93_WAKE_DEFAULT
++#define T93_WAKE_DEFAULT 0
++#endif
++#define T93_BLOCKS 24
++#define T93_FIELDS 16
++#define T93_HEAD 16
++typedef struct {
++    int32_t index, rows;          /* first encoder frame, rows in the chunk */
++    int32_t span_a, span_b;       /* span whose feed completed the chunk */
++    int32_t kind;                 /* 0 provisional prefix, 1 trial tail, 2 final */
++    int32_t reason;               /* 0 none, 1 start moved, 2 end shrank, 3 trial rejected */
++    int64_t ready_us;             /* capture task published the completing span */
++    int64_t submit_us;            /* inference task started that feed */
++    int64_t wait_us;              /* pull88/accept89 wait charged to this chunk */
++    int64_t xfer_us;              /* ring copy */
++    int64_t front_us;             /* mel + conv0 + im2col + conv2 + sub */
++    int64_t enc_us;               /* encoder layers */
++    int64_t dec_us;               /* head emit + decoder step */
++    int64_t sync_us;              /* worker join wait */
++    int64_t done_us;              /* chunk finished encoding */
++    int64_t avail_us;             /* result accepted (final arbitration passed) */
++} t93_block;
++typedef struct {
++    int32_t blocks, spans, early_commits, wakeups, resets;
++    int32_t disc_blocks;
++    int64_t disc_us;
++    int64_t epoch_us, capture_us;
++    int64_t acc_wait_us, acc_xfer_us, acc_front_us, acc_sync_us;
++    int64_t cur_ready_us, cur_submit_us;
++    int32_t cur_a, cur_b, cur_kind, cur_open;
++    t93_block blk[T93_BLOCKS];
++} Trace93;
++#ifdef __cplusplus
++extern "C" {
++#endif
++extern Trace93 trace93;
++extern int t93_early, t93_wake;
++T93_API void t93_reset(void);
++T93_API void t93_span(int a, int b, int kind, int64_t ready_us, int64_t submit_us);
++T93_API void t93_add_wait(int64_t us);
++T93_API void t93_add_xfer(int64_t us);
++T93_API void t93_add_front(int64_t us);
++T93_API void t93_add_sync(int64_t us);
++T93_API void t93_chunk(int first, int rows, int64_t total_us, int64_t enc_us, int64_t dec_us, int64_t done_us);
++T93_API void t93_invalidate(int reason);
++T93_API void t93_avail(int64_t us);
++T93_API void t93_switch(int early, int wake);
++T93_API int t93_dump(int i, int64_t *out, int n);
++T93_API int t93_head(int64_t *out, int n);
++#ifdef __cplusplus
++}
++#endif

@@ -1,0 +1,10 @@
+id,question,answer,scene,issue_type,issue,source_key,url
+S0930006,Why does olive oil turn cloudy in the fridge?,Cold makes some fats in the oil harden into crystals.,厨房变化,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,olive,https://britannica.com/topic/olive-oil
+S0930111,Why do receipts darken when heated?,Heat makes special chemicals in the paper react.,材料性质,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,paper,https://britannica.com/technology/paper
+S0930228,Why do electric fences click?,Short pulses of current charge the wire many times a minute.,电路与用电,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,electrifiedfence,https://www.britannica.com/technology/electrified-fence
+S0930308,Why do ladybugs release yellow liquid when scared?,It tastes bitter and warns predators to leave them alone.,动物,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,ladybug,https://britannica.com/animal/ladybug
+S0930311,Why does land rise after glaciers melt?,The crust slowly rebounds after heavy ice disappears.,地理,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,usgs,https://www.usgs.gov/special-topics/water-science-school
+S0930312,Why do lakes mix in the fall?,Cooling surface water sinks and mixes with deeper water.,地理,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,usgs,https://www.usgs.gov/special-topics/water-science-school
+S0930315,Why is a coast cooler on hot days?,Sea breezes carry cooler ocean air over land.,地理,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,seabreeze,https://www.noaa.gov/jetstream/ocean/sea-breeze
+S0930335,Why do cities grow beside rivers?,Rivers provide water and easy transport for goods.,地理,来源C级待复核,来源链接未在已保存检索结果中命中（C级）；需人工核对链接可访问性与具体支撑要点。当前保留为待审候选。,usgs,https://www.usgs.gov/special-topics/water-science-school
+S0930370,Why do four straight cuts make eight pizza slices?,Each cut through the center adds two slices.,日常数学,题目/答案科学性与来源待复核,题面“四刀直切得到八片”未说明每刀都过中心；答案“每刀增加两片”对第一刀不精确（第一刀只多一片，之后每刀多两片）；映射来源页只覆盖分数入门，不直接支撑切披萨刀数推理。建议复核后改写或剔除。,fractionscmp,https://khanacademy.org/kmap/numbers-and-operations-d/understand-fractions/intro-to-fractions

@@ -1,0 +1,55 @@
+{
+  "scope": "host-only full join of the 7000-row answer mapping; no hardware, no card, no playback",
+  "i_slots_csv": {
+    "path": "093/I/export/slots.csv",
+    "sha256": "89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9",
+    "rows": 7000,
+    "fields": [
+      "slot",
+      "id",
+      "answer_id",
+      "sha256",
+      "samples",
+      "wav_rel"
+    ]
+  },
+  "b_slots_csv": {
+    "path": "093/B/export/slots.csv",
+    "sha256": "76f2021b73ea72a95d0688b1741058bffe3fd37a38e685db0c547e4398fc1a14",
+    "rows": 7000,
+    "fields": [
+      "slot",
+      "id",
+      "answer_id",
+      "normalized",
+      "sha256"
+    ]
+  },
+  "joined_slots": 7000,
+  "compared_fields": [
+    "id",
+    "answer_id",
+    "sha256",
+    "normalized_non_empty"
+  ],
+  "mismatched_slots": 0,
+  "mismatch_rows": 0,
+  "mismatch_list_sha256": "0b87f956c4443e1e9bddc86e840fcb5af2244a38ae5bf55ada6d24c6448bb941",
+  "i_slot_sequence_1_to_7000": true,
+  "i_unique_counts": {
+    "id": 7000,
+    "answer_id": 7000,
+    "sha256": 7000
+  },
+  "b_unique_counts": {
+    "id": 7000,
+    "answer_id": 7000,
+    "sha256": 7000
+  },
+  "receipt_binding": {
+    "i_slots_matches_i_receipt": true,
+    "b_slots_matches_b_receipt": true
+  },
+  "errors": [],
+  "status": "matched"
+}

@@ -1,0 +1,46 @@
+arm,pool,mode,rank,ref,before,after,old,new,delta,word,expected,was,now
+exp_9101_clean,ext,normal,5312,in this way he says science can tell us what to value,in this way he says science and want to be,in this way he says science and not want to know,5,5,0,not,0,0,1
+exp_9101_clean,ext,normal,5968,the married life was short and not happy,the married life was shot in mohy,they met life was shot in not he,4,5,1,not,1,0,1
+exp_9101_clean,ext,weak_noise,238,true was pulling like mad at the chain,he was puning like man at,he was pulling like mad at,5,3,-2,mad,1,0,1
+exp_9101_clean,ext,weak_noise,288,didn't you see the reporters scribbling like mad while he was speaking,do you see the screw of lad speaking,did you see the screw of mad speaking,8,7,-1,mad,1,0,1
+exp_9101_clean,ext,weak_noise,388,happy chandler had led opposition to the tax in the legislature,hay chandler had led opposition to the tax in the legislature,happy chandler had led opposition to the tax in the legislature,1,0,-1,happy,1,0,1
+exp_9101_clean,ext,weak_noise,1385,it is served hot or on ice as a cold drink,it is served part or of es as full b,it is sad part or of es as full b,6,7,1,sad,0,0,1
+exp_9101_clean,ext,weak_noise,1623,to make oneself superfluous,to make one sail up two wise,to make one sad to have two wise,5,6,1,sad,0,0,1
+exp_9101_clean,ext,weak_noise,2539,the trees were landscaped to grow and form the letters by local boy scouts,the trees will landscape to grow and form the letters by muleyss,the trees will landscape to grow and form the letters by not oss,5,5,0,not,0,0,1
+exp_9101_clean,ext,weak_noise,4563,when the arm is fixed it abducts the inferior angle of the scapula,when the arms fixed it a du the imperior angle of the sculla,when the arms fixed it did not the imperior angle of the sculla,6,6,0,not,0,0,1
+exp_9101_clean,ext,weak_noise,5136,what are the criteria of attaining an a grade,it's sort of criteria of attaining and a way,what's not a criteria of attaining and a way,5,5,0,not,0,0,1
+exp_9101_clean,ext,weak_noise,5376,now go ahead and tell me in a straightforward way what has happened,no go ahead and tell me mister straightforward way what has happened,no go ahead and tell me miss straightforward way what has happened,3,3,0,miss,0,0,1
+exp_9101_clean,ext,weak_noise,5950,plenty of everything to make home happy,bundy of everything to make both pas,bundy of everything to make home happy,3,1,-2,happy,1,0,1
+exp_9101_clean,ext,weak_noise,6066,this whole happening makes no sense,this whole happened in not the sense,this will happen in much the sense,4,5,1,not,0,1,0
+exp_9101_aug,ext,normal,986,the saved and the damned will both experience god's light,the same on the dam both experienced not light,the state on the dam both experienced po light,6,6,0,not,0,1,0
+exp_9101_aug,ext,normal,5312,in this way he says science can tell us what to value,in this way he says science and want to be,in this way he says science and not want to be,5,5,0,not,0,0,1
+exp_9101_aug,ext,normal,5822,the ghost of the dead man will haunt him and drive him mad,the coast of the dead men will hunt him and drive him out,the coast of the dead men will hunt him and drive him mad,4,3,-1,mad,1,0,1
+exp_9101_aug,ext,normal,5968,the married life was short and not happy,the married life was shot in mohy,they met life was shot in not he,4,5,1,not,1,0,1
+exp_9101_aug,ext,weak_noise,238,true was pulling like mad at the chain,he was puning like man at,he was pulling like mad at,5,3,-2,mad,1,0,1
+exp_9101_aug,ext,weak_noise,288,didn't you see the reporters scribbling like mad while he was speaking,do you see the screw of lad speaking,do you see the screw of mad speaking,8,7,-1,mad,1,0,1
+exp_9101_aug,ext,weak_noise,304,now ziska has captured betty johnny's romantic interest to use in his mad experiments,now those co johnn's romantic interest using maeri,now what does that johnny's interest using mad experiments,11,9,-2,mad,1,0,1
+exp_9101_aug,ext,weak_noise,388,happy chandler had led opposition to the tax in the legislature,hay chandler had led opposition to the tax in the legislature,happy chandler had led opposition to the tax in the legislature,1,0,-1,happy,1,0,1
+exp_9101_aug,ext,weak_noise,1623,to make oneself superfluous,to make one sail up two wise,to make one sad to have two wise,5,6,1,sad,0,0,1
+exp_9101_aug,ext,weak_noise,2539,the trees were landscaped to grow and form the letters by local boy scouts,the trees will landscape to grow and form the letters by muleyss,the trees will landscape to grow and form the letters by not by scuts,5,5,0,not,0,0,1
+exp_9101_aug,ext,weak_noise,4563,when the arm is fixed it abducts the inferior angle of the scapula,when the arms fixed it a du the imperior angle of the sculla,when the arms fixed it did not the imperior angle of the sculla,6,6,0,not,0,0,1
+exp_9101_aug,ext,weak_noise,5136,what are the criteria of attaining an a grade,it's sort of criteria of attaining and a way,what's not a criteria of attaining and a way,5,5,0,not,0,0,1
+exp_9101_aug,ext,weak_noise,5376,now go ahead and tell me in a straightforward way what has happened,no go ahead and tell me mister straightforward way what has happened,no go ahead and tell me miss straightforward way what has happened,3,3,0,miss,0,0,1
+exp_9102_clean,dev,normal,117,she felt hungry,he felt hungry,he felt angry,1,2,1,hungry,1,1,0
+exp_9102_clean,ext,normal,5312,in this way he says science can tell us what to value,in this way he says science and want to be,in this way he says science and not want to be,5,5,0,not,0,0,1
+exp_9102_clean,ext,weak_noise,238,true was pulling like mad at the chain,he was puning like man at,he was puning like mad at,5,4,-1,mad,1,0,1
+exp_9102_clean,ext,weak_noise,288,didn't you see the reporters scribbling like mad while he was speaking,do you see the screw of lad speaking,did you see the screw of mad speaking,8,7,-1,mad,1,0,1
+exp_9102_clean,ext,weak_noise,304,now ziska has captured betty johnny's romantic interest to use in his mad experiments,now those co johnn's romantic interest using maeri,now that those co johnny romantic interest using mad experiments,11,9,-2,mad,1,0,1
+exp_9102_clean,ext,weak_noise,388,happy chandler had led opposition to the tax in the legislature,hay chandler had led opposition to the tax in the legislature,happy chandler had led opposition to the tax in the legislature,1,0,-1,happy,1,0,1
+exp_9102_clean,ext,weak_noise,1623,to make oneself superfluous,to make one sail up two wise,to make one sad to have two wise,5,6,1,sad,0,0,1
+exp_9102_clean,ext,weak_noise,5376,now go ahead and tell me in a straightforward way what has happened,no go ahead and tell me mister straightforward way what has happened,no go ahead and tell me miss straightforward way what has happened,3,3,0,miss,0,0,1
+exp_9102_aug,ext,normal,5312,in this way he says science can tell us what to value,in this way he says science and want to be,in this way he says science and not want to be,5,5,0,not,0,0,1
+exp_9102_aug,ext,normal,5968,the married life was short and not happy,the married life was shot in mohy,they met la s in not he,4,7,3,not,1,0,1
+exp_9102_aug,ext,weak_noise,238,true was pulling like mad at the chain,he was puning like man at,he was puny like mad at,5,4,-1,mad,1,0,1
+exp_9102_aug,ext,weak_noise,288,didn't you see the reporters scribbling like mad while he was speaking,do you see the screw of lad speaking,do you see the screw of mad speaking,8,7,-1,mad,1,0,1
+exp_9102_aug,ext,weak_noise,304,now ziska has captured betty johnny's romantic interest to use in his mad experiments,now those co johnn's romantic interest using maeri,now those johnny's romantic interest using mad experiments,11,8,-3,mad,1,0,1
+exp_9102_aug,ext,weak_noise,377,love can both make people happy and also deeply unhappy,i canot made people happy and also deeply unhappy,not can post make people happy and also deeply unhappy,4,2,-2,not,0,0,1
+exp_9102_aug,ext,weak_noise,388,happy chandler had led opposition to the tax in the legislature,hay chandler had led opposition to the tax in the legislature,happy chandler had led opposition to the tax in the legislature,1,0,-1,happy,1,0,1
+exp_9102_aug,ext,weak_noise,1623,to make oneself superfluous,to make one sail up two wise,to make one sad to have two wise,5,6,1,sad,0,0,1
+exp_9102_aug,ext,weak_noise,4563,when the arm is fixed it abducts the inferior angle of the scapula,when the arms fixed it a du the imperior angle of the sculla,when the arms pised it did not the imperior angle of the sculla,6,7,1,not,0,0,1
+exp_9102_aug,ext,weak_noise,5136,what are the criteria of attaining an a grade,it's sort of criteria of attaining and a way,what's not a criteria of attaining and aiding,5,6,1,not,0,0,1
+exp_9102_aug,ext,weak_noise,5376,now go ahead and tell me in a straightforward way what has happened,no go ahead and tell me mister straightforward way what has happened,no go ahead and tell me miss straightforward way what has happened,3,3,0,miss,0,0,1

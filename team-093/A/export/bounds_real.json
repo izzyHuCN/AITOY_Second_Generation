@@ -1,0 +1,821 @@
+{
+  "sample": 8,
+  "crop": [
+    8640,
+    70720
+  ],
+  "bounds": {
+    "15": {
+      "frames": 15,
+      "samples": 17920,
+      "prefix_spans": 0,
+      "greedy": "happy chandler had",
+      "lm": "happy chandler had",
+      "ids": [
+        621,
+        657,
+        671
+      ],
+      "scores": [
+        -39631744,
+        -44490704,
+        -50043015
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 1,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 1,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 31,
+          "crop": [
+            6400,
+            26240
+          ],
+          "frames": 16,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 31,
+          "crop": [
+            6400,
+            26240
+          ],
+          "frames": 16,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "16": {
+      "frames": 16,
+      "samples": 19200,
+      "prefix_spans": 0,
+      "greedy": "happy chandler had",
+      "lm": "happy chandler had",
+      "ids": [
+        621,
+        657,
+        623
+      ],
+      "scores": [
+        -40125908,
+        -43150532,
+        -47884979
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 1,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 1,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 31,
+          "crop": [
+            6400,
+            26240
+          ],
+          "frames": 16,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 31,
+          "crop": [
+            6400,
+            26240
+          ],
+          "frames": 16,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "17": {
+      "frames": 17,
+      "samples": 20480,
+      "prefix_spans": 0,
+      "greedy": "happy chandler had",
+      "lm": "happy chandler had",
+      "ids": [
+        621,
+        657,
+        669
+      ],
+      "scores": [
+        -41657703,
+        -49107300,
+        -54978931
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 2,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              2,
+              0
+            ],
+            [
+              16,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 2,
+          "spans": 1,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              2,
+              0
+            ],
+            [
+              16,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 0,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 33,
+          "crop": [
+            6400,
+            29440
+          ],
+          "frames": 19,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 34,
+          "crop": [
+            6400,
+            29440
+          ],
+          "frames": 19,
+          "early_commits": 51,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "31": {
+      "frames": 31,
+      "samples": 38400,
+      "prefix_spans": 1,
+      "greedy": "happy chandler had led opposition to the",
+      "lm": "happy chandler had led opposition to the",
+      "ids": [
+        621,
+        4492,
+        1452
+      ],
+      "scores": [
+        -101441292,
+        -104033966,
+        -106580757
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 2,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 2,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 66,
+          "crop": [
+            6400,
+            46400
+          ],
+          "frames": 32,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 64,
+          "crop": [
+            6400,
+            46400
+          ],
+          "frames": 32,
+          "early_commits": 2,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "32": {
+      "frames": 32,
+      "samples": 39680,
+      "prefix_spans": 1,
+      "greedy": "happy chandler had led opposition to the ta",
+      "lm": "happy chandler had led opposition to the ta",
+      "ids": [
+        621,
+        4492,
+        1452
+      ],
+      "scores": [
+        -102834969,
+        -106159142,
+        -108900856
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 2,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 2,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 70,
+          "crop": [
+            6400,
+            48640
+          ],
+          "frames": 34,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 69,
+          "crop": [
+            6400,
+            48640
+          ],
+          "frames": 34,
+          "early_commits": 49,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "33": {
+      "frames": 33,
+      "samples": 40960,
+      "prefix_spans": 1,
+      "greedy": "happy chandler had led opposition to the",
+      "lm": "happy chandler had led opposition to the",
+      "ids": [
+        621,
+        4492,
+        1452
+      ],
+      "scores": [
+        -106502029,
+        -109565193,
+        -110812653
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 3,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              2,
+              0
+            ],
+            [
+              32,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 3,
+          "spans": 2,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              2,
+              0
+            ],
+            [
+              32,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 20520,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 74,
+          "crop": [
+            6400,
+            49920
+          ],
+          "frames": 35,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 73,
+          "crop": [
+            6400,
+            49920
+          ],
+          "frames": 35,
+          "early_commits": 53,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "47": {
+      "frames": 47,
+      "samples": 58880,
+      "prefix_spans": 2,
+      "greedy": "happy chandler had led opposition to the tax in the legislature",
+      "lm": "happy chandler had led opposition to the tax in the legislature",
+      "ids": [
+        1851,
+        2307,
+        4181
+      ],
+      "scores": [
+        -167720200,
+        -175142181,
+        -176971878
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 3,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 3,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              15,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 110,
+          "crop": [
+            6400,
+            67840
+          ],
+          "frames": 49,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 108,
+          "crop": [
+            6400,
+            67840
+          ],
+          "frames": 49,
+          "early_commits": 7,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "48": {
+      "frames": 48,
+      "samples": 60160,
+      "prefix_spans": 2,
+      "greedy": "happy chandler had led opposition to the tax in the legislature",
+      "lm": "happy chandler had led opposition to the tax in the legislature",
+      "ids": [
+        1851,
+        2307,
+        4181
+      ],
+      "scores": [
+        -171081329,
+        -179853531,
+        -180521927
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 3,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 3,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              16,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 112,
+          "crop": [
+            6400,
+            68480
+          ],
+          "frames": 49,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 111,
+          "crop": [
+            6400,
+            68480
+          ],
+          "frames": 49,
+          "early_commits": 54,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    },
+    "49": {
+      "frames": 49,
+      "samples": 61440,
+      "prefix_spans": 2,
+      "greedy": "happy chandler had led opposition to the tax in the legislature",
+      "lm": "happy chandler had led opposition to the tax in the legislature",
+      "ids": [
+        1851,
+        1380,
+        2307
+      ],
+      "scores": [
+        -173080780,
+        -183123276,
+        -183348358
+      ],
+      "span_path": {
+        "0": {
+          "blocks": 4,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              16,
+              2,
+              0
+            ],
+            [
+              48,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        },
+        "1": {
+          "blocks": 4,
+          "spans": 3,
+          "resets": 0,
+          "chunks": [
+            [
+              0,
+              16,
+              0,
+              0
+            ],
+            [
+              16,
+              16,
+              0,
+              0
+            ],
+            [
+              32,
+              16,
+              2,
+              0
+            ],
+            [
+              48,
+              1,
+              2,
+              0
+            ]
+          ],
+          "reuse": 41000,
+          "discard": 0
+        }
+      },
+      "front_path": {
+        "0": {
+          "events": 112,
+          "crop": [
+            6400,
+            68480
+          ],
+          "frames": 49,
+          "early_commits": 0,
+          "trial": 1,
+          "trial_rejected": 0
+        },
+        "1": {
+          "events": 111,
+          "crop": [
+            6400,
+            68480
+          ],
+          "frames": 49,
+          "early_commits": 58,
+          "trial": 1,
+          "trial_rejected": 0
+        }
+      },
+      "identical": true
+    }
+  },
+  "state_released": true,
+  "note": "host only; frames are encoder rows of the final crop"
+}

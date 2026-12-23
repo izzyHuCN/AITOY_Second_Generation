@@ -1,0 +1,94 @@
+{
+  "formula": "pack_bytes = 512 (header) + sum_i ceil(samples_i*2 / 512) * 512",
+  "full": {
+    "file": "A093.BIN",
+    "slots": 7000,
+    "bytes": 979177472,
+    "MB_decimal": 979.177,
+    "MiB_binary": 933.816,
+    "blocks_512": 1912456,
+    "blocks_8192": 119529,
+    "payload_bytes": 977090658,
+    "padding_bytes": 2086302,
+    "max_clip_bytes": 253074,
+    "max_clip_memory_bound": "read whole clip into RAM: max 253,074 bytes + 8 KiB block buffer (as in old blockRead87)"
+  },
+  "sample": {
+    "file": "A093_SAMPLE.BIN",
+    "slots": 10,
+    "bytes": 1419776,
+    "MB_decimal": 1.42,
+    "MiB_binary": 1.354,
+    "blocks_512": 2773,
+    "blocks_8192": 174,
+    "payload_bytes": 1416276,
+    "padding_bytes": 2988,
+    "max_clip_bytes": 253074,
+    "slots_list": [
+      499,
+      605,
+      1337,
+      1401,
+      2331,
+      2336,
+      4025,
+      5147,
+      5434,
+      5981
+    ]
+  },
+  "transfer_estimates": {
+    "notice": "Estimates only. Not measured on hardware; no protocol/framing/ACK/file-system/mount overhead included.",
+    "serial_CH340_2000000baud_8N1": {
+      "assumption": "10 bits per byte (8N1), no block headers/ACK/retries",
+      "max_payload_bytes_per_s": 200000.0,
+      "full_s": 4895.89,
+      "full_min": 81.6,
+      "sample_s": 7.099
+    },
+    "card_reader_rates": [
+      {
+        "rate_MBps": 1,
+        "full_s": 979.18,
+        "full_min": 16.32,
+        "sample_s": 1.42
+      },
+      {
+        "rate_MBps": 2,
+        "full_s": 489.59,
+        "full_min": 8.16,
+        "sample_s": 0.71
+      },
+      {
+        "rate_MBps": 5,
+        "full_s": 195.84,
+        "full_min": 3.26,
+        "sample_s": 0.284
+      },
+      {
+        "rate_MBps": 10,
+        "full_s": 97.92,
+        "full_min": 1.63,
+        "sample_s": 0.142
+      },
+      {
+        "rate_MBps": 20,
+        "full_s": 48.96,
+        "full_min": 0.82,
+        "sample_s": 0.071
+      },
+      {
+        "rate_MBps": 30,
+        "full_s": 32.64,
+        "full_min": 0.54,
+        "sample_s": 0.047
+      }
+    ],
+    "linear_from_087_board_verify": {
+      "basis": "087.4 measured 38.031 s whole-pack 8 KiB block read+verify of 77,886,464 bytes; linear byte scaling only, not a 093 board measurement",
+      "derived_bytes_per_s": 2047973.1,
+      "full_s_linear": 478.1,
+      "full_min_linear": 8.0
+    }
+  }
+}

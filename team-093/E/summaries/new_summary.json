@@ -1,0 +1,24 @@
+{
+  "plan": 1176,
+  "accepted": 1146,
+  "excluded": 30,
+  "reasons": {
+    "intra_dup": 22,
+    "held_or_used_text": 7,
+    "edge": 1
+  },
+  "speakers": 101,
+  "sources": {
+    "lib_1_13": 95,
+    "lib_1_20": 97,
+    "lib_1_57": 107,
+    "lib_2_8": 116,
+    "lib_2_17": 131,
+    "lib_2_45": 108,
+    "lib_2_48": 104,
+    "lib_2_49": 109,
+    "lib_2_57": 67,
+    "lib_2_58": 116,
+    "lib_2_70": 96
+  }
+}

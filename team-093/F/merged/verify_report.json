@@ -1,0 +1,135 @@
+{
+ "checks": [
+  {
+   "check": "combined_columns_match_092",
+   "ok": true,
+   "detail": "['id', 'question', 'answer', 'intent', 'domain', 'scene', 'root', 'keyword']"
+  },
+  {
+   "check": "combined_ids_unique",
+   "ok": true,
+   "detail": "8166"
+  },
+  {
+   "check": "normalized_questions_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "normalized_answers_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "intents_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "092_combined_unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "092_index_unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "merged_away_ids_absent",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "id_map_covers_all",
+   "ok": true,
+   "detail": "8250 vs 8250"
+  },
+  {
+   "check": "id_map_ids_unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "every_combined_id_in_source_map",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "pending_out_absent_from_combined",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "pending_in_present_in_combined",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "kept_092_rows_byte_identical",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "counts_match_summary",
+   "ok": true,
+   "detail": "8166/8166"
+  },
+  {
+   "check": "no_new_holiday_rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "keyword_in_question",
+   "ok": true,
+   "detail": "exceptions=120 (092 基线自身有 120 条)"
+  },
+  {
+   "check": "question_words<=11",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "answer_words<=14",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "changes_applied",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "near_review_covers_new_rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no_unjudged_above_threshold",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "admitted_new_answers_pass_pronunciation",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "failed": [],
+ "rows": 8166,
+ "new_admitted": 1176,
+ "dropped": [
+  "E0920038",
+  "E0920140",
+  "E0920157",
+  "E0920278",
+  "E0920429",
+  "E0920593",
+  "E0920677",
+  "L0900911",
+  "L0920567",
+  "S0900968"
+ ],
+ "keyword_exceptions": 120
+}

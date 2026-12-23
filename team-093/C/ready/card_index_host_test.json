@@ -1,0 +1,123 @@
+{
+  "scope": "host execution of the same c93_index.h logic the board image compiles; no card, no board",
+  "exe_sha256": "3dc29b6786b0eae514f8e64ac6a0aecc42155c8f6897646f0690d5ae53d31fb9",
+  "cases": [
+    {
+      "case": "full pack, slots 1/3500/7000",
+      "rc": 0,
+      "expected_rc": 0,
+      "ok": true,
+      "lines": [
+        "MOUNTED entries=7000 pack_bytes=979177472 slots=7000",
+        "SLOT 1 OK offset=512 samples=51480 peak=18426",
+        "SLOT 3500 OK offset=479468544 samples=64356 peak=18425",
+        "SLOT 7000 OK offset=979027456 samples=74904 peak=18425"
+      ]
+    },
+    {
+      "case": "sample pack, its own slots",
+      "rc": 0,
+      "expected_rc": 0,
+      "ok": true,
+      "lines": [
+        "MOUNTED entries=10 pack_bytes=1419776 slots=10",
+        "SLOT 499 OK offset=512 samples=126537 peak=18426",
+        "SLOT 5981 OK offset=1278464 samples=70506 peak=18426"
+      ]
+    },
+    {
+      "case": "sample pack refuses an absent slot",
+      "rc": 20,
+      "expected_rc": 20,
+      "ok": true,
+      "lines": [
+        "MOUNTED entries=10 pack_bytes=1419776 slots=10",
+        "SLOT 1 ABSENT"
+      ]
+    },
+    {
+      "case": "full pack refuses slot 0",
+      "rc": 20,
+      "expected_rc": 20,
+      "ok": true,
+      "lines": [
+        "MOUNTED entries=7000 pack_bytes=979177472 slots=7000",
+        "SLOT 0 ABSENT"
+      ]
+    },
+    {
+      "case": "full pack refuses slot 7001",
+      "rc": 20,
+      "expected_rc": 20,
+      "ok": true,
+      "lines": [
+        "MOUNTED entries=7000 pack_bytes=979177472 slots=7000",
+        "SLOT 7001 ABSENT"
+      ]
+    },
+    {
+      "case": "corrupted index header",
+      "rc": 6,
+      "expected_rc": 6,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_header_sha 253063784786170b976e77313c848721c29fd9adb8a152b4a39d0271bec2f881"
+      ]
+    },
+    {
+      "case": "corrupted index body",
+      "rc": 11,
+      "expected_rc": 11,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_body_sha 9459720d0fd7af42f820e49673fa82d3431c8a6776993663ea1e49990b5e2be3 want a9d84a875176498c18f4d6c558db95c711eac55fa9ad7905022627dc936280d6"
+      ]
+    },
+    {
+      "case": "truncated index",
+      "rc": 4,
+      "expected_rc": 4,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_size 336464 want 336512"
+      ]
+    },
+    {
+      "case": "wrong pinned pack header hash",
+      "rc": 19,
+      "expected_rc": 19,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_pack_pin bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1"
+      ]
+    },
+    {
+      "case": "pack header corrupted on the card",
+      "rc": 17,
+      "expected_rc": 17,
+      "ok": true,
+      "lines": [
+        "REFUSE pack_header_sha 020a1b4f14359f200a1d8e31c09bb41add676a953989d7bad91e5366afde673a"
+      ]
+    },
+    {
+      "case": "declared pack size disagrees with the index header",
+      "rc": 8,
+      "expected_rc": 8,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_header_fields 7000 979177472 7000"
+      ]
+    },
+    {
+      "case": "index pins a different pack",
+      "rc": 19,
+      "expected_rc": 19,
+      "ok": true,
+      "lines": [
+        "REFUSE idx_pack_pin bc54cb52ba443705e9977da6eac55cc51187fb7e44fd61fbb01677852496aea1"
+      ]
+    }
+  ],
+  "all_pass": true
+}

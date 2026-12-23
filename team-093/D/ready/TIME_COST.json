@@ -1,0 +1,38 @@
+{
+  "measured_cpu": {
+    "threads": 4,
+    "seconds_per_step": 4.02,
+    "seconds_per_arm": [
+      745.0,
+      770.0,
+      512.7,
+      544.6
+    ],
+    "feature_build_seconds": 36.0,
+    "native_forward_seconds": 0.168
+  },
+  "gpu_reference_from_092": {
+    "source": "092 验收: window 20:50:15, training start 21:12:45, verified end 21:20:57, one RTX 4090",
+    "arms": "4 arms x 480 steps x batch 16",
+    "training_minutes_upper_bound": 8.2,
+    "upload_and_check_minutes": 22.5,
+    "implied_seconds_per_arm_step": 0.256
+  },
+  "projected_cloud_run": {
+    "basis": "same four arms at 160 steps, scaled from the 092 GPU figure, plus the 092 upload window",
+    "training_minutes": 2.7,
+    "upload_and_check_minutes": 22.5,
+    "total_minutes": 25.2,
+    "upload_bytes": 1941328287
+  },
+  "cost": {
+    "formula": "billable_hours x provider_unit_price",
+    "billable_hours": null,
+    "unit_price": null,
+    "status": "未测：本轮未获授权启动云资源，也没有可核实的单价，不填数字"
+  },
+  "limits": [
+    "the 092 GPU figure is an upper bound taken from a receipt, not a re-measurement",
+    "CPU and GPU numbers are not interchangeable"
+  ]
+}

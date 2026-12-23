@@ -1,0 +1,12 @@
+{
+  "status": "pending_B_not_delivered",
+  "checked_utc": "2026-12-21T13:56:33+00:00",
+  "searched": [
+    "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/093/B/export/slots.csv",
+    "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/093/B/ready/slots.csv",
+    "C:/AITOY_NEW/Second_Generation/transition-20261208/en-asr-target/specialized-asr/core-rebuild/真人定向采集/093/B/merged/slots.csv"
+  ],
+  "ours_slots_csv_sha256": "89578140c53cfbc409ae984a731962db4def4d4f93e96a26fde93716d2cc62e9",
+  "ours_rows": 7000,
+  "note": "B 的 slots.csv 尚未交付；依据 093 转发入口，若 I 已交付，B 与 I 的全量交叉核对可由 C 完成。脚本 receipts 见本目录 crosscheck_b.py。"
+}

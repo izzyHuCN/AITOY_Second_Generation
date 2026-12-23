@@ -1,0 +1,12 @@
+{
+  "input": 2974,
+  "passed": 2493,
+  "reasons": {
+    "pass": 2493,
+    "activity": 275,
+    "power": 31,
+    "duration": 139,
+    "edge": 10,
+    "rate": 26
+  }
+}
